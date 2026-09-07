@@ -20,3 +20,7 @@ Adresse in Safari öffnen, Teilen-Symbol, „Zum Home-Bildschirm“. Danach star
 ## Aufbau
 
 Statische Dateien, kein Build-Schritt. Jede App liegt in einem eigenen Ordner mit `index.html`, `manifest.webmanifest` und `sw.js`.
+
+## Hinweis zu den Inhalten
+
+Die Fragen stuetzen sich auf die Studienskripte der IU Internationale Hochschule (BKLR01-01, BKLR02-01) und die dort veroeffentlichten Musterklausuren. Diese Materialien sind urheberrechtlich geschuetzt. Das Repository dient ausschliesslich dem eigenen Lernen; die Seiten sind fuer Suchmaschinen gesperrt (robots.txt, noindex).
