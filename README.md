@@ -1,0 +1,22 @@
+# lernapps
+
+Lern- und Klausurtrainer als installierbare Web-Apps (PWA). Offline nutzbar, der Fortschritt bleibt auf dem Gerät.
+
+## KLR Sprint
+
+Klausurtrainer für die IU-Kurse **BKLR01-01 Kosten- und Leistungsrechnung I** und **BKLR02-01 Kosten- und Leistungsrechnung II**.
+
+- 289 Fragen im Stil der Musterklausuren: Multiple Choice (3 P), offene Aufgaben (6/8/10 P), Rechenaufgaben mit Rechenweg, Zuordnungsaufgaben
+- Alle Fragen der sechs Musterklausuren mit Original-Musterlösung, der Rest aus den Kursbüchern abgeleitet
+- Modi: Sprint, Blitz, Klausur-Simulation mit Notenschlüssel, Schwächentraining, Lernkarten
+- Wiederholung nach Leitner-System, Fortschritt pro Lektion
+
+→ [App öffnen](https://stiegr-epic-a.github.io/lernapps/klr-sprint/)
+
+### Auf dem iPhone installieren
+
+Adresse in Safari öffnen, Teilen-Symbol, „Zum Home-Bildschirm“. Danach startet sie als eigenständige App und funktioniert ohne Internet.
+
+## Aufbau
+
+Statische Dateien, kein Build-Schritt. Jede App liegt in einem eigenen Ordner mit `index.html`, `manifest.webmanifest` und `sw.js`.

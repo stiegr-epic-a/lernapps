@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0E6B6F">
+<title>Lernapps</title>
+<link rel="icon" href="klr-sprint/icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#F1F3F5;--surface:#FFF;--ink:#16202A;--muted:#5B6875;--line:#D6DCE2;--accent:#0E6B6F;--accent-ink:#fff;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11161B;--surface:#1A2129;--ink:#E8ECF0;--muted:#98A4B0;--line:#2C3640;--accent:#5BC0C4;--accent-ink:#0B1A1B}}
+:root[data-theme="dark"]{--bg:#11161B;--surface:#1A2129;--ink:#E8ECF0;--muted:#98A4B0;--line:#2C3640;--accent:#5BC0C4;--accent-ink:#0B1A1B}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;line-height:1.5;font-size:16px}
+.wrap{max-width:640px;margin:0 auto;padding:56px 20px 64px}
+h1{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:2rem;font-weight:700;letter-spacing:-.02em;margin:0 0 8px}
+.lede{color:var(--muted);margin:0 0 32px;max-width:55ch}
+a.app{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px 22px;transition:border-color .15s}
+a.app:hover{border-color:var(--accent)}
+a.app h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.2rem;margin:0 0 4px;font-weight:600}
+a.app p{margin:0;color:var(--muted);font-size:.94rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;border:1px solid var(--line);border-radius:4px;padding:2px 7px;color:var(--muted)}
+.go{display:inline-block;margin-top:16px;background:var(--accent);color:var(--accent-ink);padding:8px 16px;border-radius:6px;font-weight:500;font-size:.92rem}
+footer{margin-top:36px;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Lernapps</h1>
+<p class="lede">Klausurtrainer als installierbare Web-Apps. In Safari öffnen, über das Teilen-Symbol zum Home-Bildschirm hinzufügen, danach laufen sie offline.</p>
+<a class="app" href="klr-sprint/">
+  <h2>KLR Sprint</h2>
+  <p>Kosten- und Leistungsrechnung I und II. 289 Fragen im Stil der IU-Musterklausuren, mit Klausur-Simulation, Schwächentraining und Wiederholung nach Leitner.</p>
+  <div class="tags"><span class="tag">BKLR01-01</span><span class="tag">BKLR02-01</span><span class="tag">289 Fragen</span><span class="tag">offline</span></div>
+  <span class="go">Öffnen</span>
+</a>
+<footer>Der Lernfortschritt wird nur auf dem eigenen Gerät gespeichert.</footer>
+</div>
+</body>
+</html>
