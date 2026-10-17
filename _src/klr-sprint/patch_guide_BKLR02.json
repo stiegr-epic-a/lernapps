@@ -1,0 +1,3532 @@
+{
+ "K2-L1-025": {
+  "ziel": "Gesucht sind die variablen Kosten je Fertigungsstunde, die Fixkosten, die variablen Gemeinkosten der Periode 2 und die Kosten bei 1.500 Stunden.",
+  "gegeben": [
+   {
+    "label": "Gemeinkosten Periode 1",
+    "wert": "12.400 €"
+   },
+   {
+    "label": "Fertigungsstunden Periode 1",
+    "wert": "1.150 h"
+   },
+   {
+    "label": "Gemeinkosten Periode 2",
+    "wert": "15.700 €"
+   },
+   {
+    "label": "Fertigungsstunden Periode 2",
+    "wert": "1.700 h"
+   },
+   {
+    "label": "Prognosebeschäftigung",
+    "wert": "1.500 h"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Kostendifferenz bilden",
+    "warum": "Du schaust, um wie viel Euro die Kosten zwischen den beiden Perioden gestiegen sind. Weil die Fixkosten in beiden Perioden gleich sind, steckt in dieser Differenz nur variabler Anteil.",
+    "formel": "Kostendifferenz = Kosten Periode 2 − Kosten Periode 1",
+    "rechnung": "15.700 − 12.400 = 3.300 €",
+    "wert": 3300.0,
+    "einheit": "€",
+    "tipp": "Ziehe immer den kleineren vom größeren Wert ab, damit beide Differenzen dasselbe Vorzeichen haben."
+   },
+   {
+    "titel": "Beschäftigungsdifferenz bilden",
+    "warum": "Jetzt brauchst du, um wie viele Stunden sich die Beschäftigung verändert hat. Diese Mehrstunden haben die Mehrkosten verursacht.",
+    "formel": "Beschäftigungsdifferenz = Stunden Periode 2 − Stunden Periode 1",
+    "rechnung": "1.700 − 1.150 = 550 h",
+    "wert": 550.0,
+    "einheit": "h",
+    "tipp": "Gleiche Reihenfolge wie bei der Kostendifferenz verwenden."
+   },
+   {
+    "titel": "Variable Kosten je Stunde berechnen",
+    "warum": "Teilst du die Mehrkosten durch die Mehrstunden, weißt du, was eine zusätzliche Stunde kostet. Das ist der variable Kostensatz.",
+    "formel": "kv = Kostendifferenz / Beschäftigungsdifferenz",
+    "rechnung": "3.300 / 550 = 6 €/h",
+    "wert": 6.0,
+    "einheit": "€/h",
+    "tipp": "Teile die beiden Differenzen aus den letzten zwei Schritten, nicht die Originalwerte einer Periode."
+   },
+   {
+    "titel": "Fixkosten ermitteln",
+    "warum": "Von den Gesamtkosten einer Periode ziehst du den variablen Teil ab. Was übrig bleibt, fällt unabhängig von der Stundenzahl an.",
+    "formel": "Kf = Gesamtkosten Periode 2 − kv · Stunden Periode 2",
+    "rechnung": "15.700 − 6 · 1.700 = 5.500 €",
+    "wert": 5500.0,
+    "einheit": "€",
+    "tipp": "Du kannst Periode 1 oder 2 nehmen, das Ergebnis muss gleich sein."
+   },
+   {
+    "titel": "Variable Gemeinkosten der Periode 2",
+    "warum": "Die variablen Kosten einer Periode sind der Stundensatz mal die Stunden dieser Periode.",
+    "formel": "variable Gemeinkosten = kv · Stunden Periode 2",
+    "rechnung": "6 · 1.700 = 10.200 €",
+    "wert": 10200.0,
+    "einheit": "€",
+    "tipp": "Nimm den Stundensatz aus Schritt 3 und die Stunden der Periode 2."
+   },
+   {
+    "titel": "Variable Kosten bei 1.500 Stunden",
+    "warum": "Für die Prognose stellst du die Kostenfunktion K = Kf + kv · m auf und rechnest zuerst den variablen Teil für die neue Stundenzahl.",
+    "formel": "variable Kosten = kv · m",
+    "rechnung": "6 · 1.500 = 9.000 €",
+    "wert": 9000.0,
+    "einheit": "€",
+    "tipp": "m ist hier die Prognosebeschäftigung."
+   },
+   {
+    "titel": "Erwartete Gesamtkosten bei 1.500 Stunden",
+    "warum": "Zum variablen Teil addierst du die Fixkosten, die bei jeder Beschäftigung anfallen. Kostenfunktion: K = 5.500 + 6 · m.",
+    "formel": "K(m) = Kf + kv · m",
+    "rechnung": "5.500 + 9.000 = 14.500 €",
+    "wert": 14500.0,
+    "einheit": "€",
+    "tipp": "Fixkosten aus Schritt 4 plus variable Kosten aus Schritt 6."
+   }
+  ],
+  "fallen": [
+   "Kosten einer Periode durch deren Stunden geteilt (12.400 / 1.150) statt mit Differenzen gerechnet",
+   "Fixkosten in der Kostenfunktion vergessen und nur kv · m gerechnet",
+   "Bei der Differenzenbildung Perioden vertauscht und so ein negatives kv erhalten"
+  ],
+  "probe": "Kontrolle mit Periode 1: 5.500 + 6 · 1.150 = 12.400 €, das entspricht den gegebenen Kosten, und 14.500 € liegt zwischen den Kosten bei 1.150 h und 1.700 h."
+ },
+ "K2-L1-026": {
+  "ziel": "Gesucht sind Stückkosten und Stückerfolg auf Vollkostenbasis sowie Stückdeckungsbeitrag und Betriebsergebnis für 6.000 und 4.500 Stück.",
+  "gegeben": [
+   {
+    "label": "Preis",
+    "wert": "48 €/Stück"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "30 €/Stück"
+   },
+   {
+    "label": "Fixkosten",
+    "wert": "90.000 € pro Periode"
+   },
+   {
+    "label": "Beschäftigung 1",
+    "wert": "6.000 Stück"
+   },
+   {
+    "label": "Beschäftigung 2",
+    "wert": "4.500 Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Fixe Stückkosten bei 6.000 Stück",
+    "warum": "In der Vollkostenrechnung werden die Fixkosten auf jedes Stück verteilt. Dazu teilst du sie durch die Menge.",
+    "formel": "fixe Stückkosten = Fixkosten / Menge",
+    "rechnung": "90.000 / 6.000 = 15,00 €/Stück",
+    "wert": 15.0,
+    "einheit": "€/Stück",
+    "tipp": "Teile den Fixkostenblock durch die erste Beschäftigung."
+   },
+   {
+    "titel": "Stückkosten (Vollkosten) bei 6.000 Stück",
+    "warum": "Die vollen Stückkosten sind variabler plus fixer Anteil je Stück.",
+    "formel": "Stückkosten = variable Stückkosten + fixe Stückkosten",
+    "rechnung": "30 + 15 = 45,00 €/Stück",
+    "wert": 45.0,
+    "einheit": "€/Stück",
+    "tipp": "Addiere die variablen Stückkosten aus der Aufgabe."
+   },
+   {
+    "titel": "Stückerfolg bei 6.000 Stück",
+    "warum": "Der Stückerfolg zeigt, was nach Abzug der vollen Stückkosten vom Preis übrig bleibt.",
+    "formel": "Stückerfolg = Preis − Stückkosten",
+    "rechnung": "48 − 45 = 3,00 €/Stück",
+    "wert": 3.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus Ergebnis aus Schritt 2."
+   },
+   {
+    "titel": "Fixe Stückkosten bei 4.500 Stück",
+    "warum": "Bei weniger Stück verteilt sich derselbe Fixkostenblock auf weniger Einheiten, die fixen Stückkosten steigen.",
+    "formel": "fixe Stückkosten = Fixkosten / Menge",
+    "rechnung": "90.000 / 4.500 = 20,00 €/Stück",
+    "wert": 20.0,
+    "einheit": "€/Stück",
+    "tipp": "Gleiche Formel wie in Schritt 1, nur mit der zweiten Menge."
+   },
+   {
+    "titel": "Stückkosten (Vollkosten) bei 4.500 Stück",
+    "warum": "Wieder variabler plus fixer Anteil je Stück.",
+    "formel": "Stückkosten = variable Stückkosten + fixe Stückkosten",
+    "rechnung": "30 + 20 = 50,00 €/Stück",
+    "wert": 50.0,
+    "einheit": "€/Stück",
+    "tipp": "Die variablen Stückkosten bleiben gleich, nur der Fixanteil ändert sich."
+   },
+   {
+    "titel": "Stückerfolg bei 4.500 Stück",
+    "warum": "Liegen die Stückkosten über dem Preis, wird der Stückerfolg negativ.",
+    "formel": "Stückerfolg = Preis − Stückkosten",
+    "rechnung": "48 − 50 = -2,00 €/Stück",
+    "wert": -2.0,
+    "einheit": "€/Stück",
+    "tipp": "Achte auf das Vorzeichen, ein Verlust wird mit Minus eingegeben."
+   },
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "In der Teilkostenrechnung ziehst du vom Preis nur die variablen Kosten ab. Dieser Betrag hängt nicht von der Menge ab.",
+    "formel": "Stückdeckungsbeitrag = Preis − variable Stückkosten",
+    "rechnung": "48 − 30 = 18,00 €/Stück",
+    "wert": 18.0,
+    "einheit": "€/Stück",
+    "tipp": "Fixkosten bleiben hier komplett außen vor."
+   },
+   {
+    "titel": "Betriebsergebnis bei 6.000 Stück",
+    "warum": "Alle Stückdeckungsbeiträge zusammen müssen erst die Fixkosten decken, der Rest ist Gewinn.",
+    "formel": "Betriebsergebnis = Menge · Stückdeckungsbeitrag − Fixkosten",
+    "rechnung": "6.000 · 18 − 90.000 = 18.000 €",
+    "wert": 18000.0,
+    "einheit": "€",
+    "tipp": "Erst Gesamtdeckungsbeitrag bilden, dann die Fixkosten abziehen."
+   },
+   {
+    "titel": "Betriebsergebnis bei 4.500 Stück",
+    "warum": "Gleiche Rechnung mit der kleineren Menge. Reichen die Deckungsbeiträge nicht für die Fixkosten, entsteht ein Verlust.",
+    "formel": "Betriebsergebnis = Menge · Stückdeckungsbeitrag − Fixkosten",
+    "rechnung": "4.500 · 18 − 90.000 = -9.000 €",
+    "wert": -9000.0,
+    "einheit": "€",
+    "tipp": "Ein Verlust wird mit Minus eingegeben."
+   },
+   {
+    "titel": "Fixkostenproblem erläutern",
+    "warum": "Hier ist keine Zahl gefragt, sondern die Deutung: Was zeigt der Vergleich von Voll- und Teilkostenrechnung?",
+    "formel": "Vollkosten-Stückerfolg gilt nur für eine bestimmte Beschäftigung",
+    "rechnung": "Der Vollkosten-Stückerfolg hängt von der Beschäftigung ab und lässt das Produkt bei 4.500 Stück als Verlustbringer erscheinen, obwohl es weiterhin 18 € je Stück zur Fixkostendeckung beiträgt, eine Eliminierung wäre daher eine Fehlentscheidung.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Denke daran, was mit den Fixkosten passiert, wenn das Produkt gestrichen wird."
+   }
+  ],
+  "fallen": [
+   "Mit fixen Stückkosten von 6.000 Stück auch bei 4.500 Stück gerechnet",
+   "Stückdeckungsbeitrag mit den vollen Stückkosten statt den variablen Stückkosten berechnet",
+   "Negativen Stückerfolg als Grund zur Eliminierung gewertet"
+  ],
+  "probe": "Probe: 4.500 Stück · (-2,00 €) = -9.000 € entspricht genau dem Betriebsergebnis bei 4.500 Stück."
+ },
+ "K2-L1-027": {
+  "ziel": "Gesucht sind die variablen und fixen Gemeinkosten, der variable Fertigungsgemeinkostenzuschlagssatz und die variablen Gemeinkosten eines Auftrags.",
+  "gegeben": [
+   {
+    "label": "Fertigungseinzelkosten",
+    "wert": "97.000 €"
+   },
+   {
+    "label": "Hilfslöhne",
+    "wert": "18.000 € (60 % variabel)"
+   },
+   {
+    "label": "Energie",
+    "wert": "6.400 € (5.600 € variabel)"
+   },
+   {
+    "label": "Gehälter",
+    "wert": "24.000 € (fix)"
+   },
+   {
+    "label": "Kalkulatorische Abschreibungen",
+    "wert": "9.000 € (3.000 € variabel)"
+   },
+   {
+    "label": "Fertigungseinzelkosten des Auftrags",
+    "wert": "250 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Variablen Anteil der Hilfslöhne berechnen",
+    "warum": "Bei den Hilfslöhnen ist nur ein Prozentsatz angegeben. Du rechnest ihn zuerst in Euro um.",
+    "formel": "variable Hilfslöhne = Hilfslöhne · variabler Anteil",
+    "rechnung": "18.000 · 60 % = 10.800 €",
+    "wert": 10800.0,
+    "einheit": "€",
+    "tipp": "60 % entspricht dem Faktor 0,6."
+   },
+   {
+    "titel": "Variable Gemeinkosten summieren",
+    "warum": "Jetzt addierst du alle variablen Teile der Gemeinkostenarten. Gehälter sind komplett fix und fehlen deshalb.",
+    "formel": "variable Gemeinkosten = Summe der variablen Anteile",
+    "rechnung": "10.800 + 5.600 + 3.000 = 19.400 €",
+    "wert": 19400.0,
+    "einheit": "€",
+    "tipp": "Hilfslöhne, Energie und Abschreibungen haben einen variablen Anteil."
+   },
+   {
+    "titel": "Fixe Gemeinkosten summieren",
+    "warum": "Die fixen Teile sind jeweils Gesamtbetrag minus variabler Teil, dazu kommen die Gehälter.",
+    "formel": "fixe Gemeinkosten = Summe der fixen Anteile",
+    "rechnung": "7.200 + 800 + 24.000 + 6.000 = 38.000 €",
+    "wert": 38000.0,
+    "einheit": "€",
+    "tipp": "Rechne pro Kostenart Gesamtbetrag minus variabler Anteil."
+   },
+   {
+    "titel": "Variablen Zuschlagssatz berechnen",
+    "warum": "Der Zuschlagssatz sagt, wie viel Prozent der Einzelkosten als variable Gemeinkosten aufgeschlagen werden. Als Zuschlagsbasis dienen die Fertigungseinzelkosten.",
+    "formel": "variabler Zuschlagssatz = variable Gemeinkosten / Fertigungseinzelkosten · 100",
+    "rechnung": "19.400 / 97.000 · 100 = 20 %",
+    "wert": 20.0,
+    "einheit": "%",
+    "tipp": "Nur die variablen Gemeinkosten kommen in den Zähler."
+   },
+   {
+    "titel": "Variable Gemeinkosten des Auftrags",
+    "warum": "Auf die Einzelkosten des Auftrags schlägst du den eben ermittelten Prozentsatz auf.",
+    "formel": "variable Gemeinkosten Auftrag = Einzelkosten Auftrag · Zuschlagssatz",
+    "rechnung": "250 · 20 % = 50,00 €",
+    "wert": 50.0,
+    "einheit": "€",
+    "tipp": "Prozentsatz durch 100 teilen, bevor du multiplizierst."
+   }
+  ],
+  "fallen": [
+   "Gesamte Gemeinkosten (57.400 €) statt nur der variablen in den Zuschlagssatz eingerechnet",
+   "Prozentangabe bei den Hilfslöhnen als fixen Anteil interpretiert",
+   "Gehälter versehentlich zu den variablen Kosten gezählt"
+  ],
+  "probe": "Probe: 19.400 + 38.000 = 57.400 € entspricht der Summe aller Gemeinkosten (18.000 + 6.400 + 24.000 + 9.000)."
+ },
+ "K2-L2-008": {
+  "ziel": "Gesucht sind die Grundmodelle der Break-even-Analyse, die Break-even-Menge, die Wirkung einer Preissenkung und der Gewinn bei 24.000 Stück.",
+  "gegeben": [
+   {
+    "label": "Fixkosten",
+    "wert": "600.000 €"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "165 €/Stück"
+   },
+   {
+    "label": "Stückpreis",
+    "wert": "195 €/Stück"
+   },
+   {
+    "label": "Absatzmenge für Teil d",
+    "wert": "24.000 Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Grundmodelle nennen",
+    "warum": "Teil a ist reine Wissensfrage. Die Gewinnschwelle lässt sich über zwei Darstellungen bestimmen.",
+    "formel": "Break-even-Modelle",
+    "rechnung": "Die beiden Grundmodelle sind das Umsatz-Gesamtkosten-Modell und das Deckungsbeitragsmodell.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Ein Modell vergleicht Umsatz mit Kosten, das andere arbeitet mit Deckungsbeiträgen."
+   },
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "Jedes verkaufte Stück bringt nach Abzug seiner variablen Kosten einen Betrag zur Deckung der Fixkosten.",
+    "formel": "Stückdeckungsbeitrag d = Preis − variable Stückkosten",
+    "rechnung": "195 − 165 = 30 €/Stück",
+    "wert": 30.0,
+    "einheit": "€/Stück",
+    "tipp": "Die Fixkosten spielen hier noch keine Rolle."
+   },
+   {
+    "titel": "Break-even-Menge berechnen",
+    "warum": "An der Gewinnschwelle decken die Deckungsbeiträge genau die Fixkosten. Du fragst also: Wie viele Stücke brauche ich dafür?",
+    "formel": "Break-even-Menge = Fixkosten / Stückdeckungsbeitrag",
+    "rechnung": "600.000 / 30 = 20.000 Stück",
+    "wert": 20000.0,
+    "einheit": "Stück",
+    "tipp": "Fixkosten durch das Ergebnis aus Schritt 2."
+   },
+   {
+    "titel": "Erstes Stück mit Gewinn bestimmen",
+    "warum": "Bei der Break-even-Menge ist der Gewinn genau null. Gewinn entsteht erst mit dem nächsten Stück.",
+    "formel": "Gewinnzone ab Break-even-Menge + 1",
+    "rechnung": "20.000 + 1 = 20.001. Stück",
+    "wert": 20001.0,
+    "einheit": "Stück",
+    "tipp": "Bei genau der Break-even-Menge ist noch kein Gewinn erzielt."
+   },
+   {
+    "titel": "Wirkung einer Preissenkung erläutern",
+    "warum": "Teil c ist eine Begründung ohne neue Zahl. Überlege, welche Größe in der Formel sich durch den Preis ändert.",
+    "formel": "Break-even-Menge = Fixkosten / (Preis − variable Stückkosten)",
+    "rechnung": "Die Break-even-Menge wird größer, weil bei niedrigerem Preis der Stückdeckungsbeitrag sinkt und dieser im Nenner der Formel steht.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Was passiert mit einem Bruch, wenn der Nenner kleiner wird?"
+   },
+   {
+    "titel": "Gesamtdeckungsbeitrag bei 24.000 Stück",
+    "warum": "Für den Gewinn berechnest du zuerst, wie viel Deckungsbeitrag 24.000 Stück zusammen bringen.",
+    "formel": "Gesamtdeckungsbeitrag = Menge · Stückdeckungsbeitrag",
+    "rechnung": "24.000 · 30 = 720.000 €",
+    "wert": 720000.0,
+    "einheit": "€",
+    "tipp": "Menge mal Stückdeckungsbeitrag."
+   },
+   {
+    "titel": "Gewinn bei 24.000 Stück",
+    "warum": "Vom Gesamtdeckungsbeitrag ziehst du die Fixkosten ab, der Rest ist Gewinn.",
+    "formel": "Gewinn = Gesamtdeckungsbeitrag − Fixkosten",
+    "rechnung": "720.000 − 600.000 = 120.000 €",
+    "wert": 120000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten nur einmal als Block abziehen."
+   }
+  ],
+  "fallen": [
+   "Fixkosten durch den Preis statt durch den Stückdeckungsbeitrag geteilt",
+   "Behauptet, bei genau 20.000 Stück werde bereits Gewinn erzielt",
+   "Bei Preissenkung auf sinkende Break-even-Menge geschlossen"
+  ],
+  "probe": "Probe: Die 4.000 Stück über der Gewinnschwelle bringen 4.000 · 30 = 120.000 €, also genau den Gewinn."
+ },
+ "K2-L2-034": {
+  "ziel": "Gesucht sind Stückdeckungsbeitrag, Break-even-Menge, Break-even-Umsatz und die Absatzmenge für einen Gewinn von 60.000 €.",
+  "gegeben": [
+   {
+    "label": "Fixkosten",
+    "wert": "240.000 € pro Periode"
+   },
+   {
+    "label": "Stückpreis",
+    "wert": "120 €/Stück"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "90 €/Stück"
+   },
+   {
+    "label": "Zielgewinn",
+    "wert": "60.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "Du rechnest aus, was jedes Stück nach Abzug seiner variablen Kosten zur Fixkostendeckung beiträgt.",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "120 − 90 = 30 €/Stück",
+    "wert": 30.0,
+    "einheit": "€/Stück",
+    "tipp": "Nur Preis und variable Stückkosten verwenden."
+   },
+   {
+    "titel": "Break-even-Menge berechnen",
+    "warum": "An der Gewinnschwelle sind die Fixkosten genau gedeckt.",
+    "formel": "Break-even-Menge = Fixkosten / d",
+    "rechnung": "240.000 / 30 = 8.000 Stück",
+    "wert": 8000.0,
+    "einheit": "Stück",
+    "tipp": "Fixkosten durch den Stückdeckungsbeitrag."
+   },
+   {
+    "titel": "Break-even-Umsatz berechnen",
+    "warum": "Der Break-even-Umsatz ist der Erlös, den du bei der Break-even-Menge erzielst.",
+    "formel": "Break-even-Umsatz = Break-even-Menge · Preis",
+    "rechnung": "8.000 · 120 = 960.000 €",
+    "wert": 960000.0,
+    "einheit": "€",
+    "tipp": "Mit dem Preis multiplizieren, nicht mit dem Stückdeckungsbeitrag."
+   },
+   {
+    "titel": "Weg 1: Zu deckenden Betrag bestimmen",
+    "warum": "Für einen Zielgewinn müssen die Deckungsbeiträge die Fixkosten und zusätzlich den Gewinn abdecken.",
+    "formel": "zu deckender Betrag = Fixkosten + Zielgewinn",
+    "rechnung": "240.000 + 60.000 = 300.000 €",
+    "wert": 300000.0,
+    "einheit": "€",
+    "tipp": "Zielgewinn zu den Fixkosten addieren."
+   },
+   {
+    "titel": "Weg 1: Menge für den Zielgewinn",
+    "warum": "Diesen Gesamtbetrag teilst du durch den Stückdeckungsbeitrag.",
+    "formel": "m = (Fixkosten + Zielgewinn) / d",
+    "rechnung": "300.000 / 30 = 10.000 Stück",
+    "wert": 10000.0,
+    "einheit": "Stück",
+    "tipp": "Ergebnis aus Schritt 4 durch Schritt 1."
+   },
+   {
+    "titel": "Weg 2: Mehrmenge über der Gewinnschwelle",
+    "warum": "Jenseits der Break-even-Menge ist jeder Stückdeckungsbeitrag reiner Gewinn. Du fragst: Wie viele Stücke zusätzlich bringen 60.000 €?",
+    "formel": "Mehrmenge = Zielgewinn / d",
+    "rechnung": "60.000 / 30 = 2.000 Stück",
+    "wert": 2000.0,
+    "einheit": "Stück",
+    "tipp": "Nur den Gewinn durch d teilen."
+   },
+   {
+    "titel": "Weg 2: Gesamtmenge für den Zielgewinn",
+    "warum": "Zur Break-even-Menge kommt die Mehrmenge hinzu. Beide Wege müssen dasselbe Ergebnis liefern.",
+    "formel": "m = Break-even-Menge + Mehrmenge",
+    "rechnung": "8.000 + 2.000 = 10.000 Stück",
+    "wert": 10000.0,
+    "einheit": "Stück",
+    "tipp": "Ergebnis aus Schritt 2 plus Schritt 6."
+   }
+  ],
+  "fallen": [
+   "Break-even-Umsatz mit dem Stückdeckungsbeitrag statt mit dem Preis berechnet",
+   "Beim Zielgewinn nur die Mehrmenge (2.000 Stück) als Ergebnis angegeben",
+   "Zielgewinn durch den Preis statt durch den Stückdeckungsbeitrag geteilt"
+  ],
+  "probe": "Probe: 10.000 · 30 − 240.000 = 60.000 €, das ist genau der Zielgewinn."
+ },
+ "K2-L2-035": {
+  "ziel": "Gesucht sind die Break-even-Menge, Gesamtdeckungsbeitrag und Gewinn bei 7.500 Stück sowie der Sicherheitskoeffizient.",
+  "gegeben": [
+   {
+    "label": "Fixkosten",
+    "wert": "90.000 €"
+   },
+   {
+    "label": "Stückpreis",
+    "wert": "45 €/Stück"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "27 €/Stück"
+   },
+   {
+    "label": "Planabsatz",
+    "wert": "7.500 Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "Zuerst ermittelst du, was ein Stück zur Deckung der Fixkosten beiträgt.",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "45 − 27 = 18 €/Stück",
+    "wert": 18.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus variable Stückkosten."
+   },
+   {
+    "titel": "Break-even-Menge berechnen",
+    "warum": "Die Gewinnschwelle ist erreicht, wenn die Deckungsbeiträge die Fixkosten genau decken.",
+    "formel": "Break-even-Menge = Fixkosten / d",
+    "rechnung": "90.000 / 18 = 5.000 Stück",
+    "wert": 5000.0,
+    "einheit": "Stück",
+    "tipp": "Fixkosten durch das Ergebnis aus Schritt 1."
+   },
+   {
+    "titel": "Gesamtdeckungsbeitrag bei Planabsatz",
+    "warum": "Alle 7.500 Stück zusammen liefern diesen Deckungsbeitrag.",
+    "formel": "Gesamtdeckungsbeitrag = Planabsatz · d",
+    "rechnung": "7.500 · 18 = 135.000 €",
+    "wert": 135000.0,
+    "einheit": "€",
+    "tipp": "Menge mal Stückdeckungsbeitrag."
+   },
+   {
+    "titel": "Gewinn bei Planabsatz",
+    "warum": "Vom Gesamtdeckungsbeitrag ziehst du die Fixkosten ab.",
+    "formel": "Gewinn = Gesamtdeckungsbeitrag − Fixkosten",
+    "rechnung": "135.000 − 90.000 = 45.000 €",
+    "wert": 45000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten nur einmal als Block abziehen."
+   },
+   {
+    "titel": "Sicherheitsabstand in Stück",
+    "warum": "Du prüfst, um wie viele Stück der Absatz sinken darf, bis die Gewinnschwelle erreicht ist.",
+    "formel": "Sicherheitsabstand = Planabsatz − Break-even-Menge",
+    "rechnung": "7.500 − 5.000 = 2.500 Stück",
+    "wert": 2500.0,
+    "einheit": "Stück",
+    "tipp": "Planmenge minus Ergebnis aus Schritt 2."
+   },
+   {
+    "titel": "Sicherheitskoeffizient berechnen",
+    "warum": "Den Abstand drückst du in Prozent des Planabsatzes aus. Der Wert sagt, um wie viel Prozent der Absatz einbrechen darf, ohne in die Verlustzone zu rutschen.",
+    "formel": "Sicherheitskoeffizient = (Planabsatz − Break-even-Menge) / Planabsatz · 100",
+    "rechnung": "2.500 / 7.500 · 100 = 33,33 %",
+    "wert": 33.33,
+    "einheit": "%",
+    "tipp": "Bezugsgröße ist der Planabsatz, nicht die Break-even-Menge. Auf zwei Nachkommastellen runden."
+   }
+  ],
+  "fallen": [
+   "Sicherheitsabstand durch die Break-even-Menge statt durch den Planabsatz geteilt (ergäbe 50 %)",
+   "Gesamtdeckungsbeitrag mit dem Gewinn verwechselt"
+  ],
+  "probe": "Probe: Sinkt der Absatz um 33,33 % auf 5.000 Stück, ist der Gewinn genau null."
+ },
+ "K2-L2-036": {
+  "ziel": "Gesucht sind relative Deckungsbeiträge, das gewinnmaximale Produktionsprogramm bei der Engpassmaschine, der Gesamtdeckungsbeitrag und das Betriebsergebnis.",
+  "gegeben": [
+   {
+    "label": "Engpasskapazität",
+    "wert": "2.400 h"
+   },
+   {
+    "label": "Fixkosten",
+    "wert": "70.000 €"
+   },
+   {
+    "label": "Produkt A",
+    "wert": "Preis 150 €, kv 90 €, 2 h/Stück, max. 400 Stück"
+   },
+   {
+    "label": "Produkt B",
+    "wert": "Preis 200 €, kv 140 €, 1,5 h/Stück, max. 600 Stück"
+   },
+   {
+    "label": "Produkt C",
+    "wert": "Preis 120 €, kv 84 €, 0,8 h/Stück, max. 1.500 Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Stückdeckungsbeitrag A",
+    "warum": "Für jedes Produkt brauchst du zuerst den Stückdeckungsbeitrag.",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "150 − 90 = 60 €/Stück",
+    "wert": 60.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus variable Stückkosten von A."
+   },
+   {
+    "titel": "Stückdeckungsbeitrag B",
+    "warum": "Gleiche Rechnung für Produkt B.",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "200 − 140 = 60 €/Stück",
+    "wert": 60.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus variable Stückkosten von B."
+   },
+   {
+    "titel": "Stückdeckungsbeitrag C",
+    "warum": "Gleiche Rechnung für Produkt C.",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "120 − 84 = 36 €/Stück",
+    "wert": 36.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus variable Stückkosten von C."
+   },
+   {
+    "titel": "Relativer Deckungsbeitrag A",
+    "warum": "Bei einem Engpass zählt, wie viel Deckungsbeitrag eine Engpassstunde bringt. Dazu teilst du den Stückdeckungsbeitrag durch die Stunden je Stück.",
+    "formel": "relativer DB = Stückdeckungsbeitrag / Engpassstunden je Stück",
+    "rechnung": "60 / 2 = 30 €/h",
+    "wert": 30.0,
+    "einheit": "€/h",
+    "tipp": "A braucht 2 Stunden je Stück."
+   },
+   {
+    "titel": "Relativer Deckungsbeitrag B",
+    "warum": "Gleiche Rechnung für B.",
+    "formel": "relativer DB = Stückdeckungsbeitrag / Engpassstunden je Stück",
+    "rechnung": "60 / 1,5 = 40 €/h",
+    "wert": 40.0,
+    "einheit": "€/h",
+    "tipp": "B braucht 1,5 Stunden je Stück."
+   },
+   {
+    "titel": "Relativer Deckungsbeitrag C",
+    "warum": "Gleiche Rechnung für C.",
+    "formel": "relativer DB = Stückdeckungsbeitrag / Engpassstunden je Stück",
+    "rechnung": "36 / 0,8 = 45 €/h",
+    "wert": 45.0,
+    "einheit": "€/h",
+    "tipp": "C braucht 0,8 Stunden je Stück."
+   },
+   {
+    "titel": "Rangfolge festlegen",
+    "warum": "Die knappe Maschine wird zuerst mit dem Produkt belegt, das je Engpassstunde am meisten bringt, nicht mit dem höchsten Stückdeckungsbeitrag.",
+    "formel": "Rangfolge nach relativem Deckungsbeitrag, absteigend",
+    "rechnung": "Rangfolge: C (45 €/h) vor B (40 €/h) vor A (30 €/h).",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Sortiere die Ergebnisse der Schritte 4 bis 6 von groß nach klein."
+   },
+   {
+    "titel": "Kapazitätsbedarf für C",
+    "warum": "Rang 1 bekommt seine volle Absatzhöchstmenge. Du rechnest, wie viele Stunden das verbraucht.",
+    "formel": "Stundenbedarf = Absatzhöchstmenge · Stunden je Stück",
+    "rechnung": "1.500 · 0,8 = 1.200 h",
+    "wert": 1200.0,
+    "einheit": "h",
+    "tipp": "Absatzhöchstmenge von C mal Stunden je Stück."
+   },
+   {
+    "titel": "Kapazitätsbedarf für B",
+    "warum": "Rang 2 bekommt ebenfalls seine Höchstmenge, sofern noch genug Stunden frei sind.",
+    "formel": "Stundenbedarf = Absatzhöchstmenge · Stunden je Stück",
+    "rechnung": "600 · 1,5 = 900 h",
+    "wert": 900.0,
+    "einheit": "h",
+    "tipp": "Absatzhöchstmenge von B mal Stunden je Stück."
+   },
+   {
+    "titel": "Restkapazität ermitteln",
+    "warum": "Was nach C und B noch übrig ist, steht für A zur Verfügung.",
+    "formel": "Restkapazität = Gesamtkapazität − Bedarf C − Bedarf B",
+    "rechnung": "2.400 − 1.200 − 900 = 300 h",
+    "wert": 300.0,
+    "einheit": "h",
+    "tipp": "Von der Engpasskapazität beide Bedarfe abziehen."
+   },
+   {
+    "titel": "Menge von A bestimmen",
+    "warum": "A bekommt nur noch die Restkapazität. Die Höchstmenge von 400 Stück ist damit nicht erreichbar.",
+    "formel": "Menge A = Restkapazität / Stunden je Stück A",
+    "rechnung": "300 / 2 = 150 Stück",
+    "wert": 150.0,
+    "einheit": "Stück",
+    "tipp": "Restkapazität durch die Stunden je Stück von A."
+   },
+   {
+    "titel": "Gesamtdeckungsbeitrag berechnen",
+    "warum": "Jetzt summierst du die Deckungsbeiträge aller geplanten Mengen.",
+    "formel": "Gesamt-DB = Σ Menge · Stückdeckungsbeitrag",
+    "rechnung": "1.500 · 36 + 600 · 60 + 150 · 60 = 99.000 €",
+    "wert": 99000.0,
+    "einheit": "€",
+    "tipp": "Verwende die geplanten Mengen, bei A also nicht die Höchstmenge."
+   },
+   {
+    "titel": "Betriebsergebnis berechnen",
+    "warum": "Vom Gesamtdeckungsbeitrag ziehst du die Fixkosten ab.",
+    "formel": "Betriebsergebnis = Gesamt-DB − Fixkosten",
+    "rechnung": "99.000 − 70.000 = 29.000 €",
+    "wert": 29000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten als Block abziehen."
+   }
+  ],
+  "fallen": [
+   "Rangfolge nach absolutem Stückdeckungsbeitrag statt nach relativem Deckungsbeitrag gebildet",
+   "Für A die Absatzhöchstmenge von 400 Stück eingeplant, obwohl nur 300 h frei sind",
+   "Fixkosten bei der Programmplanung auf die Produkte verteilt"
+  ],
+  "probe": "Probe: 1.200 h + 900 h + 150 · 2 h = 2.400 h, die Engpasskapazität ist genau ausgeschöpft."
+ },
+ "K2-L2-037": {
+  "ziel": "Gesucht sind die Sortendeckungsbeiträge von X und Y, Gesamtdeckungsbeitrag, Betriebsergebnis und die Deckungsfaktoren.",
+  "gegeben": [
+   {
+    "label": "Sorte X",
+    "wert": "4.000 Stück, Preis 25 €, variable Stückkosten 15 €"
+   },
+   {
+    "label": "Sorte Y Umsatz",
+    "wert": "180.000 €"
+   },
+   {
+    "label": "Sorte Y variable Kosten",
+    "wert": "126.000 €"
+   },
+   {
+    "label": "Fixkosten",
+    "wert": "70.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Sortenumsatz X",
+    "warum": "Für den ersten Weg brauchst du den gesamten Umsatz der Sorte X.",
+    "formel": "Sortenumsatz = Menge · Preis",
+    "rechnung": "4.000 · 25 = 100.000 €",
+    "wert": 100000.0,
+    "einheit": "€",
+    "tipp": "Menge mal Preis."
+   },
+   {
+    "titel": "Variable Kosten der Sorte X",
+    "warum": "Ebenso die gesamten variablen Kosten der Sorte X.",
+    "formel": "variable Kosten = Menge · variable Stückkosten",
+    "rechnung": "4.000 · 15 = 60.000 €",
+    "wert": 60000.0,
+    "einheit": "€",
+    "tipp": "Menge mal variable Stückkosten."
+   },
+   {
+    "titel": "Sortendeckungsbeitrag X (Weg 1)",
+    "warum": "Umsatz minus variable Kosten ergibt den Deckungsbeitrag der Sorte.",
+    "formel": "Sorten-DB = Sortenumsatz − variable Kosten",
+    "rechnung": "100.000 − 60.000 = 40.000 €",
+    "wert": 40000.0,
+    "einheit": "€",
+    "tipp": "Ergebnis Schritt 1 minus Schritt 2."
+   },
+   {
+    "titel": "Stückdeckungsbeitrag X",
+    "warum": "Für den zweiten Weg rechnest du zuerst je Stück.",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "25 − 15 = 10 €/Stück",
+    "wert": 10.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus variable Stückkosten."
+   },
+   {
+    "titel": "Sortendeckungsbeitrag X (Weg 2)",
+    "warum": "Stückdeckungsbeitrag mal Menge muss dasselbe Ergebnis liefern wie Weg 1.",
+    "formel": "Sorten-DB = d · Menge",
+    "rechnung": "10 · 4.000 = 40.000 €",
+    "wert": 40000.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 4 mal Menge."
+   },
+   {
+    "titel": "Sortendeckungsbeitrag Y",
+    "warum": "Bei Y sind Umsatz und variable Kosten schon als Summen gegeben.",
+    "formel": "Sorten-DB = Sortenumsatz − variable Kosten",
+    "rechnung": "180.000 − 126.000 = 54.000 €",
+    "wert": 54000.0,
+    "einheit": "€",
+    "tipp": "Direkt die beiden Summen voneinander abziehen."
+   },
+   {
+    "titel": "Gesamtdeckungsbeitrag",
+    "warum": "Die Deckungsbeiträge beider Sorten zusammen stehen zur Fixkostendeckung bereit.",
+    "formel": "Gesamt-DB = DB X + DB Y",
+    "rechnung": "40.000 + 54.000 = 94.000 €",
+    "wert": 94000.0,
+    "einheit": "€",
+    "tipp": "Beide Sortendeckungsbeiträge addieren."
+   },
+   {
+    "titel": "Betriebsergebnis",
+    "warum": "Erst jetzt ziehst du die Fixkosten ab.",
+    "formel": "Betriebsergebnis = Gesamt-DB − Fixkosten",
+    "rechnung": "94.000 − 70.000 = 24.000 €",
+    "wert": 24000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten als Block abziehen."
+   },
+   {
+    "titel": "Deckungsfaktor X",
+    "warum": "Der Deckungsfaktor zeigt, welcher Anteil jedes Umsatzeuros als Deckungsbeitrag übrig bleibt.",
+    "formel": "Deckungsfaktor = Stückdeckungsbeitrag / Preis · 100",
+    "rechnung": "10 / 25 · 100 = 40 %",
+    "wert": 40.0,
+    "einheit": "%",
+    "tipp": "Alternativ Sorten-DB durch Sortenumsatz, das Ergebnis ist gleich."
+   },
+   {
+    "titel": "Deckungsfaktor Y",
+    "warum": "Bei Y nutzt du die Summen, da keine Stückwerte gegeben sind.",
+    "formel": "Deckungsfaktor = Sorten-DB / Sortenumsatz · 100",
+    "rechnung": "54.000 / 180.000 · 100 = 30 %",
+    "wert": 30.0,
+    "einheit": "%",
+    "tipp": "Sortendeckungsbeitrag durch Sortenumsatz."
+   }
+  ],
+  "fallen": [
+   "Deckungsfaktor auf die variablen Kosten statt auf den Umsatz bezogen",
+   "Fixkosten schon bei den Sortendeckungsbeiträgen abgezogen"
+  ],
+  "probe": "Probe: Umsatz gesamt 280.000 € minus variable Kosten gesamt 186.000 € = 94.000 € Gesamtdeckungsbeitrag."
+ },
+ "K2-L2-038": {
+  "ziel": "Gesucht ist eine mehrstufige Deckungsbeitragsrechnung von DB I bis DB IV mit Betriebsergebnis und eine kurze Beurteilung von Produkt B.",
+  "gegeben": [
+   {
+    "label": "Produkt A",
+    "wert": "Umsatz 300.000 €, variable Kosten 180.000 €, Erzeugnisfixkosten 40.000 €"
+   },
+   {
+    "label": "Produkt B",
+    "wert": "Umsatz 200.000 €, variable Kosten 150.000 €, Erzeugnisfixkosten 30.000 €"
+   },
+   {
+    "label": "Produkt C",
+    "wert": "Umsatz 250.000 €, variable Kosten 160.000 €, Erzeugnisfixkosten 35.000 €"
+   },
+   {
+    "label": "Erzeugnisgruppenfixkosten",
+    "wert": "Gruppe I (A, B) 45.000 €, Gruppe II (C) 20.000 €"
+   },
+   {
+    "label": "Unternehmensfixkosten",
+    "wert": "60.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "DB I Produkt A",
+    "warum": "Auf der ersten Stufe ziehst du vom Umsatz nur die variablen Kosten ab.",
+    "formel": "DB I = Umsatz − variable Kosten",
+    "rechnung": "300.000 − 180.000 = 120.000 €",
+    "wert": 120000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten bleiben auf dieser Stufe noch außen vor."
+   },
+   {
+    "titel": "DB I Produkt B",
+    "warum": "Gleiche Rechnung für B.",
+    "formel": "DB I = Umsatz − variable Kosten",
+    "rechnung": "200.000 − 150.000 = 50.000 €",
+    "wert": 50000.0,
+    "einheit": "€",
+    "tipp": "Umsatz minus variable Kosten von B."
+   },
+   {
+    "titel": "DB I Produkt C",
+    "warum": "Gleiche Rechnung für C.",
+    "formel": "DB I = Umsatz − variable Kosten",
+    "rechnung": "250.000 − 160.000 = 90.000 €",
+    "wert": 90000.0,
+    "einheit": "€",
+    "tipp": "Umsatz minus variable Kosten von C."
+   },
+   {
+    "titel": "DB II Produkt A",
+    "warum": "Auf Stufe zwei ziehst du die Fixkosten ab, die nur durch dieses eine Produkt entstehen.",
+    "formel": "DB II = DB I − Erzeugnisfixkosten",
+    "rechnung": "120.000 − 40.000 = 80.000 €",
+    "wert": 80000.0,
+    "einheit": "€",
+    "tipp": "Nur die Erzeugnisfixkosten von A abziehen."
+   },
+   {
+    "titel": "DB II Produkt B",
+    "warum": "Gleiche Rechnung für B.",
+    "formel": "DB II = DB I − Erzeugnisfixkosten",
+    "rechnung": "50.000 − 30.000 = 20.000 €",
+    "wert": 20000.0,
+    "einheit": "€",
+    "tipp": "DB I von B minus seine Erzeugnisfixkosten."
+   },
+   {
+    "titel": "DB II Produkt C",
+    "warum": "Gleiche Rechnung für C.",
+    "formel": "DB II = DB I − Erzeugnisfixkosten",
+    "rechnung": "90.000 − 35.000 = 55.000 €",
+    "wert": 55000.0,
+    "einheit": "€",
+    "tipp": "DB I von C minus seine Erzeugnisfixkosten."
+   },
+   {
+    "titel": "DB III Gruppe I",
+    "warum": "Auf Stufe drei fasst du die Produkte einer Gruppe zusammen und ziehst die Fixkosten der Gruppe ab.",
+    "formel": "DB III = Summe DB II der Gruppe − Erzeugnisgruppenfixkosten",
+    "rechnung": "(80.000 + 20.000) − 45.000 = 55.000 €",
+    "wert": 55000.0,
+    "einheit": "€",
+    "tipp": "Zu Gruppe I gehören A und B."
+   },
+   {
+    "titel": "DB III Gruppe II",
+    "warum": "Gruppe II besteht nur aus Produkt C.",
+    "formel": "DB III = DB II C − Erzeugnisgruppenfixkosten",
+    "rechnung": "55.000 − 20.000 = 35.000 €",
+    "wert": 35000.0,
+    "einheit": "€",
+    "tipp": "DB II von C minus Gruppenfixkosten II."
+   },
+   {
+    "titel": "DB IV = Betriebsergebnis",
+    "warum": "Auf der letzten Stufe ziehst du von beiden Gruppenergebnissen die Unternehmensfixkosten ab.",
+    "formel": "DB IV = DB III Gruppe I + DB III Gruppe II − Unternehmensfixkosten",
+    "rechnung": "55.000 + 35.000 − 60.000 = 30.000 €",
+    "wert": 30000.0,
+    "einheit": "€",
+    "tipp": "Beide DB III addieren, dann Unternehmensfixkosten abziehen."
+   },
+   {
+    "titel": "Produkt B beurteilen",
+    "warum": "Hier ist eine Einschätzung gefragt: Lohnt sich B trotz seines kleinen Beitrags?",
+    "formel": "Beurteilung anhand von DB II",
+    "rechnung": "B deckt mit DB II = 20.000 € seine eigenen Fixkosten und trägt noch etwas zu Gruppen- und Unternehmensfixkosten bei, eine Eliminierung würde das Betriebsergebnis um 20.000 € verschlechtern.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Welche Kosten fallen weg, wenn B gestrichen wird, und welche bleiben?"
+   }
+  ],
+  "fallen": [
+   "Erzeugnisgruppenfixkosten schon beim einzelnen Produkt abgezogen",
+   "Produkt B wegen des niedrigsten DB II als Verlustbringer eingestuft"
+  ],
+  "probe": "Probe: Gesamt-DB I 260.000 € minus alle Fixkosten 230.000 € = 30.000 €, also dasselbe Betriebsergebnis."
+ },
+ "K2-L2-039": {
+  "ziel": "Gesucht sind die kurzfristige Preisuntergrenze, die Preisuntergrenze für den Zusatzauftrag, dessen Deckungsbeitrag mit Entscheidung und das Betriebsergebnis vor und nach Annahme.",
+  "gegeben": [
+   {
+    "label": "Kapazität",
+    "wert": "10.000 Stück"
+   },
+   {
+    "label": "Aktuelle Beschäftigung",
+    "wert": "8.000 Stück"
+   },
+   {
+    "label": "Preis",
+    "wert": "60 €/Stück"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "38 €/Stück"
+   },
+   {
+    "label": "Fixkosten",
+    "wert": "140.000 €"
+   },
+   {
+    "label": "Zusatzauftrag",
+    "wert": "1.500 Stück zu 45 €/Stück"
+   },
+   {
+    "label": "Sonderkosten Zusatzauftrag",
+    "wert": "3.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Kurzfristige Preisuntergrenze",
+    "warum": "Kurzfristig sind die Fixkosten ohnehin da. Ein Preis lohnt sich, solange er die variablen Stückkosten deckt.",
+    "formel": "kurzfristige Preisuntergrenze = variable Stückkosten",
+    "rechnung": "Preisuntergrenze = 38 €/Stück",
+    "wert": 38.0,
+    "einheit": "€/Stück",
+    "tipp": "Welche Kosten entstehen nur, wenn ein Stück zusätzlich produziert wird?"
+   },
+   {
+    "titel": "Sonderkosten je Stück",
+    "warum": "Die Transportkosten fallen nur wegen des Zusatzauftrags an und müssen deshalb auf dessen Stücke verteilt werden.",
+    "formel": "Sonderkosten je Stück = Sonderkosten / Auftragsmenge",
+    "rechnung": "3.000 / 1.500 = 2,00 €/Stück",
+    "wert": 2.0,
+    "einheit": "€/Stück",
+    "tipp": "Sonderkosten durch die Menge des Zusatzauftrags."
+   },
+   {
+    "titel": "Preisuntergrenze für den Zusatzauftrag",
+    "warum": "Für diesen Auftrag müssen variable Kosten und die auftragsbezogenen Sonderkosten gedeckt sein.",
+    "formel": "Preisuntergrenze Zusatzauftrag = variable Stückkosten + Sonderkosten je Stück",
+    "rechnung": "38 + 2 = 40,00 €/Stück",
+    "wert": 40.0,
+    "einheit": "€/Stück",
+    "tipp": "Ergebnis aus Schritt 1 plus Schritt 2."
+   },
+   {
+    "titel": "Freie Kapazität prüfen",
+    "warum": "Bevor du entscheidest, prüfst du, ob der Auftrag ohne Verdrängung bestehender Aufträge produziert werden kann.",
+    "formel": "freie Kapazität = Kapazität − aktuelle Beschäftigung",
+    "rechnung": "10.000 − 8.000 = 2.000 Stück, das reicht für 1.500 Stück",
+    "wert": 2000.0,
+    "einheit": "Stück",
+    "tipp": "Vergleiche das Ergebnis mit der Auftragsmenge."
+   },
+   {
+    "titel": "Deckungsbeitrag vor Sonderkosten",
+    "warum": "Jedes Stück des Zusatzauftrags bringt Preis minus variable Kosten.",
+    "formel": "DB vor Sonderkosten = Menge · (Angebotspreis − variable Stückkosten)",
+    "rechnung": "1.500 · (45 − 38) = 10.500 €",
+    "wert": 10500.0,
+    "einheit": "€",
+    "tipp": "Angebotspreis des Kunden verwenden, nicht den Normalpreis."
+   },
+   {
+    "titel": "Deckungsbeitrag des Zusatzauftrags",
+    "warum": "Davon ziehst du die Sonderkosten ab, weil sie nur durch diesen Auftrag entstehen.",
+    "formel": "DB Zusatzauftrag = DB vor Sonderkosten − Sonderkosten",
+    "rechnung": "10.500 − 3.000 = 7.500 €",
+    "wert": 7500.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 5 minus Sonderkosten."
+   },
+   {
+    "titel": "Entscheidung treffen",
+    "warum": "Ist der Deckungsbeitrag positiv und die Kapazität frei, verbessert der Auftrag das Ergebnis.",
+    "formel": "Annahme, wenn DB Zusatzauftrag > 0 und freie Kapazität ausreicht",
+    "rechnung": "Der Zusatzauftrag ist anzunehmen, da er bei freier Kapazität einen positiven Deckungsbeitrag von 7.500 € bringt und der Preis über der Preisuntergrenze von 40 € liegt.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Vergleiche Angebotspreis und Preisuntergrenze aus Schritt 3."
+   },
+   {
+    "titel": "Gesamtdeckungsbeitrag ohne Zusatzauftrag",
+    "warum": "Für das Betriebsergebnis vorher rechnest du den Deckungsbeitrag des normalen Geschäfts.",
+    "formel": "Gesamt-DB = Menge · (Preis − variable Stückkosten)",
+    "rechnung": "8.000 · (60 − 38) = 176.000 €",
+    "wert": 176000.0,
+    "einheit": "€",
+    "tipp": "Normalpreis und aktuelle Menge verwenden."
+   },
+   {
+    "titel": "Betriebsergebnis vor Annahme",
+    "warum": "Vom Deckungsbeitrag ziehst du die Fixkosten ab.",
+    "formel": "Betriebsergebnis = Gesamt-DB − Fixkosten",
+    "rechnung": "176.000 − 140.000 = 36.000 €",
+    "wert": 36000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten als Block abziehen."
+   },
+   {
+    "titel": "Betriebsergebnis nach Annahme",
+    "warum": "Die Fixkosten ändern sich durch den Auftrag nicht, also steigt das Ergebnis genau um den Deckungsbeitrag des Zusatzauftrags.",
+    "formel": "Betriebsergebnis nachher = Betriebsergebnis vorher + DB Zusatzauftrag",
+    "rechnung": "36.000 + 7.500 = 43.500 €",
+    "wert": 43500.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 9 plus Schritt 6."
+   }
+  ],
+  "fallen": [
+   "Preisuntergrenze mit Vollkosten (38 € + 14 € fixe Stückkosten) statt variablen Kosten gerechnet",
+   "Sonderkosten des Zusatzauftrags vergessen",
+   "Fixkosten anteilig dem Zusatzauftrag zugerechnet"
+  ],
+  "probe": "Probe: Gesamt-DB nachher 176.000 + 7.500 = 183.500 € minus 140.000 € Fixkosten ergibt 43.500 €."
+ },
+ "K2-L3-022": {
+  "ziel": "Gesucht sind lmi-Prozesskostensatz, lmn-Zuschlagssatz, Gesamtprozesskostensatz und die Prozesskosten je Stück.",
+  "gegeben": [
+   {
+    "label": "Prozesskosten Aufträge abwickeln",
+    "wert": "360.000 €"
+   },
+   {
+    "label": "Prozessmenge",
+    "wert": "9.000 Aufträge"
+   },
+   {
+    "label": "lmi-Prozesskosten gesamt",
+    "wert": "1.500.000 €"
+   },
+   {
+    "label": "lmn-Prozesskosten",
+    "wert": "180.000 €"
+   },
+   {
+    "label": "Stück je Auftrag",
+    "wert": "20"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "lmi-Prozesskostensatz berechnen",
+    "warum": "Du rechnest aus, was eine einzelne Auftragsabwicklung im Durchschnitt kostet.",
+    "formel": "lmi-Prozesskostensatz = Prozesskosten / Prozessmenge",
+    "rechnung": "360.000 / 9.000 = 40 € je Auftrag",
+    "wert": 40.0,
+    "einheit": "€",
+    "tipp": "Prozesskosten durch die Anzahl der Aufträge."
+   },
+   {
+    "titel": "lmn-Zuschlagssatz berechnen",
+    "warum": "Leistungsmengenneutrale Kosten hängen von keinem Kostentreiber ab. Sie werden proportional auf die lmi-Kosten aufgeschlagen.",
+    "formel": "lmn-Zuschlagssatz = lmn-Prozesskosten / lmi-Prozesskosten gesamt · 100",
+    "rechnung": "180.000 / 1.500.000 · 100 = 12 %",
+    "wert": 12.0,
+    "einheit": "%",
+    "tipp": "Im Nenner stehen die gesamten lmi-Kosten des Unternehmens, nicht nur die dieses Prozesses."
+   },
+   {
+    "titel": "lmn-Umlage je Auftrag",
+    "warum": "Den Zuschlagssatz wendest du auf den lmi-Satz an.",
+    "formel": "lmn-Umlage = lmi-Prozesskostensatz · lmn-Zuschlagssatz",
+    "rechnung": "40 · 12 % = 4,80 €",
+    "wert": 4.8,
+    "einheit": "€",
+    "tipp": "Prozentsatz durch 100 teilen."
+   },
+   {
+    "titel": "Gesamtprozesskostensatz",
+    "warum": "lmi-Satz und lmn-Umlage zusammen ergeben die vollen Kosten einer Prozessdurchführung.",
+    "formel": "Gesamtprozesskostensatz = lmi-Satz + lmn-Umlage",
+    "rechnung": "40 + 4,80 = 44,80 € je Auftrag",
+    "wert": 44.8,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 1 plus Schritt 3."
+   },
+   {
+    "titel": "Prozesskosten je Stück",
+    "warum": "Ein Auftrag umfasst 20 Stück, die Kosten des Auftrags verteilen sich also auf diese Stücke.",
+    "formel": "Prozesskosten je Stück = Gesamtprozesskostensatz / Stück je Auftrag",
+    "rechnung": "44,80 / 20 = 2,24 €",
+    "wert": 2.24,
+    "einheit": "€",
+    "tipp": "Gesamtsatz je Auftrag durch Stückzahl je Auftrag."
+   }
+  ],
+  "fallen": [
+   "lmn-Kosten auf die Prozesskosten des einzelnen Prozesses (360.000 €) statt auf die gesamten lmi-Kosten bezogen",
+   "Stückkosten mit dem lmi-Satz statt mit dem Gesamtprozesskostensatz berechnet"
+  ],
+  "probe": "Probe: 9.000 Aufträge · 44,80 € = 403.200 € = 360.000 € lmi plus anteilige lmn-Kosten von 12 %."
+ },
+ "K2-L3-023": {
+  "ziel": "Gesucht sind die Selbstkosten pro Stück nach der Prozesskostenrechnung.",
+  "gegeben": [
+   {
+    "label": "Materialeinzelkosten",
+    "wert": "120 €/Stück"
+   },
+   {
+    "label": "Fertigungseinzelkosten",
+    "wert": "80 €/Stück"
+   },
+   {
+    "label": "Material beschaffen",
+    "wert": "25 € je Bestellposition, 6 Positionen, 50 Stück je Bestellung"
+   },
+   {
+    "label": "Fertigung rüsten",
+    "wert": "400 € je Rüstvorgang, 200 Stück je Los"
+   },
+   {
+    "label": "Restgemeinkosten Material/Fertigung",
+    "wert": "15 % der Einzelkosten"
+   },
+   {
+    "label": "Auftrag abwickeln",
+    "wert": "90 € je Auftrag, 30 Stück je Auftrag"
+   },
+   {
+    "label": "Restgemeinkosten Verwaltung/Vertrieb",
+    "wert": "4 % der Herstellkosten"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Beschaffungskosten je Bestellung",
+    "warum": "Eine Bestellung umfasst 6 Bestellpositionen, jede kostet 25 €.",
+    "formel": "Kosten je Bestellung = Bestellpositionen · Prozesskostensatz",
+    "rechnung": "6 · 25 = 150 €",
+    "wert": 150.0,
+    "einheit": "€",
+    "tipp": "Anzahl Positionen mal Satz je Position."
+   },
+   {
+    "titel": "Material beschaffen je Stück",
+    "warum": "Die Kosten einer Bestellung verteilen sich auf die 50 bestellten Stück.",
+    "formel": "Prozesskosten je Stück = Kosten je Bestellung / Stück je Bestellung",
+    "rechnung": "150 / 50 = 3,00 €",
+    "wert": 3.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 1 durch Stück je Bestellung."
+   },
+   {
+    "titel": "Fertigung rüsten je Stück",
+    "warum": "Ein Rüstvorgang reicht für ein ganzes Los, also verteilst du seine Kosten auf die Losgröße.",
+    "formel": "Rüstkosten je Stück = Kosten je Rüstvorgang / Losgröße",
+    "rechnung": "400 / 200 = 2,00 €",
+    "wert": 2.0,
+    "einheit": "€",
+    "tipp": "Rüstkosten durch Stück je Los."
+   },
+   {
+    "titel": "Einzelkosten summieren",
+    "warum": "Die Restgemeinkosten im Material- und Fertigungsbereich werden auf die Summe der Einzelkosten bezogen.",
+    "formel": "Einzelkosten = Materialeinzelkosten + Fertigungseinzelkosten",
+    "rechnung": "120 + 80 = 200 €",
+    "wert": 200.0,
+    "einheit": "€",
+    "tipp": "Nur die beiden Einzelkostenarten addieren."
+   },
+   {
+    "titel": "Restgemeinkosten Material/Fertigung",
+    "warum": "Alles, was nicht über Prozesse verrechnet wird, schlägst du klassisch mit einem Prozentsatz auf.",
+    "formel": "Restgemeinkosten = 15 % · Einzelkosten",
+    "rechnung": "0,15 · 200 = 30,00 €",
+    "wert": 30.0,
+    "einheit": "€",
+    "tipp": "Basis ist das Ergebnis aus Schritt 4."
+   },
+   {
+    "titel": "Herstellkosten je Stück",
+    "warum": "Herstellkosten sind alle Kosten bis zum fertigen Produkt: Einzelkosten, Prozesskosten der Beschaffung und Fertigung sowie Restgemeinkosten.",
+    "formel": "Herstellkosten = MEK + FEK + Material beschaffen + Rüsten + Restgemeinkosten",
+    "rechnung": "120 + 80 + 3,00 + 2,00 + 30,00 = 235,00 €",
+    "wert": 235.0,
+    "einheit": "€",
+    "tipp": "Prozess Auftrag abwickeln gehört zum Vertrieb und kommt erst danach."
+   },
+   {
+    "titel": "Auftrag abwickeln je Stück",
+    "warum": "Die Vertriebskosten eines Auftrags verteilen sich auf die 30 Stück des Auftrags.",
+    "formel": "Prozesskosten je Stück = Kosten je Auftrag / Stück je Auftrag",
+    "rechnung": "90 / 30 = 3,00 €",
+    "wert": 3.0,
+    "einheit": "€",
+    "tipp": "Satz je Auftrag durch Stück je Auftrag."
+   },
+   {
+    "titel": "Restgemeinkosten Verwaltung/Vertrieb",
+    "warum": "Die übrigen Verwaltungs- und Vertriebskosten werden auf die Herstellkosten aufgeschlagen.",
+    "formel": "Restgemeinkosten VwVt = 4 % · Herstellkosten",
+    "rechnung": "0,04 · 235,00 = 9,40 €",
+    "wert": 9.4,
+    "einheit": "€",
+    "tipp": "Basis sind die Herstellkosten aus Schritt 6."
+   },
+   {
+    "titel": "Selbstkosten je Stück",
+    "warum": "Zu den Herstellkosten kommen die Vertriebsprozesskosten und die Restgemeinkosten der Verwaltung und des Vertriebs.",
+    "formel": "Selbstkosten = Herstellkosten + Auftrag abwickeln + Restgemeinkosten VwVt",
+    "rechnung": "235,00 + 3,00 + 9,40 = 247,40 €",
+    "wert": 247.4,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 6 plus Schritt 7 plus Schritt 8."
+   }
+  ],
+  "fallen": [
+   "Bestellpositionskosten nicht mit der Anzahl Positionen multipliziert (nur 25 / 50)",
+   "Restgemeinkosten Verwaltung/Vertrieb auf die Einzelkosten statt auf die Herstellkosten bezogen",
+   "Prozess Auftrag abwickeln in die Herstellkosten eingerechnet"
+  ],
+  "probe": "Probe: Die Selbstkosten liegen erwartungsgemäß knapp über den Einzelkosten von 200 €, die Gemeinkosten machen rund 47 € je Stück aus."
+ },
+ "K2-L3-024": {
+  "ziel": "Gesucht sind die Prozesskosten Material beschaffen je Stück, die Materialgemeinkosten mit Zuschlagssatz und der Vergleich mit der Zuschlagskalkulation.",
+  "gegeben": [
+   {
+    "label": "Standardprodukt",
+    "wert": "10.000 Stück, MEK 30 €/Stück, 10 Bestellpositionen je Bestellung über 500 Stück"
+   },
+   {
+    "label": "Sondervariante",
+    "wert": "1.000 Stück, MEK 60 €/Stück, 20 Bestellpositionen je Bestellung über 50 Stück"
+   },
+   {
+    "label": "Prozesskostensatz Material beschaffen",
+    "wert": "25 € je Bestellposition"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Prozesskosten je Stück Standardprodukt",
+    "warum": "Eine Bestellung kostet Positionen mal Satz. Diese Kosten verteilen sich auf die Stücke der Bestellung.",
+    "formel": "Prozesskosten je Stück = Bestellpositionen · Satz / Stück je Bestellung",
+    "rechnung": "10 · 25 / 500 = 0,50 €",
+    "wert": 0.5,
+    "einheit": "€",
+    "tipp": "Erst Kosten je Bestellung, dann durch 500 Stück."
+   },
+   {
+    "titel": "Prozesskosten je Stück Variante",
+    "warum": "Gleiche Rechnung für die Variante, die mehr Positionen und kleinere Bestellungen hat.",
+    "formel": "Prozesskosten je Stück = Bestellpositionen · Satz / Stück je Bestellung",
+    "rechnung": "20 · 25 / 50 = 10,00 €",
+    "wert": 10.0,
+    "einheit": "€",
+    "tipp": "Erst Kosten je Bestellung, dann durch 50 Stück."
+   },
+   {
+    "titel": "Materialgemeinkosten gesamt",
+    "warum": "Die gesamten Prozesskosten der Periode entsprechen den Materialgemeinkosten. Du multiplizierst die Stückwerte mit den Periodenmengen.",
+    "formel": "MGK = Menge Standard · Prozesskosten Standard + Menge Variante · Prozesskosten Variante",
+    "rechnung": "10.000 · 0,50 + 1.000 · 10,00 = 15.000 €",
+    "wert": 15000.0,
+    "einheit": "€",
+    "tipp": "Ergebnisse aus Schritt 1 und 2 mit den Mengen gewichten."
+   },
+   {
+    "titel": "Materialeinzelkosten gesamt",
+    "warum": "Für die klassische Zuschlagskalkulation brauchst du die Zuschlagsbasis, also alle Materialeinzelkosten der Periode.",
+    "formel": "MEK gesamt = Menge Standard · MEK Standard + Menge Variante · MEK Variante",
+    "rechnung": "10.000 · 30 + 1.000 · 60 = 360.000 €",
+    "wert": 360000.0,
+    "einheit": "€",
+    "tipp": "Beide Produkte mit ihren Mengen berücksichtigen."
+   },
+   {
+    "titel": "Materialgemeinkostenzuschlagssatz",
+    "warum": "Die Zuschlagskalkulation verteilt die Gemeinkosten proportional zu den Einzelkosten.",
+    "formel": "Zuschlagssatz = MGK / MEK · 100",
+    "rechnung": "15.000 / 360.000 · 100 = 4,17 %",
+    "wert": 4.17,
+    "einheit": "%",
+    "tipp": "Auf zwei Nachkommastellen runden."
+   },
+   {
+    "titel": "MGK je Stück Standard laut Zuschlag",
+    "warum": "Jetzt rechnest du, wie die klassische Methode das Standardprodukt belastet.",
+    "formel": "MGK je Stück = MEK je Stück · Zuschlagssatz",
+    "rechnung": "30 · 4,17 % = 1,25 €",
+    "wert": 1.25,
+    "einheit": "€",
+    "tipp": "Materialeinzelkosten des Standardprodukts mal Zuschlagssatz."
+   },
+   {
+    "titel": "MGK je Stück Variante laut Zuschlag",
+    "warum": "Gleiche Rechnung für die Variante.",
+    "formel": "MGK je Stück = MEK je Stück · Zuschlagssatz",
+    "rechnung": "60 · 4,17 % = 2,50 €",
+    "wert": 2.5,
+    "einheit": "€",
+    "tipp": "Materialeinzelkosten der Variante mal Zuschlagssatz."
+   },
+   {
+    "titel": "Verfahren vergleichen",
+    "warum": "Du stellst die Ergebnisse beider Verfahren gegenüber und benennst die Effekte der Prozesskostenrechnung.",
+    "formel": "Vergleich Prozesskosten- und Zuschlagskalkulation",
+    "rechnung": "Die Zuschlagskalkulation belastet das Standardprodukt mit 1,25 € statt 0,50 € zu hoch und die Variante mit 2,50 € statt 10,00 € zu niedrig, sichtbar werden Allokationseffekt, Komplexitätseffekt und Degressionseffekt.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Welche Wirkung haben mehr Bestellpositionen und größere Bestelllose auf die Prozesskosten je Stück?"
+   }
+  ],
+  "fallen": [
+   "Bei der Variante mit der Bestellgröße des Standardprodukts (500 Stück) gerechnet",
+   "Zuschlagssatz nur aus den Einzelkosten eines Produkts gebildet",
+   "Effekte vertauscht, etwa Degressionseffekt mit Komplexitätseffekt"
+  ],
+  "probe": "Probe: 10.000 · 1,25 € + 1.000 · 2,50 € = 15.000 €, beide Verfahren verteilen insgesamt dieselben 15.000 €."
+ },
+ "K2-L4-005": {
+  "ziel": "Gesucht sind die Begriffe Leer- und Nutzkosten, die passenden Plankostenverfahren sowie Nutz- und Leerkosten für das Zahlenbeispiel.",
+  "gegeben": [
+   {
+    "label": "Planmenge",
+    "wert": "4.000 Stück"
+   },
+   {
+    "label": "Istmenge",
+    "wert": "3.200 Stück"
+   },
+   {
+    "label": "Fixkosten",
+    "wert": "5.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Leer- und Nutzkosten erläutern",
+    "warum": "Teil a ist eine Begriffsfrage. Es geht darum, wie sich die Fixkosten auf genutzte und ungenutzte Kapazität aufteilen.",
+    "formel": "Fixkosten = Nutzkosten + Leerkosten",
+    "rechnung": "Leerkosten sind der Teil der Fixkosten, der auf bereitgestellte, aber bis zur Planbeschäftigung nicht genutzte Kapazität entfällt, Nutzkosten der Teil, der durch die tatsächliche Auslastung verursacht wird.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Leer heißt ungenutzt, Nutz heißt genutzt."
+   },
+   {
+    "titel": "Passende Verfahren nennen",
+    "warum": "Teil b fragt, welche Verfahren der Plankostenrechnung um die Leer- und Fixkostenbetrachtung ergänzt werden können.",
+    "formel": "Verfahren der flexiblen Plankostenrechnung",
+    "rechnung": "Ergänzt werden können die flexible Plankostenrechnung auf Vollkostenbasis und die flexible Plankostenrechnung auf Teilkostenbasis.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Beide Verfahren sind flexibel, sie unterscheiden sich in der Kostenbasis."
+   },
+   {
+    "titel": "Beschäftigungsgrad berechnen",
+    "warum": "Der Beschäftigungsgrad zeigt, welcher Anteil der Planmenge tatsächlich erreicht wurde.",
+    "formel": "Beschäftigungsgrad = Istmenge / Planmenge",
+    "rechnung": "3.200 / 4.000 = 0,8",
+    "wert": 0.8,
+    "einheit": "",
+    "tipp": "Als Dezimalzahl eingeben, nicht in Prozent."
+   },
+   {
+    "titel": "Nutzkosten berechnen",
+    "warum": "Der genutzte Anteil der Fixkosten entspricht dem Beschäftigungsgrad.",
+    "formel": "Nutzkosten = Beschäftigungsgrad · Fixkosten",
+    "rechnung": "0,8 · 5.000 = 4.000 €",
+    "wert": 4000.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 3 mal Fixkosten."
+   },
+   {
+    "titel": "Leerkosten berechnen",
+    "warum": "Der Rest der Fixkosten entfällt auf die ungenutzte Kapazität.",
+    "formel": "Leerkosten = Fixkosten − Nutzkosten",
+    "rechnung": "5.000 − 4.000 = 1.000 €",
+    "wert": 1000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten minus Ergebnis aus Schritt 4."
+   }
+  ],
+  "fallen": [
+   "Leerkosten als Beschäftigungsgrad · Fixkosten berechnet (das sind die Nutzkosten)",
+   "Beschäftigungsgrad umgekehrt als Planmenge / Istmenge gebildet"
+  ],
+  "probe": "Probe: Leerkosten = (1 − 0,8) · 5.000 = 1.000 €, und Nutz- plus Leerkosten ergeben die 5.000 € Fixkosten."
+ },
+ "K2-L4-027": {
+  "ziel": "Gesucht sind die Plankostenverrechnungssätze, verrechnete Plankosten, Sollkosten sowie Gesamt-, Verbrauchs- und Beschäftigungsabweichung.",
+  "gegeben": [
+   {
+    "label": "Planbeschäftigung",
+    "wert": "2.500 h"
+   },
+   {
+    "label": "Fixe Plankosten",
+    "wert": "40.000 €"
+   },
+   {
+    "label": "Variable Plankosten",
+    "wert": "60.000 €"
+   },
+   {
+    "label": "Istbeschäftigung",
+    "wert": "2.000 h"
+   },
+   {
+    "label": "Istkosten",
+    "wert": "92.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Variabler Plankostenverrechnungssatz",
+    "warum": "Du rechnest aus, wie viel variable Plankosten auf eine Planstunde entfallen.",
+    "formel": "variabler Satz = variable Plankosten / Planbeschäftigung",
+    "rechnung": "60.000 / 2.500 = 24 €/h",
+    "wert": 24.0,
+    "einheit": "€/h",
+    "tipp": "Durch die Planbeschäftigung teilen, nicht durch die Istbeschäftigung."
+   },
+   {
+    "titel": "Fixer Plankostenverrechnungssatz",
+    "warum": "Auf Vollkostenbasis werden auch die Fixkosten auf die Planstunden verteilt.",
+    "formel": "fixer Satz = fixe Plankosten / Planbeschäftigung",
+    "rechnung": "40.000 / 2.500 = 16 €/h",
+    "wert": 16.0,
+    "einheit": "€/h",
+    "tipp": "Gleicher Nenner wie in Schritt 1."
+   },
+   {
+    "titel": "Plankostenverrechnungssatz gesamt",
+    "warum": "Beide Sätze zusammen ergeben den vollen Verrechnungssatz.",
+    "formel": "Plankostenverrechnungssatz = variabler Satz + fixer Satz",
+    "rechnung": "24 + 16 = 40 €/h",
+    "wert": 40.0,
+    "einheit": "€/h",
+    "tipp": "Alternativ: gesamte Plankosten durch Planbeschäftigung."
+   },
+   {
+    "titel": "Verrechnete Plankosten",
+    "warum": "Mit dem vollen Satz wird jede Iststunde belastet, so als wären alle Kosten variabel.",
+    "formel": "verrechnete Plankosten = Plankostenverrechnungssatz · Istbeschäftigung",
+    "rechnung": "40 · 2.000 = 80.000 €",
+    "wert": 80000.0,
+    "einheit": "€",
+    "tipp": "Gesamtsatz mal Iststunden."
+   },
+   {
+    "titel": "Sollkosten",
+    "warum": "Sollkosten sind die Kosten, die bei der Istbeschäftigung eigentlich anfallen dürften: volle Fixkosten plus variable Kosten der Iststunden.",
+    "formel": "Sollkosten = fixe Plankosten + variabler Satz · Istbeschäftigung",
+    "rechnung": "40.000 + 24 · 2.000 = 88.000 €",
+    "wert": 88000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten bleiben in voller Höhe, nur der variable Teil passt sich an."
+   },
+   {
+    "titel": "Gesamtabweichung",
+    "warum": "Die Gesamtabweichung vergleicht die tatsächlichen Kosten mit den verrechneten Plankosten.",
+    "formel": "Gesamtabweichung = Istkosten − verrechnete Plankosten",
+    "rechnung": "92.000 − 80.000 = 12.000 €",
+    "wert": 12000.0,
+    "einheit": "€",
+    "tipp": "Istkosten minus Ergebnis aus Schritt 4."
+   },
+   {
+    "titel": "Verbrauchsabweichung",
+    "warum": "Sie zeigt die Unwirtschaftlichkeit: Was wurde mehr ausgegeben, als bei der Istbeschäftigung erlaubt war?",
+    "formel": "Verbrauchsabweichung = Istkosten − Sollkosten",
+    "rechnung": "92.000 − 88.000 = 4.000 €",
+    "wert": 4000.0,
+    "einheit": "€",
+    "tipp": "Istkosten minus Ergebnis aus Schritt 5."
+   },
+   {
+    "titel": "Beschäftigungsabweichung",
+    "warum": "Sie entsteht nur, weil bei Unterbeschäftigung zu wenig Fixkosten verrechnet werden.",
+    "formel": "Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten",
+    "rechnung": "88.000 − 80.000 = 8.000 €",
+    "wert": 8000.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 5 minus Schritt 4."
+   }
+  ],
+  "fallen": [
+   "Verrechnete Plankosten und Sollkosten verwechselt",
+   "Verrechnungssätze mit der Istbeschäftigung statt mit der Planbeschäftigung gebildet",
+   "Verbrauchsabweichung als Istkosten minus verrechnete Plankosten berechnet"
+  ],
+  "probe": "Probe: Verbrauchsabweichung 4.000 € + Beschäftigungsabweichung 8.000 € = 12.000 € = Gesamtabweichung."
+ },
+ "K2-L4-028": {
+  "ziel": "Gesucht sind Sollkosten, verrechnete Plankosten, die Beschäftigungsabweichung mit Deutung und der Nachweis, dass sie den Leerkosten entspricht.",
+  "gegeben": [
+   {
+    "label": "Planbeschäftigung",
+    "wert": "4.000 Stück"
+   },
+   {
+    "label": "Fixe Plankosten",
+    "wert": "120.000 €"
+   },
+   {
+    "label": "Variable Plankosten",
+    "wert": "200.000 €"
+   },
+   {
+    "label": "Istbeschäftigung",
+    "wert": "3.200 Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Variabler Plankostenverrechnungssatz",
+    "warum": "Variable Plankosten je geplantem Stück.",
+    "formel": "variabler Satz = variable Plankosten / Planbeschäftigung",
+    "rechnung": "200.000 / 4.000 = 50 €/Stück",
+    "wert": 50.0,
+    "einheit": "€/Stück",
+    "tipp": "Durch die Planmenge teilen."
+   },
+   {
+    "titel": "Fixer Plankostenverrechnungssatz",
+    "warum": "Fixe Plankosten je geplantem Stück, nötig für die verrechneten Plankosten.",
+    "formel": "fixer Satz = fixe Plankosten / Planbeschäftigung",
+    "rechnung": "120.000 / 4.000 = 30 €/Stück",
+    "wert": 30.0,
+    "einheit": "€/Stück",
+    "tipp": "Gleicher Nenner wie in Schritt 1."
+   },
+   {
+    "titel": "Sollkosten",
+    "warum": "Die vollen Fixkosten plus die variablen Kosten der Istmenge.",
+    "formel": "Sollkosten = fixe Plankosten + variabler Satz · Istbeschäftigung",
+    "rechnung": "120.000 + 50 · 3.200 = 280.000 €",
+    "wert": 280000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten bleiben unverändert."
+   },
+   {
+    "titel": "Plankostenverrechnungssatz gesamt",
+    "warum": "Für die verrechneten Plankosten brauchst du den vollen Satz.",
+    "formel": "Plankostenverrechnungssatz = variabler Satz + fixer Satz",
+    "rechnung": "50 + 30 = 80 €/Stück",
+    "wert": 80.0,
+    "einheit": "€/Stück",
+    "tipp": "Schritt 1 plus Schritt 2."
+   },
+   {
+    "titel": "Verrechnete Plankosten",
+    "warum": "Jedes Iststück wird mit dem vollen Satz belastet.",
+    "formel": "verrechnete Plankosten = Plankostenverrechnungssatz · Istbeschäftigung",
+    "rechnung": "80 · 3.200 = 256.000 €",
+    "wert": 256000.0,
+    "einheit": "€",
+    "tipp": "Gesamtsatz mal Istmenge."
+   },
+   {
+    "titel": "Beschäftigungsabweichung",
+    "warum": "Differenz zwischen Sollkosten und verrechneten Plankosten.",
+    "formel": "Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten",
+    "rechnung": "280.000 − 256.000 = 24.000 €",
+    "wert": 24000.0,
+    "einheit": "€",
+    "tipp": "Schritt 3 minus Schritt 5."
+   },
+   {
+    "titel": "Vorzeichen deuten",
+    "warum": "Teil b verlangt eine Interpretation des Vorzeichens.",
+    "formel": "Unterbeschäftigung: Istbeschäftigung < Planbeschäftigung",
+    "rechnung": "Die Beschäftigungsabweichung ist positiv, weil bei Unterbeschäftigung die Fixkosten über den Verrechnungssatz nicht vollständig verrechnet werden.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Vergleiche Ist- und Planmenge."
+   },
+   {
+    "titel": "Beschäftigungsgrad",
+    "warum": "Für die Leerkosten brauchst du den Anteil der genutzten Kapazität.",
+    "formel": "Beschäftigungsgrad = Istbeschäftigung / Planbeschäftigung",
+    "rechnung": "3.200 / 4.000 = 0,8",
+    "wert": 0.8,
+    "einheit": "",
+    "tipp": "Als Dezimalzahl eingeben."
+   },
+   {
+    "titel": "Leerkosten",
+    "warum": "Der ungenutzte Anteil der Fixkosten. Er muss genau der Beschäftigungsabweichung entsprechen.",
+    "formel": "Leerkosten = (1 − Beschäftigungsgrad) · Fixkosten",
+    "rechnung": "(1 − 0,8) · 120.000 = 0,2 · 120.000 = 24.000 €",
+    "wert": 24000.0,
+    "einheit": "€",
+    "tipp": "Ungenutzter Anteil mal fixe Plankosten."
+   }
+  ],
+  "fallen": [
+   "Sollkosten mit dem vollen Verrechnungssatz statt mit Fixkosten plus variablen Kosten berechnet",
+   "Positive Beschäftigungsabweichung als Unwirtschaftlichkeit gedeutet"
+  ],
+  "probe": "Probe: Leerkosten 24.000 € = Beschäftigungsabweichung 24.000 €, und auch 800 nicht produzierte Stück · 30 € fixer Satz = 24.000 €."
+ },
+ "K2-L4-029": {
+  "ziel": "Gesucht sind Sollkosten, Verbrauchsabweichung und Beschäftigungsabweichung bei Überbeschäftigung, jeweils mit Deutung.",
+  "gegeben": [
+   {
+    "label": "Planbeschäftigung",
+    "wert": "10.000 Stück"
+   },
+   {
+    "label": "Variable Plankosten",
+    "wert": "250.000 €"
+   },
+   {
+    "label": "Fixe Plankosten",
+    "wert": "80.000 €"
+   },
+   {
+    "label": "Istbeschäftigung",
+    "wert": "11.000 Stück"
+   },
+   {
+    "label": "Istkosten",
+    "wert": "366.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Variabler Plankostenverrechnungssatz",
+    "warum": "Variable Plankosten je geplantem Stück.",
+    "formel": "variabler Satz = variable Plankosten / Planbeschäftigung",
+    "rechnung": "250.000 / 10.000 = 25 €/Stück",
+    "wert": 25.0,
+    "einheit": "€/Stück",
+    "tipp": "Durch die Planmenge teilen."
+   },
+   {
+    "titel": "Sollkosten",
+    "warum": "Volle Fixkosten plus variable Kosten der tatsächlich produzierten Menge.",
+    "formel": "Sollkosten = fixe Plankosten + variabler Satz · Istbeschäftigung",
+    "rechnung": "80.000 + 25 · 11.000 = 355.000 €",
+    "wert": 355000.0,
+    "einheit": "€",
+    "tipp": "Istmenge ist hier größer als die Planmenge."
+   },
+   {
+    "titel": "Verbrauchsabweichung",
+    "warum": "Vergleich der tatsächlichen Kosten mit dem, was bei der Istmenge hätte anfallen dürfen.",
+    "formel": "Verbrauchsabweichung = Istkosten − Sollkosten",
+    "rechnung": "366.000 − 355.000 = 11.000 €",
+    "wert": 11000.0,
+    "einheit": "€",
+    "tipp": "Istkosten minus Ergebnis aus Schritt 2."
+   },
+   {
+    "titel": "Verbrauchsabweichung deuten",
+    "warum": "Teil b verlangt eine Interpretation.",
+    "formel": "positive Verbrauchsabweichung = Mehrkosten",
+    "rechnung": "Die positive Verbrauchsabweichung zeigt, dass mehr Kosten verursacht wurden als bei der Istmenge zu erwarten, die Ursachen wie Preise, Verbrauch oder Ausschuss sind zu analysieren.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Positiv heißt hier: Istkosten liegen über den Sollkosten."
+   },
+   {
+    "titel": "Fixer Plankostenverrechnungssatz",
+    "warum": "Für die verrechneten Plankosten auf Vollkostenbasis brauchst du auch den fixen Satz.",
+    "formel": "fixer Satz = fixe Plankosten / Planbeschäftigung",
+    "rechnung": "80.000 / 10.000 = 8 €/Stück",
+    "wert": 8.0,
+    "einheit": "€/Stück",
+    "tipp": "Fixkosten durch Planmenge."
+   },
+   {
+    "titel": "Verrechnete Plankosten",
+    "warum": "Jedes Iststück wird mit dem vollen Satz aus variablem und fixem Anteil belastet.",
+    "formel": "verrechnete Plankosten = (variabler Satz + fixer Satz) · Istbeschäftigung",
+    "rechnung": "(25 + 8) · 11.000 = 363.000 €",
+    "wert": 363000.0,
+    "einheit": "€",
+    "tipp": "Gesamtsatz mal Istmenge."
+   },
+   {
+    "titel": "Beschäftigungsabweichung",
+    "warum": "Differenz aus Sollkosten und verrechneten Plankosten.",
+    "formel": "Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten",
+    "rechnung": "355.000 − 363.000 = -8.000 €",
+    "wert": -8000.0,
+    "einheit": "€",
+    "tipp": "Das Ergebnis ist negativ, gib das Minus mit ein."
+   },
+   {
+    "titel": "Vorzeichen der Beschäftigungsabweichung erläutern",
+    "warum": "Teil c verlangt eine Begründung des Vorzeichens.",
+    "formel": "Überbeschäftigung: Istbeschäftigung > Planbeschäftigung",
+    "rechnung": "Die Beschäftigungsabweichung ist negativ, weil bei Überbeschäftigung über den Verrechnungssatz mehr Fixkosten verrechnet werden als geplant.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Wie viele Fixkosten werden bei 11.000 Stück mit 8 € je Stück verrechnet?"
+   }
+  ],
+  "fallen": [
+   "Verbrauchsabweichung gegen die verrechneten Plankosten statt gegen die Sollkosten gerechnet",
+   "Vorzeichen der Beschäftigungsabweichung weggelassen"
+  ],
+  "probe": "Probe: Gesamtabweichung 366.000 − 363.000 = 3.000 € = 11.000 € + (-8.000 €)."
+ },
+ "K2-L4-030": {
+  "ziel": "Gesucht sind Beschäftigungsgrad, Nutzkosten und Leerkosten für zwei Istbeschäftigungen sowie Annahme und Kritik der Betrachtung.",
+  "gegeben": [
+   {
+    "label": "Planbeschäftigung",
+    "wert": "12.000 h"
+   },
+   {
+    "label": "Fixkosten",
+    "wert": "180.000 €"
+   },
+   {
+    "label": "Istbeschäftigung Fall a",
+    "wert": "9.000 h"
+   },
+   {
+    "label": "Istbeschäftigung Fall b",
+    "wert": "10.800 h"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Beschäftigungsgrad bei 9.000 h",
+    "warum": "Zuerst bestimmst du, welcher Anteil der Planbeschäftigung erreicht wurde.",
+    "formel": "Beschäftigungsgrad = Istbeschäftigung / Planbeschäftigung",
+    "rechnung": "9.000 / 12.000 = 0,75",
+    "wert": 0.75,
+    "einheit": "",
+    "tipp": "Als Dezimalzahl eingeben."
+   },
+   {
+    "titel": "Nutzkosten bei 9.000 h",
+    "warum": "Der genutzte Anteil der Fixkosten.",
+    "formel": "Nutzkosten = Beschäftigungsgrad · Fixkosten",
+    "rechnung": "0,75 · 180.000 = 135.000 €",
+    "wert": 135000.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 1 mal Fixkosten."
+   },
+   {
+    "titel": "Leerkosten bei 9.000 h",
+    "warum": "Der Rest der Fixkosten entfällt auf ungenutzte Kapazität.",
+    "formel": "Leerkosten = Fixkosten − Nutzkosten",
+    "rechnung": "180.000 − 135.000 = 45.000 €",
+    "wert": 45000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten minus Nutzkosten."
+   },
+   {
+    "titel": "Beschäftigungsgrad bei 10.800 h",
+    "warum": "Gleiche Rechnung für die zweite Istbeschäftigung.",
+    "formel": "Beschäftigungsgrad = Istbeschäftigung / Planbeschäftigung",
+    "rechnung": "10.800 / 12.000 = 0,90",
+    "wert": 0.9,
+    "einheit": "",
+    "tipp": "Als Dezimalzahl eingeben."
+   },
+   {
+    "titel": "Nutzkosten bei 10.800 h",
+    "warum": "Höhere Auslastung bedeutet mehr Nutzkosten.",
+    "formel": "Nutzkosten = Beschäftigungsgrad · Fixkosten",
+    "rechnung": "0,90 · 180.000 = 162.000 €",
+    "wert": 162000.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 4 mal Fixkosten."
+   },
+   {
+    "titel": "Leerkosten bei 10.800 h",
+    "warum": "Entsprechend weniger Leerkosten.",
+    "formel": "Leerkosten = Fixkosten − Nutzkosten",
+    "rechnung": "180.000 − 162.000 = 18.000 €",
+    "wert": 18000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten minus Nutzkosten."
+   },
+   {
+    "titel": "Annahme und Kritik erläutern",
+    "warum": "Teil c ist eine Verständnisfrage zur Methode.",
+    "formel": "proportionale Verteilung der Fixkosten auf die Planmenge",
+    "rechnung": "Die Betrachtung nimmt an, dass die Fixkosten gleichmäßig von der Planmenge zu tragen sind, kritisiert wird wie bei der Vollkostenrechnung die proportionale Verteilung von Fixkosten, die tatsächlich nicht mengenabhängig sind.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Denke an die Schwäche der Vollkostenrechnung, Fixkosten wie variable Kosten zu behandeln."
+   }
+  ],
+  "fallen": [
+   "Leerkosten und Nutzkosten vertauscht",
+   "Beschäftigungsgrad in Prozent statt als Faktor in die Formel eingesetzt"
+  ],
+  "probe": "Probe: In beiden Fällen gilt Nutzkosten plus Leerkosten = 180.000 €, und mehr Beschäftigung senkt die Leerkosten von 45.000 € auf 18.000 €."
+ },
+ "K2-L4-031": {
+  "ziel": "Gesucht ist die Abweichungsanalyse nach Grenzplankostenrechnung und nach flexibler Plankostenrechnung auf Vollkostenbasis mit Vergleich.",
+  "gegeben": [
+   {
+    "label": "Planbeschäftigung",
+    "wert": "5.000 h"
+   },
+   {
+    "label": "Variable Plankosten",
+    "wert": "150.000 €"
+   },
+   {
+    "label": "Fixe Plankosten",
+    "wert": "90.000 €"
+   },
+   {
+    "label": "Istbeschäftigung",
+    "wert": "4.200 h"
+   },
+   {
+    "label": "Variable Istkosten",
+    "wert": "131.000 €"
+   },
+   {
+    "label": "Fixe Istkosten",
+    "wert": "90.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Variabler Plankostenverrechnungssatz",
+    "warum": "In der Grenzplankostenrechnung werden nur variable Kosten verrechnet. Du brauchst also nur den variablen Satz.",
+    "formel": "variabler Satz = variable Plankosten / Planbeschäftigung",
+    "rechnung": "150.000 / 5.000 = 30 €/h",
+    "wert": 30.0,
+    "einheit": "€/h",
+    "tipp": "Fixkosten bleiben in der Grenzplankostenrechnung außen vor."
+   },
+   {
+    "titel": "Verrechnete Plankosten Grenzplankostenrechnung",
+    "warum": "Weil nur variable Kosten verrechnet werden, sind verrechnete Plankosten und variable Sollkosten identisch.",
+    "formel": "verrechnete Plankosten = variable Sollkosten = variabler Satz · Istbeschäftigung",
+    "rechnung": "30 · 4.200 = 126.000 €",
+    "wert": 126000.0,
+    "einheit": "€",
+    "tipp": "Variabler Satz mal Iststunden."
+   },
+   {
+    "titel": "Verbrauchsabweichung Grenzplankostenrechnung",
+    "warum": "Die variablen Istkosten werden mit den variablen Sollkosten verglichen. Eine Beschäftigungsabweichung gibt es hier nicht, Gesamtabweichung gleich Verbrauchsabweichung.",
+    "formel": "Verbrauchsabweichung = variable Istkosten − variable Sollkosten",
+    "rechnung": "131.000 − 126.000 = 5.000 €, Beschäftigungsabweichung = 0",
+    "wert": 5000.0,
+    "einheit": "€",
+    "tipp": "Nur die variablen Istkosten verwenden."
+   },
+   {
+    "titel": "Plankostenverrechnungssatz Vollkostenbasis",
+    "warum": "Auf Vollkostenbasis kommt der fixe Satz (Fixkosten je Planstunde) hinzu.",
+    "formel": "Plankostenverrechnungssatz = variabler Satz + fixe Plankosten / Planbeschäftigung",
+    "rechnung": "30 + 90.000 / 5.000 = 48 €/h",
+    "wert": 48.0,
+    "einheit": "€/h",
+    "tipp": "Fixkosten durch Planstunden, dann zum variablen Satz addieren."
+   },
+   {
+    "titel": "Verrechnete Plankosten Vollkostenbasis",
+    "warum": "Jede Iststunde wird mit dem vollen Satz belastet.",
+    "formel": "verrechnete Plankosten = Plankostenverrechnungssatz · Istbeschäftigung",
+    "rechnung": "48 · 4.200 = 201.600 €",
+    "wert": 201600.0,
+    "einheit": "€",
+    "tipp": "Gesamtsatz mal Iststunden."
+   },
+   {
+    "titel": "Sollkosten Vollkostenbasis",
+    "warum": "Volle Fixkosten plus variable Kosten der Iststunden.",
+    "formel": "Sollkosten = fixe Plankosten + variabler Satz · Istbeschäftigung",
+    "rechnung": "90.000 + 30 · 4.200 = 216.000 €",
+    "wert": 216000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten bleiben in voller Höhe."
+   },
+   {
+    "titel": "Istkosten gesamt",
+    "warum": "Auf Vollkostenbasis vergleichst du mit den gesamten Istkosten.",
+    "formel": "Istkosten gesamt = variable Istkosten + fixe Istkosten",
+    "rechnung": "131.000 + 90.000 = 221.000 €",
+    "wert": 221000.0,
+    "einheit": "€",
+    "tipp": "Beide Istkostenarten addieren."
+   },
+   {
+    "titel": "Gesamtabweichung Vollkostenbasis",
+    "warum": "Vergleich der gesamten Istkosten mit den verrechneten Plankosten.",
+    "formel": "Gesamtabweichung = Istkosten − verrechnete Plankosten",
+    "rechnung": "221.000 − 201.600 = 19.400 €",
+    "wert": 19400.0,
+    "einheit": "€",
+    "tipp": "Schritt 7 minus Schritt 5."
+   },
+   {
+    "titel": "Verbrauchsabweichung Vollkostenbasis",
+    "warum": "Unwirtschaftlichkeit: Istkosten minus Sollkosten.",
+    "formel": "Verbrauchsabweichung = Istkosten − Sollkosten",
+    "rechnung": "221.000 − 216.000 = 5.000 €",
+    "wert": 5000.0,
+    "einheit": "€",
+    "tipp": "Schritt 7 minus Schritt 6."
+   },
+   {
+    "titel": "Beschäftigungsabweichung Vollkostenbasis",
+    "warum": "Entsteht durch die nicht vollständig verrechneten Fixkosten bei Unterbeschäftigung.",
+    "formel": "Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten",
+    "rechnung": "216.000 − 201.600 = 14.400 €",
+    "wert": 14400.0,
+    "einheit": "€",
+    "tipp": "Schritt 6 minus Schritt 5."
+   },
+   {
+    "titel": "Unterschied erläutern",
+    "warum": "Teil c fragt, warum sich die Ergebnisse der beiden Verfahren unterscheiden.",
+    "formel": "Vollkostenbasis: Fixkosten proportionalisiert, Grenzplankosten: keine Fixkostenverrechnung",
+    "rechnung": "Die Verbrauchsabweichung ist in beiden Verfahren mit 5.000 € gleich, nur auf Vollkostenbasis entsteht zusätzlich eine Beschäftigungsabweichung von 14.400 €, weil dort Fixkosten proportionalisiert und bei Unterbeschäftigung nicht vollständig verrechnet werden.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Welche Kosten verrechnet die Grenzplankostenrechnung gar nicht?"
+   }
+  ],
+  "fallen": [
+   "In der Grenzplankostenrechnung eine Beschäftigungsabweichung ausgewiesen",
+   "Auf Vollkostenbasis nur die variablen Istkosten statt der gesamten Istkosten verwendet",
+   "Sollkosten und verrechnete Plankosten auf Vollkostenbasis vertauscht"
+  ],
+  "probe": "Probe: 5.000 € + 14.400 € = 19.400 € = Gesamtabweichung auf Vollkostenbasis, und die Beschäftigungsabweichung entspricht 800 h · 18 €/h = 14.400 €."
+ },
+ "K2-L5-025": {
+  "ziel": "Gesucht sind der umsatzmaximale Preis mit Absatzmenge und die Allowable Costs pro Stück.",
+  "gegeben": [
+   {
+    "label": "Preis-Absatz-Funktion",
+    "wert": "Menge = 4.000 − 8 · Preis"
+   },
+   {
+    "label": "Angestrebte Umsatzrendite",
+    "wert": "20 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Umsatzfunktion aufstellen",
+    "warum": "Umsatz ist Preis mal Menge. Du setzt die Preis-Absatz-Funktion für die Menge ein.",
+    "formel": "Umsatz = p · m = p · (4.000 − 8 · p)",
+    "rechnung": "Umsatz = 4.000 · p − 8 · p²",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Klammer ausmultiplizieren."
+   },
+   {
+    "titel": "Umsatzmaximalen Preis bestimmen",
+    "warum": "Das Maximum liegt dort, wo die erste Ableitung null ist.",
+    "formel": "Umsatz' = 4.000 − 16 · p = 0",
+    "rechnung": "16 · p = 4.000, also p = 4.000 / 16 = 250 €",
+    "wert": 250.0,
+    "einheit": "€",
+    "tipp": "Ableitung von 8 · p² ist 16 · p."
+   },
+   {
+    "titel": "Absatzmenge beim umsatzmaximalen Preis",
+    "warum": "Den gefundenen Preis setzt du in die Preis-Absatz-Funktion ein.",
+    "formel": "Menge = 4.000 − 8 · p",
+    "rechnung": "4.000 − 8 · 250 = 2.000 Stück",
+    "wert": 2000.0,
+    "einheit": "Stück",
+    "tipp": "Preis aus Schritt 2 einsetzen."
+   },
+   {
+    "titel": "Maximaler Umsatz",
+    "warum": "Zur Kontrolle rechnest du den Umsatz bei diesem Preis aus.",
+    "formel": "Umsatz = Preis · Menge",
+    "rechnung": "250 · 2.000 = 500.000 €",
+    "wert": 500000.0,
+    "einheit": "€",
+    "tipp": "Schritt 2 mal Schritt 3."
+   },
+   {
+    "titel": "Zielgewinn je Stück",
+    "warum": "Die Umsatzrendite bezieht sich auf den Preis. So viel soll je Stück als Gewinn übrig bleiben.",
+    "formel": "Zielgewinn je Stück = Umsatzrendite · Preis",
+    "rechnung": "20 % · 250 = 50 €",
+    "wert": 50.0,
+    "einheit": "€",
+    "tipp": "20 % entspricht dem Faktor 0,2."
+   },
+   {
+    "titel": "Allowable Costs je Stück",
+    "warum": "Die Allowable Costs sind die vom Markt erlaubten Kosten: Preis minus Zielgewinn.",
+    "formel": "Allowable Costs = Preis − Zielgewinn je Stück",
+    "rechnung": "250 − 50 = 200 €",
+    "wert": 200.0,
+    "einheit": "€",
+    "tipp": "Schritt 2 minus Schritt 5."
+   }
+  ],
+  "fallen": [
+   "Beim Ableiten den Faktor 2 vergessen (4.000 − 8 · p = 0 ergibt fälschlich 500 €)",
+   "Umsatzrendite auf die Kosten statt auf den Preis bezogen (250 / 1,2 = 208,33 €)"
+  ],
+  "probe": "Probe: 200 € Kosten plus 50 € Gewinn ergeben den Preis von 250 €, und 50 / 250 = 20 %."
+ },
+ "K2-L5-026": {
+  "ziel": "Gesucht sind Summe der Drifting Costs, Kostenanteile, Zielkostenindizes und die Bewertung jeder Komponente.",
+  "gegeben": [
+   {
+    "label": "K1",
+    "wert": "Drifting Costs 90 €, Nutzenanteil 40 %"
+   },
+   {
+    "label": "K2",
+    "wert": "Drifting Costs 60 €, Nutzenanteil 35 %"
+   },
+   {
+    "label": "K3",
+    "wert": "Drifting Costs 30 €, Nutzenanteil 15 %"
+   },
+   {
+    "label": "K4",
+    "wert": "Drifting Costs 20 €, Nutzenanteil 10 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Summe der Drifting Costs",
+    "warum": "Die Drifting Costs sind die geschätzten Kosten mit den heutigen Technologien. Du addierst sie für alle Komponenten.",
+    "formel": "Summe Drifting Costs = K1 + K2 + K3 + K4",
+    "rechnung": "90 + 60 + 30 + 20 = 200 €",
+    "wert": 200.0,
+    "einheit": "€",
+    "tipp": "Alle vier Komponenten addieren."
+   },
+   {
+    "titel": "Kostenanteil K1",
+    "warum": "Der Kostenanteil zeigt, wie viel Prozent der Gesamtkosten auf diese Komponente entfallen.",
+    "formel": "Kostenanteil = Drifting Costs der Komponente / Summe Drifting Costs · 100",
+    "rechnung": "90 / 200 · 100 = 45 %",
+    "wert": 45.0,
+    "einheit": "%",
+    "tipp": "Drifting Costs der Komponente durch die Summe aus Schritt 1."
+   },
+   {
+    "titel": "Kostenanteil K2",
+    "warum": "Gleiche Rechnung für K2.",
+    "formel": "Kostenanteil = Drifting Costs der Komponente / Summe Drifting Costs · 100",
+    "rechnung": "60 / 200 · 100 = 30 %",
+    "wert": 30.0,
+    "einheit": "%",
+    "tipp": "Drifting Costs der Komponente durch die Summe aus Schritt 1."
+   },
+   {
+    "titel": "Kostenanteil K3",
+    "warum": "Gleiche Rechnung für K3.",
+    "formel": "Kostenanteil = Drifting Costs der Komponente / Summe Drifting Costs · 100",
+    "rechnung": "30 / 200 · 100 = 15 %",
+    "wert": 15.0,
+    "einheit": "%",
+    "tipp": "Drifting Costs der Komponente durch die Summe aus Schritt 1."
+   },
+   {
+    "titel": "Kostenanteil K4",
+    "warum": "Gleiche Rechnung für K4.",
+    "formel": "Kostenanteil = Drifting Costs der Komponente / Summe Drifting Costs · 100",
+    "rechnung": "20 / 200 · 100 = 10 %",
+    "wert": 10.0,
+    "einheit": "%",
+    "tipp": "Drifting Costs der Komponente durch die Summe aus Schritt 1."
+   },
+   {
+    "titel": "Zielkostenindex K1",
+    "warum": "Der Zielkostenindex vergleicht, was die Komponente dem Kunden bringt, mit dem, was sie kostet.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "40 / 45 = 0,89",
+    "wert": 0.89,
+    "einheit": "Index",
+    "tipp": "Beide Werte in Prozent einsetzen, das Ergebnis hat keine Einheit. Auf zwei Nachkommastellen runden."
+   },
+   {
+    "titel": "Zielkostenindex K2",
+    "warum": "Gleiche Rechnung für K2.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "35 / 30 = 1,17",
+    "wert": 1.17,
+    "einheit": "Index",
+    "tipp": "Beide Werte in Prozent einsetzen, das Ergebnis hat keine Einheit. Auf zwei Nachkommastellen runden."
+   },
+   {
+    "titel": "Zielkostenindex K3",
+    "warum": "Gleiche Rechnung für K3.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "15 / 15 = 1,00",
+    "wert": 1.0,
+    "einheit": "Index",
+    "tipp": "Beide Werte in Prozent einsetzen, das Ergebnis hat keine Einheit. Auf zwei Nachkommastellen runden."
+   },
+   {
+    "titel": "Zielkostenindex K4",
+    "warum": "Gleiche Rechnung für K4.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "10 / 10 = 1,00",
+    "wert": 1.0,
+    "einheit": "Index",
+    "tipp": "Beide Werte in Prozent einsetzen, das Ergebnis hat keine Einheit. Auf zwei Nachkommastellen runden."
+   },
+   {
+    "titel": "Komponenten bewerten",
+    "warum": "Index kleiner 1 bedeutet: Die Komponente kostet mehr, als sie nutzt. Index größer 1: Sie ist günstiger, als ihr Nutzen erlauben würde.",
+    "formel": "Index < 1 zu aufwendig, Index > 1 zu einfach, Index = 1 Idealforderung erfüllt",
+    "rechnung": "K1 ist mit 0,89 zu aufwendig, hier ist vorrangig eine Reduktion der Drifting Costs zu prüfen, K2 ist mit 1,17 zu einfach, hier ist eine Funktionsverbesserung zu prüfen, K3 und K4 erfüllen mit 1,00 die Idealforderung.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Vergleiche jeden Index mit 1."
+   }
+  ],
+  "fallen": [
+   "Zielkostenindex als Kostenanteil / Nutzenanteil gebildet, also umgekehrt",
+   "Index unter 1 als zu einfach statt zu aufwendig bewertet"
+  ],
+  "probe": "Probe: Die Kostenanteile summieren sich zu 100 %, ebenso die Nutzenanteile, deshalb müssen Indizes über und unter 1 vorkommen oder alle gleich 1 sein."
+ },
+ "K2-L5-027": {
+  "ziel": "Gesucht sind Allowable Costs und Zielkostenlücke des Produkts sowie Allowable Costs, Zielkostenlücke und Zielkostenindex der Komponente K1.",
+  "gegeben": [
+   {
+    "label": "Erzielbarer Marktpreis",
+    "wert": "320 €"
+   },
+   {
+    "label": "Angestrebte Umsatzrendite",
+    "wert": "15 %"
+   },
+   {
+    "label": "Drifting Costs",
+    "wert": "K1 96 €, K2 112 €, K3 48 €, K4 40 €"
+   },
+   {
+    "label": "Nutzenanteil K1",
+    "wert": "30 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Zielgewinn je Stück",
+    "warum": "Die Umsatzrendite bezieht sich auf den Marktpreis.",
+    "formel": "Zielgewinn = Umsatzrendite · Marktpreis",
+    "rechnung": "15 % · 320 = 48 €",
+    "wert": 48.0,
+    "einheit": "€",
+    "tipp": "15 % entspricht 0,15."
+   },
+   {
+    "titel": "Allowable Costs des Produkts",
+    "warum": "Vom Marktpreis ziehst du den Zielgewinn ab, das ergibt die vom Markt erlaubten Kosten.",
+    "formel": "Allowable Costs = Marktpreis − Zielgewinn",
+    "rechnung": "320 − 48 = 272 €",
+    "wert": 272.0,
+    "einheit": "€",
+    "tipp": "Preis minus Ergebnis aus Schritt 1."
+   },
+   {
+    "titel": "Summe der Drifting Costs",
+    "warum": "Die Drifting Costs sind die geschätzten Kosten mit heutiger Technik.",
+    "formel": "Summe Drifting Costs = K1 + K2 + K3 + K4",
+    "rechnung": "96 + 112 + 48 + 40 = 296 €",
+    "wert": 296.0,
+    "einheit": "€",
+    "tipp": "Alle vier Komponenten addieren."
+   },
+   {
+    "titel": "Zielkostenlücke des Produkts",
+    "warum": "Die Lücke zeigt, um wie viel die geschätzten Kosten über den erlaubten liegen.",
+    "formel": "Zielkostenlücke = Drifting Costs − Allowable Costs",
+    "rechnung": "296 − 272 = 24 €",
+    "wert": 24.0,
+    "einheit": "€",
+    "tipp": "Schritt 3 minus Schritt 2."
+   },
+   {
+    "titel": "Allowable Costs der Komponente K1",
+    "warum": "Die erlaubten Kosten werden nach dem Nutzenanteil auf die Komponenten verteilt.",
+    "formel": "Allowable Costs K1 = Nutzenanteil K1 · Allowable Costs Produkt",
+    "rechnung": "0,30 · 272 = 81,60 €",
+    "wert": 81.6,
+    "einheit": "€",
+    "tipp": "Nutzenanteil als Dezimalzahl mit Schritt 2 multiplizieren."
+   },
+   {
+    "titel": "Zielkostenlücke der Komponente K1",
+    "warum": "Vergleich der geschätzten mit den erlaubten Kosten von K1.",
+    "formel": "Zielkostenlücke K1 = Drifting Costs K1 − Allowable Costs K1",
+    "rechnung": "96 − 81,60 = 14,40 €",
+    "wert": 14.4,
+    "einheit": "€",
+    "tipp": "Drifting Costs von K1 minus Schritt 5."
+   },
+   {
+    "titel": "Kostenanteil der Komponente K1",
+    "warum": "Für den Zielkostenindex brauchst du den Anteil von K1 an den gesamten Drifting Costs.",
+    "formel": "Kostenanteil K1 = Drifting Costs K1 / Summe Drifting Costs · 100",
+    "rechnung": "96 / 296 · 100 = 32,43 %",
+    "wert": 32.43,
+    "einheit": "%",
+    "tipp": "Auf zwei Nachkommastellen runden."
+   },
+   {
+    "titel": "Zielkostenindex der Komponente K1",
+    "warum": "Nutzenanteil geteilt durch Kostenanteil. Ein Wert unter 1 heißt: Die Komponente ist zu aufwendig.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "30 / 32,43 = 0,93, also kleiner 1 und damit zu aufwendig",
+    "wert": 0.93,
+    "einheit": "Index",
+    "tipp": "Beide Werte in Prozent einsetzen und kaufmännisch auf zwei Stellen runden."
+   }
+  ],
+  "fallen": [
+   "Zielkostenlücke als Allowable Costs minus Drifting Costs berechnet und so ein negatives Ergebnis erhalten",
+   "Allowable Costs von K1 nach dem Kostenanteil statt nach dem Nutzenanteil verteilt",
+   "Zielkostenindex abgeschnitten statt kaufmännisch gerundet (0,925 wird zu 0,93)"
+  ],
+  "probe": "Probe: 30 % Nutzen bei 32,43 % Kostenanteil passt zur positiven Zielkostenlücke von 14,40 € bei K1."
+ },
+ "K2-L5-028": {
+  "ziel": "Gesucht sind der Erfolg jeder Lebenszyklusphase und der gesamte Lebenszykluserfolg ohne Abzinsung.",
+  "gegeben": [
+   {
+    "label": "Forschung und Entwicklung",
+    "wert": "400.000 €"
+   },
+   {
+    "label": "Markteinführung",
+    "wert": "150.000 €"
+   },
+   {
+    "label": "Marktphase",
+    "wert": "4 Jahre, Umsatz 900.000 € und Kosten 600.000 € pro Jahr"
+   },
+   {
+    "label": "Garantie- und Entsorgungskosten",
+    "wert": "120.000 €"
+   },
+   {
+    "label": "Ersatzteilerlöse",
+    "wert": "60.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Erfolg der Entstehungsphase",
+    "warum": "In der Entstehungsphase gibt es nur Auszahlungen, also ist der Erfolg negativ.",
+    "formel": "Erfolg Entstehung = −(F&E + Markteinführung)",
+    "rechnung": "−(400.000 + 150.000) = -550.000 €",
+    "wert": -550000.0,
+    "einheit": "€",
+    "tipp": "Gib das Minus mit ein."
+   },
+   {
+    "titel": "Jahreserfolg der Marktphase",
+    "warum": "Für ein Jahr der Marktphase ziehst du die Kosten vom Umsatz ab.",
+    "formel": "Jahreserfolg = Umsatz pro Jahr − Kosten pro Jahr",
+    "rechnung": "900.000 − 600.000 = 300.000 €",
+    "wert": 300000.0,
+    "einheit": "€",
+    "tipp": "Nur ein Jahr rechnen."
+   },
+   {
+    "titel": "Erfolg der Marktphase",
+    "warum": "Die Marktphase dauert vier Jahre mit jeweils gleichem Erfolg.",
+    "formel": "Erfolg Marktphase = Anzahl Jahre · Jahreserfolg",
+    "rechnung": "4 · 300.000 = 1.200.000 €",
+    "wert": 1200000.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 2 mal Anzahl Jahre."
+   },
+   {
+    "titel": "Erfolg der Nachsorgephase",
+    "warum": "In der Nachsorgephase stehen den Ersatzteilerlösen Garantie- und Entsorgungskosten gegenüber.",
+    "formel": "Erfolg Nachsorge = Ersatzteilerlöse − Garantie- und Entsorgungskosten",
+    "rechnung": "60.000 − 120.000 = -60.000 €",
+    "wert": -60000.0,
+    "einheit": "€",
+    "tipp": "Das Ergebnis ist negativ."
+   },
+   {
+    "titel": "Lebenszykluserfolg",
+    "warum": "Du addierst die Erfolge aller drei Phasen, negative Werte mit ihrem Vorzeichen.",
+    "formel": "Lebenszykluserfolg = Entstehung + Markt + Nachsorge",
+    "rechnung": "-550.000 + 1.200.000 + (-60.000) = 590.000 €",
+    "wert": 590000.0,
+    "einheit": "€",
+    "tipp": "Schritte 1, 3 und 4 addieren."
+   },
+   {
+    "titel": "Grenzen der Periodenrechnung erläutern",
+    "warum": "Teil c fragt, warum die normale Kostenrechnung dieses Ergebnis nicht liefert.",
+    "formel": "Periodenbezug vs. Produktlebenszyklus",
+    "rechnung": "Die klassische Kostenrechnung ist periodenbezogen und verbucht Vorlaufkosten wie F&E als Gemeinkosten ohne Zuordnung zum Produkt, bei langen Planungszeiträumen müssen die Zahlungen zudem wie bei Investitionsrechnungen abgezinst werden und die Prognosen sind unsicher.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Denke an Zeitbezug, Zurechnung der Vorlaufkosten und den Zeitwert des Geldes."
+   }
+  ],
+  "fallen": [
+   "Marktphase nur für ein Jahr statt für vier Jahre angesetzt",
+   "Ersatzteilerlöse als Kosten statt als Erlöse behandelt"
+  ],
+  "probe": "Probe: Alle Einzahlungen 3.660.000 € minus alle Auszahlungen 3.070.000 € ergeben 590.000 €."
+ },
+ "K2-L1-009": {
+  "ziel": "Gesucht ist der Deckungsbeitrag, den Produkt V zur Deckung der Fixkosten leistet.",
+  "gegeben": [
+   {
+    "label": "Preis",
+    "wert": "10,00 €/Stück"
+   },
+   {
+    "label": "Variable Kosten",
+    "wert": "5,50 €/Stück"
+   },
+   {
+    "label": "Absatzmenge",
+    "wert": "1.000 Stück"
+   },
+   {
+    "label": "Fixkosten",
+    "wert": "50.000 € pro Periode"
+   },
+   {
+    "label": "Vollkosten-Ergebnis",
+    "wert": "Verlust 0,50 €/Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "Der Beitrag zur Fixkostendeckung ergibt sich aus Preis minus variablen Kosten. Die Fixkosten fallen ohnehin an.",
+    "formel": "Stückdeckungsbeitrag = Preis − variable Stückkosten",
+    "rechnung": "10,00 − 5,50 = 4,50 €/Stück",
+    "wert": 4.5,
+    "einheit": "€/Stück",
+    "tipp": "Der Vollkostenverlust und die Fixkosten spielen hier keine Rolle."
+   },
+   {
+    "titel": "Deckungsbeitrag des Produkts",
+    "warum": "Alle verkauften Stück zusammen liefern diesen Beitrag zur Fixkostendeckung.",
+    "formel": "Deckungsbeitrag = Stückdeckungsbeitrag · Absatzmenge",
+    "rechnung": "4,50 · 1.000 = 4.500 €",
+    "wert": 4500.0,
+    "einheit": "€",
+    "tipp": "Ergebnis aus Schritt 1 mal Absatzmenge."
+   },
+   {
+    "titel": "Ergebnis deuten",
+    "warum": "Der positive Deckungsbeitrag zeigt, dass das Produkt trotz Vollkostenverlust das Gesamtergebnis verbessert.",
+    "formel": "Deckungsbeitrag > 0: Produkt trägt zur Fixkostendeckung bei",
+    "rechnung": "Produkt V steuert 4.500 € zur Fixkostendeckung bei, eine Eliminierung wegen des Vollkostenverlusts wäre eine Fehlentscheidung.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Was würde mit dem Betriebsergebnis passieren, wenn V gestrichen wird?"
+   }
+  ],
+  "fallen": [
+   "Den Vollkostenverlust hochgerechnet (−500 €) statt den Deckungsbeitrag berechnet",
+   "Fixkosten vom Deckungsbeitrag abgezogen"
+  ],
+  "probe": "Probe: 4.500 € sind positiv und kleiner als der Umsatz von 10.000 €, das Produkt deckt also seine variablen Kosten und mehr."
+ },
+ "K2-L1-017": {
+  "ziel": "Gesucht ist der variable Gemeinkostenzuschlagssatz der Kostenstelle Schlosserei.",
+  "gegeben": [
+   {
+    "label": "Einzelkosten",
+    "wert": "46.000 €"
+   },
+   {
+    "label": "Gemeinkosten gesamt",
+    "wert": "37.200 €"
+   },
+   {
+    "label": "davon variabel",
+    "wert": "11.500 €"
+   },
+   {
+    "label": "davon fix",
+    "wert": "25.700 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Relevante Gemeinkosten auswählen",
+    "warum": "Für den variablen Zuschlagssatz zählen nur die variablen Gemeinkosten, die fixen bleiben in der Teilkostenrechnung außen vor.",
+    "formel": "relevante Gemeinkosten = variable Gemeinkosten",
+    "rechnung": "variabler Anteil der 37.200 € = 11.500 €",
+    "wert": 11500.0,
+    "einheit": "€",
+    "tipp": "Nicht die gesamten Gemeinkosten verwenden."
+   },
+   {
+    "titel": "Verhältnis zu den Einzelkosten bilden",
+    "warum": "Du teilst die variablen Gemeinkosten durch die Zuschlagsbasis, hier die Einzelkosten.",
+    "formel": "Verhältnis = variable Gemeinkosten / Einzelkosten",
+    "rechnung": "11.500 / 46.000 = 0,25",
+    "wert": 0.25,
+    "einheit": "",
+    "tipp": "Die Einzelkosten stehen im Nenner."
+   },
+   {
+    "titel": "In Prozent umrechnen",
+    "warum": "Ein Zuschlagssatz wird in Prozent angegeben.",
+    "formel": "variabler Zuschlagssatz = Verhältnis · 100",
+    "rechnung": "0,25 · 100 = 25 %",
+    "wert": 25.0,
+    "einheit": "%",
+    "tipp": "Mit 100 multiplizieren."
+   }
+  ],
+  "fallen": [
+   "Gesamte Gemeinkosten statt der variablen in den Zähler gesetzt (80,87 %)",
+   "Zähler und Nenner vertauscht (400 %)"
+  ],
+  "probe": "Probe: 25 % von 46.000 € sind wieder 11.500 € variable Gemeinkosten."
+ },
+ "K2-L2-003": {
+  "ziel": "Gesucht ist die kurzfristige Preisuntergrenze je Stück.",
+  "gegeben": [
+   {
+    "label": "Variable Stückkosten",
+    "wert": "54 €/Stück"
+   },
+   {
+    "label": "Fixkosten",
+    "wert": "120.000 € pro Monat"
+   },
+   {
+    "label": "Produktionsmenge",
+    "wert": "5.000 Stück pro Monat"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Relevante Kosten bestimmen",
+    "warum": "Kurzfristig lassen sich die Fixkosten nicht abbauen. Sie fallen an, egal ob du verkaufst oder nicht, und sind deshalb für die kurzfristige Preisuntergrenze irrelevant.",
+    "formel": "kurzfristig entscheidungsrelevant = variable Kosten",
+    "rechnung": "Relevant sind nur die variablen Stückkosten, die Fixkosten von 120.000 € bleiben unberücksichtigt.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Welche Kosten entstehen nur dann, wenn ein Stück zusätzlich produziert wird?"
+   },
+   {
+    "titel": "Zum Vergleich: Vollkosten je Stück",
+    "warum": "Damit du die falschen Antwortoptionen erkennst, rechnest du die Vollkosten aus. Sie wären die langfristige Preisuntergrenze.",
+    "formel": "Vollkosten je Stück = variable Stückkosten + Fixkosten / Menge",
+    "rechnung": "54 + 120.000 / 5.000 = 54 + 24 = 78 €/Stück",
+    "wert": 78.0,
+    "einheit": "€/Stück",
+    "tipp": "Fixkosten durch Monatsmenge, dann zu den variablen Stückkosten addieren."
+   },
+   {
+    "titel": "Kurzfristige Preisuntergrenze festlegen",
+    "warum": "Jeder Preis über den variablen Stückkosten bringt einen positiven Deckungsbeitrag zur Fixkostendeckung.",
+    "formel": "kurzfristige Preisuntergrenze = variable Stückkosten",
+    "rechnung": "Preisuntergrenze = 54 €/Stück",
+    "wert": 54.0,
+    "einheit": "€/Stück",
+    "tipp": "Es ist keine Rechnung nötig, nur die richtige Kostengröße."
+   }
+  ],
+  "fallen": [
+   "Vollkosten (78 €) als kurzfristige Preisuntergrenze gewählt",
+   "Fixe Stückkosten (24 €) mit der Preisuntergrenze verwechselt"
+  ],
+  "probe": "Probe: Bei 54 € ist der Stückdeckungsbeitrag genau null, jeder niedrigere Preis würde das Ergebnis verschlechtern."
+ },
+ "K2-L2-005": {
+  "ziel": "Gesucht ist das Betriebsergebnis.",
+  "gegeben": [
+   {
+    "label": "Fixkosten",
+    "wert": "60.000 €"
+   },
+   {
+    "label": "Gefertigte und abgesetzte Menge",
+    "wert": "20.000 Stück"
+   },
+   {
+    "label": "Stückerlös",
+    "wert": "10 €/Stück"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "6 €/Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "Jedes Stück bringt Erlös minus variable Kosten zur Fixkostendeckung.",
+    "formel": "d = Stückerlös − variable Stückkosten",
+    "rechnung": "10 − 6 = 4 €/Stück",
+    "wert": 4.0,
+    "einheit": "€/Stück",
+    "tipp": "Fixkosten noch nicht berücksichtigen."
+   },
+   {
+    "titel": "Gesamtdeckungsbeitrag berechnen",
+    "warum": "Alle Stücke zusammen.",
+    "formel": "Gesamtdeckungsbeitrag = Menge · d",
+    "rechnung": "20.000 · 4 = 80.000 €",
+    "wert": 80000.0,
+    "einheit": "€",
+    "tipp": "Menge mal Ergebnis aus Schritt 1."
+   },
+   {
+    "titel": "Betriebsergebnis berechnen",
+    "warum": "Vom Gesamtdeckungsbeitrag ziehst du die Fixkosten ab.",
+    "formel": "Betriebsergebnis = Gesamtdeckungsbeitrag − Fixkosten",
+    "rechnung": "80.000 − 60.000 = 20.000 €",
+    "wert": 20000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten einmal als Block abziehen."
+   }
+  ],
+  "fallen": [
+   "Gesamtdeckungsbeitrag (80.000 €) als Betriebsergebnis angegeben",
+   "Fixkosten mit dem Betriebsergebnis verwechselt"
+  ],
+  "probe": "Probe: Umsatz 200.000 € minus variable Kosten 120.000 € minus Fixkosten 60.000 € ergibt ebenfalls 20.000 €."
+ },
+ "K2-L2-011": {
+  "ziel": "Gesucht ist der Deckungsfaktor des Produkts.",
+  "gegeben": [
+   {
+    "label": "Preis",
+    "wert": "80 €/Stück"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "60 €/Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "Zuerst bestimmst du, was je Stück nach den variablen Kosten übrig bleibt.",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "80 − 60 = 20 €/Stück",
+    "wert": 20.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus variable Stückkosten."
+   },
+   {
+    "titel": "Deckungsfaktor berechnen",
+    "warum": "Der Deckungsfaktor setzt den Stückdeckungsbeitrag ins Verhältnis zum Preis, also zum Umsatz je Stück.",
+    "formel": "Deckungsfaktor = Stückdeckungsbeitrag / Preis · 100",
+    "rechnung": "20 / 80 · 100 = 25 %",
+    "wert": 25.0,
+    "einheit": "%",
+    "tipp": "Im Nenner steht der Preis, nicht die variablen Kosten."
+   }
+  ],
+  "fallen": [
+   "Durch die variablen Stückkosten statt durch den Preis geteilt (33,33 %)",
+   "Anteil der variablen Kosten am Preis (75 %) als Deckungsfaktor genommen",
+   "Stückdeckungsbeitrag in Euro statt Deckungsfaktor in Prozent angegeben"
+  ],
+  "probe": "Probe: 25 % von 80 € sind 20 €, also genau der Stückdeckungsbeitrag."
+ },
+ "K2-L2-017": {
+  "ziel": "Gesucht ist die Break-even-Menge.",
+  "gegeben": [
+   {
+    "label": "Fixkosten",
+    "wert": "150.000 €"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "40 €/Stück"
+   },
+   {
+    "label": "Stückpreis",
+    "wert": "65 €/Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "Jedes Stück trägt Preis minus variable Kosten zur Fixkostendeckung bei.",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "65 − 40 = 25 €/Stück",
+    "wert": 25.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus variable Stückkosten."
+   },
+   {
+    "titel": "Break-even-Menge berechnen",
+    "warum": "An der Gewinnschwelle decken die Deckungsbeiträge genau die Fixkosten.",
+    "formel": "Break-even-Menge = Fixkosten / d",
+    "rechnung": "150.000 / 25 = 6.000 Stück",
+    "wert": 6000.0,
+    "einheit": "Stück",
+    "tipp": "Fixkosten durch das Ergebnis aus Schritt 1."
+   }
+  ],
+  "fallen": [
+   "Fixkosten durch den Preis geteilt (2.308 Stück)",
+   "Fixkosten durch die variablen Stückkosten geteilt (3.750 Stück)"
+  ],
+  "probe": "Probe: 6.000 · 65 € Umsatz = 390.000 € entspricht Fixkosten 150.000 € plus variablen Kosten 240.000 €."
+ },
+ "K2-L2-018": {
+  "ziel": "Gesucht ist der Break-even-Umsatz.",
+  "gegeben": [
+   {
+    "label": "Fixkosten",
+    "wert": "120.000 €"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "30 €/Stück"
+   },
+   {
+    "label": "Stückpreis",
+    "wert": "50 €/Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "Was trägt ein Stück zur Fixkostendeckung bei?",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "50 − 30 = 20 €/Stück",
+    "wert": 20.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus variable Stückkosten."
+   },
+   {
+    "titel": "Break-even-Menge berechnen",
+    "warum": "Wie viele Stück brauchst du, um die Fixkosten genau zu decken?",
+    "formel": "Break-even-Menge = Fixkosten / d",
+    "rechnung": "120.000 / 20 = 6.000 Stück",
+    "wert": 6000.0,
+    "einheit": "Stück",
+    "tipp": "Fixkosten durch Schritt 1."
+   },
+   {
+    "titel": "Break-even-Umsatz berechnen",
+    "warum": "Der Umsatz an der Gewinnschwelle ist Break-even-Menge mal Preis.",
+    "formel": "Break-even-Umsatz = Break-even-Menge · Preis",
+    "rechnung": "6.000 · 50 = 300.000 €",
+    "wert": 300000.0,
+    "einheit": "€",
+    "tipp": "Mit dem Preis multiplizieren, nicht mit dem Stückdeckungsbeitrag."
+   }
+  ],
+  "fallen": [
+   "Break-even-Menge mit dem Stückdeckungsbeitrag multipliziert (ergibt nur die Fixkosten)",
+   "Fixkosten direkt als Break-even-Umsatz angegeben"
+  ],
+  "probe": "Probe: Bei 300.000 € Umsatz fallen 180.000 € variable Kosten plus 120.000 € Fixkosten an, also genau 300.000 € Kosten."
+ },
+ "K2-L2-019": {
+  "ziel": "Gesucht ist die Absatzmenge, bei der ein Gewinn von 45.000 € entsteht.",
+  "gegeben": [
+   {
+    "label": "Fixkosten",
+    "wert": "180.000 €"
+   },
+   {
+    "label": "Stückpreis",
+    "wert": "90 €/Stück"
+   },
+   {
+    "label": "Variable Stückkosten",
+    "wert": "60 €/Stück"
+   },
+   {
+    "label": "Zielgewinn",
+    "wert": "45.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Stückdeckungsbeitrag berechnen",
+    "warum": "Was bleibt je Stück nach den variablen Kosten übrig?",
+    "formel": "d = Preis − variable Stückkosten",
+    "rechnung": "90 − 60 = 30 €/Stück",
+    "wert": 30.0,
+    "einheit": "€/Stück",
+    "tipp": "Preis minus variable Stückkosten."
+   },
+   {
+    "titel": "Zu deckenden Betrag bestimmen",
+    "warum": "Die Deckungsbeiträge müssen die Fixkosten und zusätzlich den gewünschten Gewinn abdecken.",
+    "formel": "zu deckender Betrag = Fixkosten + Zielgewinn",
+    "rechnung": "180.000 + 45.000 = 225.000 €",
+    "wert": 225000.0,
+    "einheit": "€",
+    "tipp": "Zielgewinn zu den Fixkosten addieren."
+   },
+   {
+    "titel": "Absatzmenge berechnen",
+    "warum": "Den Gesamtbetrag teilst du durch den Stückdeckungsbeitrag.",
+    "formel": "m = (Fixkosten + Zielgewinn) / d",
+    "rechnung": "225.000 / 30 = 7.500 Stück",
+    "wert": 7500.0,
+    "einheit": "Stück",
+    "tipp": "Ergebnis aus Schritt 2 durch Schritt 1."
+   }
+  ],
+  "fallen": [
+   "Nur die Break-even-Menge (6.000 Stück) angegeben",
+   "Nur die Mehrmenge für den Gewinn (1.500 Stück) angegeben"
+  ],
+  "probe": "Probe: 7.500 · 30 € = 225.000 €, minus 180.000 € Fixkosten bleiben genau 45.000 € Gewinn."
+ },
+ "K2-L2-023": {
+  "ziel": "Gesucht ist der relative Deckungsbeitrag je Engpassminute.",
+  "gegeben": [
+   {
+    "label": "Stückdeckungsbeitrag",
+    "wert": "24 €/Stück"
+   },
+   {
+    "label": "Beanspruchung der Engpassmaschine",
+    "wert": "3 Minuten je Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Bezugsgröße festlegen",
+    "warum": "Beim Engpass zählt nicht, was ein Stück bringt, sondern was eine Einheit der knappen Kapazität bringt. Die knappe Einheit ist hier die Maschinenminute.",
+    "formel": "Bezugsgröße = Engpasseinheit je Stück",
+    "rechnung": "Der Stückdeckungsbeitrag wird auf die 3 Engpassminuten je Stück bezogen.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "In welcher Einheit wird die Engpassbeanspruchung angegeben?"
+   },
+   {
+    "titel": "Relativen Deckungsbeitrag berechnen",
+    "warum": "Du teilst den Stückdeckungsbeitrag durch die Engpassminuten je Stück.",
+    "formel": "relativer DB = Stückdeckungsbeitrag / Engpassminuten je Stück",
+    "rechnung": "24 / 3 = 8 € je Engpassminute",
+    "wert": 8.0,
+    "einheit": "€/Min.",
+    "tipp": "Teilen, nicht multiplizieren."
+   }
+  ],
+  "fallen": [
+   "Stückdeckungsbeitrag mit den Minuten multipliziert (72 €)",
+   "Kehrwert gebildet (0,125 €)"
+  ],
+  "probe": "Probe: 8 € je Minute · 3 Minuten ergeben wieder den Stückdeckungsbeitrag von 24 €."
+ },
+ "K2-L2-024": {
+  "ziel": "Gesucht ist die Reihenfolge, in der die freie Engpasskapazität mit den Produkten A, B und C belegt wird.",
+  "gegeben": [
+   {
+    "label": "Produkt A",
+    "wert": "Stück-DB 30 €, 5 Min./Stück"
+   },
+   {
+    "label": "Produkt B",
+    "wert": "Stück-DB 28 €, 4 Min./Stück"
+   },
+   {
+    "label": "Produkt C",
+    "wert": "Stück-DB 18 €, 2 Min./Stück"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Relativer Deckungsbeitrag A",
+    "warum": "Beim Engpass entscheidet der Deckungsbeitrag je Engpassminute. Dafür teilst du den Stück-DB durch die Minuten je Stück.",
+    "formel": "relativer DB = Stückdeckungsbeitrag / Engpassminuten je Stück",
+    "rechnung": "30 / 5 = 6 €/Min.",
+    "wert": 6.0,
+    "einheit": "€/Min.",
+    "tipp": "Stück-DB von A durch seine Minuten."
+   },
+   {
+    "titel": "Relativer Deckungsbeitrag B",
+    "warum": "Gleiche Rechnung für B.",
+    "formel": "relativer DB = Stückdeckungsbeitrag / Engpassminuten je Stück",
+    "rechnung": "28 / 4 = 7 €/Min.",
+    "wert": 7.0,
+    "einheit": "€/Min.",
+    "tipp": "Stück-DB von B durch seine Minuten."
+   },
+   {
+    "titel": "Relativer Deckungsbeitrag C",
+    "warum": "Gleiche Rechnung für C.",
+    "formel": "relativer DB = Stückdeckungsbeitrag / Engpassminuten je Stück",
+    "rechnung": "18 / 2 = 9 €/Min.",
+    "wert": 9.0,
+    "einheit": "€/Min.",
+    "tipp": "Stück-DB von C durch seine Minuten."
+   },
+   {
+    "titel": "Rangfolge bilden",
+    "warum": "Belegt wird zuerst das Produkt mit dem höchsten relativen Deckungsbeitrag.",
+    "formel": "Rangfolge nach relativem DB, absteigend",
+    "rechnung": "C (9 €/Min.) vor B (7 €/Min.) vor A (6 €/Min.), also C, B, A.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Sortiere die Ergebnisse der Schritte 1 bis 3 von groß nach klein."
+   }
+  ],
+  "fallen": [
+   "Rangfolge nach dem absoluten Stückdeckungsbeitrag gebildet (A, B, C)",
+   "Aufsteigend statt absteigend sortiert"
+  ],
+  "probe": "Probe: C bringt mit dem kleinsten Stück-DB je Minute am meisten, weil es die Maschine nur 2 Minuten belegt."
+ },
+ "K2-L3-013": {
+  "ziel": "Gesucht ist der Prozesskostensatz je Bestellposition.",
+  "gegeben": [
+   {
+    "label": "Prozesskosten Material beschaffen",
+    "wert": "480.000 €"
+   },
+   {
+    "label": "Prozessmenge",
+    "wert": "16.000 Bestellpositionen"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Kostentreiber und Prozessmenge erkennen",
+    "warum": "Der Kostentreiber gibt an, wovon die Prozesskosten abhängen. Seine Anzahl ist die Prozessmenge.",
+    "formel": "Prozessmenge = Anzahl der Kostentreiber",
+    "rechnung": "Kostentreiber sind die Bestellpositionen, die Prozessmenge beträgt 16.000.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Im Nenner steht später die Anzahl der Bestellpositionen."
+   },
+   {
+    "titel": "Prozesskostensatz berechnen",
+    "warum": "Du teilst die Kosten des Prozesses durch seine Menge und erhältst die Kosten einer einzelnen Durchführung.",
+    "formel": "Prozesskostensatz = Prozesskosten / Prozessmenge",
+    "rechnung": "480.000 / 16.000 = 30 € je Bestellposition",
+    "wert": 30.0,
+    "einheit": "€",
+    "tipp": "Kosten durch Menge, nicht umgekehrt."
+   }
+  ],
+  "fallen": [
+   "Prozessmenge durch Prozesskosten geteilt (0,0333 €)",
+   "Beim Kürzen eine Null verloren (480 €)"
+  ],
+  "probe": "Probe: 16.000 Bestellpositionen · 30 € = 480.000 € Prozesskosten."
+ },
+ "K2-L3-014": {
+  "ziel": "Gesucht ist der Gesamtprozesskostensatz bei proportionaler Verrechnung der lmn-Kosten.",
+  "gegeben": [
+   {
+    "label": "lmi-Prozesskostensatz",
+    "wert": "30 €"
+   },
+   {
+    "label": "lmi-Prozesskosten gesamt",
+    "wert": "1.800.000 €"
+   },
+   {
+    "label": "lmn-Prozesskosten",
+    "wert": "252.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "lmn-Zuschlagssatz berechnen",
+    "warum": "Die leistungsmengenneutralen Kosten werden im Verhältnis zu den lmi-Kosten aufgeschlagen.",
+    "formel": "lmn-Zuschlagssatz = lmn-Prozesskosten / lmi-Prozesskosten gesamt · 100",
+    "rechnung": "252.000 / 1.800.000 · 100 = 14 %",
+    "wert": 14.0,
+    "einheit": "%",
+    "tipp": "lmn-Kosten durch die gesamten lmi-Kosten."
+   },
+   {
+    "titel": "lmn-Umlage je Prozessdurchführung",
+    "warum": "Diesen Prozentsatz wendest du auf den lmi-Prozesskostensatz an.",
+    "formel": "lmn-Umlage = lmi-Prozesskostensatz · lmn-Zuschlagssatz",
+    "rechnung": "30 · 14 % = 4,20 €",
+    "wert": 4.2,
+    "einheit": "€",
+    "tipp": "Prozentsatz durch 100 teilen."
+   },
+   {
+    "titel": "Gesamtprozesskostensatz berechnen",
+    "warum": "lmi-Satz plus lmn-Umlage ergibt den vollen Satz.",
+    "formel": "Gesamtprozesskostensatz = lmi-Satz + lmn-Umlage",
+    "rechnung": "30 + 4,20 = 34,20 €",
+    "wert": 34.2,
+    "einheit": "€",
+    "tipp": "Schritt 2 zum lmi-Satz addieren."
+   }
+  ],
+  "fallen": [
+   "Nur die lmn-Umlage (4,20 €) als Gesamtsatz angegeben",
+   "lmn-Kosten gar nicht berücksichtigt (30,00 €)"
+  ],
+  "probe": "Probe: 34,20 € liegen genau 14 % über dem lmi-Satz von 30 €."
+ },
+ "K2-L4-015": {
+  "ziel": "Gesucht sind die verrechneten Plankosten bei 5.000 Stunden Istbeschäftigung.",
+  "gegeben": [
+   {
+    "label": "Plankosten",
+    "wert": "90.000 €"
+   },
+   {
+    "label": "Planbeschäftigung",
+    "wert": "6.000 h"
+   },
+   {
+    "label": "Istbeschäftigung",
+    "wert": "5.000 h"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Plankostenverrechnungssatz berechnen",
+    "warum": "Du rechnest aus, wie viel Plankosten auf eine Planstunde entfallen.",
+    "formel": "Plankostenverrechnungssatz = Plankosten / Planbeschäftigung",
+    "rechnung": "90.000 / 6.000 = 15 €/h",
+    "wert": 15.0,
+    "einheit": "€/h",
+    "tipp": "Durch die Planbeschäftigung teilen."
+   },
+   {
+    "titel": "Verrechnete Plankosten berechnen",
+    "warum": "Mit diesem Satz wird jede tatsächlich geleistete Stunde belastet.",
+    "formel": "verrechnete Plankosten = Plankostenverrechnungssatz · Istbeschäftigung",
+    "rechnung": "15 · 5.000 = 75.000 €",
+    "wert": 75000.0,
+    "einheit": "€",
+    "tipp": "Satz mal Iststunden."
+   }
+  ],
+  "fallen": [
+   "Plankosten unverändert übernommen (90.000 €)",
+   "Satz mit der Istbeschäftigung gebildet und dann mit der Planbeschäftigung multipliziert (108.000 €)",
+   "Nur den Verrechnungssatz (15 €) angegeben"
+  ],
+  "probe": "Probe: 5.000 h sind 5/6 der Planbeschäftigung, und 5/6 von 90.000 € sind 75.000 €."
+ },
+ "K2-L4-016": {
+  "ziel": "Gesucht sind die Sollkosten bei 5.000 Stunden Istbeschäftigung.",
+  "gegeben": [
+   {
+    "label": "Fixe Plankosten",
+    "wert": "36.000 €"
+   },
+   {
+    "label": "Variable Plankosten",
+    "wert": "54.000 €"
+   },
+   {
+    "label": "Planbeschäftigung",
+    "wert": "6.000 h"
+   },
+   {
+    "label": "Istbeschäftigung",
+    "wert": "5.000 h"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Variablen Plankostenverrechnungssatz berechnen",
+    "warum": "Nur die variablen Kosten passen sich an die Beschäftigung an. Du brauchst sie je Planstunde.",
+    "formel": "variabler Satz = variable Plankosten / Planbeschäftigung",
+    "rechnung": "54.000 / 6.000 = 9 €/h",
+    "wert": 9.0,
+    "einheit": "€/h",
+    "tipp": "Nur die variablen Plankosten verwenden."
+   },
+   {
+    "titel": "Variable Sollkosten berechnen",
+    "warum": "Die variablen Kosten, die bei der Istbeschäftigung anfallen dürfen.",
+    "formel": "variable Sollkosten = variabler Satz · Istbeschäftigung",
+    "rechnung": "9 · 5.000 = 45.000 €",
+    "wert": 45000.0,
+    "einheit": "€",
+    "tipp": "Satz mal Iststunden."
+   },
+   {
+    "titel": "Sollkosten berechnen",
+    "warum": "Zu den variablen Sollkosten kommen die vollen Fixkosten, weil diese sich bei geringerer Beschäftigung nicht verringern.",
+    "formel": "Sollkosten = fixe Plankosten + variable Sollkosten",
+    "rechnung": "36.000 + 45.000 = 81.000 €",
+    "wert": 81000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten in voller Höhe addieren."
+   }
+  ],
+  "fallen": [
+   "Verrechnete Plankosten (15 €/h · 5.000 h = 75.000 €) statt Sollkosten berechnet",
+   "Fixkosten vergessen (nur 45.000 €)"
+  ],
+  "probe": "Probe: Die Sollkosten liegen zwischen den verrechneten Plankosten (75.000 €) und den gesamten Plankosten (90.000 €)."
+ },
+ "K2-L4-017": {
+  "ziel": "Gesucht sind Höhe und Deutung der Beschäftigungsabweichung.",
+  "gegeben": [
+   {
+    "label": "Sollkosten",
+    "wert": "81.000 €"
+   },
+   {
+    "label": "Verrechnete Plankosten",
+    "wert": "75.000 €"
+   },
+   {
+    "label": "Istkosten",
+    "wert": "84.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Beschäftigungsabweichung berechnen",
+    "warum": "Die Beschäftigungsabweichung vergleicht Sollkosten und verrechnete Plankosten. Die Istkosten brauchst du dafür nicht.",
+    "formel": "Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten",
+    "rechnung": "81.000 − 75.000 = 6.000 €",
+    "wert": 6000.0,
+    "einheit": "€",
+    "tipp": "Die Istkosten gehören zur Verbrauchsabweichung."
+   },
+   {
+    "titel": "Vorzeichen deuten",
+    "warum": "Bei Unterbeschäftigung werden über den Verrechnungssatz nicht alle Fixkosten verrechnet, die Sollkosten liegen über den verrechneten Plankosten.",
+    "formel": "Unterbeschäftigung: Beschäftigungsabweichung > 0",
+    "rechnung": "Die Abweichung von 6.000 € ist positiv, wie bei Unterbeschäftigung zu erwarten, da die Fixkosten nicht vollständig verrechnet werden.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Wo verläuft die Sollkostengerade im Vergleich zur Geraden der verrechneten Plankosten?"
+   }
+  ],
+  "fallen": [
+   "Verbrauchsabweichung (84.000 − 81.000 = 3.000 €) mit der Beschäftigungsabweichung verwechselt",
+   "Gesamtabweichung (9.000 €) angegeben",
+   "Vorzeichen umgedreht (−6.000 €)"
+  ],
+  "probe": "Probe: Verbrauchsabweichung 3.000 € plus Beschäftigungsabweichung 6.000 € ergeben die Gesamtabweichung von 84.000 − 75.000 = 9.000 €."
+ },
+ "K2-L4-022": {
+  "ziel": "Gesucht sind die Leerkosten.",
+  "gegeben": [
+   {
+    "label": "Planbeschäftigung",
+    "wert": "5.000 Stück"
+   },
+   {
+    "label": "Istbeschäftigung",
+    "wert": "4.000 Stück"
+   },
+   {
+    "label": "Fixkosten",
+    "wert": "60.000 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Beschäftigungsgrad berechnen",
+    "warum": "Du bestimmst den Anteil der genutzten Kapazität.",
+    "formel": "Beschäftigungsgrad = Istbeschäftigung / Planbeschäftigung",
+    "rechnung": "4.000 / 5.000 = 0,8",
+    "wert": 0.8,
+    "einheit": "",
+    "tipp": "Als Dezimalzahl eingeben."
+   },
+   {
+    "titel": "Nutzkosten berechnen",
+    "warum": "Der Teil der Fixkosten, der auf die genutzte Kapazität entfällt.",
+    "formel": "Nutzkosten = Beschäftigungsgrad · Fixkosten",
+    "rechnung": "0,8 · 60.000 = 48.000 €",
+    "wert": 48000.0,
+    "einheit": "€",
+    "tipp": "Schritt 1 mal Fixkosten."
+   },
+   {
+    "titel": "Leerkosten berechnen",
+    "warum": "Der Rest der Fixkosten entfällt auf die ungenutzte Kapazität.",
+    "formel": "Leerkosten = Fixkosten − Nutzkosten",
+    "rechnung": "60.000 − 48.000 = 12.000 €",
+    "wert": 12000.0,
+    "einheit": "€",
+    "tipp": "Fixkosten minus Schritt 2."
+   }
+  ],
+  "fallen": [
+   "Nutzkosten (48.000 €) als Leerkosten angegeben",
+   "Gesamte Fixkosten (60.000 €) als Leerkosten angesetzt"
+  ],
+  "probe": "Probe: 1.000 ungenutzte Stück · 12 € fixe Kosten je Planstück = 12.000 €."
+ },
+ "K2-L5-001": {
+  "ziel": "Gesucht sind die Allowable Costs des Produkts.",
+  "gegeben": [
+   {
+    "label": "Erzielbarer Preis",
+    "wert": "699 €"
+   },
+   {
+    "label": "Angestrebte Umsatzrendite",
+    "wert": "16 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Zielgewinn je Stück berechnen",
+    "warum": "Die Umsatzrendite bezieht sich auf den Preis. So viel soll je Stück als Gewinn übrig bleiben.",
+    "formel": "Zielgewinn = Umsatzrendite · erzielbarer Preis",
+    "rechnung": "0,16 · 699 = 111,84 €",
+    "wert": 111.84,
+    "einheit": "€",
+    "tipp": "Prozentsatz als Dezimalzahl mit dem Preis multiplizieren."
+   },
+   {
+    "titel": "Allowable Costs berechnen",
+    "warum": "Die Allowable Costs sind die Kosten, die der Markt erlaubt: Preis minus Zielgewinn.",
+    "formel": "Allowable Costs = erzielbarer Preis − Zielgewinn",
+    "rechnung": "699 − 111,84 = 587,16 €",
+    "wert": 587.16,
+    "einheit": "€",
+    "tipp": "Preis minus Ergebnis aus Schritt 1."
+   }
+  ],
+  "fallen": [
+   "Zielgewinn auf den Preis aufgeschlagen statt abgezogen (699 · 1,16 = 810,84)",
+   "Renditeprozent direkt als Eurobetrag behandelt oder nur die Rendite als Ergebnis angegeben"
+  ],
+  "probe": "Probe: 587,16 € + 111,84 € = 699 €, und 111,84 / 699 = 16 %."
+ },
+ "K2-L5-006": {
+  "ziel": "Gesucht sind die Allowable Costs des Produkts.",
+  "gegeben": [
+   {
+    "label": "Erzielbarer Preis",
+    "wert": "499 €"
+   },
+   {
+    "label": "Angestrebte Umsatzrendite",
+    "wert": "15 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Zielgewinn je Stück berechnen",
+    "warum": "Die Umsatzrendite bezieht sich auf den Preis. So viel soll je Stück als Gewinn übrig bleiben.",
+    "formel": "Zielgewinn = Umsatzrendite · erzielbarer Preis",
+    "rechnung": "0,15 · 499 = 74,85 €",
+    "wert": 74.85,
+    "einheit": "€",
+    "tipp": "Prozentsatz als Dezimalzahl mit dem Preis multiplizieren."
+   },
+   {
+    "titel": "Allowable Costs berechnen",
+    "warum": "Die Allowable Costs sind die Kosten, die der Markt erlaubt: Preis minus Zielgewinn.",
+    "formel": "Allowable Costs = erzielbarer Preis − Zielgewinn",
+    "rechnung": "499 − 74,85 = 424,15 €",
+    "wert": 424.15,
+    "einheit": "€",
+    "tipp": "Preis minus Ergebnis aus Schritt 1."
+   }
+  ],
+  "fallen": [
+   "Zielgewinn auf den Preis aufgeschlagen statt abgezogen (499 · 1,15 = 573,85)",
+   "Renditeprozent direkt als Eurobetrag behandelt oder nur die Rendite als Ergebnis angegeben"
+  ],
+  "probe": "Probe: 424,15 € + 74,85 € = 499 €, und 74,85 / 499 = 15 %."
+ },
+ "K2-L5-004": {
+  "ziel": "Gesucht ist die Bewertung der Komponenten K1 und K2 über den Zielkostenindex.",
+  "gegeben": [
+   {
+    "label": "K1",
+    "wert": "Kundennutzen 12,00 %, Kostenanteil 9,00 %"
+   },
+   {
+    "label": "K2",
+    "wert": "Kundennutzen 7,50 %, Kostenanteil 6,00 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Zielkostenindex K1",
+    "warum": "Der Zielkostenindex vergleicht den Nutzenanteil einer Komponente mit ihrem Kostenanteil.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "12,00 / 9,00 = 1,33",
+    "wert": 1.33,
+    "einheit": "Index",
+    "tipp": "Nutzen in den Zähler, Kosten in den Nenner. Auf zwei Nachkommastellen runden."
+   },
+   {
+    "titel": "Zielkostenindex K2",
+    "warum": "Gleiche Rechnung für K2.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "7,50 / 6,00 = 1,25",
+    "wert": 1.25,
+    "einheit": "Index",
+    "tipp": "Nutzen in den Zähler, Kosten in den Nenner."
+   },
+   {
+    "titel": "Komponenten bewerten",
+    "warum": "Index größer 1: Die Komponente kostet weniger, als ihr Nutzen erlauben würde. Index kleiner 1: Sie kostet mehr, als sie dem Kunden bringt.",
+    "formel": "Index > 1 zu einfach, Index < 1 zu aufwendig, Index = 1 Idealforderung",
+    "rechnung": "K1 ist mit 1,33 und K2 mit 1,25 jeweils größer 1, also sind beide Komponenten zu einfach.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Vergleiche jeden Index mit 1."
+   }
+  ],
+  "fallen": [
+   "Index als Kostenanteil / Nutzenanteil gebildet und dadurch die Bewertung umgedreht",
+   "Index größer 1 als zu aufwendig gedeutet"
+  ],
+  "probe": "Probe: Liegt der Kundennutzen über dem Kostenanteil, muss der Index größer 1 sein, sonst kleiner 1."
+ },
+ "K2-L5-005": {
+  "ziel": "Gesucht ist die Bewertung der Komponenten K1 und K2 über den Zielkostenindex.",
+  "gegeben": [
+   {
+    "label": "K1",
+    "wert": "Kundennutzen 11,50 %, Kostenanteil 10,00 %"
+   },
+   {
+    "label": "K2",
+    "wert": "Kundennutzen 5,00 %, Kostenanteil 8,50 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Zielkostenindex K1",
+    "warum": "Der Zielkostenindex vergleicht den Nutzenanteil einer Komponente mit ihrem Kostenanteil.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "11,50 / 10,00 = 1,15",
+    "wert": 1.15,
+    "einheit": "Index",
+    "tipp": "Nutzen in den Zähler, Kosten in den Nenner. Auf zwei Nachkommastellen runden."
+   },
+   {
+    "titel": "Zielkostenindex K2",
+    "warum": "Gleiche Rechnung für K2.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "5,00 / 8,50 = 0,59",
+    "wert": 0.59,
+    "einheit": "Index",
+    "tipp": "Nutzen in den Zähler, Kosten in den Nenner."
+   },
+   {
+    "titel": "Komponenten bewerten",
+    "warum": "Index größer 1: Die Komponente kostet weniger, als ihr Nutzen erlauben würde. Index kleiner 1: Sie kostet mehr, als sie dem Kunden bringt.",
+    "formel": "Index > 1 zu einfach, Index < 1 zu aufwendig, Index = 1 Idealforderung",
+    "rechnung": "K1 ist mit 1,15 größer 1 und damit zu einfach, K2 ist mit 0,59 kleiner 1 und damit zu aufwendig.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Vergleiche jeden Index mit 1."
+   }
+  ],
+  "fallen": [
+   "Index als Kostenanteil / Nutzenanteil gebildet und dadurch die Bewertung umgedreht",
+   "Index größer 1 als zu aufwendig gedeutet"
+  ],
+  "probe": "Probe: Liegt der Kundennutzen über dem Kostenanteil, muss der Index größer 1 sein, sonst kleiner 1."
+ },
+ "K2-L5-010": {
+  "ziel": "Gesucht ist der umsatzmaximale Preis.",
+  "gegeben": [
+   {
+    "label": "Preis-Absatz-Funktion",
+    "wert": "Menge = 3.000 − 6 · Preis"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Umsatzfunktion aufstellen",
+    "warum": "Umsatz ist Preis mal Menge. Für die Menge setzt du die Preis-Absatz-Funktion ein.",
+    "formel": "Umsatz = p · (3.000 − 6 · p)",
+    "rechnung": "Umsatz = 3.000 · p − 6 · p²",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Klammer ausmultiplizieren."
+   },
+   {
+    "titel": "Ableitung bilden",
+    "warum": "Das Umsatzmaximum liegt dort, wo die Steigung der Umsatzfunktion null ist.",
+    "formel": "Umsatz' = 3.000 − 12 · p",
+    "rechnung": "Die Ableitung von 6 · p² ist 12 · p, also Umsatz' = 3.000 − 12 · p.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Beim Ableiten wandert die Hochzahl 2 als Faktor nach vorne."
+   },
+   {
+    "titel": "Ableitung null setzen und nach p auflösen",
+    "warum": "Du löst die Gleichung 3.000 − 12 · p = 0 nach dem Preis auf.",
+    "formel": "p = 3.000 / 12",
+    "rechnung": "3.000 / 12 = 250 €",
+    "wert": 250.0,
+    "einheit": "€",
+    "tipp": "12 · p auf die andere Seite bringen, dann teilen."
+   }
+  ],
+  "fallen": [
+   "Faktor 2 beim Ableiten vergessen (3.000 / 6 = 500 €)",
+   "Ganzen Achsenabschnitt 3.000 als Preis angegeben"
+  ],
+  "probe": "Probe: Bei 250 € werden 1.500 Stück verkauft (Umsatz 375.000 €), bei 240 € oder 260 € ergibt sich jeweils ein geringerer Umsatz von 374.400 €."
+ },
+ "K2-L5-011": {
+  "ziel": "Gesucht sind die Allowable Costs.",
+  "gegeben": [
+   {
+    "label": "Umsatzmaximaler Preis",
+    "wert": "250 €"
+   },
+   {
+    "label": "Gewünschte Umsatzrendite",
+    "wert": "18 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Zielgewinn je Stück berechnen",
+    "warum": "Die Umsatzrendite bezieht sich auf den Preis.",
+    "formel": "Zielgewinn = Umsatzrendite · Preis",
+    "rechnung": "18 % · 250 = 45 €",
+    "wert": 45.0,
+    "einheit": "€",
+    "tipp": "18 % entspricht 0,18."
+   },
+   {
+    "titel": "Allowable Costs berechnen",
+    "warum": "Vom Preis ziehst du den Zielgewinn ab.",
+    "formel": "Allowable Costs = Preis − Zielgewinn",
+    "rechnung": "250 − 45 = 205 €",
+    "wert": 205.0,
+    "einheit": "€",
+    "tipp": "Preis minus Ergebnis aus Schritt 1."
+   }
+  ],
+  "fallen": [
+   "Nur den Zielgewinn (45 €) angegeben",
+   "Rendite auf die Kosten bezogen (250 / 1,18 = 211,86 €)",
+   "Zielgewinn addiert statt abgezogen (295 €)"
+  ],
+  "probe": "Probe: 45 € von 250 € sind genau 18 % Umsatzrendite."
+ },
+ "K2-L5-013": {
+  "ziel": "Gesucht ist der Kostenanteil der Komponente an den gesamten Drifting Costs.",
+  "gegeben": [
+   {
+    "label": "Drifting Costs der Komponente",
+    "wert": "36 €"
+   },
+   {
+    "label": "Summe der Drifting Costs",
+    "wert": "240 €"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Verhältnis bilden",
+    "warum": "Du teilst die Kosten der Komponente durch die Gesamtkosten aller Komponenten.",
+    "formel": "Verhältnis = Drifting Costs Komponente / Summe Drifting Costs",
+    "rechnung": "36 / 240 = 0,15",
+    "wert": 0.15,
+    "einheit": "",
+    "tipp": "Teil durch Ganzes."
+   },
+   {
+    "titel": "In Prozent umrechnen",
+    "warum": "Der Kostenanteil wird in Prozent angegeben.",
+    "formel": "Kostenanteil = Verhältnis · 100",
+    "rechnung": "0,15 · 100 = 15 %",
+    "wert": 15.0,
+    "einheit": "%",
+    "tipp": "Mit 100 multiplizieren."
+   }
+  ],
+  "fallen": [
+   "Ganzes durch Teil geteilt (6,67)",
+   "Drifting Costs in Euro direkt als Prozent übernommen (36 %)"
+  ],
+  "probe": "Probe: 15 % von 240 € sind 36 €."
+ },
+ "K2-L5-014": {
+  "ziel": "Gesucht sind die Allowable Costs der Komponente.",
+  "gegeben": [
+   {
+    "label": "Allowable Costs gesamt",
+    "wert": "216 €"
+   },
+   {
+    "label": "Nutzenanteil der Komponente",
+    "wert": "25 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Verteilungsschlüssel erkennen",
+    "warum": "Im Target Costing werden die erlaubten Kosten nach dem Nutzen verteilt, den eine Komponente für den Kunden hat.",
+    "formel": "Allowable Costs Komponente = Nutzenanteil · Allowable Costs gesamt",
+    "rechnung": "Schlüssel ist der Nutzenanteil von 25 %.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Nicht der Kostenanteil, sondern der Kundennutzen bestimmt das Budget."
+   },
+   {
+    "titel": "Allowable Costs der Komponente berechnen",
+    "warum": "Du nimmst den Nutzenanteil vom Gesamtbudget.",
+    "formel": "Allowable Costs Komponente = Nutzenanteil · Allowable Costs gesamt",
+    "rechnung": "0,25 · 216 = 54 €",
+    "wert": 54.0,
+    "einheit": "€",
+    "tipp": "25 % als 0,25 schreiben."
+   }
+  ],
+  "fallen": [
+   "Durch den Nutzenanteil geteilt statt multipliziert (864 €)",
+   "Den Anteil der übrigen Komponenten berechnet (75 % = 162 €)"
+  ],
+  "probe": "Probe: Vier Komponenten mit je 25 % hätten zusammen 4 · 54 € = 216 €."
+ },
+ "K2-L5-015": {
+  "ziel": "Gesucht sind der Zielkostenindex der Sohle und seine Interpretation.",
+  "gegeben": [
+   {
+    "label": "Nutzenanteil Sohle",
+    "wert": "40 %"
+   },
+   {
+    "label": "Kostenanteil Sohle",
+    "wert": "35 %"
+   }
+  ],
+  "steps": [
+   {
+    "titel": "Zielkostenindex berechnen",
+    "warum": "Der Index vergleicht, was die Komponente dem Kunden bringt, mit dem, was sie kostet.",
+    "formel": "Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "rechnung": "40 / 35 = 1,14",
+    "wert": 1.14,
+    "einheit": "Index",
+    "tipp": "Nutzen in den Zähler, Kosten in den Nenner. Auf zwei Nachkommastellen runden."
+   },
+   {
+    "titel": "Index interpretieren",
+    "warum": "Ein Index über 1 heißt: Die Komponente kostet weniger, als ihr Nutzen rechtfertigt.",
+    "formel": "Index > 1: Komponente ggf. zu einfach",
+    "rechnung": "Mit 1,14 ist die Sohle gegebenenfalls zu einfach gestaltet und könnte auch unter Zugestehung etwas höherer Kosten verbessert werden.",
+    "wert": null,
+    "einheit": "",
+    "tipp": "Müssen die Kosten bei einem Index über 1 gesenkt werden?"
+   }
+  ],
+  "fallen": [
+   "Index umgekehrt gebildet (35 / 40 = 0,88)",
+   "Index über 1 als Signal für Kostensenkung gedeutet",
+   "Differenz statt Quotient gebildet (5)"
+  ],
+  "probe": "Probe: Nutzenanteil 40 % liegt über Kostenanteil 35 %, deshalb muss der Index größer 1 sein."
+ }
+}

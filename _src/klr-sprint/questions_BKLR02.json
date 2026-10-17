@@ -1,0 +1,4179 @@
+[
+ {
+  "id": "K2-L1-001",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Je nach Umfang der Berücksichtigung der Kosten unterscheidet man in der Kosten- und Leistungsrechnung…",
+  "explanation": "Musterklausur 1, Frage 2. Nach dem Umfang der verrechneten Kosten wird zwischen Vollkostenrechnung (alle Kosten) und Teilkostenrechnung (nur variable Kosten auf die Kostenträger) unterschieden (Kursbuch S. 12, 15).",
+  "options": [
+   "Voll- und Teilkostenrechnung.",
+   "Kostenarten, -stellen und -trägerrechnung.",
+   "Gesamtumsatz- bzw. Teilumsatzverfahren.",
+   "Kostenträgerstück- und Kostenträgerzeitrechnung."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L1-002",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Welche der folgenden Aussagen ist korrekt?",
+  "explanation": "Musterklausur 3, Frage 1. „Fixe Kosten sind immer Gemeinkosten, Gemeinkosten sind aber nicht immer fixe Kosten“ – z. B. variieren Energiekosten (Gemeinkosten) mit der Ausbringungsmenge (Kursbuch S. 13).",
+  "options": [
+   "Gemeinkosten sind immer fixe Kosten.",
+   "Fixe Kosten sind immer Gemeinkosten.",
+   "Variable Kosten sind immer Einzelkosten.",
+   "Gemeinkosten sind immer variable Kosten."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L1-003",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Der Stückdeckungsbeitrag kann ermittelt werden im Zuge der …",
+  "explanation": "Musterklausur 3, Frage 2. In der Kostenträgerstückrechnung auf Teilkostenbasis werden die variablen Selbstkosten pro Stück ermittelt; die Differenz zum Stückerlös ist der Stückdeckungsbeitrag (Kursbuch S. 18–19).",
+  "options": [
+   "Teilkostenbetrachtung in der Kostenartenrechnung.",
+   "Teilkostenbetrachtung in der Kostenträgerzeitrechnung.",
+   "Teilkostenbetrachtung in der Kostenstellenrechnung.",
+   "Teilkostenbetrachtung in der Kostenträgerstückrechnung."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L1-004",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Den Ausgangspunkt der klassischen Vollkostenrechnung bildet die Unterscheidung zwischen …",
+  "explanation": "Musterklausur 3, Frage 4. Einzelkosten werden direkt den Kostenträgern zugerechnet, Gemeinkosten über die Kostenstellenrechnung geführt (Kursbuch S. 12). Die Trennung in variable und fixe Kosten ist dagegen Ausgangspunkt der Teilkostenrechnung.",
+  "options": [
+   "eigenen und fremden Kosten.",
+   "aktuellen und zukünftigen Kosten.",
+   "variablen und fixen Kosten.",
+   "Einzel- und Gemeinkosten."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L1-005",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "exam",
+  "question": "Erläutern Sie das Vorgehen des Differenzen-Quotienten-Verfahrens und gehen Sie dabei auch auf die zugehörige Anwendungsempfehlung ein.",
+  "explanation": "Musterklausur 1, Frage 8. Das Differenzen-Quotienten-Verfahren ist das im Kursbuch vorgestellte statistische Verfahren der Kostenauflösung (Kursbuch S. 16–17).",
+  "modelAnswer": "Beim Differenzen-Quotienten-Verfahren werden zwei Differenzen über Vergangenheitsdaten berechnet: einmal die Differenz der Kosten und einmal die Differenz der Beschäftigung anhand einer geeigneten Bezugsgröße (2 Punkte). Diese werden dann zueinander ins Verhältnis gesetzt (2 Punkte). Die hierbei betrachteten Wertepaare sollten möglichst weit auseinanderliegen und repräsentativ sein, also nicht auf einer außergewöhnlichen Situation beruhen (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Zwei Differenzen aus Vergangenheitsdaten: Kostendifferenz und Beschäftigungsdifferenz (Bezugsgröße)",
+    "pts": 2
+   },
+   {
+    "text": "Differenzen werden ins Verhältnis gesetzt (Quotient = variable Kosten je Leistungseinheit)",
+    "pts": 2
+   },
+   {
+    "text": "Anwendungsempfehlung: Wertepaare weit auseinanderliegend und repräsentativ (keine außergewöhnliche Situation)",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L1-006",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "open",
+  "points": 10,
+  "source": "exam",
+  "question": "Erläutern Sie das Fixkostenproblem der Vollkostenrechnung und seine Folgen.",
+  "explanation": "Musterklausur 2, Frage 10. Das Fixkostenproblem ist neben dem Gemeinkostenproblem der zentrale Kritikpunkt an der Vollkostenrechnung (Kursbuch S. 13).",
+  "modelAnswer": "Im Rahmen der Vollkostenrechnung werden die Fixkosten über die Gemeinkosten proportional zu den Einzelkosten auf Kostenstellen bzw. Kostenträger verrechnet (2 Punkte). Der so ermittelte Stückerfolg ist wegen der proportionalen Verrechnung der Fixkosten allerdings immer nur gültig im Hinblick auf den Beschäftigungsgrad, auf dem die Berechnung basiert (2 Punkte). Folglich ergeben sich bei der Durchführung einer Vollkostenrechnung mit unterschiedlichen Beschäftigungsgraden unterschiedliche Zuschlagssätze und damit auch ein unterschiedlicher Stückerfolg (2 Punkte). Wird die Vollkostenrechnung allerdings für Entscheidungen herangezogen, wird in der Regel von einer gegebenen Beschäftigung und den daraus resultierenden Rechengrößen ausgegangen (2 Punkte). Der Einfluss der Beschäftigung wird somit ausgeblendet, sodass es folglich zu Fehlentscheidungen kommen kann (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Fixkosten werden über Gemeinkosten proportional zu Einzelkosten verrechnet",
+    "pts": 2
+   },
+   {
+    "text": "Stückerfolg nur für den zugrunde gelegten Beschäftigungsgrad gültig",
+    "pts": 2
+   },
+   {
+    "text": "Unterschiedliche Beschäftigungsgrade führen zu unterschiedlichen Zuschlagssätzen und Stückerfolgen",
+    "pts": 2
+   },
+   {
+    "text": "Bei Entscheidungen wird von gegebener Beschäftigung ausgegangen",
+    "pts": 2
+   },
+   {
+    "text": "Einfluss der Beschäftigung wird ausgeblendet, Fehlentscheidungen möglich",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L1-007",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche der folgenden Aussagen zu fixen und variablen Kosten ist falsch?",
+  "explanation": "Fixe Kosten fallen unabhängig von der Beschäftigung an; nur die variablen Kosten betragen bei Stillstand null (Kursbuch S. 12).",
+  "options": [
+   "Fixe Kosten weisen innerhalb bestimmter Beschäftigungsgrade keine Veränderung auf.",
+   "Variable Kosten verlaufen in Abhängigkeit von der Ausbringungsmenge veränderlich.",
+   "Fixe Kosten betragen bei Stillstand des Betriebs null.",
+   "Variable Kosten fallen nur bei Leistungserbringung an, bei Stillstand betragen sie null."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L1-008",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was versteht das Kursbuch unter dem Beschäftigungsgrad?",
+  "explanation": "Der Beschäftigungsgrad ist die Auslastung der Gesamtkapazität (Randbegriff, Kursbuch S. 12). Von ihm hängt die Höhe der fixen Stückkosten ab.",
+  "options": [
+   "Die Auslastung der Gesamtkapazität.",
+   "Den Anteil der Fixkosten an den Gesamtkosten.",
+   "Das Verhältnis von Einzelkosten zu Gemeinkosten.",
+   "Die Anzahl der in einer Kostenstelle beschäftigten Mitarbeiter."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L1-009",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Produkt V weist laut Kostenträgerstückrechnung auf Vollkostenbasis einen Verlust von 0,50 € pro Stück aus (Absatzmenge 1.000 Stück). Bekannt sind außerdem: Preis 10,00 € pro Stück, variable Kosten 5,50 € pro Stück, fixe Kosten des Gesamtunternehmens 50.000 € pro Periode. Welchen Beitrag leistet Produkt V zur Deckung der Fixkosten?",
+  "explanation": "Deckungsbeitrag = (10,00 € − 5,50 €) · 1.000 = 4.500 €. Die Vollkostenrechnung würde das Produkt wegen des ausgewiesenen Stückverlusts eliminieren, obwohl es 4.500 € zur Fixkostendeckung beisteuert (Kursbuch S. 13–14).",
+  "options": [
+   "–500 €",
+   "4.500 €",
+   "10.000 €",
+   "45.500 €"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L1-010",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Worin liegt die Ursache des Gemeinkostenproblems der Vollkostenrechnung?",
+  "explanation": "Das Gemeinkostenproblem entsteht im Mehrproduktbetrieb, weil die Gemeinkostenverteilung auf Ersatzprinzipien und subjektiven Ermessensspielräumen beruht; die ermittelten Selbstkosten sind niemals objektiv richtig (Kursbuch S. 14).",
+  "options": [
+   "Die Fixkosten werden bei Beschäftigungsänderungen nicht angepasst.",
+   "Die Einzelkosten können den Kostenträgern nicht direkt zugerechnet werden.",
+   "Die Gemeinkosten werden mangels verursachungsgerechter Verrechnungsmöglichkeit über Ersatzprinzipien verteilt.",
+   "Die variablen Kosten werden ausschließlich über die Kostenstellenrechnung geführt."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L1-011",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Unternehmen kalkuliert auf Vollkostenbasis. Welche Folge hat ein Beschäftigungsrückgang für die Kalkulation?",
+  "explanation": "Bei abnehmender Beschäftigung steigen die fixen Stückkosten; die Vollkostenrechnung legt eine Preiserhöhung nahe, obwohl in dieser Marktsituation eher eine Preissenkung sinnvoll wäre (Kursbuch S. 13).",
+  "options": [
+   "Die fixen Kosten pro Stück sinken, sodass Preissenkungen kalkulatorisch begründet werden.",
+   "Die variablen Stückkosten steigen, die fixen Stückkosten bleiben konstant.",
+   "Die Stückkosten bleiben unverändert, da die Fixkosten als Block behandelt werden.",
+   "Die fixen Kosten pro Stück und damit die gesamten Stückkosten nehmen zu, sodass der Unternehmer zur Realisierung seiner Gewinnspanne die Preise erhöhen müsste."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L1-012",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was versteht man unter der Kostenauflösung?",
+  "explanation": "Kostenauflösung ist die Aufspaltung der Gemeinkosten in variable und fixe Kosten (Kursbuch S. 15); Einzelkosten sind ohnehin immer variabel.",
+  "options": [
+   "Die Verteilung der Gemeinkosten auf die Kostenstellen mithilfe von Schlüsseln.",
+   "Die Aufteilung der Gemeinkosten in ihren fixen und variablen Bestandteil.",
+   "Die Trennung der Gesamtkosten in Einzel- und Gemeinkosten.",
+   "Die Zurechnung der Fixkosten auf die Kostenträger über Zuschlagssätze."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L1-013",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "In welchen Teilbereichen der Kosten- und Leistungsrechnung kann die Kostenauflösung erfolgen?",
+  "explanation": "Die Kostenauflösung kann je Kostenart (Kostenartenrechnung) oder – wie im Kursbuch gewählt – nach Verteilung der Gemeinkosten je Kostenart und Kostenstelle (Kostenstellenrechnung) erfolgen (Kursbuch S. 15).",
+  "options": [
+   "Ausschließlich in der Kostenträgerstückrechnung.",
+   "Ausschließlich in der Kostenartenrechnung.",
+   "In der Kostenartenrechnung oder in der Kostenstellenrechnung.",
+   "In der Betriebsergebnisrechnung nach dem Umsatzkostenverfahren."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L1-014",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage kennzeichnet die analytischen Verfahren der Kostenauflösung?",
+  "explanation": "Analytische Verfahren beruhen auf zukunftsbezogenen Plandaten (Verbrauchsanalysen, Messungen, Schätzungen) und erfordern qualifizierte Fachkräfte; statistische Verfahren beruhen dagegen auf Vergangenheitsdaten (Kursbuch S. 16–17).",
+  "options": [
+   "Sie agieren unabhängig von den Istkosten der Vergangenheit und basieren auf Verbrauchsanalysen, Messungen und Schätzungen.",
+   "Sie beruhen auf vergangenheitsbezogenen Ist-Daten mehrerer Perioden.",
+   "Sie sind ein Synonym für das Differenzen-Quotienten-Verfahren.",
+   "Sie setzen mindestens zwei repräsentative Wertepaare voraus."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L1-015",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Anforderung stellt das Kursbuch an die Wertepaare, die beim Differenzen-Quotienten-Verfahren herangezogen werden?",
+  "explanation": "Die betrachteten Wertepaare sollten möglichst weit auseinanderliegen und repräsentativ sein, also nicht auf einer außergewöhnlichen Situation beruhen (Kursbuch S. 16).",
+  "options": [
+   "Sie sollten möglichst nahe beieinanderliegen, um Ausreißer zu vermeiden.",
+   "Sie sollten aus außergewöhnlichen Situationen stammen, um Extremwerte abzubilden.",
+   "Sie müssen stets aus der aktuellen und der unmittelbar vorangegangenen Periode stammen.",
+   "Sie sollten möglichst weit auseinanderliegen und repräsentativ sein."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L1-016",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Zuordnung von Kostenarten zu den Kategorien der Tabelle „Einzel- und Gemeinkosten versus fixe und variable Kosten“ ist richtig?",
+  "explanation": "Einzelkosten (Fertigungsmaterial, Fertigungslöhne) sind immer variabel; Hilfs- und Betriebsstoffe sind variable Gemeinkosten, Gehälter und Gebäudemiete fixe Gemeinkosten (Kursbuch S. 15, Tabelle 1).",
+  "options": [
+   "Gehälter sind variable Gemeinkosten.",
+   "Fertigungslöhne sind variable Einzelkosten.",
+   "Hilfsstoffe sind fixe Gemeinkosten.",
+   "Die Gebäudemiete zählt zu den variablen Einzelkosten."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L1-017",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "In der Kostenstelle Schlosserei sind in der Periode Einzelkosten von 46.000 € angefallen. Die Gemeinkosten von 37.200 € enthalten 11.500 € variable und 25.700 € fixe Bestandteile. Wie hoch ist der variable Gemeinkostenzuschlagssatz?",
+  "explanation": "Variabler Gemeinkostenzuschlagssatz = variable Gemeinkosten / Einzelkosten · 100 = 11.500 / 46.000 · 100 = 25 % (Kursbuch S. 17–18, Beispiel Schlosserei).",
+  "options": [
+   "80,87 %",
+   "55,87 %",
+   "25 %",
+   "400 %"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L1-018",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wird in der Kostenstellenrechnung auf Teilkostenbasis eine Mengengröße (z. B. Fertigungsstunden) als Bezugsgröße verwendet, so ergibt sich …",
+  "explanation": "Bei einer Wertgröße als Bezugsgröße ergibt sich ein variabler Gemeinkostenzuschlagssatz (in %), bei einer Mengengröße ein variabler Verrechnungssatz (Kursbuch S. 17–18).",
+  "options": [
+   "ein variabler Verrechnungssatz (variable Gemeinkosten je Einheit der Bezugsgröße).",
+   "ein variabler Gemeinkostenzuschlagssatz in Prozent der Einzelkosten.",
+   "ein fixer Kalkulationssatz je Kostenträger.",
+   "der Stückdeckungsbeitrag des Kostenträgers."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L1-019",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Auf welche Bezugsbasis werden in der Kostenträgerstückrechnung auf Teilkostenbasis die variablen Verwaltungs- und Vertriebsgemeinkosten zugeschlagen?",
+  "explanation": "Im Kalkulationsschema auf Teilkostenbasis werden die variablen Verwaltungs- und Vertriebsgemeinkosten in % der variablen Herstellkosten zugeschlagen (Kursbuch S. 19).",
+  "options": [
+   "Auf die Fertigungseinzelkosten.",
+   "Auf die Materialeinzelkosten.",
+   "Auf die gesamten Selbstkosten.",
+   "Auf die variablen Herstellkosten."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L1-020",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Kostenträgerzeitrechnung auf Teilkostenbasis ist falsch?",
+  "explanation": "Das Gesamtkostenverfahren auf Teilkostenbasis ist nur für einen einzigen homogenen Kostenträger geeignet; für die Praxis relevanter ist das Umsatzkostenverfahren auf Teilkostenbasis (Kursbuch S. 19).",
+  "options": [
+   "Beim Umsatzkostenverfahren auf Teilkostenbasis werden den Umsatzerlösen nur die variablen Kosten gegenübergestellt.",
+   "Das Gesamtkostenverfahren auf Teilkostenbasis ist besonders für Mehrproduktunternehmen geeignet.",
+   "Das Ergebnis des Umsatzkostenverfahrens auf Teilkostenbasis ist der Deckungsbeitrag der Periode.",
+   "Ein positives Betriebsergebnis ergibt sich, wenn die Summe aller Deckungsbeiträge die Fixkosten der Periode überschreitet."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L1-021",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Erläutern Sie das Gemeinkostenproblem der Vollkostenrechnung und seine Folgen für die Entscheidungsfindung.",
+  "explanation": "Das Gemeinkostenproblem ist neben dem Fixkostenproblem der zweite zentrale Kritikpunkt an der Vollkostenrechnung (Kursbuch S. 14).",
+  "modelAnswer": "Das Gemeinkostenproblem ergibt sich unabhängig vom Fixkostenproblem im Mehrproduktbetrieb: Die Gemeinkosten werden mangels verursachungsgerechter Verrechnungsmöglichkeit über Ersatzprinzipien verteilt, insbesondere bei der Verteilung der primären und sekundären Kostenstellengemeinkosten auf die Kostenstellen sowie bei der Verteilung über die Kostenstellen auf die Kostenträger (2 Punkte). Für den Anwender ergeben sich dabei subjektive Ermessensspielräume; die Verteilungsansätze sind nicht objektiv, sondern nur ein allgemeiner Konsens (2 Punkte). Die Wahl des Verteilungsschlüssels und damit die Höhe der Kalkulationssätze beeinflusst die ermittelten Selbstkosten wesentlich, die folglich niemals objektiv richtig sind; andere Verteilungen führen zu anderen Entscheidungen, sodass Fehlentscheidungen möglich sind (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Gemeinkosten werden im Mehrproduktbetrieb mangels Verursachungsgerechtigkeit über Ersatzprinzipien verteilt (Kostenstellen und Kostenträger)",
+    "pts": 2
+   },
+   {
+    "text": "Subjektive Ermessensspielräume, Verteilung nicht objektiv, nur Konsens",
+    "pts": 2
+   },
+   {
+    "text": "Schlüsselwahl beeinflusst Selbstkosten, die nie objektiv richtig sind; Fehlentscheidungen möglich",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L1-022",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "a. Erläutern Sie die Grundidee der Vollkostenrechnung und die Bedeutung der Unterscheidung von Einzel- und Gemeinkosten.\nb. Erläutern Sie den grundsätzlichen Zusammenhang zwischen fixen Kosten und Gemeinkosten und nennen Sie ein Beispiel für variable Gemeinkosten.",
+  "explanation": "Grundidee und Erfolgsermittlung der Vollkostenrechnung sowie der Zusammenhang Fixkosten/Gemeinkosten (Kursbuch S. 12–13).",
+  "modelAnswer": "a. Die Grundidee der Vollkostenrechnung ist, dass alle Kosten, die für die Erstellung betrieblicher Leistungen anfallen, durch die Kostenträger getragen und durch Umsatzerlöse gedeckt werden müssen; die Kosten sollen den Kostenträgern möglichst verursachungsgerecht über Kostenarten-, Kostenstellen- und Kostenträgerrechnung zugerechnet werden (2 Punkte). Ausgangspunkt ist die Unterscheidung zwischen Einzel- und Gemeinkosten: Einzelkosten werden aufgrund ihrer direkten Zurechenbarkeit unmittelbar in die Kostenträgerrechnung weitergeleitet, Gemeinkosten werden über die Kostenstellenrechnung geführt (2 Punkte). Der Stückerfolg ergibt sich als Stückerlös abzüglich Stückkosten (Einzelkosten + Gemeinkostenanteil) (1 Punkt).\nb. Fixe Kosten sind immer Gemeinkosten, Gemeinkosten sind aber nicht immer fixe Kosten (2 Punkte). Beispiel für variable Gemeinkosten: Energiekosten, die typischerweise mit der Ausbringungsmenge variieren (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Grundidee: alle Kosten müssen von Kostenträgern getragen und durch Erlöse gedeckt werden; verursachungsgerechte Zurechnung über Kostenarten-, -stellen-, -trägerrechnung",
+    "pts": 2
+   },
+   {
+    "text": "Einzelkosten direkt zurechenbar, Gemeinkosten über Kostenstellenrechnung",
+    "pts": 2
+   },
+   {
+    "text": "Stückerfolg = Stückerlös − Stückkosten (Einzelkosten + Gemeinkostenanteil)",
+    "pts": 1
+   },
+   {
+    "text": "Fixe Kosten sind immer Gemeinkosten, Gemeinkosten nicht immer fix",
+    "pts": 2
+   },
+   {
+    "text": "Beispiel variable Gemeinkosten (z. B. Energiekosten)",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L1-023",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Unterscheiden Sie die statistischen und die analytischen Verfahren der Kostenauflösung hinsichtlich Datenbasis und Vorgehen und nennen Sie je ein Kennzeichen.",
+  "explanation": "Verfahren der Kostenauflösung: statistische versus analytische Verfahren (Kursbuch S. 16–17, Abbildung 1).",
+  "modelAnswer": "Statistische Verfahren beruhen auf vergangenheitsbezogenen Ist-Daten und versuchen mittels verschiedener Rechenverfahren die Aufteilung in fixe und variable Kosten zu berechnen (2 Punkte); ein Beispiel ist das vergleichsweise einfache Differenzen-Quotienten-Verfahren, bei dem Kostendifferenz und Beschäftigungsdifferenz ins Verhältnis gesetzt werden (1 Punkt). Analytische Verfahren agieren unabhängig von den Istkosten der Vergangenheit und beruhen auf zukunftsbezogenen Plandaten, d. h. auf Verbrauchsanalysen, Messungen und Schätzungen (2 Punkte); hierfür werden entsprechend qualifizierte Fachkräfte benötigt (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Statistische Verfahren: Vergangenheitsdaten (Ist-Daten), rechnerische Aufteilung",
+    "pts": 2
+   },
+   {
+    "text": "Beispiel Differenzen-Quotienten-Verfahren",
+    "pts": 1
+   },
+   {
+    "text": "Analytische Verfahren: unabhängig von Istkosten, Plandaten, Verbrauchsanalysen/Messungen/Schätzungen",
+    "pts": 2
+   },
+   {
+    "text": "Qualifizierte Fachkräfte erforderlich",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L1-024",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "Beschreiben Sie den Ablauf der Teilkostenrechnung von der Kostenauflösung über die Kostenstellenrechnung bis zur Kostenträgerstück- und Kostenträgerzeitrechnung.",
+  "explanation": "Zusammenfassung des Ablaufs der Teilkostenrechnung (Kursbuch S. 15–20).",
+  "modelAnswer": "Die Teilkostenrechnung spaltet – anders als die Vollkostenrechnung – die variablen und fixen (Gemein-)Kosten auf; nur die variablen Kosten werden auf die Kostenträger verrechnet, ansonsten ist der Ablauf analog zur Vollkostenrechnung (2 Punkte). Zunächst werden Einzel- und Gemeinkosten in variable und fixe Kosten überführt: Einzelkosten sind immer variabel, Gemeinkosten werden durch die Kostenauflösung (in der Kostenarten- oder Kostenstellenrechnung, statistisch oder analytisch) in fixe und variable Bestandteile getrennt (2 Punkte). Die Kostenstellenrechnung auf Teilkostenbasis ermittelt anschließend variable Kalkulationssätze, indem die variablen Gemeinkosten einer Kostenstelle durch die Einzelkosten bzw. variablen Herstellkosten (Zuschlagssatz in %) oder durch eine Mengengröße (Verrechnungssatz) dividiert werden (2 Punkte). In der Kostenträgerstückrechnung werden mit diesen Sätzen die variablen Herstellkosten und die variablen Selbstkosten pro Stück kalkuliert (Materialeinzelkosten + variable Materialgemeinkosten + Fertigungseinzelkosten + variable Fertigungsgemeinkosten = variable Herstellkosten; + variable Verwaltungs- und Vertriebsgemeinkosten = variable Selbstkosten) (2 Punkte). In der Kostenträgerzeitrechnung (Umsatzkostenverfahren auf Teilkostenbasis) werden den Umsatzerlösen nur die variablen Kosten gegenübergestellt; Ergebnis ist der Deckungsbeitrag der Periode, ein positives Betriebsergebnis entsteht, wenn die Summe der Deckungsbeiträge die Fixkosten überschreitet (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Grundprinzip: Trennung variabel/fix, nur variable Kosten auf Kostenträger, Ablauf sonst analog Vollkostenrechnung",
+    "pts": 2
+   },
+   {
+    "text": "Überführung Einzel-/Gemeinkosten in variabel/fix durch Kostenauflösung",
+    "pts": 2
+   },
+   {
+    "text": "Kostenstellenrechnung: variable Kalkulationssätze (Zuschlagssatz bzw. Verrechnungssatz)",
+    "pts": 2
+   },
+   {
+    "text": "Kostenträgerstückrechnung: variable Herstellkosten und variable Selbstkosten pro Stück",
+    "pts": 2
+   },
+   {
+    "text": "Kostenträgerzeitrechnung: Umsatzkostenverfahren auf Teilkostenbasis, Deckungsbeitrag der Periode vs. Fixkosten",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L1-025",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Für die Kostenart Hilfslöhne der Fertigungskostenstelle 4712 liegen folgende Vergangenheitsdaten vor:\nPeriode 1: Gemeinkosten 12.400 € bei 1.150 Fertigungsstunden\nPeriode 2: Gemeinkosten 15.700 € bei 1.700 Fertigungsstunden\na. Ermitteln Sie mit dem Differenzen-Quotienten-Verfahren die variablen Kosten je Fertigungsstunde.\nb. Ermitteln Sie die fixen Kosten der Periode und die variablen Gemeinkosten der Periode 2.\nc. Stellen Sie die lineare Kostenfunktion auf und ermitteln Sie die zu erwartenden Kosten bei 1.500 Fertigungsstunden.",
+  "explanation": "Vorgehen wie im Kursbuch-Beispiel Fertigungskostenstelle 4711 (Kursbuch S. 16–17): kv = ΔK/Δm, Kf = K − kv · m, lineare Kostenfunktion K = Kf + kv · m.",
+  "given": "Periode 1: 12.400 € / 1.150 h\nPeriode 2: 15.700 € / 1.700 h\nGesucht: kv, Kf, K(1.500 h)",
+  "steps": [
+   "a. kv = Kostendifferenz / Beschäftigungsdifferenz = (15.700 − 12.400) / (1.700 − 1.150) = 3.300 / 550 = 6 €/h (2 P)",
+   "b. Kf = K2 − kv · B2 = 15.700 − 6 · 1.700 = 5.500 € pro Periode (2 P)",
+   "Kontrolle mit Periode 1: 12.400 − 6 · 1.150 = 5.500 € (1 P)",
+   "Variable Gemeinkosten Periode 2 = 6 · 1.700 = 10.200 € (1 P)",
+   "c. K = 5.500 + 6 · m; K(1.500) = 5.500 + 6 · 1.500 = 14.500 € (2 P)"
+  ],
+  "result": "kv = 6 €/h; Kf = 5.500 €; K(1.500 h) = 14.500 €",
+  "numeric": 14500.0,
+  "subResults": [
+   {
+    "label": "Variable Kosten je Stunde (€)",
+    "value": 6.0
+   },
+   {
+    "label": "Fixkosten pro Periode (€)",
+    "value": 5500.0
+   },
+   {
+    "label": "Variable Gemeinkosten Periode 2 (€)",
+    "value": 10200.0
+   },
+   {
+    "label": "Kosten bei 1.500 h (€)",
+    "value": 14500.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Variabler Kostensatz über Differenzenquotient",
+    "pts": 2
+   },
+   {
+    "text": "Fixkosten aus Periode 2",
+    "pts": 2
+   },
+   {
+    "text": "Kontrolle mit Periode 1",
+    "pts": 1
+   },
+   {
+    "text": "Variable Gemeinkosten Periode 2",
+    "pts": 1
+   },
+   {
+    "text": "Kostenfunktion und Kostenprognose",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L1-026",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.1 Schwächen der Vollkostenrechnung",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Ein Einproduktunternehmen verkauft sein Produkt zu 48 € pro Stück. Die variablen Stückkosten betragen 30 €, die Fixkosten 90.000 € pro Periode.\na. Ermitteln Sie auf Vollkostenbasis die Stückkosten und den Stückerfolg bei einer Beschäftigung von 6.000 Stück und von 4.500 Stück.\nb. Ermitteln Sie auf Teilkostenbasis den Stückdeckungsbeitrag sowie das Betriebsergebnis für beide Beschäftigungen.\nc. Erläutern Sie kurz, was das Ergebnis über das Fixkostenproblem der Vollkostenrechnung aussagt.",
+  "explanation": "Illustriert das Fixkostenproblem: Kalkulationssätze und Stückerfolg gelten nur für einen Beschäftigungsgrad; der Stückdeckungsbeitrag ist beschäftigungsunabhängig (Kursbuch S. 13–14).",
+  "given": "Preis 48 €/Stück\nvariable Stückkosten 30 €\nFixkosten 90.000 €/Periode\nBeschäftigung: 6.000 bzw. 4.500 Stück",
+  "steps": [
+   "a. Fixe Stückkosten bei 6.000 St.: 90.000 / 6.000 = 15,00 €; Stückkosten = 30 + 15 = 45,00 €; Stückerfolg = 48 − 45 = 3,00 € (2 P)",
+   "Fixe Stückkosten bei 4.500 St.: 90.000 / 4.500 = 20,00 €; Stückkosten = 50,00 €; Stückerfolg = 48 − 50 = -2,00 € (2 P)",
+   "b. Stückdeckungsbeitrag = 48 − 30 = 18,00 € (unabhängig von der Beschäftigung) (1 P)",
+   "Betriebsergebnis bei 6.000 St.: 6.000 · 18 − 90.000 = 18.000 € (1 P)",
+   "Betriebsergebnis bei 4.500 St.: 4.500 · 18 − 90.000 = -9.000 € (1 P)",
+   "c. Der Stückerfolg der Vollkostenrechnung gilt nur für den zugrunde gelegten Beschäftigungsgrad; bei sinkender Beschäftigung wird das Produkt scheinbar zum Verlustbringer, obwohl es weiterhin 18 € pro Stück zur Fixkostendeckung leistet. Eine Eliminierung wäre eine Fehlentscheidung (3 P)"
+  ],
+  "result": "Stückerfolg: 3,00 € bei 6.000 St. bzw. -2,00 € bei 4.500 St.; Stück-DB 18,00 €; Betriebsergebnis 18.000 € bzw. -9.000 €",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Stückerfolg bei 6.000 St. (€)",
+    "value": 3.0
+   },
+   {
+    "label": "Stückerfolg bei 4.500 St. (€)",
+    "value": -2.0
+   },
+   {
+    "label": "Stückdeckungsbeitrag (€)",
+    "value": 18.0
+   },
+   {
+    "label": "Betriebsergebnis bei 4.500 St. (€)",
+    "value": -9000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Stückkosten und Stückerfolg bei 6.000 Stück",
+    "pts": 2
+   },
+   {
+    "text": "Stückkosten und Stückerfolg bei 4.500 Stück",
+    "pts": 2
+   },
+   {
+    "text": "Stückdeckungsbeitrag",
+    "pts": 1
+   },
+   {
+    "text": "Betriebsergebnis beide Beschäftigungen",
+    "pts": 2
+   },
+   {
+    "text": "Interpretation Fixkostenproblem",
+    "pts": 3
+   }
+  ]
+ },
+ {
+  "id": "K2-L1-027",
+  "course": "BKLR02",
+  "lesson": 1,
+  "topic": "1.2 Aufgabe und Grundlagen der Teilkostenrechnung",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "In der Kostenstelle Montage sind in der Periode Fertigungseinzelkosten von 97.000 € angefallen. Die Gemeinkosten setzen sich wie folgt zusammen:\nHilfslöhne 18.000 € (davon 60 % variabel)\nEnergie 6.400 € (davon 5.600 € variabel)\nGehälter 24.000 € (fix)\nKalkulatorische Abschreibungen 9.000 € (davon 3.000 € variabel)\na. Ermitteln Sie die variablen und die fixen Gemeinkosten der Kostenstelle.\nb. Berechnen Sie den variablen Fertigungsgemeinkostenzuschlagssatz.\nc. Welche variablen Fertigungsgemeinkosten sind einem Auftrag mit Fertigungseinzelkosten von 250 € zuzurechnen?",
+  "explanation": "Variabler Gemeinkostenzuschlagssatz = variable Gemeinkosten / Einzelkosten · 100, analog zum Beispiel Schlosserei (Kursbuch S. 17–18).",
+  "given": "Fertigungseinzelkosten 97.000 €\nGemeinkosten siehe Aufgabentext",
+  "steps": [
+   "a. Variable Gemeinkosten = 10.800 (Hilfslöhne) + 5.600 (Energie) + 3.000 (Abschreibungen) = 19.400 € (2 P)",
+   "Fixe Gemeinkosten = 7.200 + 800 + 24.000 + 6.000 = 38.000 € (1 P)",
+   "b. Variabler Zuschlagssatz = 19.400 / 97.000 · 100 = 20 % (2 P)",
+   "c. Variable Fertigungsgemeinkosten des Auftrags = 250 · 20 % = 50,00 € (1 P)"
+  ],
+  "result": "Variable Gemeinkosten 19.400 €; variabler Zuschlagssatz 20 %; Auftrag 50,00 €",
+  "numeric": 20.0,
+  "subResults": [
+   {
+    "label": "Variable Gemeinkosten (€)",
+    "value": 19400.0
+   },
+   {
+    "label": "Fixe Gemeinkosten (€)",
+    "value": 38000.0
+   },
+   {
+    "label": "Variabler Zuschlagssatz (%)",
+    "value": 20.0
+   },
+   {
+    "label": "Variable Fertigungsgemeinkosten des Auftrags (€)",
+    "value": 50.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Variable Gemeinkosten summiert",
+    "pts": 2
+   },
+   {
+    "text": "Fixe Gemeinkosten summiert",
+    "pts": 1
+   },
+   {
+    "text": "Variabler Zuschlagssatz",
+    "pts": 2
+   },
+   {
+    "text": "Anwendung auf Auftrag",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-001",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Der Stückdeckungsbeitrag ist das Entscheidungskriterium bei…",
+  "explanation": "Musterklausur 1, Frage 1. Ohne Engpass lautet die Entscheidungsregel: Ausweitung aller Sorten mit positivem Stückdeckungsbeitrag. Bei einem Engpass ist der relative Deckungsbeitrag, bei mehreren Engpässen die lineare Optimierung maßgeblich (Kursbuch S. 30–33).",
+  "options": [
+   "der kurzfristigen Programmoptimierung mit mehreren Engpässen.",
+   "der kurzfristigen Programmoptimierung ohne Engpass.",
+   "der kurzfristigen Programmoptimierung mit einem Engpass.",
+   "der langfristigen Programmoptimierung."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L2-002",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.5 Anwendung der mehrstufigen Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Welche der folgenden Aussagen zur mehrstufigen Deckungsbeitragsrechnung ist falsch?",
+  "explanation": "Musterklausur 1, Frage 5. Die mehrstufige DB-Rechnung wird u. a. in der Vertriebserfolgsrechnung, Filialplanung oder – wie im Kursbuch-Beispiel – bei einer privaten Universität eingesetzt; sie ist nicht auf produzierende Unternehmen beschränkt (Kursbuch S. 24–25, 35–37).",
+  "options": [
+   "Die mehrstufige Deckungsbeitragsrechnung kann auch in vertriebsbezogenen Unternehmensbereichen eingesetzt werden.",
+   "Die mehrstufige Deckungsbeitragsrechnung gliedert die Fixkosten stufenweise auf.",
+   "Die mehrstufige Deckungsbeitragsrechnung findet hauptsächlich in produzierenden Unternehmen Anwendung.",
+   "Die mehrstufige Deckungsbeitragsrechnung ist in der Praxis ein bedeutendes Führungsinstrument."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L2-003",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.4 Weitere Anwendungsbereiche der einstufigen Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Was ist die kurzfristige Preisuntergrenze nach folgender Ausgangssituation: In einem Betrieb wird ein Erzeugnis produziert. Die variablen Stückkosten belaufen sich auf 54 €, die fixen Kosten auf 120.000 €/Monat. Die monatliche Produktionsmenge beträgt 5.000 Stück.",
+  "explanation": "Musterklausur 1, Frage 7. Die kurzfristige Preisuntergrenze entspricht ohne Engpass den variablen Stückkosten (54 €), da jeder darüberliegende Preis zur Fixkostendeckung beiträgt (Kursbuch S. 33). 78 € wären die Vollkosten pro Stück (54 + 120.000/5.000).",
+  "options": [
+   "78 €/Stück",
+   "120.000 €",
+   "24 €/Stück",
+   "54 €/Stück"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L2-004",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Die lineare Programmierung wird eingesetzt bei…",
+  "explanation": "Musterklausur 2, Frage 3. Bei mehreren Engpässen reicht der relative Deckungsbeitrag nicht aus; es bedarf einer linearen Optimierung, z. B. mit dem Simplexverfahren (Kursbuch S. 33).",
+  "options": [
+   "der kurzfristigen Programmoptimierung ohne Engpass.",
+   "der langfristigen Programmoptimierung.",
+   "der kurzfristigen Programmoptimierung mit einem Engpass.",
+   "der kurzfristigen Programmoptimierung mit mehreren Engpässen."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L2-005",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.2 Break-even-Analyse",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Wie lautet das Betriebsergebnis auf der Basis folgender Angaben?\nFixkosten: 60.000 €\nGefertigte/abgesetzte Menge: 20.000 Stück\nStückerlös: 10 €/Stück\nVariable Stückkosten: 6 €/Stück",
+  "explanation": "Musterklausur 2, Frage 7. Gewinn = Deckungsbeitrag − Fixkosten = 20.000 · (10 − 6) − 60.000 = 80.000 − 60.000 = 20.000 € (Kursbuch S. 26).",
+  "options": [
+   "-20.000 €",
+   "60.000 €",
+   "20.000 €",
+   "80.000 €"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L2-006",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Der Stückdeckungsbeitrag ist das Entscheidungskriterium bei…",
+  "explanation": "Musterklausur 3, Frage 5 (inhaltlich identisch mit Musterklausur 1, Frage 1, andere Reihenfolge der Optionen). Ohne Engpass werden alle Sorten mit positivem Stückdeckungsbeitrag bis zur Höchstmenge ausgeweitet (Kursbuch S. 30).",
+  "options": [
+   "der kurzfristigen Programmoptimierung mit einem Engpass.",
+   "der langfristigen Programmoptimierung.",
+   "der kurzfristigen Programmoptimierung mit mehreren Engpässen.",
+   "der kurzfristigen Programmoptimierung ohne Engpass."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L2-007",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "exam",
+  "question": "a. Zeigen Sie zwei Ansätze zur Berechnung des Sortendeckungsbeitrags.\nb. Geben Sie an, wie der Deckungsfaktor allgemein definiert ist und erläutern Sie anhand eines Beispiels, in welchen Situationen er typischerweise herangezogen wird.",
+  "explanation": "Musterklausur 3, Frage 8. Arten von Deckungsbeiträgen: Sortendeckungsbeitrag und Deckungsfaktor (Kursbuch S. 23–24).",
+  "modelAnswer": "a. Sortendeckungsbeitrag = Sortenumsatz − sortenbezogene variable Kosten (1 Punkt). Sortendeckungsbeitrag = Stückdeckungsbeitrag der Sorte · verkaufte Menge (1 Punkt).\nb. Deckungsfaktor = Stückdeckungsbeitrag / Preis · 100 (1 Punkt). Der Deckungsfaktor kann beispielsweise bei Programmentscheidungen dann herangezogen werden, wenn der Maximalumsatz durch Kunden vorgegeben wird (1 Punkt): So berechnet ein Catering-Unternehmen die Bestückung eines Buffets, für das beispielsweise eine Kundin einen Preis vorgegeben hat (1 Punkt). Das Catering-Unternehmen wird versuchen, solche Speisen zu verwenden, die einen hohen Deckungsfaktor haben (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Sortendeckungsbeitrag = Sortenumsatz − sortenbezogene variable Kosten",
+    "pts": 1
+   },
+   {
+    "text": "Sortendeckungsbeitrag = Stückdeckungsbeitrag · verkaufte Menge",
+    "pts": 1
+   },
+   {
+    "text": "Deckungsfaktor = Stückdeckungsbeitrag / Preis · 100",
+    "pts": 1
+   },
+   {
+    "text": "Einsatz bei Programmentscheidungen mit kundenseitig vorgegebenem Maximalumsatz",
+    "pts": 1
+   },
+   {
+    "text": "Beispiel Catering/Buffet mit vorgegebenem Preis",
+    "pts": 1
+   },
+   {
+    "text": "Auswahl von Speisen mit hohem Deckungsfaktor",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-008",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.2 Break-even-Analyse",
+  "type": "calc",
+  "points": 8,
+  "source": "exam",
+  "question": "In einem Unternehmen betragen die Fixkosten 600.000 €, die variablen Stückkosten 165 €, der Stückpreis (Stückerlös) 195 €.\na. Nennen Sie die beiden Grundmodelle der Break-even-Analyse.\nb. Ermitteln Sie die Break-even-Menge für den vorliegenden Fall und nennen Sie die ganzzahlige Stückzahl, ab der das Unternehmen Gewinn erzielt.\nc. Angenommen der Stückpreis (Stückerlös) muss gesenkt werden. Erläutern Sie, wie sich dies auf die Break-even-Menge gegenüber b. auswirkt.\nd. Ermitteln Sie den Gewinn bei einer Menge von 24.000 Stück.",
+  "explanation": "Musterklausur 3, Frage 9. Break-even-Menge = Fixkosten / Stückdeckungsbeitrag; Gewinn = DB − Fixkosten (Kursbuch S. 25–27).",
+  "given": "Fixkosten 600.000 €\nvariable Stückkosten 165 €\nStückpreis 195 €",
+  "steps": [
+   "a. Umsatz-Gesamtkosten-Modell (1 P); Deckungsbeitragsmodell (1 P)",
+   "b. Stückdeckungsbeitrag = 195 − 165 = 30 €/Stück (1 P)",
+   "30 · m = 600.000 € → m = 20.000 Stück (1 P)",
+   "Ab dem 20.001. Stück erzielt das Unternehmen einen Gewinn (1 P)",
+   "c. Die Break-even-Menge wird größer (1 P), da der Stückdeckungsbeitrag sinkt und dieser bei der Berechnung dieser Menge im Nenner steht (1 P)",
+   "d. Gewinn = 24.000 · 30 − 600.000 = 120.000 € (1 P)"
+  ],
+  "result": "Break-even-Menge 20.000 Stück; Gewinn bei 24.000 Stück 120.000 €",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Stückdeckungsbeitrag (€)",
+    "value": 30.0
+   },
+   {
+    "label": "Break-even-Menge (Stück)",
+    "value": 20000.0
+   },
+   {
+    "label": "Gewinn bei 24.000 Stück (€)",
+    "value": 120000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Umsatz-Gesamtkosten-Modell",
+    "pts": 1
+   },
+   {
+    "text": "Deckungsbeitragsmodell",
+    "pts": 1
+   },
+   {
+    "text": "Stückdeckungsbeitrag 30 €",
+    "pts": 1
+   },
+   {
+    "text": "Break-even-Menge 20.000 Stück",
+    "pts": 1
+   },
+   {
+    "text": "Gewinn ab 20.001. Stück",
+    "pts": 1
+   },
+   {
+    "text": "Break-even-Menge steigt",
+    "pts": 1
+   },
+   {
+    "text": "Begründung: Stück-DB im Nenner sinkt",
+    "pts": 1
+   },
+   {
+    "text": "Gewinn 120.000 €",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-009",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.5 Anwendung der mehrstufigen Deckungsbeitragsrechnung",
+  "type": "open",
+  "points": 10,
+  "source": "exam",
+  "question": "Erläutern Sie den vom Produkt ausgehenden auf Mellerowicz zurückgehenden Gliederungsvorschlag für eine mehrstufige Deckungsbeitragsrechnung mit fünf Stufen.",
+  "explanation": "Musterklausur 3, Frage 10. Gliederungsvorschlag nach Mellerowicz (Kursbuch S. 34).",
+  "modelAnswer": "Produktbezogene Fixkosten (Erzeugnisfixkosten) sind Kosten, die sich zwar einer Produktart, nicht aber als variable Stückkosten einem bestimmten Kostenträger zuordnen lassen, z. B. Abschreibungen für artenbezogene Produktionsanlagen, Rechte und Patente oder Spezialwerkzeuge (2 Punkte). Erzeugnisgruppenfixkosten sind Kosten, die beispielsweise in der Produktion, dem Marketing oder im Vertrieb anfallen und einer Gruppe von Erzeugnissen eindeutig zugeordnet werden können (2 Punkte). Kostenstellenfixkosten (auch als abteilungsbezogene Fixkosten bezeichnet) lassen sich eindeutig einer Kostenstelle, nicht aber den einzelnen Kostenträgern zuordnen (2 Punkte). Bereichsfixkosten sind Kosten, die in Bereichen anfallen, an die verschiedene Kostenstellen/Abteilungen organisatorisch angebunden sind (2 Punkte). Der Rest der Fixkosten wird dann als Betriebs- oder Unternehmensfixkosten behandelt (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Produktbezogene Fixkosten (Erzeugnisfixkosten) mit Beispiel",
+    "pts": 2
+   },
+   {
+    "text": "Erzeugnisgruppenfixkosten",
+    "pts": 2
+   },
+   {
+    "text": "Kostenstellenfixkosten (abteilungsbezogene Fixkosten)",
+    "pts": 2
+   },
+   {
+    "text": "Bereichsfixkosten",
+    "pts": 2
+   },
+   {
+    "text": "Betriebs-/Unternehmensfixkosten als Rest",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-010",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was versteht das Kursbuch unter dem Deckungsbeitrag?",
+  "explanation": "Der Deckungsbeitrag ist der Überschuss des Umsatzerlöses über die variablen Kosten, der zur Deckung der Fixkosten zur Verfügung steht (Kursbuch S. 19, 23).",
+  "options": [
+   "Den Überschuss des Umsatzerlöses über die variablen Kosten, der zur Deckung der Fixkosten zur Verfügung steht.",
+   "Den Überschuss des Umsatzerlöses über die gesamten Selbstkosten.",
+   "Den Anteil der Fixkosten, der durch die Auslastung der Kapazität verursacht wird.",
+   "Die Differenz zwischen Vollkosten und Teilkosten eines Produkts."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L2-011",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Produkt wird zu 80 € verkauft, die variablen Stückkosten betragen 60 €. Wie hoch ist der Deckungsfaktor?",
+  "explanation": "Deckungsfaktor = Stückdeckungsbeitrag / Preis · 100 = 20 / 80 · 100 = 25 %; d. h. 25 % des Stückerlöses tragen zur Fixkostendeckung bei (Kursbuch S. 23–24).",
+  "options": [
+   "75 %",
+   "33,33 %",
+   "25 %",
+   "20 €"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L2-012",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "„Direct Costing“ ist …",
+  "explanation": "Direct Costing bezeichnet die einstufige Deckungsbeitragsrechnung: Die variablen Kosten werden von den Erlösen abgezogen und der Fixkostenblock en bloc gedeckt (Kursbuch S. 24).",
+  "options": [
+   "ein Synonym für die mehrstufige Deckungsbeitragsrechnung mit Fixkostenschichtung.",
+   "ein Verfahren zur direkten Zurechnung der Fixkosten auf die Kostenträger.",
+   "die Bezeichnung für die Kostenauflösung mit analytischen Verfahren.",
+   "ein aus den USA stammendes Synonym für die einstufige Deckungsbeitragsrechnung."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L2-013",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur einstufigen Deckungsbeitragsrechnung (Direct Costing) ist falsch?",
+  "explanation": "Wegen der fehlenden Aufschlüsselung des Fixkostenblocks und weil Fixkosten langfristig nicht fix sind, beschränkt sich das Direct Costing auf kurzfristige Entscheidungen (Kursbuch S. 24).",
+  "options": [
+   "Es kann nicht ermittelt werden, welche konkreten Fixkostenbestandteile von wem und wann gedeckt werden.",
+   "Sie eignet sich besonders für langfristige Entscheidungen, da sie den Abbau von Fixkosten abbildet.",
+   "Je länger der Betrachtungszeitraum, desto mehr werden Teile der Fixkosten variabel.",
+   "Ihre Anwendung beschränkt sich auf kurzfristige Entscheidungen wie Break-even-Ermittlung oder kurzfristige Preisuntergrenzen."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L2-014",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was gehört nicht zu den Anforderungen für die Anwendung der mehrstufigen Deckungsbeitragsrechnung?",
+  "explanation": "Die mehrstufige DB-Rechnung lohnt sich gerade bei hohem Fixkostenanteil mit großem Anteil nicht produktspezifischer Fixkosten (Kursbuch S. 25).",
+  "options": [
+   "Es muss ein Mehrproduktunternehmen (bzw. mehrere Ausprägungen der Bezugsobjekte) vorliegen.",
+   "Es sollte ein hoher Fixkostenanteil mit einem großen Anteil nicht produktspezifischer Fixkosten bestehen.",
+   "Eine verursachungsgemäße Zurechenbarkeit der Fixkostenanteile auf die gebildeten Stufen muss möglich sein.",
+   "Ein geringer Fixkostenanteil bei überwiegend variablen Kosten."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L2-015",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welches ist kein typisches Einsatzgebiet der mehrstufigen Deckungsbeitragsrechnung?",
+  "explanation": "Kurzfristige Preisuntergrenzen sind ein Anwendungsbereich der einstufigen DB-Rechnung; die mehrstufige DB-Rechnung wird bei langfristiger Programm- und Absatzplanung, Vertriebserfolgsrechnung und Filialplanung eingesetzt (Kursbuch S. 25).",
+  "options": [
+   "Die Ermittlung kurzfristiger Preisuntergrenzen.",
+   "Die langfristige Programm- und Absatzplanung.",
+   "Die Vertriebserfolgsrechnung.",
+   "Die Filialplanung."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L2-016",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.2 Break-even-Analyse",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Bedingung gilt im Deckungsbeitragsmodell der Break-even-Analyse an der Gewinnschwelle?",
+  "explanation": "An der Gewinnschwelle gilt: Deckungsbeitrag = Fixkosten; grafisch schneidet die Deckungsbeitragslinie die Fixkosten (Kursbuch S. 26).",
+  "options": [
+   "Umsatz = variable Kosten",
+   "Deckungsbeitrag = Fixkosten",
+   "Stückdeckungsbeitrag = Stückerlös",
+   "Deckungsbeitrag = Gesamtkosten"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L2-017",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.2 Break-even-Analyse",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Die Fixkosten betragen 150.000 €, die variablen Stückkosten 40 €, der Stückpreis 65 €. Wo liegt die Break-even-Menge?",
+  "explanation": "m = Fixkosten / Stückdeckungsbeitrag = 150.000 / (65 − 40) = 6.000 Stück (Kursbuch S. 27).",
+  "options": [
+   "2.308 Stück",
+   "3.750 Stück",
+   "6.000 Stück",
+   "2.400 Stück"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L2-018",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.2 Break-even-Analyse",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Fixkosten 120.000 €, variable Stückkosten 30 €, Stückpreis 50 €. Wie hoch ist der Break-even-Umsatz?",
+  "explanation": "Break-even-Menge = 120.000 / 20 = 6.000 Stück; Break-even-Umsatz = 6.000 · 50 = 300.000 € (Kursbuch S. 25–27).",
+  "options": [
+   "300.000 €",
+   "120.000 €",
+   "180.000 €",
+   "200.000 €"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L2-019",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.2 Break-even-Analyse",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Fixkosten 180.000 €, Stückpreis 90 €, variable Stückkosten 60 €. Welche Absatzmenge ist erforderlich, um einen Gewinn von 45.000 € zu erzielen?",
+  "explanation": "m = (Fixkosten + Zielgewinn) / Stückdeckungsbeitrag = (180.000 + 45.000) / 30 = 7.500 Stück (Kursbuch S. 27–28).",
+  "options": [
+   "6.000 Stück",
+   "1.500 Stück",
+   "2.500 Stück",
+   "7.500 Stück"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L2-020",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.2 Break-even-Analyse",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Break-even-Analyse im Mehrproduktunternehmen ist richtig?",
+  "explanation": "Bei zwei Produkten bilden die Kombinationen eine Gerade, bei mehr Produkten mehrdimensionale Gebilde ohne hilfreiche Ergebnisse; daher produktweise Analysen bei zurechenbaren Fixkosten (Kursbuch S. 28).",
+  "options": [
+   "Bei zwei Produkten ergibt sich genau eine eindeutige Break-even-Mengenkombination.",
+   "Mit steigender Produktzahl liefern die mehrdimensionalen Berechnungen besonders hilfreiche Ergebnisse für den Entscheider.",
+   "Häufig werden für jedes einzelne Produkt eigene Break-even-Analysen durchgeführt; dies funktioniert nur, wenn die Fixkosten den einzelnen Produkten zugeordnet werden können.",
+   "Eine Break-even-Analyse ist im Mehrproduktunternehmen grundsätzlich nicht möglich."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L2-021",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was versteht man unter sprungfixen Kosten?",
+  "explanation": "Sprungfixe Kosten entstehen durch Kapazitätsausweitung; im Instrumentarium der kurzfristigen DB-Rechnung sind sie nicht vorgesehen (Kursbuch S. 28–29).",
+  "options": [
+   "Fixkosten, die durch eine Kapazitätsausweitung auf ein höheres Niveau „springen“.",
+   "Fixkosten, die bei jeder zusätzlichen Leistungseinheit proportional ansteigen.",
+   "Variable Kosten, die bei Unterbeschäftigung zu Leerkosten werden.",
+   "Fixkosten, die sich bei kurzfristiger Planung stets abbauen lassen."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L2-022",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wann liegt nach dem Kursbuch ein Engpass vor?",
+  "explanation": "Engpässe entstehen, wenn die innerbetriebliche Nachfrage nach Produktionsfaktoren deren Angebot übersteigt (Maschinen, Material, Personal, Raum) (Kursbuch S. 29).",
+  "options": [
+   "Wenn der Deckungsbeitrag einer Sorte kleiner ist als ihre Fixkosten.",
+   "Wenn die innerbetriebliche Nachfrage nach Produktionsfaktoren größer ist als deren Angebot, z. B. durch Leistungsbeschränkungen der Maschinen, knappes Material oder Personal.",
+   "Wenn die Absatzhöchstmenge einer Sorte unter der Mindestabsatzmenge liegt.",
+   "Wenn die Fixkosten den Gesamtdeckungsbeitrag übersteigen."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L2-023",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Produkt hat einen Stückdeckungsbeitrag von 24 € und beansprucht die Engpassmaschine mit 3 Minuten je Stück. Wie hoch ist der relative Deckungsbeitrag?",
+  "explanation": "Relativer Deckungsbeitrag = Stückdeckungsbeitrag / Engpasskapazitätseinheit pro Stück = 24 / 3 = 8 € je Minute (Kursbuch S. 32).",
+  "options": [
+   "72 € je Engpassminute",
+   "21 € je Stück",
+   "8 € je Engpassminute",
+   "0,125 € je Engpassminute"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L2-024",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Drei Produkte durchlaufen eine Engpassmaschine. A: Stück-DB 30 €, 5 Min./Stück; B: Stück-DB 28 €, 4 Min./Stück; C: Stück-DB 18 €, 2 Min./Stück. In welcher Reihenfolge ist die freie Engpasskapazität zu belegen?",
+  "explanation": "Relative Deckungsbeiträge: A 6 €/Min., B 7 €/Min., C 9 €/Min. Die Kapazität wird beginnend mit dem höchsten relativen DB belegt, nicht nach dem absoluten Stück-DB (Kursbuch S. 32).",
+  "options": [
+   "A, B, C",
+   "B, A, C",
+   "A, C, B",
+   "C, B, A"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L2-025",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Nach der Entscheidungsregel der Vollkostenrechnung bei der Programmoptimierung ohne Engpass wird eine Sorte mit negativem Stückerfolg …",
+  "explanation": "Vollkostenlogik: positiver Stückerfolg → Ausweitung bis Höchstmenge, negativer Stückerfolg → Einstellung unter Beachtung von Mindestmengen. Im Beispiel „Cloudy Day“ führt dies zu einem schlechteren Programmerfolg als die Teilkostenlogik (Kursbuch S. 29–31).",
+  "options": [
+   "unter Berücksichtigung von Mindestmengen nicht mehr produziert.",
+   "bis zur Höchstmenge ausgeweitet, sofern der Stückdeckungsbeitrag positiv ist.",
+   "unverändert beibehalten, da Fixkosten ohnehin anfallen.",
+   "nur dann eliminiert, wenn auch ihr Deckungsbeitrag negativ ist."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L2-026",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.4 Weitere Anwendungsbereiche der einstufigen Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Unter welchen Voraussetzungen ist die Preisermittlung für Zusatzaufträge relevant?",
+  "explanation": "Zusatzaufträge sind relevant bei möglicher Preisdifferenzierung (abgrenzbare Teilmärkte) und freien Kapazitäten; die Entscheidungslogik entspricht der kurzfristigen Preisuntergrenze (Kursbuch S. 34).",
+  "options": [
+   "Wenn das Unternehmen an der Kapazitätsgrenze arbeitet und einheitliche Preise verlangt.",
+   "Wenn das Unternehmen Preisdifferenzierung betreiben kann (abgrenzbare Teilmärkte) und kapazitätsmäßig noch nicht ausgelastet ist.",
+   "Wenn die Fixkosten bereits vollständig gedeckt sind und keine Teilmärkte existieren.",
+   "Wenn der Zusatzauftrag mindestens die Vollkosten pro Stück deckt."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L2-027",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.5 Anwendung der mehrstufigen Deckungsbeitragsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Zu welcher Fixkostenkategorie des Gliederungsvorschlags nach Mellerowicz gehört die Miete für das Sekretariat einer Abteilung?",
+  "explanation": "Im Praxisfall der privaten Universität wird die Miete für das Sekretariat als abteilungsbezogene Fixkosten (Kostenstellenfixkosten) eingeordnet (Kursbuch S. 34, 36).",
+  "options": [
+   "Erzeugnisfixkosten",
+   "Erzeugnisgruppenfixkosten",
+   "Kostenstellenfixkosten (abteilungsbezogene Fixkosten)",
+   "Unternehmensfixkosten"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L2-028",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was bezeichnet das Kursbuch als „Bruttoergebnis einer Sorte“?",
+  "explanation": "Bruttoergebnis der Sorte = Synonym für den Sortendeckungsbeitrag; das Nettoergebnis ergibt sich erst nach Abzug der gesamten Unternehmensfixkosten von der Summe der Bruttoergebnisse (Kursbuch S. 30).",
+  "options": [
+   "Den Sortendeckungsbeitrag, d. h. Erlös der Sorte abzüglich variabler Kosten der Sorte.",
+   "Das Sortenergebnis nach Abzug der anteiligen Fixkosten.",
+   "Den Umsatz der Sorte vor Abzug jeglicher Kosten.",
+   "Den Programmerfolg abzüglich der Unternehmensfixkosten."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L2-029",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Erläutern Sie die vier im Kursbuch genannten wesentlichen Arten von Deckungsbeiträgen und geben Sie jeweils die Berechnung an.",
+  "explanation": "Arten von Deckungsbeiträgen (Kursbuch S. 22–24).",
+  "modelAnswer": "Der absolute Stückdeckungsbeitrag ist die Differenz aus Preis pro Stück und variablen Kosten pro Stück (d = p − kv); er bezeichnet den Beitrag, den eine Einheit nach Abzug der von ihr verursachten variablen Kosten zur Deckung der fixen Kosten leistet (2 Punkte). Der Sortendeckungsbeitrag ergibt sich als Sortenumsatz abzüglich der sortenbezogenen variablen Kosten bzw. als Stückdeckungsbeitrag der Sorte multipliziert mit der verkauften Menge; er dient Sortimentsentscheidungen (1 Punkt). Der Gesamtdeckungsbeitrag des Unternehmens ist die Summe aller Sortendeckungsbeiträge; im Einproduktunternehmen sind Sorten- und Gesamtdeckungsbeitrag identisch (1 Punkt). Der Deckungsfaktor (Deckungsgrad) setzt den absoluten Stückdeckungsbeitrag ins Verhältnis zum Preis (df = d / p · 100, Dimension %) und gibt an, welcher Anteil des Stückerlöses zur Fixkostendeckung beiträgt (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Stückdeckungsbeitrag = Preis − variable Stückkosten, Bedeutung",
+    "pts": 2
+   },
+   {
+    "text": "Sortendeckungsbeitrag (beide Berechnungswege)",
+    "pts": 1
+   },
+   {
+    "text": "Gesamtdeckungsbeitrag = Summe der Sortendeckungsbeiträge",
+    "pts": 1
+   },
+   {
+    "text": "Deckungsfaktor = d / p · 100 in %, Bedeutung",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-030",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Grenzen Sie die einstufige und die mehrstufige Deckungsbeitragsrechnung voneinander ab. Gehen Sie dabei auf den Umgang mit den Fixkosten, die Beschränkungen der einstufigen Rechnung und die jeweiligen Anwendungsbereiche ein.",
+  "explanation": "Systeme der Deckungsbeitragsrechnung (Kursbuch S. 24–25).",
+  "modelAnswer": "In der einstufigen Deckungsbeitragsrechnung (Direct Costing) werden die variablen Kosten von den Verkaufserlösen abgezogen und die Differenz zur Deckung des gesamten Fixkostenblocks en bloc verwendet; eine weitere Aufschlüsselung des Fixkostenblocks erfolgt nicht (2 Punkte). Sie ist in zweierlei Hinsicht beschränkt: Es kann nicht ermittelt werden, welche Fixkostenbestandteile von wem und wann gedeckt werden, und nicht alle Fixkosten sind langfristig fix (2 Punkte). Ihre Anwendung beschränkt sich daher auf kurzfristige Entscheidungen: Break-even-Ermittlung, Produktions- und Absatzprogramm, kurzfristige Preisuntergrenzen, Zusatzaufträge, Verfahrenswahl, Make-or-Buy (1 Punkt). Die mehrstufige Deckungsbeitragsrechnung unterteilt den Fixkostenblock stufenweise auf verschiedene Bezugsobjekte (Produkt, Produktgruppe, Bereich, Unternehmen); zurechenbare Fixkosten sind solche, die bei Verzicht auf das Objekt mehr oder weniger langfristig abgebaut werden können (2 Punkte). Sie wird bei der langfristigen Programm- und Absatzplanung, der Vertriebserfolgsrechnung oder der Filialplanung eingesetzt (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Einstufig: variable Kosten abziehen, Fixkostenblock en bloc, keine Aufschlüsselung",
+    "pts": 2
+   },
+   {
+    "text": "Zwei Beschränkungen des Direct Costing",
+    "pts": 2
+   },
+   {
+    "text": "Anwendungsbereiche einstufig (kurzfristig)",
+    "pts": 1
+   },
+   {
+    "text": "Mehrstufig: stufenweise Fixkostenzuordnung auf Bezugsobjekte, abbaubare Fixkosten",
+    "pts": 2
+   },
+   {
+    "text": "Anwendungsbereiche mehrstufig (langfristige Programmplanung, Vertriebserfolgsrechnung, Filialplanung)",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-031",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Erläutern Sie die drei Rahmenbedingungen, von denen die konkrete Durchführung der optimalen Programmgestaltung abhängt, und nennen Sie die drei grundsätzlichen Szenarien der Programmoptimierung mit dem jeweiligen Entscheidungskriterium.",
+  "explanation": "Rahmenbedingungen und Szenarien der Programmoptimierung (Kursbuch S. 28–33).",
+  "modelAnswer": "1. Planungsfrist: Bei kurzfristigen Planungszeiträumen sind Fixkosten und Kapazitätsgrenzen konstant; eine Kapazitätsausweitung würde zu sprungfixen Kosten führen. Langfristig sind Kapazitäten und Fixkosten disponierbar (2 Punkte). 2. Höchst- und Mindestmengen: Für bestimmte Sorten bestehen Höchstgrenzen (Marktpotenzial) und Mindestgrenzen (langfristige Verträge), die zu berücksichtigen sind (1 Punkt). 3. Engpässe: Sie entstehen, wenn die innerbetriebliche Nachfrage nach Produktionsfaktoren größer ist als deren Angebot, z. B. Maschinen, Material, Personal, Raum (2 Punkte). Szenarien: Ohne Engpass werden alle Sorten mit positivem Stückdeckungsbeitrag bis zur Höchstmenge ausgeweitet (1 Punkt); bei einem Engpass entscheidet der relative Deckungsbeitrag (Stück-DB je Engpasseinheit) (1 Punkt); bei mehreren Engpässen ist eine lineare Optimierung, z. B. Simplexverfahren, erforderlich (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Planungsfrist (kurz-/langfristig, sprungfixe Kosten)",
+    "pts": 2
+   },
+   {
+    "text": "Höchst- und Mindestmengen",
+    "pts": 1
+   },
+   {
+    "text": "Engpässe: Definition und Beispiele",
+    "pts": 2
+   },
+   {
+    "text": "Szenario ohne Engpass: Stückdeckungsbeitrag",
+    "pts": 1
+   },
+   {
+    "text": "Szenario ein Engpass: relativer Deckungsbeitrag",
+    "pts": 1
+   },
+   {
+    "text": "Szenario mehrere Engpässe: lineare Optimierung",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-032",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.4 Weitere Anwendungsbereiche der einstufigen Deckungsbeitragsrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Erläutern Sie den Begriff der kurzfristigen Preisuntergrenze im Fall ohne Engpass und begründen Sie, warum diese kostenrechnerische Sichtweise nur ein Teilkriterium für die Preispolitik sein sollte.",
+  "explanation": "Kurzfristige Preisuntergrenzen (Kursbuch S. 33–34).",
+  "modelAnswer": "Preisgrenzen sind kritische Werte, deren Über- oder Unterschreiten ein bestimmtes Handeln veranlasst; sie gelten nur für eine bestimmte Entscheidungssituation (1 Punkt). Im einfachsten Fall ohne Engpass (Unterbeschäftigung) ist die kurzfristige Preisuntergrenze identisch mit den variablen Stückkosten, da jeder darüberliegende Preis zur Deckung der Fixkosten beiträgt; unterhalb der variablen Stückkosten würde jeder Absatz zu unmittelbaren Verlusten führen (2 Punkte). Hieraus sollte keine generell nachgiebige Preispolitik abgeleitet werden, da Ziel weiterhin die Deckung der Fixkosten und ein positives Betriebsergebnis ist (1 Punkt). Situativ zu beurteilen sind der Grad, inwieweit die Fixkosten bereits gedeckt sind (je stärker, umso eher Orientierung an den variablen Kosten), und ob eine kurzfristige Preissenkung die spätere Rückkehr zum ursprünglichen Preis erschweren könnte (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Preisgrenzen als situationsabhängige kritische Werte",
+    "pts": 1
+   },
+   {
+    "text": "Kurzfristige Preisuntergrenze = variable Stückkosten, Begründung",
+    "pts": 2
+   },
+   {
+    "text": "Keine generell nachgiebige Preispolitik, Ziel Fixkostendeckung",
+    "pts": 1
+   },
+   {
+    "text": "Situative Kriterien: Grad der Fixkostendeckung, Rückkehr zum ursprünglichen Preis",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-033",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "Ein Unternehmen stellt mehrere Produkte her, die alle eine kapazitätsbeschränkte Maschine durchlaufen. Erläutern Sie, warum der Stückdeckungsbeitrag hier als Entscheidungskriterium nicht ausreicht, definieren Sie das geeignete Kriterium und beschreiben Sie die Schritte der Programmoptimierung. Gehen Sie abschließend darauf ein, was sich ändert, wenn mehrere Engpässe vorliegen.",
+  "explanation": "Programmoptimierung bei einem bzw. mehreren Engpässen (Kursbuch S. 32–33).",
+  "modelAnswer": "Bei einem Engpass reicht es nicht aus, nur die Stückdeckungsbeiträge zu betrachten, da zusätzlich die von den Produkten beanspruchte Engpasskapazität zu berücksichtigen ist (2 Punkte). Das Instrument, das simultan die ökonomischen und die technischen Daten berücksichtigt, ist der relative Deckungsbeitrag: Deckungsbeitrag pro Stück dividiert durch die Engpasskapazitätseinheiten pro Stück; er gibt den Bruttogewinn pro Engpasskapazitätseinheit an (2 Punkte). Schritte: 1. Bestimmung der relativen Deckungsbeiträge (1 Punkt); 2. Berechnung der Engpasskapazitäten für die Mindestmengen (1 Punkt); 3. Berechnung der noch frei bleibenden Kapazität (1 Punkt); 4. Verwendung der freien Kapazität für die Produkte beginnend mit dem höchsten relativen Deckungsbeitrag unter Berücksichtigung etwaiger Höchstmengen (1 Punkt). Bei mehreren Engpässen (Produkte durchlaufen mindestens zwei kapazitätsbeschränkte Maschinen/Bereiche) kann das optimale Programm nicht mehr über den relativen Deckungsbeitrag ermittelt werden; es bedarf einer linearen Optimierung, z. B. mit dem Simplexverfahren (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Stück-DB unzureichend, Engpassbeanspruchung zu berücksichtigen",
+    "pts": 2
+   },
+   {
+    "text": "Relativer Deckungsbeitrag: Definition und Formel",
+    "pts": 2
+   },
+   {
+    "text": "Schritt 1: relative DB bestimmen",
+    "pts": 1
+   },
+   {
+    "text": "Schritt 2: Engpasskapazität für Mindestmengen",
+    "pts": 1
+   },
+   {
+    "text": "Schritt 3: freie Kapazität",
+    "pts": 1
+   },
+   {
+    "text": "Schritt 4: Belegung nach fallendem relativen DB mit Höchstmengen",
+    "pts": 1
+   },
+   {
+    "text": "Mehrere Engpässe: lineare Optimierung / Simplex",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-034",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.2 Break-even-Analyse",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Ein Einproduktunternehmen hat Fixkosten von 240.000 € pro Periode. Der Stückpreis beträgt 120 €, die variablen Stückkosten 90 €.\na. Ermitteln Sie den Stückdeckungsbeitrag und die Break-even-Menge.\nb. Ermitteln Sie den Break-even-Umsatz.\nc. Welche Menge muss abgesetzt werden, um einen Gewinn von 60.000 € zu erzielen? Zeigen Sie beide im Kursbuch dargestellten Rechenwege.",
+  "explanation": "Deckungsbeitragsmodell der Break-even-Analyse und Gewinnplanung (Kursbuch S. 26–28).",
+  "given": "Fixkosten 240.000 €\nStückpreis 120 €\nvariable Stückkosten 90 €\nZielgewinn 60.000 €",
+  "steps": [
+   "a. Stückdeckungsbeitrag d = 120 − 90 = 30 € (1 P)",
+   "Break-even-Menge m = Kf / d = 240.000 / 30 = 8.000 Stück (2 P)",
+   "b. Break-even-Umsatz = 8.000 · 120 = 960.000 € (2 P)",
+   "c. m = (Kf + G) / d = (240.000 + 60.000) / 30 = 10.000 Stück (2 P)",
+   "Alternativ: Mehrmenge = G / d = 60.000 / 30 = 2.000 Stück über dem Break-even → 8.000 + 2.000 = 10.000 Stück (1 P)"
+  ],
+  "result": "Break-even-Menge 8.000 Stück; Break-even-Umsatz 960.000 €; Zielgewinnmenge 10.000 Stück",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Stückdeckungsbeitrag (€)",
+    "value": 30.0
+   },
+   {
+    "label": "Break-even-Menge (Stück)",
+    "value": 8000.0
+   },
+   {
+    "label": "Break-even-Umsatz (€)",
+    "value": 960000.0
+   },
+   {
+    "label": "Menge für Zielgewinn (Stück)",
+    "value": 10000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Stückdeckungsbeitrag",
+    "pts": 1
+   },
+   {
+    "text": "Break-even-Menge",
+    "pts": 2
+   },
+   {
+    "text": "Break-even-Umsatz",
+    "pts": 2
+   },
+   {
+    "text": "Zielgewinnmenge",
+    "pts": 2
+   },
+   {
+    "text": "Alternativer Rechenweg über Mehrmenge",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-035",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.2 Break-even-Analyse",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "Fixkosten 90.000 €, Stückpreis 45 €, variable Stückkosten 27 €. Geplant ist ein Absatz von 7.500 Stück.\na. Ermitteln Sie die Break-even-Menge.\nb. Ermitteln Sie den Gesamtdeckungsbeitrag und den Gewinn bei 7.500 Stück.\nc. Ermitteln Sie den Sicherheitskoeffizienten (Anteil, um den der geplante Absatz sinken darf, bevor die Gewinnschwelle unterschritten wird).",
+  "explanation": "Gewinn = Deckungsbeitrag − Fixkosten (Kursbuch S. 26). Der Sicherheitskoeffizient ergänzt die Break-even-Analyse aus der Standardliteratur (Däumler/Grabe): Abstand des Planabsatzes zur Gewinnschwelle in % des Planabsatzes.",
+  "given": "Fixkosten 90.000 €\nStückpreis 45 €\nvariable Stückkosten 27 €\nPlanabsatz 7.500 Stück",
+  "steps": [
+   "a. d = 45 − 27 = 18 €; Break-even-Menge = 90.000 / 18 = 5.000 Stück (2 P)",
+   "b. Gesamtdeckungsbeitrag = 7.500 · 18 = 135.000 € (1 P)",
+   "Gewinn = DB − Kf = 135.000 − 90.000 = 45.000 € (1 P)",
+   "c. Sicherheitskoeffizient = (Planmenge − Break-even-Menge) / Planmenge = (7.500 − 5.000) / 7.500 = 33,33 % (2 P)"
+  ],
+  "result": "Gewinn 45.000 €; Break-even-Menge 5.000 Stück; Sicherheitskoeffizient 33,33 %",
+  "numeric": 45000.0,
+  "subResults": [
+   {
+    "label": "Break-even-Menge (Stück)",
+    "value": 5000.0
+   },
+   {
+    "label": "Gewinn (€)",
+    "value": 45000.0
+   },
+   {
+    "label": "Sicherheitskoeffizient (%)",
+    "value": 33.33
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Break-even-Menge",
+    "pts": 2
+   },
+   {
+    "text": "Gesamtdeckungsbeitrag",
+    "pts": 1
+   },
+   {
+    "text": "Gewinn",
+    "pts": 1
+   },
+   {
+    "text": "Sicherheitskoeffizient",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-036",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.3 Produktions- und Absatzprogramm",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Ein Unternehmen fertigt die Produkte A, B und C, die alle eine Engpassmaschine mit einer Kapazität von 2.400 Stunden pro Periode durchlaufen. Die Fixkosten betragen 70.000 €.\nA: Preis 150 €, variable Stückkosten 90 €, 2 h/Stück, Absatzhöchstmenge 400 Stück\nB: Preis 200 €, variable Stückkosten 140 €, 1,5 h/Stück, Absatzhöchstmenge 600 Stück\nC: Preis 120 €, variable Stückkosten 84 €, 0,8 h/Stück, Absatzhöchstmenge 1.500 Stück\na. Ermitteln Sie die Stückdeckungsbeiträge und die relativen Deckungsbeiträge.\nb. Bestimmen Sie das gewinnmaximale Produktionsprogramm.\nc. Ermitteln Sie den Gesamtdeckungsbeitrag und das Betriebsergebnis.",
+  "explanation": "Programmoptimierung bei einem Engpass: Belegung nach fallendem relativen Deckungsbeitrag unter Beachtung der Höchstmengen (Kursbuch S. 32).",
+  "given": "Engpasskapazität 2.400 h\nFixkosten 70.000 €\nProduktdaten siehe Aufgabentext",
+  "steps": [
+   "a. Stück-DB: A = 60 €, B = 60 €, C = 36 € (1 P)",
+   "Relativer DB: A = 60 / 2 = 30 €/h; B = 60 / 1,5 = 40 €/h; C = 36 / 0,8 = 45 €/h (3 P)",
+   "b. Rangfolge nach relativem DB: C, B, A (1 P)",
+   "C: 1.500 Stück · 0,8 h = 1.200 h; B: 600 Stück · 1,5 h = 900 h; Restkapazität = 2.400 − 1.200 − 900 = 300 h (2 P)",
+   "A: 300 h / 2 h = 150 Stück (1 P)",
+   "c. Gesamt-DB = 1.500 · 36 + 600 · 60 + 150 · 60 = 99.000 € (1 P)",
+   "Betriebsergebnis = 99.000 − 70.000 = 29.000 € (1 P)"
+  ],
+  "result": "Programm: C 1.500 St., B 600 St., A 150 St.; Gesamt-DB 99.000 €; Betriebsergebnis 29.000 €",
+  "numeric": 29000.0,
+  "subResults": [
+   {
+    "label": "Relativer DB A (€/h)",
+    "value": 30.0
+   },
+   {
+    "label": "Relativer DB B (€/h)",
+    "value": 40.0
+   },
+   {
+    "label": "Relativer DB C (€/h)",
+    "value": 45.0
+   },
+   {
+    "label": "Menge A (Stück)",
+    "value": 150.0
+   },
+   {
+    "label": "Gesamtdeckungsbeitrag (€)",
+    "value": 99000.0
+   },
+   {
+    "label": "Betriebsergebnis (€)",
+    "value": 29000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Stückdeckungsbeiträge",
+    "pts": 1
+   },
+   {
+    "text": "Relative Deckungsbeiträge",
+    "pts": 3
+   },
+   {
+    "text": "Rangfolge",
+    "pts": 1
+   },
+   {
+    "text": "Kapazitätsbelegung C und B, Restkapazität",
+    "pts": 2
+   },
+   {
+    "text": "Menge A aus Restkapazität",
+    "pts": 1
+   },
+   {
+    "text": "Gesamtdeckungsbeitrag",
+    "pts": 1
+   },
+   {
+    "text": "Betriebsergebnis",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-037",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.1 Systeme der Deckungsbeitragsrechnung",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "Ein Unternehmen vertreibt zwei Sorten. Sorte X: 4.000 Stück zu 25 € bei variablen Stückkosten von 15 €. Sorte Y: Sortenumsatz 180.000 €, sortenbezogene variable Kosten 126.000 €. Die Fixkosten betragen 70.000 €.\na. Ermitteln Sie den Sortendeckungsbeitrag von X auf beiden im Kursbuch genannten Wegen sowie den Sortendeckungsbeitrag von Y.\nb. Ermitteln Sie Gesamtdeckungsbeitrag und Betriebsergebnis.\nc. Ermitteln Sie den Deckungsfaktor beider Sorten.",
+  "explanation": "Sortendeckungsbeitrag, Gesamtdeckungsbeitrag und Deckungsfaktor (Kursbuch S. 23–24); Deckungsfaktor auf Sortenebene analog.",
+  "given": "Sorte X: 4.000 St., p = 25 €, kv = 15 €\nSorte Y: Umsatz 180.000 €, variable Kosten 126.000 €\nFixkosten 70.000 €",
+  "steps": [
+   "a. DB X = Sortenumsatz − variable Kosten = 100.000 − 60.000 = 40.000 €; alternativ Stück-DB · Menge = 10 · 4.000 = 40.000 € (2 P)",
+   "DB Y = 180.000 − 126.000 = 54.000 € (1 P)",
+   "b. Gesamt-DB = 40.000 + 54.000 = 94.000 €; Betriebsergebnis = 94.000 − 70.000 = 24.000 € (2 P)",
+   "c. Deckungsfaktor X = 10 / 25 · 100 = 40 %; Deckungsfaktor Y = 54.000 / 180.000 · 100 = 30 % (1 P)"
+  ],
+  "result": "Gesamt-DB 94.000 €; Betriebsergebnis 24.000 €; Deckungsfaktoren X 40 %, Y 30 %",
+  "numeric": 24000.0,
+  "subResults": [
+   {
+    "label": "Sortendeckungsbeitrag X (€)",
+    "value": 40000.0
+   },
+   {
+    "label": "Sortendeckungsbeitrag Y (€)",
+    "value": 54000.0
+   },
+   {
+    "label": "Gesamtdeckungsbeitrag (€)",
+    "value": 94000.0
+   },
+   {
+    "label": "Betriebsergebnis (€)",
+    "value": 24000.0
+   },
+   {
+    "label": "Deckungsfaktor X (%)",
+    "value": 40.0
+   },
+   {
+    "label": "Deckungsfaktor Y (%)",
+    "value": 30.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Sortendeckungsbeitrag X (beide Wege)",
+    "pts": 2
+   },
+   {
+    "text": "Sortendeckungsbeitrag Y",
+    "pts": 1
+   },
+   {
+    "text": "Gesamt-DB und Betriebsergebnis",
+    "pts": 2
+   },
+   {
+    "text": "Deckungsfaktoren",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-038",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.5 Anwendung der mehrstufigen Deckungsbeitragsrechnung",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Ein Unternehmen führt die Produkte A und B (Erzeugnisgruppe I) sowie C (Erzeugnisgruppe II). Daten der Periode:\nA: Umsatz 300.000 €, variable Kosten 180.000 €, Erzeugnisfixkosten 40.000 €\nB: Umsatz 200.000 €, variable Kosten 150.000 €, Erzeugnisfixkosten 30.000 €\nC: Umsatz 250.000 €, variable Kosten 160.000 €, Erzeugnisfixkosten 35.000 €\nErzeugnisgruppenfixkosten: Gruppe I 45.000 €, Gruppe II 20.000 €\nUnternehmensfixkosten: 60.000 €\nErstellen Sie eine mehrstufige Deckungsbeitragsrechnung (DB I bis DB IV) und ermitteln Sie das Betriebsergebnis. Beurteilen Sie kurz das Produkt B.",
+  "explanation": "Mehrstufige Deckungsbeitragsrechnung mit stufenweiser Fixkostenzuordnung (Erzeugnis-, Erzeugnisgruppen-, Unternehmensfixkosten) analog zum Praxisfall im Kursbuch (Kursbuch S. 34–37).",
+  "given": "Daten siehe Aufgabentext",
+  "steps": [
+   "DB I (Umsatz − variable Kosten): A = 120.000 €, B = 50.000 €, C = 90.000 € (2 P)",
+   "DB II (DB I − Erzeugnisfixkosten): A = 80.000 €, B = 20.000 €, C = 55.000 € (2 P)",
+   "DB III Gruppe I = (80.000 + 20.000) − 45.000 = 55.000 € (1 P)",
+   "DB III Gruppe II = 55.000 − 20.000 = 35.000 € (1 P)",
+   "DB IV = Betriebsergebnis = 55.000 + 35.000 − 60.000 = 30.000 € (2 P)",
+   "Beurteilung B: DB I positiv (50.000 €), nach Abzug der Erzeugnisfixkosten verbleibt nur DB II = 20.000 €; B trägt damit nur wenig zur Deckung der Gruppen- und Unternehmensfixkosten bei, deckt aber seine eigenen Fixkosten – eine Eliminierung würde das Ergebnis um 20.000 € verschlechtern (2 P)"
+  ],
+  "result": "Betriebsergebnis (DB IV) = 30.000 €",
+  "numeric": 30000.0,
+  "subResults": [
+   {
+    "label": "DB I Produkt A (€)",
+    "value": 120000.0
+   },
+   {
+    "label": "DB II Produkt B (€)",
+    "value": 20000.0
+   },
+   {
+    "label": "DB III Gruppe I (€)",
+    "value": 55000.0
+   },
+   {
+    "label": "DB III Gruppe II (€)",
+    "value": 35000.0
+   },
+   {
+    "label": "Betriebsergebnis DB IV (€)",
+    "value": 30000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "DB I aller Produkte",
+    "pts": 2
+   },
+   {
+    "text": "DB II aller Produkte",
+    "pts": 2
+   },
+   {
+    "text": "DB III Gruppe I",
+    "pts": 1
+   },
+   {
+    "text": "DB III Gruppe II",
+    "pts": 1
+   },
+   {
+    "text": "DB IV / Betriebsergebnis",
+    "pts": 2
+   },
+   {
+    "text": "Beurteilung Produkt B",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L2-039",
+  "course": "BKLR02",
+  "lesson": 2,
+  "topic": "2.4 Weitere Anwendungsbereiche der einstufigen Deckungsbeitragsrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Ein Unternehmen mit einer Kapazität von 10.000 Stück produziert und verkauft derzeit 8.000 Stück zu 60 €. Die variablen Stückkosten betragen 38 €, die Fixkosten 140.000 €. Ein Kunde aus einem abgrenzbaren Teilmarkt bietet einen Zusatzauftrag über 1.500 Stück zu 45 € je Stück an; für den Auftrag fallen einmalige Sonderkosten (Transport) von 3.000 € an.\na. Ermitteln Sie die kurzfristige Preisuntergrenze des Produkts sowie die Preisuntergrenze speziell für den Zusatzauftrag.\nb. Ermitteln Sie den Deckungsbeitrag des Zusatzauftrags und empfehlen Sie eine Entscheidung.\nc. Ermitteln Sie das Betriebsergebnis vor und nach Annahme des Zusatzauftrags.",
+  "explanation": "Kurzfristige Preisuntergrenze und Zusatzaufträge: Bei freier Kapazität und abgrenzbaren Teilmärkten ist jeder Preis über den variablen Kosten (zzgl. auftragsspezifischer Sonderkosten) vorteilhaft (Kursbuch S. 33–34).",
+  "given": "Kapazität 10.000 St., Beschäftigung 8.000 St.\nPreis 60 €, kv 38 €, Fixkosten 140.000 €\nZusatzauftrag: 1.500 St. zu 45 €, Sonderkosten 3.000 €",
+  "steps": [
+   "a. Kurzfristige Preisuntergrenze = variable Stückkosten = 38 € (1 P)",
+   "Preisuntergrenze Zusatzauftrag = 38 + 3.000 / 1.500 = 40 € (2 P)",
+   "b. Freie Kapazität 2.000 Stück ≥ 1.500 Stück, Auftrag ist ohne Verdrängung machbar (1 P)",
+   "DB Zusatzauftrag = 1.500 · (45 − 38) − 3.000 = 7.500 € > 0 → annehmen (2 P)",
+   "c. Betriebsergebnis vorher = 8.000 · (60 − 38) − 140.000 = 36.000 € (1 P)",
+   "Betriebsergebnis nachher = 36.000 + 7.500 = 43.500 € (1 P)"
+  ],
+  "result": "Preisuntergrenze 38 € bzw. 40 € für den Zusatzauftrag; DB Zusatzauftrag 7.500 €; Betriebsergebnis 36.000 € → 43.500 €",
+  "numeric": 7500.0,
+  "subResults": [
+   {
+    "label": "Kurzfristige Preisuntergrenze (€)",
+    "value": 38.0
+   },
+   {
+    "label": "Preisuntergrenze Zusatzauftrag (€)",
+    "value": 40.0
+   },
+   {
+    "label": "Deckungsbeitrag Zusatzauftrag (€)",
+    "value": 7500.0
+   },
+   {
+    "label": "Betriebsergebnis nach Annahme (€)",
+    "value": 43500.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Kurzfristige Preisuntergrenze = variable Stückkosten",
+    "pts": 1
+   },
+   {
+    "text": "Preisuntergrenze inkl. Sonderkosten",
+    "pts": 2
+   },
+   {
+    "text": "Kapazitätsprüfung",
+    "pts": 1
+   },
+   {
+    "text": "Deckungsbeitrag Zusatzauftrag und Entscheidung",
+    "pts": 2
+   },
+   {
+    "text": "Betriebsergebnis vorher",
+    "pts": 1
+   },
+   {
+    "text": "Betriebsergebnis nachher",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L3-001",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.2 Ermittlung der Prozesse und Prozessgrößen",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Kostentreiber…",
+  "explanation": "Musterklausur 1, Frage 3. Kostentreiber (Prozessgrößen) sind die zentrale Größe der Prozesskostenrechnung; sie werden prozessorientiert, nicht kostenstellenorientiert identifiziert, und es interessiert die Anzahl der Prozesse, nicht die wertmäßige Erfassung der Einzelkosten (Kursbuch S. 44).",
+  "options": [
+   "helfen, die Einzelkosten wertmäßig zu erfassen.",
+   "müssen kostenstellenorientiert identifiziert werden.",
+   "sind eine zentrale Größe der Prozesskostenrechnung.",
+   "sind Gemeinkostenschlüssel, die die Kostenentwicklung fördern."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L3-002",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.4 Kalkulation mit der Prozesskostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Welche Größe taucht nicht bei der Ermittlung der Selbstkosten im Rahmen der Prozesskostenrechnung auf?",
+  "explanation": "Musterklausur 1, Frage 4. Im prozessorientierten Kalkulationsschema werden anstelle von Gemeinkostenzuschlägen anteilige Prozesskosten und Restgemeinkosten verrechnet; ein Vertriebsgemeinkostenzuschlag gehört zur klassischen Zuschlagskalkulation (Kursbuch S. 49).",
+  "options": [
+   "Anteilige Prozesskosten Verwaltungs- und Vertriebsbereich",
+   "Herstellkosten",
+   "Restgemeinkosten Verwaltungs- und Vertriebsbereich gemäß Zuschlagssätzen",
+   "Vertriebsgemeinkosten lt. Zuschlagssatz"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L3-003",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.2 Ermittlung der Prozesse und Prozessgrößen",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Was zählt nicht zu den Voraussetzungen für einen Kostentreiber?",
+  "explanation": "Musterklausur 2, Frage 2. Voraussetzungen für Kostentreiber: einfache Ableitbarkeit aus vorhandenen Daten, Proportionalität zur Ressourcenbeanspruchung, Proportionalität zur Ausbringungsmenge, Transparenz und Verständlichkeit (Kursbuch S. 44–45).",
+  "options": [
+   "Transparenz und Verständlichkeit",
+   "Einfache Ableitbarkeit aus den vorhandenen Daten",
+   "Nennung als Kostentreiber in der Literatur",
+   "Proportionalität zur Ausbringungsmenge an Produkten"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L3-004",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.1 Begriff und Gegenstand der Prozesskostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie ist die Prozesskostenrechnung systematisch einzuordnen?",
+  "explanation": "Die Prozesskostenrechnung ist eine Vollkostenrechnung, die die Verteilung der Gemeinkosten am Leistungserstellungsprozess ausrichtet; sie ersetzt die traditionellen Systeme nicht, sondern ergänzt sie (Kursbuch S. 40–41).",
+  "options": [
+   "Als Teilkostenrechnung, da nur die leistungsmengeninduzierten Kosten verrechnet werden.",
+   "Als Vollkostenrechnung, da sämtliche Kosten den Kostenträgern zugerechnet werden.",
+   "Als Plankostenrechnung, da sie auf Prozessmengen der Zukunft basiert.",
+   "Als Grenzkostenrechnung, da Prozesskostensätze Grenzkosten je Prozess darstellen."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L3-005",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.1 Begriff und Gegenstand der Prozesskostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu den Gründen für die Entstehung der Prozesskostenrechnung ist falsch?",
+  "explanation": "Fertigungslöhne (Einzelkosten) verlieren an Bedeutung zugunsten von Gemeinkosten in Planung, Steuerung und Überwachung (Kursbuch S. 40–41).",
+  "options": [
+   "Die Einzelkosten, insbesondere die Fertigungslöhne, haben durch die Automatisierung an Bedeutung gewonnen.",
+   "Die zunehmende Kapitalintensität führte zu einem steigenden Gemeinkostenanteil, z. B. durch Abschreibungen.",
+   "Flexiblere Fertigung und Variantenvielfalt erhöhen die Anforderungen an Materialfluss, Auftragsabwicklung und Qualitätsmanagement und damit die Gemeinkosten.",
+   "Die Zuschlagskalkulation unterstellt eine kaum beweisbare Korrelation zwischen Gemeinkosten und Einzelkosten und liefert falsche Preissignale."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L3-006",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.1 Begriff und Gegenstand der Prozesskostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Prozesskostenrechnung (Activity Based Costing) ist richtig?",
+  "explanation": "Activity Based Costing / Cost Driver Accounting entstand in den 1980er-Jahren in den USA; es setzt Kostenarten- und Kostenstellenrechnung voraus und rechnet Einzelkosten weiterhin direkt zu (Kursbuch S. 41).",
+  "options": [
+   "Sie wurde in Japan entwickelt und ersetzt Kostenarten- und Kostenstellenrechnung vollständig.",
+   "Sie verzichtet auf die direkte Zurechnung von Einzelkosten auf die Kostenträger.",
+   "Sie ist ein Teilkostenansatz, der die Fixkosten der indirekten Bereiche ausblendet.",
+   "Sie wurde in der zweiten Hälfte der 1980er-Jahre in den USA entwickelt und ergänzt die traditionellen Kostenrechnungssysteme, ohne sie zu ersetzen."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L3-007",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.1 Begriff und Gegenstand der Prozesskostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Bezugsgrößen verwendet die Prozesskostenrechnung in den Kostenstellen anstelle der Einzel- bzw. Herstellkosten?",
+  "explanation": "Grundgedanke ist die Abkehr von der ausschließlichen Volumenorientierung; Bezugsgröße ist die Anzahl der bearbeiteten Vorgänge (Kursbuch S. 41–42).",
+  "options": [
+   "Die Anzahl der bearbeiteten Vorgänge.",
+   "Die Maschinenstunden als Volumengröße.",
+   "Die Fertigungslöhne in Geldeinheiten.",
+   "Den Umsatz der Kostenträger."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L3-008",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.1 Begriff und Gegenstand der Prozesskostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "In welchen Bereichen ist die Anwendung der Prozesskostenrechnung besonders sinnvoll?",
+  "explanation": "Zentrale Voraussetzung sind repetitive, gleichförmige Prozesse mit hoher Standardisierung; der Nutzen steigt bei hohen Gemeinkostenanteilen und geringer Kostentransparenz (Kursbuch S. 42).",
+  "options": [
+   "In Bereichen mit einmaligen, kreativen Tätigkeiten und hohem Entscheidungsspielraum, z. B. Grundlagenforschung.",
+   "Ausschließlich in der direkten Fertigung mit hohem Einzelkostenanteil.",
+   "In Bereichen mit repetitiven, standardisierten Tätigkeiten und geringem Entscheidungsspielraum, z. B. Materialwirtschaft, Logistik, Auftragsabwicklung.",
+   "In Bereichen mit bereits hoher Kostentransparenz und geringem Gemeinkostenanteil."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L3-009",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.1 Begriff und Gegenstand der Prozesskostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welches der folgenden Ziele verfolgt die Prozesskostenrechnung nicht?",
+  "explanation": "Ziel ist gerade umgekehrt, die wertabhängige Zuschlagskalkulation durch eine leistungsmengenabhängige Kalkulation zu ersetzen (Kursbuch S. 42).",
+  "options": [
+   "Genauere Kostenrechnung durch verursachungsgerechtere Verrechnung der Gemeinkosten.",
+   "Bessere Kontrolle des Ressourceneinsatzes in den Kostenstellen.",
+   "Bessere markt- und kundenorientierte Kostenbeurteilung und Förderung von Rationalisierungsmaßnahmen.",
+   "Ersetzen der leistungsmengenabhängigen Kalkulation durch eine wertabhängige Zuschlagskalkulation."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L3-010",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.2 Ermittlung der Prozesse und Prozessgrößen",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu Tätigkeiten, Teilprozessen und Hauptprozessen ist richtig?",
+  "explanation": "Tätigkeit = kleinste erfassbare Einheit; Teilprozess = ablauflogische Zusammenfassung mehrerer Tätigkeiten in einer Kostenstelle; Hauptprozess = kostenstellenübergreifende Zusammenfassung von Teilprozessen (Kursbuch S. 43).",
+  "options": [
+   "Ein Teilprozess fasst sachlich zusammenhängende Tätigkeiten zusammen und ist einer Kostenstelle eindeutig zugeordnet.",
+   "Ein Hauptprozess ist die kleinste erfassbare Einheit kostenstellenbezogener Arbeitsvorgänge.",
+   "Eine Tätigkeit fasst mehrere Teilprozesse kostenstellenübergreifend zusammen.",
+   "Ein Teilprozess erstreckt sich definitionsgemäß über mehrere Kostenstellen."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L3-011",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.2 Ermittlung der Prozesse und Prozessgrößen",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welcher der folgenden Teilprozesse ist leistungsmengenneutral (lmn)?",
+  "explanation": "Lmn-Prozesse werden von der Leistungsmenge nicht direkt beeinflusst und treten mit hierarchischer Höhe verstärkt auf, z. B. Abteilung leiten, Mitarbeiter steuern (Kursbuch S. 43).",
+  "options": [
+   "Bestellungen bearbeiten",
+   "Abteilung leiten",
+   "Wareneingang prüfen",
+   "Rechnungen prüfen"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L3-012",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.2 Ermittlung der Prozesse und Prozessgrößen",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "In welcher Reihenfolge erfolgt die Ermittlung der Prozesse und Prozessgrößen?",
+  "explanation": "Der erste Schritt der Prozesskostenrechnung gliedert sich in diese vier aufeinanderfolgenden Teilschritte (Kursbuch S. 43).",
+  "options": [
+   "Bestimmung der Prozessmengen – Ermittlung der Kostentreiber – Ermittlung der Prozesse – Zusammenfassung zu Hauptprozessen",
+   "Ermittlung der Kostentreiber – Ermittlung der Prozesse – Bestimmung der Prozessmengen – Zusammenfassung zu Hauptprozessen",
+   "Ermittlung der Prozesse – Zusammenfassung zu Hauptprozessen – Ermittlung der Kostentreiber – Bestimmung der Prozessmengen",
+   "Zusammenfassung zu Hauptprozessen – Ermittlung der Prozesse – Bestimmung der Prozessmengen – Ermittlung der Kostentreiber"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L3-013",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.3 Prozesskostenrechnung in der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Für den Hauptprozess „Material beschaffen“ mit dem Kostentreiber „Bestellpositionen“ sind Prozesskosten von 480.000 € bei 16.000 Bestellpositionen angefallen. Wie hoch ist der Prozesskostensatz?",
+  "explanation": "Prozesskostensatz = Prozesskosten / Prozessmenge = 480.000 / 16.000 = 30 € je Bestellposition; er gibt die durchschnittlichen Kosten einer einmaligen Prozessdurchführung an (Kursbuch S. 46).",
+  "options": [
+   "0,0333 € je Bestellposition",
+   "480 € je Bestellposition",
+   "360 € je Bestellposition",
+   "30 € je Bestellposition"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L3-014",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.3 Prozesskostenrechnung in der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Der lmi-Prozesskostensatz eines Hauptprozesses beträgt 30 €. Die gesamten lmi-Prozesskosten belaufen sich auf 1.800.000 €, die lmn-Prozesskosten auf 252.000 €. Wie hoch ist der Gesamtprozesskostensatz bei proportionaler Verrechnung der lmn-Kosten?",
+  "explanation": "lmn-Zuschlagssatz = 252.000 / 1.800.000 = 14 %; Gesamtprozesskostensatz = 30 + 0,14 · 30 = 34,20 € (Kursbuch S. 47).",
+  "options": [
+   "34,20 €",
+   "30,00 €",
+   "4,20 €",
+   "44,00 €"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L3-015",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.3 Prozesskostenrechnung in der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum Prozesskostensatz ist falsch?",
+  "explanation": "Prozesskostensatz = Input / Output = 1 / Produktivität – er ist der Kehrwert der Produktivität, nicht die Produktivität selbst (Kursbuch S. 46–47).",
+  "options": [
+   "Der Prozesskostensatz gibt die durchschnittlichen Kosten für die einmalige Durchführung eines Prozesses an.",
+   "Der Prozesskostensatz entspricht der Produktivität des Prozesses.",
+   "Prozesskostensätze dienen als Bewertungsmaßstab in der Kalkulation für eine verursachungsgerechtere Gemeinkostenzuordnung.",
+   "Prozesskostensätze können als Kennzahlen zur Kostenkontrolle in den indirekten Bereichen eingesetzt werden."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L3-016",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.3 Prozesskostenrechnung in der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu den beiden Ansätzen der Verrechnung leistungsmengenneutraler Kosten (Restgemeinkosten) ist richtig?",
+  "explanation": "Für lmn-Prozesse scheidet ein Prozesskostensatz definitionsgemäß aus; sie werden entweder über eigene (willkürliche) Zuschlagssätze oder proportional zu den lmi-Prozesskosten (leicht anwendbar, aber unterstellte Proportionalität) verrechnet (Kursbuch S. 47).",
+  "options": [
+   "Die Verrechnung über eigene Zuschlagssätze lässt die Kosteninformation der lmi-Prozesse unverfälscht, die Zuschlagssätze sind aber willkürlich festgelegt.",
+   "Die proportionale Verrechnung über einen lmn-Zuschlagssatz ist aufwendig und liefert exakte Verursachungsgerechtigkeit.",
+   "Lmn-Kosten werden in der Prozesskostenrechnung grundsätzlich nicht auf die Kostenträger verrechnet.",
+   "Für lmn-Prozesse werden Prozesskostensätze über ihre Prozessmenge gebildet."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L3-017",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.5 Aussagekraft der Prozesskostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welcher Effekt beschreibt, dass die Gemeinkosten in der Prozesskostenrechnung den Kostenträgern nach der tatsächlichen Inanspruchnahme betrieblicher Ressourcen und nicht in Abhängigkeit von der Entwicklung der Einzelkosten zugerechnet werden?",
+  "explanation": "Allokationseffekt = Zurechnung nach tatsächlicher Ressourceninanspruchnahme; Komplexitätseffekt = Berücksichtigung höherer Produktkomplexität; Degressionseffekt = sinkende Prozesskosten pro Stück bei steigender Menge (Kursbuch S. 49).",
+  "options": [
+   "Komplexitätseffekt",
+   "Degressionseffekt",
+   "Allokationseffekt",
+   "Proportionalitätseffekt"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L3-018",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.1 Begriff und Gegenstand der Prozesskostenrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Erläutern Sie die Gründe für die Entstehung der Prozesskostenrechnung.",
+  "explanation": "Gründe für die Entstehung der Prozesskostenrechnung (Kursbuch S. 40–41).",
+  "modelAnswer": "Die Prozesskostenrechnung war eine Reaktion auf die Veränderungen bei der betrieblichen Leistungserstellung und den damit verbundenen Wandel der Kostenstrukturen (1 Punkt). Durch technologische Entwicklungen und Automatisierung wurde der Produktionsfaktor Arbeit durch Kapital ersetzt; die zunehmende Kapitalintensität ließ Einzelkosten wie Fertigungslöhne an Bedeutung verlieren, während Gemeinkosten (z. B. Abschreibungen, Personalkosten für Planung, Steuerung und Überwachung) zunahmen (2 Punkte). Gleichzeitig ermöglichte die flexiblere Fertigung eine Vielzahl von Produkten und Varianten, was höhere Anforderungen an Materialfluss, Auftragsabwicklung, Marketing/Vertrieb und Qualitätsmanagement stellt und den Gemeinkostenanteil weiter erhöht (1 Punkt). Die traditionelle Vollkostenrechnung schlüsselt Gemeinkosten proportional zu den Einzelkosten und die Zuschlagskalkulation bezieht Verwaltungs- und Vertriebskosten auf die Herstellkosten – ein kaum beweisbarer Zusammenhang, der zu falschen Preissignalen und Managementfehlern führt (1 Punkt). Auch die Deckungsbeitragsrechnung bietet keine Antwort, da sie die Gemeinkosten gar nicht (einstufig) oder nur undifferenziert (mehrstufig) zurechnet (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Reaktion auf Wandel der Leistungserstellung und Kostenstrukturen",
+    "pts": 1
+   },
+   {
+    "text": "Automatisierung/Kapitalintensität: Einzelkosten verlieren, Gemeinkosten gewinnen an Bedeutung",
+    "pts": 2
+   },
+   {
+    "text": "Variantenvielfalt erhöht Gemeinkosten in indirekten Bereichen",
+    "pts": 1
+   },
+   {
+    "text": "Schwäche der Zuschlagskalkulation: unterstellte Korrelation, falsche Preissignale",
+    "pts": 1
+   },
+   {
+    "text": "Deckungsbeitragsrechnung liefert keine Antwort auf Gemeinkostenproblem",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L3-019",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.1 Begriff und Gegenstand der Prozesskostenrechnung",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Nennen und erläutern Sie die vier Ziele der Prozesskostenrechnung.",
+  "explanation": "Ziele der Prozesskostenrechnung nach Olfert (Kursbuch S. 42).",
+  "modelAnswer": "1. Die Kostenrechnung soll durch eine verursachungsgerechtere Verrechnung genauer werden: In der Kostenstellenrechnung sollen Informationen zum Kostenanfall nach Leistungsarten geliefert und in der Kostenträgerrechnung soll die wertabhängige Zuschlagskalkulation durch eine leistungsmengenabhängige Kalkulation ersetzt werden (2 Punkte). 2. Sie soll eine bessere Kontrolle des Ressourceneinsatzes in den Kostenstellen ermöglichen; die Verantwortungsbereiche werden um die prozessorientierte Betrachtung ergänzt, sodass transparent wird, wofür Personal, Material und Betriebsmittel eingesetzt wurden (2 Punkte). 3. Sie soll eine bessere markt- und kundenorientierte Kostenbeurteilung erlauben, d. h. die Identifikation nicht wertschöpfender Aktivitäten erleichtern, die verringert oder eliminiert werden können (2 Punkte). 4. Sie soll durch die erhöhte Kostentransparenz gezielte Rationalisierungsmaßnahmen fördern (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Genauere, verursachungsgerechtere Verrechnung; leistungsmengenabhängige statt wertabhängige Kalkulation",
+    "pts": 2
+   },
+   {
+    "text": "Bessere Kontrolle des Ressourceneinsatzes in den Kostenstellen",
+    "pts": 2
+   },
+   {
+    "text": "Markt-/kundenorientierte Kostenbeurteilung, nicht wertschöpfende Aktivitäten identifizieren",
+    "pts": 2
+   },
+   {
+    "text": "Förderung gezielter Rationalisierungsmaßnahmen durch Kostentransparenz",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L3-020",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.2 Ermittlung der Prozesse und Prozessgrößen",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Beschreiben Sie das Vorgehen bei der Ermittlung der Prozesse und Prozessgrößen. Gehen Sie dabei auf die Unterscheidung von lmi- und lmn-Prozessen, die Voraussetzungen für Kostentreiber und den Begriff der Prozessmenge ein.",
+  "explanation": "Ermittlung der Prozesse und Prozessgrößen in vier Teilschritten (Kursbuch S. 43–45).",
+  "modelAnswer": "Ausgangspunkt ist die Ableitung von Hypothesen über mögliche Hauptprozesse und Kostentreiber. In einer Tätigkeitsanalyse (Auswertung von Unterlagen, Formulare, Interviews) wird erhoben, welche Tätigkeiten in den Kostenstellen ablaufen und welche Ressourcen benötigt werden; sachlich zusammenhängende Tätigkeiten werden zu Teilprozessen gebündelt, die einer Kostenstelle eindeutig zugeordnet sind (2 Punkte). Die Teilprozesse werden danach unterschieden, ob sie von der Leistungsmenge direkt beeinflusst werden (leistungsmengeninduziert, lmi) oder nicht (leistungsmengenneutral, lmn); lmn-Prozesse sind unterstützende Handlungen, z. B. Abteilung leiten (1 Punkt). Die kostenstellenweisen Teilprozesse werden anschließend zu sachlich zusammenhängenden, kostenstellenübergreifenden Hauptprozessen zusammengefasst, z. B. „Material beschaffen“ aus Einkauf, Wareneingang, Qualitätssicherung und Lager (1 Punkt). Für jeden Hauptprozess werden die Kostentreiber ermittelt – prozessorientiert, nicht kostenstellenorientiert; sie sind die zentrale Größe der Prozesskostenrechnung (1 Punkt). Voraussetzungen für Kostentreiber: einfache Ableitbarkeit aus vorhandenen Daten, Proportionalität zur Ressourcenbeanspruchung, Proportionalität zur Ausbringungsmenge, Transparenz und Verständlichkeit (2 Punkte). Schließlich werden die Prozessmengen bestimmt: die einem Kostentreiber zuzurechnende, messbare Leistung, beschrieben mit der maximalen Kapazität, die über Messsysteme oder Zähler zu erheben ist (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Hypothesen, Tätigkeitsanalyse, Bildung von Teilprozessen je Kostenstelle",
+    "pts": 2
+   },
+   {
+    "text": "Unterscheidung lmi/lmn mit Beispiel",
+    "pts": 1
+   },
+   {
+    "text": "Zusammenfassung zu kostenstellenübergreifenden Hauptprozessen",
+    "pts": 1
+   },
+   {
+    "text": "Kostentreiber prozessorientiert ermitteln, zentrale Größe",
+    "pts": 1
+   },
+   {
+    "text": "Vier Voraussetzungen für Kostentreiber",
+    "pts": 2
+   },
+   {
+    "text": "Prozessmenge: Definition und Erhebung",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L3-021",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.5 Aussagekraft der Prozesskostenrechnung",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "Beurteilen Sie die Aussagekraft der Prozesskostenrechnung. Erläutern Sie dazu die drei Effekte, mit denen ihre Informationsvorteile beschrieben werden, und gehen Sie auf die kritischen Einwände ein.",
+  "explanation": "Aussagekraft und Beurteilung der Prozesskostenrechnung (Kursbuch S. 49).",
+  "modelAnswer": "Allokationseffekt: Die Gemeinkosten werden den Kostenträgern nach der tatsächlichen Inanspruchnahme betrieblicher Ressourcen zugerechnet und nicht in Abhängigkeit von der Entwicklung der Einzelkosten (2 Punkte). Komplexitätseffekt: Indem mehr Tätigkeiten definiert und aufgezeichnet werden, kann eine höhere Produktkomplexität bei der Zurechnung der Gemeinkosten berücksichtigt werden – komplexe Varianten werden mit mehr Gemeinkosten belastet (2 Punkte). Degressionseffekt: Durch die Betrachtung der tatsächlichen Kosten einzelner Vorgänge sinken die Prozesskosten pro Stück bei steigender Menge (und umgekehrt), während bei der traditionellen Kostenrechnung die Gemeinkosten pro Stück aufgrund der proportionalen Zurechnung konstant sind (2 Punkte). Kritik: Der Vorteil reduziert sich letztlich auf die verursachungsgerechte Verrechnung derjenigen Gemeinkostenanteile, die eindeutig über Aktivitäten, Teil- und Hauptprozesse zuzuordnen sind; alle anderen Einschränkungen der Vollkostenrechnung bleiben bestehen, weshalb Skeptiker der Prozesskostenrechnung den Innovationscharakter absprechen (2 Punkte). Zudem ist sie mit erheblichem Erfassungs- und Planungsaufwand verbunden, sodass sich die Frage nach der Wirtschaftlichkeit der Anwendung stellt (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Allokationseffekt",
+    "pts": 2
+   },
+   {
+    "text": "Komplexitätseffekt",
+    "pts": 2
+   },
+   {
+    "text": "Degressionseffekt",
+    "pts": 2
+   },
+   {
+    "text": "Kritik: Vorteil nur für eindeutig zuordenbare Gemeinkosten, Einschränkungen der Vollkostenrechnung bleiben",
+    "pts": 2
+   },
+   {
+    "text": "Kritik: hoher Erfassungs- und Planungsaufwand, Wirtschaftlichkeit",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L3-022",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.3 Prozesskostenrechnung in der Kostenstellenrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Für den Hauptprozess „Aufträge abwickeln“ (Kostentreiber: Anzahl Aufträge) wurden Prozesskosten von 360.000 € bei einer Prozessmenge von 9.000 Aufträgen erhoben. Insgesamt betragen die lmi-Prozesskosten des Unternehmens 1.500.000 €, die lmn-Prozesskosten 180.000 €.\na. Ermitteln Sie den lmi-Prozesskostensatz.\nb. Ermitteln Sie den lmn-Zuschlagssatz und den Gesamtprozesskostensatz bei proportionaler Verrechnung.\nc. Ein Auftrag umfasst im Durchschnitt 20 Stück eines Produkts. Welche Prozesskosten „Aufträge abwickeln“ entfallen auf ein Stück?",
+  "explanation": "Prozesskostensatz = Prozesskosten / Prozessmenge; Gesamtprozesskostensatz = lmi-Satz + lmn-Zuschlagssatz · lmi-Satz (Kursbuch S. 46–48).",
+  "given": "Prozesskosten 360.000 €, Prozessmenge 9.000 Aufträge\nlmi-Prozesskosten gesamt 1.500.000 €\nlmn-Prozesskosten 180.000 €\n20 Stück je Auftrag",
+  "steps": [
+   "a. lmi-Prozesskostensatz = 360.000 / 9.000 = 40 € je Auftrag (2 P)",
+   "b. lmn-Zuschlagssatz = 180.000 / 1.500.000 = 0,12 = 12 % (2 P)",
+   "Gesamtprozesskostensatz = 40 + 0,12 · 40 = 44,80 € je Auftrag (2 P)",
+   "c. Prozesskosten pro Stück = 44,80 / 20 = 2,24 € (2 P)"
+  ],
+  "result": "Gesamtprozesskostensatz 44,80 € je Auftrag; Prozesskosten je Stück 2,24 €",
+  "numeric": 44.8,
+  "subResults": [
+   {
+    "label": "lmi-Prozesskostensatz (€)",
+    "value": 40.0
+   },
+   {
+    "label": "lmn-Zuschlagssatz (%)",
+    "value": 12.0
+   },
+   {
+    "label": "Gesamtprozesskostensatz (€)",
+    "value": 44.8
+   },
+   {
+    "label": "Prozesskosten je Stück (€)",
+    "value": 2.24
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "lmi-Prozesskostensatz",
+    "pts": 2
+   },
+   {
+    "text": "lmn-Zuschlagssatz",
+    "pts": 2
+   },
+   {
+    "text": "Gesamtprozesskostensatz",
+    "pts": 2
+   },
+   {
+    "text": "Prozesskosten je Stück",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L3-023",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.4 Kalkulation mit der Prozesskostenrechnung",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Kalkulieren Sie die Selbstkosten pro Stück eines Produkts mit der Prozesskostenrechnung (Restgemeinkosten über eigene Zuschlagssätze). Angaben:\nMaterialeinzelkosten 120 €, Fertigungseinzelkosten 80 €\nProzess „Material beschaffen“: 25 € je Bestellposition; laut Stückliste 6 Bestellpositionen, eine Bestellung bezieht sich auf 50 Stück\nProzess „Fertigung rüsten“: 400 € je Rüstvorgang; ein Rüstvorgang je Los von 200 Stück\nRestgemeinkosten Material-/Fertigungsbereich: 15 % der Einzelkosten\nProzess „Auftrag abwickeln“ (Vertrieb): 90 € je Auftrag; ein Auftrag umfasst 30 Stück\nRestgemeinkosten Verwaltungs-/Vertriebsbereich: 4 % der Herstellkosten",
+  "explanation": "Prozessorientierte Kalkulation nach dem Schema Einzelkosten + anteilige Prozesskosten + Restgemeinkosten = Herstellkosten; + Prozesskosten und Restgemeinkosten Verwaltung/Vertrieb = Selbstkosten (Kursbuch S. 48–49).",
+  "given": "Angaben siehe Aufgabentext",
+  "steps": [
+   "Prozesskosten „Material beschaffen“ pro Stück = 6 · 25 / 50 = 3,00 € (2 P)",
+   "Prozesskosten „Fertigung rüsten“ pro Stück = 400 / 200 = 2,00 € (1 P)",
+   "Restgemeinkosten Material-/Fertigungsbereich = 0,15 · (120 + 80) = 30,00 € (1 P)",
+   "Herstellkosten = 120 + 80 + 3,00 + 2,00 + 30,00 = 235,00 € (2 P)",
+   "Prozesskosten „Auftrag abwickeln“ pro Stück = 90 / 30 = 3,00 € (1 P)",
+   "Restgemeinkosten Verwaltung/Vertrieb = 0,04 · 235,00 = 9,40 € (1 P)",
+   "Selbstkosten = 235,00 + 3,00 + 9,40 = 247,40 € (2 P)"
+  ],
+  "result": "Selbstkosten pro Stück 247,40 €",
+  "numeric": 247.4,
+  "subResults": [
+   {
+    "label": "Prozesskosten Material beschaffen je Stück (€)",
+    "value": 3.0
+   },
+   {
+    "label": "Herstellkosten je Stück (€)",
+    "value": 235.0
+   },
+   {
+    "label": "Restgemeinkosten Verwaltung/Vertrieb (€)",
+    "value": 9.4
+   },
+   {
+    "label": "Selbstkosten je Stück (€)",
+    "value": 247.4
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Prozesskosten Material beschaffen je Stück",
+    "pts": 2
+   },
+   {
+    "text": "Prozesskosten Rüsten je Stück",
+    "pts": 1
+   },
+   {
+    "text": "Restgemeinkosten Material/Fertigung",
+    "pts": 1
+   },
+   {
+    "text": "Herstellkosten",
+    "pts": 2
+   },
+   {
+    "text": "Prozesskosten Auftrag abwickeln",
+    "pts": 1
+   },
+   {
+    "text": "Restgemeinkosten Verwaltung/Vertrieb",
+    "pts": 1
+   },
+   {
+    "text": "Selbstkosten",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L3-024",
+  "course": "BKLR02",
+  "lesson": 3,
+  "topic": "3.5 Aussagekraft der Prozesskostenrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Ein Unternehmen fertigt ein Standardprodukt (10.000 Stück/Periode, Materialeinzelkosten 30 €/Stück) und eine Sondervariante (1.000 Stück/Periode, Materialeinzelkosten 60 €/Stück). Der Prozess „Material beschaffen“ kostet 25 € je Bestellposition. Das Standardprodukt hat 10 Bestellpositionen je Bestellung über 500 Stück, die Variante 20 Bestellpositionen je Bestellung über 50 Stück. Die gesamten Prozesskosten des Materialbereichs entsprechen den Materialgemeinkosten.\na. Ermitteln Sie die Prozesskosten „Material beschaffen“ pro Stück für beide Produkte.\nb. Ermitteln Sie die gesamten Materialgemeinkosten der Periode und den Materialgemeinkostenzuschlagssatz der klassischen Zuschlagskalkulation (Basis Materialeinzelkosten).\nc. Ermitteln Sie die Materialgemeinkosten pro Stück nach Zuschlagskalkulation und vergleichen Sie beide Verfahren. Welche Effekte der Prozesskostenrechnung werden sichtbar?",
+  "explanation": "Vergleich der Gemeinkostenverrechnung: Die Zuschlagskalkulation subventioniert komplexe Kleinserien durch Standardprodukte; die Prozesskostenrechnung zeigt Allokations-, Komplexitäts- und Degressionseffekt (Kursbuch S. 48–49).",
+  "given": "Angaben siehe Aufgabentext",
+  "steps": [
+   "a. Standard: 10 · 25 / 500 = 0,50 € pro Stück; Variante: 20 · 25 / 50 = 10,00 € pro Stück (2 P)",
+   "b. Materialgemeinkosten gesamt = 10.000 · 0,50 + 1.000 · 10,00 = 15.000 € (1 P)",
+   "Materialeinzelkosten gesamt = 10.000 · 30 + 1.000 · 60 = 360.000 €; Zuschlagssatz = 15.000 / 360.000 · 100 = 4,17 % (2 P)",
+   "c. Zuschlagskalkulation: Standard 30 · 4,17 % = 1,25 €; Variante 60 · 4,17 % = 2,50 € pro Stück (1 P)",
+   "Vergleich: Das Standardprodukt wird in der Zuschlagskalkulation mit 1,25 € statt 0,50 € zu hoch, die Variante mit 2,50 € statt 10,00 € deutlich zu niedrig belastet. Die Prozesskostenrechnung rechnet nach tatsächlicher Inanspruchnahme zu (Allokationseffekt), belastet die komplexere Variante mit mehr Bestellpositionen stärker (Komplexitätseffekt) und lässt die Prozesskosten pro Stück bei größeren Bestelllosen sinken (Degressionseffekt) (2 P)"
+  ],
+  "result": "Prozesskosten je Stück: Standard 0,50 €, Variante 10,00 €; Zuschlagskalkulation: 1,25 € bzw. 2,50 € (Zuschlagssatz 4,17 %)",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Prozesskosten Standard je Stück (€)",
+    "value": 0.5
+   },
+   {
+    "label": "Prozesskosten Variante je Stück (€)",
+    "value": 10.0
+   },
+   {
+    "label": "Materialgemeinkostenzuschlagssatz (%)",
+    "value": 4.17
+   },
+   {
+    "label": "Materialgemeinkosten Variante lt. Zuschlag (€)",
+    "value": 2.5
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Prozesskosten pro Stück beider Produkte",
+    "pts": 2
+   },
+   {
+    "text": "Materialgemeinkosten gesamt",
+    "pts": 1
+   },
+   {
+    "text": "Zuschlagssatz",
+    "pts": 2
+   },
+   {
+    "text": "Gemeinkosten pro Stück nach Zuschlagskalkulation",
+    "pts": 1
+   },
+   {
+    "text": "Vergleich und Effekte (Allokation, Komplexität, Degression)",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-001",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "open",
+  "points": 8,
+  "source": "exam",
+  "question": "a. Welche Größen müssen bekannt sein, damit Sie eine Betrachtung der Leerkosten und Nutzkosten im Zusammenhang mit der Plankostenrechnung vornehmen können?\nb. Es soll der Verlauf der Leerkosten und Nutzkosten betrachtet werden. Geben Sie an, in Abhängigkeit welcher Größe die Betrachtung erfolgt, und beschreiben Sie den Verlauf und gehen Sie dabei auch auf Beginn und Ende ein.",
+  "explanation": "Musterklausur 1, Frage 9. Nutzkosten = Beschäftigungsgrad · Fixkosten, Leerkosten = Fixkosten − Nutzkosten (Kursbuch S. 59–60, Abbildung 11).",
+  "modelAnswer": "a. Planmenge, Istmenge und Fixkosten (je 1 Punkt, max. 3 Punkte).\nb. Die Verläufe werden in Abhängigkeit der Menge betrachtet (1 Punkt). Die Leerkosten sinken linear mit steigender Menge, während die Nutzkosten linear steigen (2 Punkte). Bei einer Menge von 0 entsprechen die Leerkosten den Fixkosten und die Nutzkosten sind 0. Bei der Planmenge entsprechen die Nutzkosten den Fixkosten und die Leerkosten sind 0 (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Planmenge",
+    "pts": 1
+   },
+   {
+    "text": "Istmenge",
+    "pts": 1
+   },
+   {
+    "text": "Fixkosten",
+    "pts": 1
+   },
+   {
+    "text": "Betrachtung in Abhängigkeit der Menge",
+    "pts": 1
+   },
+   {
+    "text": "Leerkosten sinken linear, Nutzkosten steigen linear",
+    "pts": 2
+   },
+   {
+    "text": "Bei Menge 0: Leerkosten = Fixkosten, Nutzkosten = 0; bei Planmenge: Nutzkosten = Fixkosten, Leerkosten = 0",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-002",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Welche der folgenden Aussagen ist falsch?",
+  "explanation": "Musterklausur 2, Frage 4. Beschäftigungsgrad · Fixkosten ergibt die Nutzkosten; Leerkosten = Fixkosten − Nutzkosten (Kursbuch S. 59).",
+  "options": [
+   "Den Anteil der Fixkosten, der durch die Nutzung der Kapazitäten verursacht wird, nennt man Nutzkosten.",
+   "Den Anteil der Fixkosten, der durch die Nichtnutzung von Kapazitäten verursacht wird, nennt man Leerkosten.",
+   "Die Nutzkosten ermitteln sich nach der Formel: Istauslastung/Kapazität · Fixkosten.",
+   "Die Leerkosten ermitteln sich nach der Formel: Beschäftigungsgrad · Fixkosten."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L4-003",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Plankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Welche der folgenden Aussagen ist falsch?",
+  "explanation": "Musterklausur 2, Frage 5. Die Plankostenrechnung unterscheidet sich durch den Zeitbezug (zukunftsbezogen), nicht durch den Umfang der Kosten (das wäre Voll-/Teilkostenrechnung) (Kursbuch S. 53).",
+  "options": [
+   "Istkosten sind Kosten aus der aktuellen oder der zuletzt abgerechneten Periode.",
+   "Normalkosten sind Durchschnittswerte aus vergangenen, bereits abgerechneten Perioden.",
+   "Die Plankostenrechnung unterscheidet sich von den anderen Kostenrechnungsarten durch den Umfang der eingerechneten Kosten.",
+   "Plankosten sind Kosten, die bei Erreichung der Planbeschäftigung entstehen."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L4-004",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "open",
+  "points": 6,
+  "source": "exam",
+  "question": "a. Erläutern Sie die wesentlichen Kennzeichen der flexiblen Plankostenrechnung im Allgemeinen.\nb. Erläutern Sie die Behandlung von fixen und variablen Kosten im Rahmen der flexiblen Plankostenrechnung auf Vollkostenbasis.",
+  "explanation": "Musterklausur 2, Frage 8. Flexible Plankostenrechnung auf Vollkostenbasis (Kursbuch S. 54).",
+  "modelAnswer": "a. Die flexible Plankostenrechnung trennt die Gesamtkosten in ihre fixen und variablen Bestandteile auf (1 Punkt). Durch die damit möglich gewordene Sollkostenkurve kann für jede Istbeschäftigung festgestellt werden, welche Kosten anfallen sollen (1 Punkt). Dabei können einzelne oder mehrere Kostenbestimmungsfaktoren gleichzeitig für die Sollkosten untersucht werden (1 Punkt).\nb. Auf Vollkostenbasis werden die fixen und variablen Kosten nur in der Kostenstellenrechnung (in einen variablen und in einen fixen Plankostenverrechnungssatz) aufgespalten und durch die Gegenüberstellung von Soll- und Istkosten eine Kostenkontrolle durchgeführt (2 Punkte). Der Plankostenverrechnungssatz bleibt – wie in der starren Plankostenrechnung – ein Vollkostensatz (1 Punkt). Alternativ: Die Verrechnung der Plankosten erfolgt in der Kostenträgerrechnung dann aber wieder mit einem Plankostenverrechnungssatz auf Vollkostenbasis, der sich aus der Summe von variablem und fixem Plankostenverrechnungssatz ergibt (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Trennung der Gesamtkosten in fixe und variable Bestandteile",
+    "pts": 1
+   },
+   {
+    "text": "Sollkostenkurve für jede Istbeschäftigung",
+    "pts": 1
+   },
+   {
+    "text": "Einzelne oder mehrere Kostenbestimmungsfaktoren",
+    "pts": 1
+   },
+   {
+    "text": "Aufspaltung nur in der Kostenstellenrechnung, Soll-Ist-Vergleich zur Kostenkontrolle",
+    "pts": 2
+   },
+   {
+    "text": "Plankostenverrechnungssatz bleibt Vollkostensatz (Summe variabler + fixer Satz)",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-005",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "exam",
+  "question": "a. Erläutern Sie die im Zusammenhang mit der Plankostenrechnung verwendeten Begriffe Leerkosten und Nutzkosten.\nb. Geben Sie an, welche Plankostenrechnungsverfahren um die Betrachtung der Leerkosten und Fixkosten ergänzt werden können.\nc. Die Planmenge beträgt 4.000 Stück, die Istmenge 3.200 Stück und die Fixkosten betragen 5.000 €. Ermitteln Sie die Nutzkosten und die Leerkosten.",
+  "explanation": "Musterklausur 2, Frage 9. Leer- und Nutzkosten als Ergänzung zur flexiblen Plankostenrechnung auf Vollkostenbasis und zur Grenzplankostenrechnung (Kursbuch S. 59–60).",
+  "given": "Planmenge 4.000 Stück\nIstmenge 3.200 Stück\nFixkosten 5.000 €",
+  "steps": [
+   "a. Der Teil der Fixkosten, der entsteht, wenn Produktionskapazitäten zwar bereitgestellt, aber bis zur Planbeschäftigung nicht benutzt werden, wird als Leerkosten bezeichnet (2 P). Dementsprechend wird der Teil der Fixkosten, der durch die Auslastung der Kapazität verursacht wird, als Nutzkosten bezeichnet (1 P)",
+   "b. Flexible Plankostenrechnung auf Vollkostenbasis und flexible Plankostenrechnung auf Teilkostenbasis (2 P)",
+   "c. Beschäftigungsgrad = 3.200 / 4.000 = 0,8 (1 P)",
+   "Nutzkosten = 0,8 · 5.000 = 4.000 € (1 P)",
+   "Leerkosten = 5.000 − 4.000 = 1.000 € (1 P)"
+  ],
+  "result": "Nutzkosten 4.000 €; Leerkosten 1.000 €",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Beschäftigungsgrad",
+    "value": 0.8
+   },
+   {
+    "label": "Nutzkosten (€)",
+    "value": 4000.0
+   },
+   {
+    "label": "Leerkosten (€)",
+    "value": 1000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Definition Leerkosten",
+    "pts": 2
+   },
+   {
+    "text": "Definition Nutzkosten",
+    "pts": 1
+   },
+   {
+    "text": "Flexible Plankostenrechnung auf Vollkosten- und auf Teilkostenbasis",
+    "pts": 2
+   },
+   {
+    "text": "Beschäftigungsgrad 0,8",
+    "pts": 1
+   },
+   {
+    "text": "Nutzkosten 4.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Leerkosten 1.000 €",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-006",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Plankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Was gehört nicht zu den Aufgaben der Plankostenrechnung?",
+  "explanation": "Musterklausur 3, Frage 6. Durchschnittskosten vergangener Perioden sind Normalkosten; Aufgaben der Plankostenrechnung sind Wirtschaftlichkeitskontrolle, Abweichungsanalyse und Vorkalkulation (Kursbuch S. 53).",
+  "options": [
+   "Die Verrechnung der Durchschnittskosten bereits abgerechneter Perioden.",
+   "Die Vorkalkulation der betrieblichen Leistungen und der damit verbundenen Kosten.",
+   "Die Ursachenanalyse der Abweichungen zwischen Sollkosten und Istkosten.",
+   "Die Kontrolle der Wirtschaftlichkeit ex post."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L4-007",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Plankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wann wird die Kostenrechnung nach dem Kursbuch zu einem Instrument des Kostenmanagements?",
+  "explanation": "Kostenmanagement umfasst Maßnahmen zur Beeinflussung von Höhe, Struktur und Verlauf der Kosten; die Plankostenrechnung liefert die Grundlage für Abweichungsanalysen und Gegensteuerung (Kursbuch S. 52).",
+  "options": [
+   "Wenn alle Kosten vollständig auf die Kostenträger verrechnet werden.",
+   "Wenn prognostizierte Daten der Zukunft mit tatsächlich eingetretenen Istdaten verglichen werden können.",
+   "Wenn die Gemeinkosten über Prozesskostensätze verrechnet werden.",
+   "Wenn Normalkosten anstelle von Istkosten verwendet werden."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L4-008",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Plankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu Plankosten ist richtig?",
+  "explanation": "Plankosten sind zukunftsbezogen und werden im Voraus aufgrund technischer Berechnungen festgelegt (Kursbuch S. 53).",
+  "options": [
+   "Plankosten sind Durchschnittswerte mehrerer vergangener Perioden.",
+   "Plankosten werden aus den Istkosten der zuletzt abgerechneten Periode abgeleitet.",
+   "Plankosten enthalten ausschließlich variable Kostenbestandteile.",
+   "Plankosten werden im Voraus aufgrund technischer Berechnungen festgelegt und betreffen Verbrauchsmengen sowie Preise für Produktionsfaktoren bei einer prognostizierten Ausbringungsmenge."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L4-009",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Größe kann mittels der Grenzplankostenrechnung über die Kostenträgerrechnung ermittelt und für die Anwendungsbereiche der Deckungsbeitragsrechnung genutzt werden?",
+  "explanation": "Über die Kostenträgerrechnung der Grenzplankostenrechnung können variable Plan-Stückkosten ermittelt werden, die für Programmentscheidungen, Preisuntergrenzen oder Zusatzaufträge auf Plankostenbasis dienen (Kursbuch S. 58).",
+  "options": [
+   "Variable Plan-Stückkosten.",
+   "Fixe Plankostenverrechnungssätze.",
+   "Normaldeckungsbeiträge vergangener Perioden.",
+   "Die Beschäftigungsabweichung je Kostenträger."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L4-010",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Plankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was versteht das Kursbuch unter der Basisplanbeschäftigung?",
+  "explanation": "Basisplanbeschäftigung = für die Planperiode als fix vorausgesetzte Kapazitätsauslastung; bei ihr werden in der starren Plankostenrechnung die Plankosten einmalig bestimmt (Kursbuch S. 53).",
+  "options": [
+   "Die tatsächlich erreichte Beschäftigung der abgelaufenen Periode.",
+   "Die durchschnittliche Beschäftigung der letzten fünf Perioden.",
+   "Die für die Planperiode als fix vorausgesetzte Kapazitätsauslastung (auch Planbeschäftigung genannt).",
+   "Die maximal technisch mögliche Kapazität einer Kostenstelle."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L4-011",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Plankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur starren Plankostenrechnung ist falsch?",
+  "explanation": "Die starre Plankostenrechnung erfolgt stets auf Vollkostenbasis; nur die flexible Plankostenrechnung kann auf Voll- oder Teilkostenbasis erfolgen (Kursbuch S. 53–54).",
+  "options": [
+   "Die gesamten Plankosten werden einmalig bei einer Basisplanbeschäftigung bestimmt.",
+   "Mit ihr ist keine genauere Ursachenbestimmung für Abweichungen möglich.",
+   "Sie verstößt durch die Proportionalisierung der Fixkosten gegen das Verursachungsprinzip.",
+   "Sie kann sowohl auf Vollkostenbasis als auch auf Teilkostenbasis durchgeführt werden."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L4-012",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie wird die flexible Plankostenrechnung auf Teilkostenbasis auch bezeichnet?",
+  "explanation": "Die flexible Plankostenrechnung auf Teilkostenbasis wird als Grenzplankostenrechnung bezeichnet; es werden nur variable Plankosten (Grenzkosten) berücksichtigt (Kursbuch S. 53, 57).",
+  "options": [
+   "Starre Plankostenrechnung",
+   "Grenzplankostenrechnung",
+   "Normalkostenrechnung",
+   "Prozesskostenrechnung"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L4-013",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was versteht man unter den verrechneten Plankosten?",
+  "explanation": "Verrechnete Plankosten = Plankostenverrechnungssatz · Istbeschäftigung; die Sollkosten dagegen = fixe Plankosten + variabler Plankostenverrechnungssatz · Istbeschäftigung (Kursbuch S. 54–55).",
+  "options": [
+   "Die Kosten, die bei einer bestimmten Beschäftigung auf die Kostenträger verrechnet würden (Plankostenverrechnungssatz · Istbeschäftigung).",
+   "Die Kosten, die bei einer bestimmten Beschäftigung anfallen sollten (fixe Plankosten + variabler Satz · Istbeschäftigung).",
+   "Die tatsächlich in der Periode angefallenen Kosten.",
+   "Die Plankosten bei Planbeschäftigung."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L4-014",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie werden die Sollkosten in der flexiblen Plankostenrechnung auf Vollkostenbasis ermittelt?",
+  "explanation": "Sollkosten sind die Kosten, die bei einer bestimmten Beschäftigung anfallen sollten: fixe Plankosten plus variable Plankosten für die Istbeschäftigung (Kursbuch S. 55).",
+  "options": [
+   "Sollkosten = Plankostenverrechnungssatz · Istbeschäftigung",
+   "Sollkosten = Plankostenverrechnungssatz · Planbeschäftigung",
+   "Sollkosten = fixe Plankosten + variabler Plankostenverrechnungssatz · Istbeschäftigung",
+   "Sollkosten = Istkosten − Beschäftigungsabweichung"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L4-015",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Die Plankosten einer Kostenstelle betragen 90.000 € bei einer Planbeschäftigung von 6.000 Stunden. Die Istbeschäftigung liegt bei 5.000 Stunden. Wie hoch sind die verrechneten Plankosten?",
+  "explanation": "Plankostenverrechnungssatz = 90.000 / 6.000 = 15 €/h; verrechnete Plankosten = 15 · 5.000 = 75.000 € (Kursbuch S. 54).",
+  "options": [
+   "90.000 €",
+   "108.000 €",
+   "15 €",
+   "75.000 €"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L4-016",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Fixe Plankosten 36.000 €, variable Plankosten 54.000 €, Planbeschäftigung 6.000 Stunden, Istbeschäftigung 5.000 Stunden. Wie hoch sind die Sollkosten?",
+  "explanation": "Variabler Plankostenverrechnungssatz = 54.000 / 6.000 = 9 €/h; Sollkosten = 36.000 + 9 · 5.000 = 81.000 € (Kursbuch S. 55).",
+  "options": [
+   "75.000 €",
+   "81.000 €",
+   "90.000 €",
+   "45.000 €"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L4-017",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Sollkosten 81.000 €, verrechnete Plankosten 75.000 €, Istkosten 84.000 €. Wie hoch ist die Beschäftigungsabweichung und wie ist sie zu interpretieren?",
+  "explanation": "Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten = 81.000 − 75.000 = 6.000 €; sie ist positiv bei niedrigerer Beschäftigung, da die Sollkostengerade oberhalb der im Nullpunkt startenden Geraden der verrechneten Plankosten verläuft (Kursbuch S. 55–56).",
+  "options": [
+   "6.000 €; bei Unterbeschäftigung ist eine positive Beschäftigungsabweichung zu erwarten, da die Fixkosten nicht vollständig verrechnet werden.",
+   "3.000 €; sie zeigt Kosteneinsparungen gegenüber den Sollkosten.",
+   "9.000 €; sie entspricht der Gesamtabweichung.",
+   "-6.000 €; eine negative Beschäftigungsabweichung ist bei Unterbeschäftigung typisch."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L4-018",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche der folgenden Formeln der flexiblen Plankostenrechnung auf Vollkostenbasis ist falsch?",
+  "explanation": "Istkosten − Sollkosten ist die Verbrauchsabweichung; die Beschäftigungsabweichung ist Sollkosten − verrechnete Plankosten (Kursbuch S. 55).",
+  "options": [
+   "Gesamtabweichung = Istkosten − verrechnete Plankosten",
+   "Verbrauchsabweichung = Istkosten − Sollkosten",
+   "Beschäftigungsabweichung = Istkosten − Sollkosten",
+   "Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L4-019",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "In einer Kostenstelle ergibt sich eine negative Verbrauchsabweichung. Was bedeutet dies?",
+  "explanation": "Die Verbrauchsabweichung ist der nicht durch die Beschäftigung erklärbare Teil der Gesamtabweichung; negativ bedeutet Istkosten < Sollkosten (Kursbuch S. 55–56).",
+  "options": [
+   "Die Beschäftigung lag unter der Planbeschäftigung, sodass Fixkosten nicht gedeckt wurden.",
+   "Die Istkosten liegen über den verrechneten Plankosten.",
+   "Die Planbeschäftigung wurde überschritten, sodass Leerkosten entstanden.",
+   "Es wurden weniger Kosten verursacht, als bei der Istmenge zu erwarten waren; offenbar wurden Kosteneinsparungen realisiert, z. B. günstigerer Einkauf oder weniger Ausschuss."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L4-020",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Warum kann in der Grenzplankostenrechnung keine Beschäftigungsabweichung festgestellt werden?",
+  "explanation": "In der Grenzplankostenrechnung gilt verrechnete Plankosten = variable Sollkosten, daher ist die Beschäftigungsabweichung null und die Gesamtabweichung entspricht der Verbrauchsabweichung (Kursbuch S. 58).",
+  "options": [
+   "Weil die Istkosten stets den Sollkosten entsprechen.",
+   "Weil die verrechneten Plankosten den variablen Sollkosten entsprechen (beide = variabler Plankostenverrechnungssatz · Istbeschäftigung).",
+   "Weil die Fixkosten proportional auf die Istbeschäftigung verteilt werden.",
+   "Weil die Planbeschäftigung in der Grenzplankostenrechnung nicht benötigt wird."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L4-021",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Kritik übt das Kursbuch an der flexiblen Plankostenrechnung auf Vollkostenbasis?",
+  "explanation": "Trotz Trennung in fixe und variable Kosten in der Kostenstelle wird in der Kostenträgerrechnung ein Vollkostensatz verwendet; Vorteil gegenüber der starren Plankostenrechnung sind aber detailliertere Kostenkontrollen (Kursbuch S. 57).",
+  "options": [
+   "Sie ermöglicht keine detailliertere Kostenkontrolle als die starre Plankostenrechnung.",
+   "Sie trennt die Kosten in der Kostenstellenrechnung nicht in fixe und variable Bestandteile.",
+   "Sie verrechnet die fixen Kosten weiter und proportionalisiert sie damit unbotmäßig, sodass sie für dispositive (kurzfristige) Aufgaben nicht geeignet ist.",
+   "Sie kann keine Verbrauchsabweichung ausweisen."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L4-022",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Planbeschäftigung 5.000 Stück, Istbeschäftigung 4.000 Stück, Fixkosten 60.000 €. Wie hoch sind die Leerkosten?",
+  "explanation": "Beschäftigungsgrad = 4.000 / 5.000 = 0,8; Nutzkosten = 0,8 · 60.000 = 48.000 €; Leerkosten = 60.000 − 48.000 = 12.000 € (Kursbuch S. 59–60).",
+  "options": [
+   "48.000 €",
+   "60.000 €",
+   "15.000 €",
+   "12.000 €"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L4-023",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Plankostenrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Nennen und erläutern Sie die drei Aufgaben der Plankostenrechnung und grenzen Sie Plankosten von Ist- und Normalkosten ab.",
+  "explanation": "Aufgaben der Plankostenrechnung und Zeitbezug der Kostenrechnungsarten (Kursbuch S. 52–53).",
+  "modelAnswer": "Aufgaben: 1. Kontrolle der Wirtschaftlichkeit ex post (1 Punkt); 2. Ursachenanalyse der Abweichungen zwischen Sollkosten und Istkosten (1 Punkt); 3. Vorkalkulation der betrieblichen Leistungen und der damit verbundenen Kosten (1 Punkt). Die Plankostenrechnung unterscheidet sich von den anderen Kostenrechnungsarten durch den Zeitbezug: Normalkosten sind Durchschnittswerte aus vergangenen, bereits abgerechneten Perioden (1 Punkt); Istkosten werden aus der aktuellen oder der zuletzt abgerechneten Periode errechnet (1 Punkt); Plankosten sind zukunftsbezogen und werden im Voraus aufgrund technischer Berechnungen für Verbrauchsmengen und Preise bei einer prognostizierten Ausbringungsmenge festgelegt (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Kontrolle der Wirtschaftlichkeit ex post",
+    "pts": 1
+   },
+   {
+    "text": "Ursachenanalyse Soll-Ist-Abweichungen",
+    "pts": 1
+   },
+   {
+    "text": "Vorkalkulation",
+    "pts": 1
+   },
+   {
+    "text": "Normalkosten: Durchschnitt vergangener Perioden",
+    "pts": 1
+   },
+   {
+    "text": "Istkosten: aktuelle/zuletzt abgerechnete Periode",
+    "pts": 1
+   },
+   {
+    "text": "Plankosten: zukunftsbezogen, technische Berechnungen",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-024",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Plankostenrechnung",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Unterscheiden Sie die starre und die flexible Plankostenrechnung. Gehen Sie auf die Kennzeichen beider Verfahren, die möglichen Kostenbasen und die Kritik an der starren Plankostenrechnung ein.",
+  "explanation": "Plankostenrechnungsverfahren (Kursbuch S. 53–54, Abbildung 8).",
+  "modelAnswer": "Kennzeichen der starren Plankostenrechnung ist, dass die gesamten Plankosten bei einer Basisplanbeschäftigung (Ausbringungsmenge, Fertigungsstunden etc.) einmalig bestimmt werden; die Kosten werden nicht in fixe und variable Teile getrennt (2 Punkte). Dagegen reagieren die Sollkosten bei der flexiblen Plankostenrechnung auf Beschäftigungsveränderungen, da die Gesamtkosten in fixe und variable Bestandteile aufgespalten werden und eine Sollkostenkurve für jede Istbeschäftigung existiert (2 Punkte). Die starre Plankostenrechnung erfolgt stets auf Vollkostenbasis, die flexible Plankostenrechnung kann auf Vollkostenbasis oder auf Teilkostenbasis (Grenzplankostenrechnung) erfolgen (2 Punkte). Kritik an der starren Plankostenrechnung: Es ist keine genauere Ursachenbestimmung für Abweichungen möglich, und sie verstößt durch die Proportionalisierung der Fixkosten gegen das Verursachungsprinzip; sie ist folglich für dispositive Aufgaben ungeeignet (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Starr: Plankosten einmalig bei Basisplanbeschäftigung, keine Kostentrennung",
+    "pts": 2
+   },
+   {
+    "text": "Flexibel: Sollkosten reagieren auf Beschäftigung, Trennung fix/variabel",
+    "pts": 2
+   },
+   {
+    "text": "Starr nur Vollkostenbasis; flexibel Voll- oder Teilkostenbasis (Grenzplankostenrechnung)",
+    "pts": 2
+   },
+   {
+    "text": "Kritik starr: keine Ursachenanalyse, Proportionalisierung der Fixkosten, ungeeignet für dispositive Aufgaben",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-025",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Erläutern Sie die drei Abweichungen der flexiblen Plankostenrechnung auf Vollkostenbasis (Formel und Aussagegehalt) und erklären Sie, warum bei Unterbeschäftigung eine positive Beschäftigungsabweichung zu erwarten ist.",
+  "explanation": "Abweichungsanalyse der flexiblen Plankostenrechnung (Kursbuch S. 55–56).",
+  "modelAnswer": "Gesamtabweichung = Istkosten − verrechnete Plankosten; sie zeigt, um wie viel die tatsächlichen Kosten von den auf die Kostenträger verrechneten Kosten abweichen (2 Punkte). Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten; sie erklärt den Teil der Gesamtabweichung, der durch eine veränderte Beschäftigung (Menge) zu erwarten ist (2 Punkte). Verbrauchsabweichung = Istkosten − Sollkosten; sie ist die Abweichung, die nicht auf die Beschäftigung zurückzuführen ist und deren Ursachen (z. B. Preise, Ausschuss, Verbrauch) näher zu analysieren sind (2 Punkte). Bei Unterbeschäftigung ist eine positive Beschäftigungsabweichung zu erwarten, da die Sollkostengerade auf Höhe der fixen Kosten beginnt und mit niedrigerer Steigung (variabler Satz) verläuft als die im Nullpunkt startende Gerade der verrechneten Plankosten (Vollkostensatz); beide schneiden sich erst bei der Planmenge, sodass unterhalb der Planmenge die Sollkosten über den verrechneten Plankosten liegen – die Fixkosten werden nicht vollständig verrechnet (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Gesamtabweichung: Formel und Aussage",
+    "pts": 2
+   },
+   {
+    "text": "Beschäftigungsabweichung: Formel und Aussage",
+    "pts": 2
+   },
+   {
+    "text": "Verbrauchsabweichung: Formel und Aussage",
+    "pts": 2
+   },
+   {
+    "text": "Begründung positive Beschäftigungsabweichung bei Unterbeschäftigung (Geradenverlauf)",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-026",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "Erläutern Sie die Grenzplankostenrechnung: Vorgehen, Unterschied zur flexiblen Plankostenrechnung auf Vollkostenbasis, Abweichungsanalyse sowie Beurteilung und Anwendungsbereiche.",
+  "explanation": "Grenzplankostenrechnung (Kursbuch S. 57–60).",
+  "modelAnswer": "Die Grenzplankostenrechnung ist die flexible Plankostenrechnung auf Teilkostenbasis; sie betrachtet ausschließlich die Grenzkosten bzw. variablen Kosten für die Ermittlung des Plankostenverrechnungssatzes, die Fixkosten spielen für Entscheidungen und Kostenkontrollen keine Rolle (2 Punkte). Vorgehen: variabler Plankostenverrechnungssatz = variable Plankosten / Planbeschäftigung; verrechnete Plankosten = variabler Satz · Istbeschäftigung; variable Sollkosten = variabler Satz · Istbeschäftigung (2 Punkte). Im Unterschied zur flexiblen Plankostenrechnung auf Vollkostenbasis, die die Fixkosten über den Vollkostensatz weiterverrechnet, werden hier keine Fixkosten proportionalisiert (1 Punkt). Da verrechnete Plankosten und variable Sollkosten übereinstimmen, kann keine Beschäftigungsabweichung festgestellt werden; die Gesamtabweichung (variable Istkosten − verrechnete Plankosten) entspricht der Verbrauchsabweichung (variable Istkosten − variable Sollkosten) (2 Punkte). Beurteilung: Es ist eine wirksame Kostenkontrolle möglich; über die Kostenträgerrechnung lassen sich variable Plan-Stückkosten ermitteln, die für die Anwendungsbereiche der Deckungsbeitragsrechnung auf Plankostenbasis genutzt werden können, z. B. Produktions- und Absatzprogramm, kurzfristige Preisuntergrenzen, Zusatzaufträge (2 Punkte). Ergänzend können Nutz- und Leerkosten betrachtet werden (Nutzkosten = Beschäftigungsgrad · Fixkosten, Leerkosten = Fixkosten − Nutzkosten) (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Definition: flexible PKR auf Teilkostenbasis, nur variable Kosten/Grenzkosten",
+    "pts": 2
+   },
+   {
+    "text": "Vorgehen: variabler Satz, verrechnete Plankosten, variable Sollkosten",
+    "pts": 2
+   },
+   {
+    "text": "Unterschied zur Vollkostenbasis: keine Proportionalisierung der Fixkosten",
+    "pts": 1
+   },
+   {
+    "text": "Keine Beschäftigungsabweichung, Gesamtabweichung = Verbrauchsabweichung",
+    "pts": 2
+   },
+   {
+    "text": "Beurteilung: wirksame Kostenkontrolle, variable Plan-Stückkosten für DB-Rechnung",
+    "pts": 2
+   },
+   {
+    "text": "Ergänzung Nutz-/Leerkosten",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-027",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Für eine Fertigungskostenstelle liegen folgende Periodenwerte vor: Planbeschäftigung 2.500 Stunden; Plankosten 100.000 €, davon fix 40.000 € und variabel 60.000 €; Istbeschäftigung 2.000 Stunden; Istkosten 92.000 €.\na. Ermitteln Sie den variablen, den fixen und den gesamten Plankostenverrechnungssatz.\nb. Ermitteln Sie die verrechneten Plankosten und die Sollkosten.\nc. Ermitteln Sie Gesamt-, Verbrauchs- und Beschäftigungsabweichung.",
+  "explanation": "Vorgehen der flexiblen Plankostenrechnung auf Vollkostenbasis analog zum Kursbuch-Beispiel (Kursbuch S. 54–56).",
+  "given": "Planbeschäftigung 2.500 h\nfixe Plankosten 40.000 €, variable Plankosten 60.000 €\nIstbeschäftigung 2.000 h\nIstkosten 92.000 €",
+  "steps": [
+   "a. Variabler Plankostenverrechnungssatz = 60.000 / 2.500 = 24 €/h; fixer Satz = 40.000 / 2.500 = 16 €/h; Plankostenverrechnungssatz = 24 + 16 = 40 €/h (2 P)",
+   "b. Verrechnete Plankosten = 40 · 2.000 = 80.000 € (1 P)",
+   "Sollkosten = 40.000 + 24 · 2.000 = 88.000 € (1 P)",
+   "c. Gesamtabweichung = 92.000 − 80.000 = 12.000 € (1 P)",
+   "Verbrauchsabweichung = 92.000 − 88.000 = 4.000 € (1 P)",
+   "Beschäftigungsabweichung = 88.000 − 80.000 = 8.000 € (1 P)",
+   "Kontrolle: 4.000 + 8.000 = 12.000 € = Gesamtabweichung (1 P)"
+  ],
+  "result": "Verrechnete Plankosten 80.000 €; Sollkosten 88.000 €; Gesamtabweichung 12.000 €; Verbrauchsabweichung 4.000 €; Beschäftigungsabweichung 8.000 €",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Plankostenverrechnungssatz (€/h)",
+    "value": 40.0
+   },
+   {
+    "label": "Verrechnete Plankosten (€)",
+    "value": 80000.0
+   },
+   {
+    "label": "Sollkosten (€)",
+    "value": 88000.0
+   },
+   {
+    "label": "Gesamtabweichung (€)",
+    "value": 12000.0
+   },
+   {
+    "label": "Verbrauchsabweichung (€)",
+    "value": 4000.0
+   },
+   {
+    "label": "Beschäftigungsabweichung (€)",
+    "value": 8000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Verrechnungssätze",
+    "pts": 2
+   },
+   {
+    "text": "Verrechnete Plankosten",
+    "pts": 1
+   },
+   {
+    "text": "Sollkosten",
+    "pts": 1
+   },
+   {
+    "text": "Gesamtabweichung",
+    "pts": 1
+   },
+   {
+    "text": "Verbrauchsabweichung",
+    "pts": 1
+   },
+   {
+    "text": "Beschäftigungsabweichung",
+    "pts": 1
+   },
+   {
+    "text": "Kontrolle der Aufspaltung",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-028",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "Planbeschäftigung 4.000 Stück, fixe Plankosten 120.000 €, variable Plankosten 200.000 €, Istbeschäftigung 3.200 Stück.\na. Ermitteln Sie Sollkosten und verrechnete Plankosten.\nb. Ermitteln Sie die Beschäftigungsabweichung und interpretieren Sie ihr Vorzeichen.\nc. Zeigen Sie, dass die Beschäftigungsabweichung den Leerkosten entspricht.",
+  "explanation": "Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten; sie entspricht dem nicht verrechneten Fixkostenanteil (Leerkosten) (Kursbuch S. 55–56, 59).",
+  "given": "Planbeschäftigung 4.000 St.\nfixe Plankosten 120.000 €, variable Plankosten 200.000 €\nIstbeschäftigung 3.200 St.",
+  "steps": [
+   "a. Variabler Satz = 200.000 / 4.000 = 50 €/St.; fixer Satz = 120.000 / 4.000 = 30 €/St. (1 P)",
+   "Sollkosten = 120.000 + 50 · 3.200 = 280.000 €; verrechnete Plankosten = 80 · 3.200 = 256.000 € (2 P)",
+   "b. Beschäftigungsabweichung = 280.000 − 256.000 = 24.000 €; positiv, da bei Unterbeschäftigung die Fixkosten nicht vollständig verrechnet werden (2 P)",
+   "c. Leerkosten = (1 − 3.200/4.000) · 120.000 = 0,2 · 120.000 = 24.000 € = Beschäftigungsabweichung (1 P)"
+  ],
+  "result": "Beschäftigungsabweichung 24.000 €",
+  "numeric": 24000.0,
+  "subResults": [
+   {
+    "label": "Sollkosten (€)",
+    "value": 280000.0
+   },
+   {
+    "label": "Verrechnete Plankosten (€)",
+    "value": 256000.0
+   },
+   {
+    "label": "Beschäftigungsabweichung (€)",
+    "value": 24000.0
+   },
+   {
+    "label": "Leerkosten (€)",
+    "value": 24000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Verrechnungssätze",
+    "pts": 1
+   },
+   {
+    "text": "Sollkosten und verrechnete Plankosten",
+    "pts": 2
+   },
+   {
+    "text": "Beschäftigungsabweichung mit Interpretation",
+    "pts": 2
+   },
+   {
+    "text": "Übereinstimmung mit Leerkosten",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-029",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.2 Flexible Plankostenrechnung auf Vollkostenbasis",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "Planbeschäftigung 10.000 Stück, variable Plankosten 250.000 €, fixe Plankosten 80.000 €. In der Periode wurden 11.000 Stück gefertigt; die Istkosten betragen 366.000 €.\na. Ermitteln Sie die Sollkosten.\nb. Ermitteln Sie die Verbrauchsabweichung und interpretieren Sie sie.\nc. Ermitteln Sie die Beschäftigungsabweichung und erläutern Sie ihr Vorzeichen.",
+  "explanation": "Verbrauchsabweichung = Istkosten − Sollkosten; bei Überbeschäftigung ist die Beschäftigungsabweichung negativ (Kursbuch S. 55–56).",
+  "given": "Planbeschäftigung 10.000 St.\nvariable Plankosten 250.000 €, fixe Plankosten 80.000 €\nIstbeschäftigung 11.000 St.\nIstkosten 366.000 €",
+  "steps": [
+   "a. Variabler Satz = 250.000 / 10.000 = 25 €/St.; Sollkosten = 80.000 + 25 · 11.000 = 355.000 € (2 P)",
+   "b. Verbrauchsabweichung = 366.000 − 355.000 = 11.000 €; positiv: Es wurden mehr Kosten verursacht als bei der Istmenge zu erwarten, Ursachen (Preise, Verbrauch, Ausschuss) sind zu analysieren (2 P)",
+   "c. Verrechnete Plankosten = (25 + 8) · 11.000 = 363.000 €; Beschäftigungsabweichung = 355.000 − 363.000 = -8.000 €; negativ, da bei Überbeschäftigung mehr Fixkosten verrechnet werden als geplant (2 P)"
+  ],
+  "result": "Verbrauchsabweichung 11.000 €; Beschäftigungsabweichung -8.000 €",
+  "numeric": 11000.0,
+  "subResults": [
+   {
+    "label": "Sollkosten (€)",
+    "value": 355000.0
+   },
+   {
+    "label": "Verbrauchsabweichung (€)",
+    "value": 11000.0
+   },
+   {
+    "label": "Beschäftigungsabweichung (€)",
+    "value": -8000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Sollkosten",
+    "pts": 2
+   },
+   {
+    "text": "Verbrauchsabweichung mit Interpretation",
+    "pts": 2
+   },
+   {
+    "text": "Beschäftigungsabweichung mit Vorzeichenerklärung",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-030",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Die Planbeschäftigung einer Kostenstelle beträgt 12.000 Stunden, die Fixkosten 180.000 €.\na. Ermitteln Sie Beschäftigungsgrad, Nutzkosten und Leerkosten bei einer Istbeschäftigung von 9.000 Stunden.\nb. Ermitteln Sie die gleichen Größen bei einer Istbeschäftigung von 10.800 Stunden.\nc. Erläutern Sie, welche Annahme der Nutz-/Leerkostenbetrachtung zugrunde liegt und welche Kritik daran geübt wird.",
+  "explanation": "Nutzkosten = Beschäftigungsgrad · Fixkosten, Leerkosten = Fixkosten − Nutzkosten (Kursbuch S. 59–60).",
+  "given": "Planbeschäftigung 12.000 h\nFixkosten 180.000 €\nIstbeschäftigung 9.000 h bzw. 10.800 h",
+  "steps": [
+   "a. Beschäftigungsgrad = 9.000 / 12.000 = 0,75 (1 P); Nutzkosten = 0,75 · 180.000 = 135.000 € (1 P); Leerkosten = 180.000 − 135.000 = 45.000 € (1 P)",
+   "b. Beschäftigungsgrad = 10.800 / 12.000 = 0,90 (1 P); Nutzkosten = 0,90 · 180.000 = 162.000 € (1 P); Leerkosten = 180.000 − 162.000 = 18.000 € (1 P)",
+   "c. Annahme: Die Fixkosten sind gleichmäßig von der Planmenge zu tragen; so wird verdeutlicht, welcher Teil der Fixkosten durch die Istmenge nicht getragen wird. Kritik: Auch hier trifft die Kritik an der proportionalen Verteilung der Fixkosten zu (2 P)"
+  ],
+  "result": "Bei 9.000 h: Nutzkosten 135.000 €, Leerkosten 45.000 €; bei 10.800 h: Nutzkosten 162.000 €, Leerkosten 18.000 €",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Nutzkosten bei 9.000 h (€)",
+    "value": 135000.0
+   },
+   {
+    "label": "Leerkosten bei 9.000 h (€)",
+    "value": 45000.0
+   },
+   {
+    "label": "Nutzkosten bei 10.800 h (€)",
+    "value": 162000.0
+   },
+   {
+    "label": "Leerkosten bei 10.800 h (€)",
+    "value": 18000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Beschäftigungsgrad, Nutz- und Leerkosten Fall a",
+    "pts": 3
+   },
+   {
+    "text": "Beschäftigungsgrad, Nutz- und Leerkosten Fall b",
+    "pts": 3
+   },
+   {
+    "text": "Annahme und Kritik",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L4-031",
+  "course": "BKLR02",
+  "lesson": 4,
+  "topic": "4.3 Grenzplankostenrechnung",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Planbeschäftigung 5.000 Stunden, variable Plankosten 150.000 €, fixe Plankosten 90.000 €. Istbeschäftigung 4.200 Stunden, variable Istkosten 131.000 €, fixe Istkosten 90.000 €.\na. Führen Sie die Abweichungsanalyse nach der Grenzplankostenrechnung durch (variabler Plankostenverrechnungssatz, verrechnete Plankosten, variable Sollkosten, Abweichung).\nb. Führen Sie zum Vergleich die Abweichungsanalyse nach der flexiblen Plankostenrechnung auf Vollkostenbasis durch.\nc. Erläutern Sie den Unterschied der Ergebnisse.",
+  "explanation": "Grenzplankostenrechnung: verrechnete Plankosten = variable Sollkosten, daher keine Beschäftigungsabweichung; Gesamtabweichung = Verbrauchsabweichung (Kursbuch S. 57–58).",
+  "given": "Planbeschäftigung 5.000 h\nvariable Plankosten 150.000 €, fixe Plankosten 90.000 €\nIstbeschäftigung 4.200 h\nvariable Istkosten 131.000 €, fixe Istkosten 90.000 €",
+  "steps": [
+   "a. Variabler Plankostenverrechnungssatz = 150.000 / 5.000 = 30 €/h (1 P)",
+   "Verrechnete Plankosten = variable Sollkosten = 30 · 4.200 = 126.000 € (1 P)",
+   "Gesamtabweichung = Verbrauchsabweichung = 131.000 − 126.000 = 5.000 €; Beschäftigungsabweichung = 0 (2 P)",
+   "b. Plankostenverrechnungssatz = 30 + 90.000/5.000 = 48 €/h; verrechnete Plankosten = 48 · 4.200 = 201.600 € (1 P)",
+   "Sollkosten = 90.000 + 30 · 4.200 = 216.000 €; Istkosten gesamt = 221.000 € (1 P)",
+   "Gesamtabweichung = 221.000 − 201.600 = 19.400 €; Verbrauchsabweichung = 221.000 − 216.000 = 5.000 €; Beschäftigungsabweichung = 216.000 − 201.600 = 14.400 € (2 P)",
+   "c. Die Verbrauchsabweichung ist in beiden Verfahren identisch (5.000 €). Auf Vollkostenbasis entsteht zusätzlich eine Beschäftigungsabweichung von 14.400 €, weil die Fixkosten proportionalisiert und bei Unterbeschäftigung nicht vollständig verrechnet werden; die Grenzplankostenrechnung verrechnet keine Fixkosten und weist daher keine Beschäftigungsabweichung aus (2 P)"
+  ],
+  "result": "Grenzplankostenrechnung: Verbrauchsabweichung = Gesamtabweichung = 5.000 €; Vollkostenbasis zusätzlich Beschäftigungsabweichung 14.400 €",
+  "numeric": 5000.0,
+  "subResults": [
+   {
+    "label": "Variabler Plankostenverrechnungssatz (€/h)",
+    "value": 30.0
+   },
+   {
+    "label": "Verrechnete Plankosten Grenzplankostenrechnung (€)",
+    "value": 126000.0
+   },
+   {
+    "label": "Verbrauchsabweichung (€)",
+    "value": 5000.0
+   },
+   {
+    "label": "Verrechnete Plankosten Vollkostenbasis (€)",
+    "value": 201600.0
+   },
+   {
+    "label": "Sollkosten Vollkostenbasis (€)",
+    "value": 216000.0
+   },
+   {
+    "label": "Beschäftigungsabweichung Vollkostenbasis (€)",
+    "value": 14400.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Variabler Plankostenverrechnungssatz",
+    "pts": 1
+   },
+   {
+    "text": "Verrechnete Plankosten = variable Sollkosten",
+    "pts": 1
+   },
+   {
+    "text": "Verbrauchsabweichung Grenzplankostenrechnung, keine Beschäftigungsabweichung",
+    "pts": 2
+   },
+   {
+    "text": "Vollkostensatz und verrechnete Plankosten",
+    "pts": 1
+   },
+   {
+    "text": "Sollkosten und Istkosten gesamt",
+    "pts": 1
+   },
+   {
+    "text": "Drei Abweichungen Vollkostenbasis",
+    "pts": 2
+   },
+   {
+    "text": "Erläuterung des Unterschieds",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L5-001",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Der erzielbare Preis für ein Produkt beträgt 699 € und das Unternehmen möchte eine Umsatzrendite von 16 % erwirtschaften. Welcher Wert ergibt sich dann für die Allowable Costs?",
+  "explanation": "Musterklausur 1, Frage 6. Allowable Costs = erzielbarer Preis − Zielrendite = 699 − 0,16 · 699 = 699 − 111,84 = 587,16 € (Kursbuch S. 67).",
+  "options": [
+   "587,16",
+   "683",
+   "16",
+   "810,84"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L5-002",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.2 Life Cycle Costing",
+  "type": "open",
+  "points": 10,
+  "source": "exam",
+  "question": "Erläutern Sie den Hintergrund für die Entwicklung des Life Cycle Costings.",
+  "explanation": "Musterklausur 1, Frage 10. Grundlagen des Life Cycle Costing (Kursbuch S. 70).",
+  "modelAnswer": "Im Zuge der Globalisierung und fortschreitender technologischer Entwicklungen haben sich der Wettbewerbsdruck und die Kundenanforderungen für viele Unternehmen deutlich erhöht (2 Punkte). Die Entwicklung von Innovationen ist mehr denn je Voraussetzung für den Aufbau und Erhalt von Wettbewerbsvorteilen (2 Punkte). In der Folge sind die Kosten im Bereich Forschung und Entwicklung sowie für die Gewinnung und Bindung von Kunden oftmals beträchtlich gestiegen (2 Punkte). Aus Unternehmenssicht wird daher eine Erfolgsrechnung notwendig, die periodenübergreifend die unterschiedliche Entwicklung der Kosten in Niveau, Struktur und Verlauf während der gesamten Lebensdauer eines Analyseobjekts erfasst (2 Punkte). Diese Anforderung kann die traditionelle periodenbezogene Kostenrechnung gerade nicht erfüllen. Insofern bedurfte es eines weiteren Instruments der Kostenrechnung, was zur Etablierung des Life Cycle Costings führte (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Globalisierung/Technologie: erhöhter Wettbewerbsdruck und Kundenanforderungen",
+    "pts": 2
+   },
+   {
+    "text": "Innovationen als Voraussetzung für Wettbewerbsvorteile",
+    "pts": 2
+   },
+   {
+    "text": "Gestiegene Kosten für F&E sowie Kundengewinnung/-bindung",
+    "pts": 2
+   },
+   {
+    "text": "Bedarf einer periodenübergreifenden Erfolgsrechnung (Niveau, Struktur, Verlauf)",
+    "pts": 2
+   },
+   {
+    "text": "Traditionelle periodenbezogene Kostenrechnung kann dies nicht leisten → Life Cycle Costing",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L5-003",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Ein Zielkostenindex kleiner 1 bedeutet, dass…",
+  "explanation": "Musterklausur 2, Frage 1. Zielkostenindex = Nutzenanteil / Kostenanteil; ein Wert unter 1 bedeutet, dass die Komponente gegenüber der Idealforderung zu aufwendig ist (Zielkostenlücke) (Kursbuch S. 69).",
+  "options": [
+   "Maßnahmen ergriffen werden sollten, um gegebenenfalls eine Funktionsverbesserung zu erreichen.",
+   "die Komponente „zu aufwendig“ ist.",
+   "die Komponente „zu einfach“ ist.",
+   "der Ressourceneinsatz für eine Komponente genau der Gewichtung des Kundennutzens entspricht."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L5-004",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Wie bewerten Sie nachfolgende Komponenten im Zuge der Zielkostenrechnung?\nKomponente | Kundennutzen [%] | Kostenanteil der Komponente [%]\nK1 | 12,00 % | 9,00 %\nK2 | 7,50 % | 6,00 %",
+  "explanation": "Musterklausur 2, Frage 6. Die Tabelle war in der PDF-Extraktion nicht enthalten; die Werte wurden passend zur Musterlösung rekonstruiert. Zielkostenindex K1 = 12,00/9,00 = 1,33 > 1 und K2 = 7,50/6,00 = 1,25 > 1, also beide Komponenten „zu einfach“ (Kursbuch S. 69).",
+  "options": [
+   "K1: zu einfach; K2: zu einfach",
+   "K1: zu aufwendig; K2: zu einfach",
+   "K1: zu einfach; K2: zu aufwendig",
+   "K1: zu aufwendig; K2: zu aufwendig"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L5-005",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Wie bewerten Sie nachfolgende Komponenten im Zuge der Zielkostenrechnung?\nKomponente | Kundennutzen [%] | Kostenanteil der Komponente [%]\nK1 | 11,50 % | 10,00 %\nK2 | 5,00 % | 8,50 %",
+  "explanation": "Musterklausur 3, Frage 3. Zielkostenindex K1 = 11,50/10,00 = 1,15 > 1 (zu einfach); K2 = 5,00/8,50 = 0,59 < 1 (zu aufwendig) (Kursbuch S. 69).",
+  "options": [
+   "K1: zu aufwendig; K2: zu aufwendig",
+   "K1: zu einfach; K2: zu aufwendig",
+   "K1: zu aufwendig; K2: zu einfach",
+   "K1: zu einfach; K2: zu einfach"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L5-006",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Der erzielbare Preis für ein Produkt beträgt 499 € und das Unternehmen möchte eine Umsatzrendite von 15 % erwirtschaften. Welcher Wert ergibt sich dann für die Allowable Costs?",
+  "explanation": "Musterklausur 3, Frage 7. Allowable Costs = 499 − 0,15 · 499 = 499 − 74,85 = 424,15 € (Kursbuch S. 67).",
+  "options": [
+   "573,85",
+   "474",
+   "424,15",
+   "15"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L5-007",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Kostenverteilung im Produktlebenszyklus, die dem Target Costing zugrunde liegt, ist falsch?",
+  "explanation": "Der Kostenanfall liegt vornehmlich in der Produktionsphase; festgelegt werden die Kosten aber schon in der Entwicklung, weshalb spätere Maßnahmen tendenziell wirkungslos bleiben (Kursbuch S. 64–65).",
+  "options": [
+   "Der Kostenanfall liegt vornehmlich in der Entwicklungs- und Konstruktionsphase.",
+   "Große Teile der Kosten eines Produkts stehen bereits fest, bevor es in den Markt eintritt.",
+   "Die Beeinflussbarkeit der Kosten sinkt stetig im Laufe der Produktlebenszeit.",
+   "Zu Beginn der Produktionsphase ist der Großteil der Kosten bereits festgelegt."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L5-008",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "In welchen Bereichen wird Target Costing laut Kursbuch vor allem eingesetzt?",
+  "explanation": "Einsatzschwerpunkte sind Automobilindustrie, Werkzeugmaschinenbau, Elektronik und die Massenfertigung, da dort Entwicklungsentscheidungen dauerhafte Kostenwirkungen haben (Kursbuch S. 66).",
+  "options": [
+   "Ausschließlich in Dienstleistungsunternehmen mit kurzen Produktlebenszyklen.",
+   "Vor allem im Handel, da dort keine Entwicklungsphase existiert.",
+   "In Industriezweigen mit komplexen, technisch anspruchsvollen Produkten (Automobil, Werkzeugmaschinenbau, Elektronik) sowie in der Massenfertigung.",
+   "Nur bei Einzelfertigung mit häufigen Modellwechseln."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L5-009",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Methode nennt das Kursbuch für den ersten Schritt des Target Costing, die Bestimmung der Funktions-/Eigenschaftsstruktur und der Preisbereitschaft?",
+  "explanation": "Über Befragung von Experten und Kunden, z. B. mittels Conjoint Measurement, werden Produktanforderungen, Eigenschaften und Preisbereitschaft erhoben; Ergebnis ist eine Gewichtung der Produktfunktionen (Kursbuch S. 66).",
+  "options": [
+   "Simplexverfahren",
+   "Differenzen-Quotienten-Verfahren",
+   "Betriebsabrechnungsbogen",
+   "Conjoint Measurement (Conjoint-Analyse)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L5-010",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Die Preis-Absatz-Funktion lautet: Menge = 3.000 − 6 · Preis. Wie hoch ist der umsatzmaximale Preis?",
+  "explanation": "Umsatz = Preis · (3.000 − 6 · Preis) = 3.000 · Preis − 6 · Preis²; Umsatz' = 3.000 − 12 · Preis = 0 → Preis = 250 € (Kursbuch S. 66–67).",
+  "options": [
+   "500 €",
+   "250 €",
+   "3.000 €",
+   "125 €"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L5-011",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Der umsatzmaximale Preis beträgt 250 €, die gewünschte Umsatzrendite 18 %. Wie hoch sind die Allowable Costs?",
+  "explanation": "Allowable Costs = 250 − 18 % · 250 = 250 − 45 = 205 € (Kursbuch S. 67).",
+  "options": [
+   "45 €",
+   "211,86 €",
+   "295 €",
+   "205 €"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L5-012",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was versteht man unter Drifting Costs?",
+  "explanation": "Drifting Costs sind das Ergebnis der Kostenschätzung der Produktkomponenten (Schritt 5) auf Basis des aktuellen Technologiestands (Kursbuch S. 68).",
+  "options": [
+   "Die auf Basis des aktuell vorhandenen Technologiestands geschätzten Herstellkosten der Produktkomponenten.",
+   "Die vom Markt erlaubten Kosten nach Abzug der Zielrendite.",
+   "Die kurzfristig erreichbaren Kostenziele für Komponenten mit Zielkostenlücke.",
+   "Die Kosten der Nachsorgephase eines Produkts."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L5-013",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Die Drifting Costs einer Komponente betragen 36 €, die Summe der Drifting Costs aller Komponenten 240 €. Wie hoch ist der Kostenanteil der Komponente?",
+  "explanation": "Kostenanteil = Drifting Costs der Komponente / Summe der Drifting Costs = 36 / 240 = 15 % (Kursbuch S. 68).",
+  "options": [
+   "6,67 %",
+   "36 %",
+   "15 %",
+   "85 %"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L5-014",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Die gesamten Allowable Costs betragen 216 €. Eine Komponente hat einen Nutzenanteil von 25 %. Wie hoch sind die Allowable Costs dieser Komponente?",
+  "explanation": "Allowable Costs der Komponente = Nutzenanteil · gesamte Allowable Costs = 0,25 · 216 = 54 € (Kursbuch S. 68).",
+  "options": [
+   "864 €",
+   "54 €",
+   "191 €",
+   "162 €"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L5-015",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Für die Komponente Sohle eines Wanderschuhs wurden ein Nutzenanteil von 40 % und ein Kostenanteil von 35 % ermittelt. Wie ist der Zielkostenindex zu interpretieren?",
+  "explanation": "Zielkostenindex = Nutzenanteil / Kostenanteil = 40 % / 35 % = 1,14 > 1 → Komponente ggf. zu einfach, Funktionsverbesserung prüfen (Kursbuch S. 69).",
+  "options": [
+   "Der Zielkostenindex beträgt 1,14; die Komponente ist gegebenenfalls zu einfach gestaltet und könnte – auch unter Zugestehung etwas höherer Kosten – noch verbessert werden.",
+   "Der Zielkostenindex beträgt 0,88; die Komponente ist zu aufwendig und weist eine Zielkostenlücke auf.",
+   "Der Zielkostenindex beträgt 1,14; die Drifting Costs der Sohle müssen dringend gesenkt werden.",
+   "Der Zielkostenindex beträgt 5; die Komponente entspricht der Idealforderung."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L5-016",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was sind Target Costs im Sinne des Kursbuchs?",
+  "explanation": "Für Komponenten mit Zielkostenindex < 1 außerhalb des Toleranzbereichs werden Target Costs als kurzfristig erreichbare Werte definiert und Maßnahmen ergriffen; Ziel ist die Annäherung an die Allowable Costs (Kursbuch S. 70).",
+  "options": [
+   "Die vom Markt maximal erlaubten Kosten des Gesamtprodukts.",
+   "Die geschätzten Herstellkosten auf Basis des aktuellen Technologiestands.",
+   "Kurzfristig erreichbare Kostenwerte für Komponenten mit Zielkostenlücke, mit denen nach und nach eine Annäherung an die Allowable Costs erreicht werden soll.",
+   "Die Kosten, die dem Kundennutzen exakt entsprechen (Zielkostenindex = 1)."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L5-017",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Bewertung des Target Costing ist falsch?",
+  "explanation": "Target Costing ist ein Vollkostenansatz und letztlich statisch: Kundennutzen und Kostenaufspaltung gelten genau genommen nur zum Planungszeitpunkt (Kursbuch S. 70).",
+  "options": [
+   "Target Costing ist ein dynamischer Teilkostenansatz, der Änderungen des Kundennutzens im Zeitablauf laufend abbildet.",
+   "Die tief gegliederte Transparenz übt Kostendruck auf die für die Komponenten verantwortlichen Mitarbeiter aus.",
+   "Inexakte Erkenntnisse über Markt und Kunden können in einem frühen Planungsstadium zu überproportionalen Fehleinschätzungen führen.",
+   "Als Vollkostenansatz beinhaltet Target Costing die damit verbundenen Probleme."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K2-L5-018",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.2 Life Cycle Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "In welche Phasen unterteilt das Kursbuch den Produktlebenszyklus im Rahmen des Product Life Cycle Costing?",
+  "explanation": "Die Lebensphasen eines Produkts können in den Entstehungs- (Vorlauf), den Markt- und den Nachsorgezyklus (Nachlauf) unterteilt werden (Kursbuch S. 71, Abbildung 14).",
+  "options": [
+   "Einführung, Wachstum, Reife und Sättigung",
+   "Entstehungszyklus, Marktzyklus und Nachsorgezyklus",
+   "Planungs-, Produktions- und Vertriebsphase",
+   "Vorlaufphase und Hauptphase"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K2-L5-019",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.2 Life Cycle Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Faustregel nennt das Kursbuch zum Zusammenhang zwischen frühen und späten Kosten im Produktlebenszyklus?",
+  "explanation": "Faustregel: 1 Geldeinheit in F&E/Produktdesign → bis zu 10 Geldeinheiten Einsparung in späteren Perioden (Kursbuch S. 71).",
+  "options": [
+   "Jede in der Nachsorgephase eingesparte Geldeinheit erhöht den Gewinn der Marktphase um zehn Geldeinheiten.",
+   "Die Kosten der Entstehungsphase dürfen höchstens zehn Prozent der Lebenszykluskosten betragen.",
+   "Eine Geldeinheit in der Marktphase spart zehn Geldeinheiten in der Entwicklung.",
+   "Eine zusätzliche Geldeinheit in Forschung und Entwicklung oder Produktdesign kann in späteren Perioden zu Einsparungen von bis zu zehn Geldeinheiten führen."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K2-L5-020",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.2 Life Cycle Costing",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum Life Cycle Costing ist falsch?",
+  "explanation": "Vorlaufkosten werden in der klassischen Kostenrechnung produktunabhängig als Gemeinkosten verbucht; für das Life Cycle Costing sind erhebliche Zusatzbuchungen nötig (Kursbuch S. 72).",
+  "options": [
+   "Product-Life-Cycle-Rechnungen müssen als Sonderrechnungen geführt werden.",
+   "Bei langen Planungsperioden müssen zukünftige Ein- und Auszahlungen wie bei Investitionsentscheidungen abgezinst werden.",
+   "Vorlaufkosten wie F&E-Aufwendungen werden in der klassischen Kostenrechnung den einzelnen Produkten direkt zugerechnet, sodass keine Zusatzbuchungen nötig sind.",
+   "Nachteile sind der Aufwand, die fehlende Standardisierbarkeit der Lebenszyklusphasen und die Prognoseunsicherheit."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K2-L5-021",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Erläutern Sie den Hintergrund und die Grundidee des Target Costing. Gehen Sie dabei auf die Kostenverteilung im Produktlebenszyklus, die Folgen für das Kostenmanagement und die typischen Einsatzbereiche ein.",
+  "explanation": "Grundlagen des Target Costing (Kursbuch S. 64–66).",
+  "modelAnswer": "Empirische Untersuchungen (bereits Anfang der 1970er-Jahre bei British Aerospace) zeigen, dass große Teile der Kosten eines Produkts bereits feststehen, bevor es in den Markt eintritt (2 Punkte). Die Beeinflussbarkeit der Kosten sinkt stetig im Laufe der Produktlebenszeit, während die Festlegung der Kosten ansteigt; der Kostenanfall liegt dagegen vornehmlich in der Produktionsphase, zu deren Beginn der Großteil der Kosten schon determiniert ist (2 Punkte). Folge für das Kostenmanagement: Alle erst in der Produktionsphase einsetzenden, auf Voll- oder Teilkostenrechnung aufbauenden Maßnahmen zur Beeinflussung der Kosten bleiben tendenziell wirkungslos (1 Punkt). Daraus leiteten vor allem japanische Unternehmen ab, dass Kostenziele für die späteren Herstellkosten bereits in der Entwicklungs- und Konstruktionsphase formuliert werden sollten – marktorientiert, ausgehend vom am Markt erzielbaren Preis (2 Punkte). Einsatz vor allem bei komplexen, technisch anspruchsvollen Produkten (Automobilindustrie, Werkzeugmaschinenbau, Elektronik) sowie in der Massenfertigung, wo Entwicklungsentscheidungen dauerhafte Kostenwirkungen haben (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Großteil der Kosten steht vor Markteintritt fest (British Aerospace)",
+    "pts": 2
+   },
+   {
+    "text": "Beeinflussbarkeit sinkt, Festlegung steigt, Kostenanfall in Produktionsphase",
+    "pts": 2
+   },
+   {
+    "text": "Spätere Maßnahmen des Kostenmanagements wirkungslos",
+    "pts": 1
+   },
+   {
+    "text": "Kostenziele bereits in Entwicklung/Konstruktion, marktorientiert (japanische Unternehmen)",
+    "pts": 2
+   },
+   {
+    "text": "Einsatzbereiche",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L5-022",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "Beschreiben Sie den idealtypischen Ablauf des Target Costing in acht Schritten und erläutern Sie kurz den Inhalt jedes Schritts.",
+  "explanation": "Ablauf des Target Costing in acht Schritten (Kursbuch S. 66–70).",
+  "modelAnswer": "1. Bestimmung der Funktions-/Eigenschaftsstruktur des Produkts: Erhebung der Anforderungen und Preisbereitschaft durch Experten-/Kundenbefragung (z. B. Conjoint Measurement), Ergebnis ist eine Gewichtung der Produktfunktionen (1 Punkt). 2. Ermittlung der Preis-Absatz-Funktion und daraus des umsatzmaximalen Preises (Nullsetzen der ersten Ableitung der Umsatzfunktion) (1 Punkt). 3. Ermittlung der Allowable Costs: vom prognostizierten Preis wird die Zielrendite (Umsatzrendite) abgezogen (1 Punkt). 4. Entwicklung eines Rohentwurfs und Identifikation der Produktkomponenten mit ihrem Beitrag zu den Funktionen (1 Punkt). 5. Kostenschätzung der Produktkomponenten auf Basis des aktuellen Technologiestands (Drifting Costs) und Bestimmung der Kostenanteile (1 Punkt). 6. Gewichtung der Produktkomponenten nach ihrem Nutzenanteil und Ermittlung der Allowable Costs je Komponente (Nutzenanteil · gesamte Allowable Costs) (1 Punkt). 7. Berechnung eines komponentenspezifischen Zielkostenindexes = Nutzenanteil / Kostenanteil; Idealwert 1, < 1 zu aufwendig (Zielkostenlücke), > 1 ggf. zu einfach (2 Punkte). 8. Erstellung eines Zielkostendiagramms: Komponenten außerhalb des Toleranzbereichs mit Index < 1 erfordern eine Reduktion der Drifting Costs über Target Costs, Komponenten mit Index > 1 eine Funktionsverbesserung (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Schritt 1 Funktionsstruktur/Conjoint",
+    "pts": 1
+   },
+   {
+    "text": "Schritt 2 Preis-Absatz-Funktion, umsatzmaximaler Preis",
+    "pts": 1
+   },
+   {
+    "text": "Schritt 3 Allowable Costs",
+    "pts": 1
+   },
+   {
+    "text": "Schritt 4 Rohentwurf und Komponenten",
+    "pts": 1
+   },
+   {
+    "text": "Schritt 5 Drifting Costs und Kostenanteile",
+    "pts": 1
+   },
+   {
+    "text": "Schritt 6 Gewichtung und Allowable Costs je Komponente",
+    "pts": 1
+   },
+   {
+    "text": "Schritt 7 Zielkostenindex mit Interpretation",
+    "pts": 2
+   },
+   {
+    "text": "Schritt 8 Zielkostendiagramm, Target Costs, Maßnahmen",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L5-023",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Erläutern Sie den komponentenspezifischen Zielkostenindex und das Zielkostendiagramm. Welche Schlussfolgerungen werden aus der Lage einer Komponente im Diagramm gezogen?",
+  "explanation": "Zielkostenindex und Zielkostendiagramm (Kursbuch S. 68–70).",
+  "modelAnswer": "Der Zielkostenindex einer Komponente ist der Quotient aus Nutzenanteil in % und Kostenanteil in % und zeigt an, in welchem Umfang die Drifting Costs einer Komponente der Gewichtung dieser Komponente aus den Kundenanforderungen entsprechen (2 Punkte). Idealforderung ist, dass der Ressourceneinsatz genau der Gewichtung des Kundennutzens entspricht, der Index also 1 beträgt; unter 1 ist die Komponente zu aufwendig (Zielkostenlücke), über 1 ist sie gegebenenfalls zu einfach gestaltet (1 Punkt). Im Zielkostendiagramm werden die Zielkostenindizes der Komponenten grafisch dargestellt (Nutzenanteil gegen Kostenanteil) mit einem individuell definierbaren Toleranzbereich um die Ideallinie (1 Punkt). Komponenten mit Index kleiner 1 außerhalb des Toleranzbereichs erfordern eine Reduktion der Drifting Costs; für sie werden Target Costs als kurzfristig erreichbare Werte definiert, um sich den Allowable Costs anzunähern (1 Punkt). Komponenten mit Index größer 1 außerhalb des Toleranzbereichs sind Kandidaten für eine Funktionsverbesserung (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Definition Zielkostenindex = Nutzenanteil / Kostenanteil",
+    "pts": 2
+   },
+   {
+    "text": "Interpretation 1, < 1, > 1",
+    "pts": 1
+   },
+   {
+    "text": "Zielkostendiagramm mit Toleranzbereich",
+    "pts": 1
+   },
+   {
+    "text": "Index < 1: Drifting Costs senken, Target Costs",
+    "pts": 1
+   },
+   {
+    "text": "Index > 1: Funktionsverbesserung",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K2-L5-024",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.2 Life Cycle Costing",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Erläutern Sie das Product Life Cycle Costing: Ziel, Lebensphasen, die Faustregel zu frühen Kosten, den Bezug zum Target Costing sowie Vorteile und Nachteile des Instruments.",
+  "explanation": "Product Life Cycle Costing (Kursbuch S. 71–72).",
+  "modelAnswer": "Im Rahmen des Product Life Cycle Costing wird versucht, alle mit einem Produkt verbundenen Kosten über die gesamte Lebensdauer zu erfassen und – wenn möglich – zu minimieren; Forderung: Optimiere das Kosten-Erlös-Verhältnis des gesamten Lebenszyklus (1 Punkt). Die Lebensphasen werden in Entstehungs-, Markt- und Nachsorgezyklus unterteilt (1 Punkt). Es lässt sich feststellen, ob erhöhte Kosten in frühen Perioden Kostensenkungen in späteren Perioden bewirken; Faustregel: eine zusätzliche Geldeinheit in F&E oder Produktdesign kann bis zu zehn Geldeinheiten in späteren Perioden einsparen; auch aufwendige Nachsorge kann Folgekäufe fördern (2 Punkte). Bezug zum Target Costing: Beide berücksichtigen sämtliche Kosten; mit den Daten des Life Cycle Costing können die Kostenziele des Target Costing wiederholt überprüft werden (1 Punkt). Vorteile: periodenübergreifende, ganzheitliche Sicht auf Ein- und Auszahlungen, Entscheidungsinterdependenzen zwischen Phasen werden transparent (1 Punkt). Nachteile: hoher Aufwand, keine Standardisierung der Lebenszyklusphasen, zusätzliche Datenerfassung (Sonderrechnung, da Vorlaufkosten sonst als Gemeinkosten verbucht werden), Prognoseunsicherheit und Notwendigkeit der Abzinsung bei langen Zeiträumen (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Ziel: alle Produktkosten über Lebensdauer erfassen/minimieren, Kosten-Erlös-Verhältnis optimieren",
+    "pts": 1
+   },
+   {
+    "text": "Phasen Entstehung/Markt/Nachsorge",
+    "pts": 1
+   },
+   {
+    "text": "Faustregel 1:10 und Nachsorge-Effekt",
+    "pts": 2
+   },
+   {
+    "text": "Verbindung zum Target Costing",
+    "pts": 1
+   },
+   {
+    "text": "Vorteile",
+    "pts": 1
+   },
+   {
+    "text": "Nachteile",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L5-025",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "Für ein neues Produkt wurde die Preis-Absatz-Funktion Menge = 4.000 − 8 · Preis ermittelt. Das Unternehmen strebt eine Umsatzrendite von 20 % an.\na. Ermitteln Sie den umsatzmaximalen Preis und die zugehörige Absatzmenge.\nb. Ermitteln Sie die Allowable Costs pro Stück.",
+  "explanation": "Schritte 2 und 3 des Target Costing: Preis-Absatz-Funktion, umsatzmaximaler Preis, Allowable Costs = Preis − Zielrendite (Kursbuch S. 66–67).",
+  "given": "Preis-Absatz-Funktion: m = 4.000 − 8 · p\nUmsatzrendite 20 %",
+  "steps": [
+   "a. Umsatz = p · (4.000 − 8 · p) = 4.000 · p − 8 · p² (1 P)",
+   "Umsatz' = 4.000 − 16 · p = 0 → p = 250 € (2 P)",
+   "Absatzmenge = 4.000 − 8 · 250 = 2.000 Stück; Umsatz = 500.000 € (1 P)",
+   "b. Allowable Costs = 250 − 20 % · 250 = 250 − 50 = 200 € (2 P)"
+  ],
+  "result": "Umsatzmaximaler Preis 250 €; Allowable Costs 200 €",
+  "numeric": 200.0,
+  "subResults": [
+   {
+    "label": "Umsatzmaximaler Preis (€)",
+    "value": 250.0
+   },
+   {
+    "label": "Absatzmenge (Stück)",
+    "value": 2000.0
+   },
+   {
+    "label": "Allowable Costs (€)",
+    "value": 200.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Umsatzfunktion aufstellen",
+    "pts": 1
+   },
+   {
+    "text": "Umsatzmaximaler Preis über erste Ableitung",
+    "pts": 2
+   },
+   {
+    "text": "Absatzmenge/Umsatz",
+    "pts": 1
+   },
+   {
+    "text": "Allowable Costs",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L5-026",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Für ein Produkt wurden folgende Drifting Costs und Nutzenanteile der Komponenten ermittelt:\nK1: Drifting Costs 90 €, Nutzenanteil 40 %\nK2: Drifting Costs 60 €, Nutzenanteil 35 %\nK3: Drifting Costs 30 €, Nutzenanteil 15 %\nK4: Drifting Costs 20 €, Nutzenanteil 10 %\na. Ermitteln Sie die Summe der Drifting Costs und den Kostenanteil jeder Komponente.\nb. Berechnen Sie den Zielkostenindex jeder Komponente.\nc. Bewerten Sie jede Komponente (zu aufwendig / zu einfach / Idealforderung erfüllt) und geben Sie an, für welche Komponente vorrangig eine Reduktion der Drifting Costs bzw. eine Funktionsverbesserung zu prüfen ist.",
+  "explanation": "Schritte 5 und 7 des Target Costing: Kostenanteil = Drifting Costs der Komponente / Summe; Zielkostenindex = Nutzenanteil / Kostenanteil; < 1 zu aufwendig, > 1 zu einfach (Kursbuch S. 68–70).",
+  "given": "Daten siehe Aufgabentext",
+  "steps": [
+   "a. Summe Drifting Costs = 90 + 60 + 30 + 20 = 200 € (1 P)",
+   "Kostenanteile: K1 = 90/200 = 45 %; K2 = 30 %; K3 = 15 %; K4 = 10 % (2 P)",
+   "b. Zielkostenindex = Nutzenanteil / Kostenanteil: K1 = 40/45 = 0,89; K2 = 35/30 = 1,17; K3 = 15/15 = 1,00; K4 = 10/10 = 1,00 (4 P)",
+   "c. K1: Index < 1 → zu aufwendig (Zielkostenlücke, Reduktion der Drifting Costs prüfen); K2: Index > 1 → zu einfach (Funktionsverbesserung prüfen); K3 und K4: Index = 1 → Idealforderung erfüllt (3 P)"
+  ],
+  "result": "Zielkostenindizes: K1 0,89 (zu aufwendig), K2 1,17 (zu einfach), K3 1,00, K4 1,00",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Kostenanteil K1 (%)",
+    "value": 45.0
+   },
+   {
+    "label": "Zielkostenindex K1",
+    "value": 0.89
+   },
+   {
+    "label": "Zielkostenindex K2",
+    "value": 1.17
+   },
+   {
+    "label": "Zielkostenindex K3",
+    "value": 1.0
+   },
+   {
+    "label": "Zielkostenindex K4",
+    "value": 1.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Summe Drifting Costs",
+    "pts": 1
+   },
+   {
+    "text": "Kostenanteile aller Komponenten",
+    "pts": 2
+   },
+   {
+    "text": "Zielkostenindizes aller Komponenten",
+    "pts": 4
+   },
+   {
+    "text": "Bewertung und Maßnahmenempfehlung",
+    "pts": 3
+   }
+  ]
+ },
+ {
+  "id": "K2-L5-027",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.1 Target Costing",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Der erzielbare Marktpreis eines neuen Produkts beträgt 320 €, die angestrebte Umsatzrendite 15 %. Die Kostenschätzung der vier Komponenten ergab Drifting Costs von K1 96 €, K2 112 €, K3 48 € und K4 40 €. Komponente K1 hat einen Nutzenanteil von 30 %.\na. Ermitteln Sie die Allowable Costs des Produkts.\nb. Ermitteln Sie die Summe der Drifting Costs und die Zielkostenlücke des Gesamtprodukts.\nc. Ermitteln Sie die Allowable Costs, die Zielkostenlücke und den Zielkostenindex der Komponente K1.",
+  "explanation": "Zielkostenlücke = Drifting Costs − Allowable Costs; auf Komponentenebene über Nutzenanteil · Allowable Costs bzw. Zielkostenindex (Kursbuch S. 67–70).",
+  "given": "Preis 320 €, Umsatzrendite 15 %\nDrifting Costs K1–K4: 96 €, 112 €, 48 €, 40 €\nNutzenanteil K1 30 %",
+  "steps": [
+   "a. Allowable Costs = 320 − 15 % · 320 = 320 − 48 = 272 € (2 P)",
+   "b. Summe Drifting Costs = 96 + 112 + 48 + 40 = 296 € (1 P)",
+   "Zielkostenlücke = 296 − 272 = 24 € (1 P)",
+   "c. Allowable Costs K1 = 0,30 · 272 = 81,60 € (1 P)",
+   "Zielkostenlücke K1 = 96 − 81,60 = 14,40 € (1 P)",
+   "Kostenanteil K1 = 96 / 296 = 32,43 %; Zielkostenindex K1 = 30 % / 32,43 % = 0,93 < 1 → zu aufwendig (2 P)"
+  ],
+  "result": "Allowable Costs 272 €; Zielkostenlücke 24 €; K1: Allowable Costs 81,60 €, Lücke 14,40 €, Zielkostenindex 0,93",
+  "numeric": 24.0,
+  "subResults": [
+   {
+    "label": "Allowable Costs Produkt (€)",
+    "value": 272.0
+   },
+   {
+    "label": "Summe Drifting Costs (€)",
+    "value": 296.0
+   },
+   {
+    "label": "Zielkostenlücke Produkt (€)",
+    "value": 24.0
+   },
+   {
+    "label": "Allowable Costs K1 (€)",
+    "value": 81.6
+   },
+   {
+    "label": "Zielkostenlücke K1 (€)",
+    "value": 14.4
+   },
+   {
+    "label": "Zielkostenindex K1",
+    "value": 0.93
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Allowable Costs",
+    "pts": 2
+   },
+   {
+    "text": "Summe Drifting Costs",
+    "pts": 1
+   },
+   {
+    "text": "Zielkostenlücke Produkt",
+    "pts": 1
+   },
+   {
+    "text": "Allowable Costs K1",
+    "pts": 1
+   },
+   {
+    "text": "Zielkostenlücke K1",
+    "pts": 1
+   },
+   {
+    "text": "Kostenanteil und Zielkostenindex K1",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K2-L5-028",
+  "course": "BKLR02",
+  "lesson": 5,
+  "topic": "5.2 Life Cycle Costing",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Für ein neues Produkt werden folgende Zahlungen über den Lebenszyklus prognostiziert (ohne Abzinsung):\nEntstehungsphase: Forschung und Entwicklung 400.000 €, Markteinführung 150.000 €\nMarktphase (4 Jahre): Umsatz 900.000 € pro Jahr, Kosten 600.000 € pro Jahr\nNachsorgephase: Garantie- und Entsorgungskosten 120.000 €, Ersatzteilerlöse 60.000 €\na. Ermitteln Sie den Erfolg jeder Lebenszyklusphase.\nb. Ermitteln Sie den Lebenszykluserfolg des Produkts.\nc. Erläutern Sie, warum die klassische periodenbezogene Kostenrechnung dieses Ergebnis nicht liefern kann und was bei langen Planungszeiträumen zusätzlich zu beachten ist.",
+  "explanation": "Product Life Cycle Costing: periodenübergreifende Gegenüberstellung von Kosten und Erlösen der Phasen Entstehung, Markt und Nachsorge (Kursbuch S. 70–72).",
+  "given": "Daten siehe Aufgabentext",
+  "steps": [
+   "a. Entstehungsphase: −(400.000 + 150.000) = -550.000 € (1 P)",
+   "Marktphase: 4 · (900.000 − 600.000) = 1.200.000 € (1 P)",
+   "Nachsorgephase: 60.000 − 120.000 = -60.000 € (1 P)",
+   "b. Lebenszykluserfolg = -550.000 + 1.200.000 + (-60.000) = 590.000 € (2 P)",
+   "c. Die klassische Kostenrechnung ist periodenbezogen; Vorlaufkosten wie F&E werden produktunabhängig als Gemeinkosten verbucht und nicht dem Produkt über seine Lebensdauer zugerechnet – Life-Cycle-Rechnungen sind daher Sonderrechnungen mit Zusatzbuchungen (2 P). Bei langen Planungsperioden müssen zukünftige Ein- und Auszahlungen wie bei Investitionsentscheidungen abgezinst werden; zudem besteht Prognoseunsicherheit (1 P)"
+  ],
+  "result": "Lebenszykluserfolg 590.000 €",
+  "numeric": 590000.0,
+  "subResults": [
+   {
+    "label": "Erfolg Entstehungsphase (€)",
+    "value": -550000.0
+   },
+   {
+    "label": "Erfolg Marktphase (€)",
+    "value": 1200000.0
+   },
+   {
+    "label": "Erfolg Nachsorgephase (€)",
+    "value": -60000.0
+   },
+   {
+    "label": "Lebenszykluserfolg (€)",
+    "value": 590000.0
+   }
+  ],
+  "keyPoints": [
+   {
+    "text": "Erfolg Entstehungsphase",
+    "pts": 1
+   },
+   {
+    "text": "Erfolg Marktphase",
+    "pts": 1
+   },
+   {
+    "text": "Erfolg Nachsorgephase",
+    "pts": 1
+   },
+   {
+    "text": "Lebenszykluserfolg",
+    "pts": 2
+   },
+   {
+    "text": "Sonderrechnung / Vorlaufkosten als Gemeinkosten",
+    "pts": 2
+   },
+   {
+    "text": "Abzinsung und Prognoseunsicherheit",
+    "pts": 1
+   }
+  ]
+ }
+]

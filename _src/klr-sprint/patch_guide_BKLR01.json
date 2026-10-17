@@ -1,0 +1,2288 @@
+{
+  "K1-L2-026": {
+    "ziel": "Gesucht sind die Gesamtkosten bei 4.000 Kisten, die Stückkosten bei 4.000 und 6.000 Kisten und die Grenzkosten einer zusätzlichen Kiste.",
+    "gegeben": [
+      {
+        "label": "Fixe Kosten Kf",
+        "wert": "36.000 € pro Monat"
+      },
+      {
+        "label": "Variable Stückkosten kv",
+        "wert": "12,50 € je Kiste"
+      },
+      {
+        "label": "Menge 1",
+        "wert": "4.000 Kisten"
+      },
+      {
+        "label": "Menge 2",
+        "wert": "6.000 Kisten"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Kostenfunktion aufstellen",
+        "warum": "Die Gesamtkosten bestehen aus einem festen Block (Fixkosten) und einem Teil, der mit jeder Kiste wächst (variable Kosten). Das schreibst du als Formel auf.",
+        "formel": "K(m) = Kf + kv · m",
+        "rechnung": "K(m) = 36.000 € + 12,50 € · m",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Fixkosten stehen allein, die variablen Stückkosten werden mit der Menge m multipliziert."
+      },
+      {
+        "titel": "Variable Kosten bei 4.000 Kisten",
+        "warum": "Zuerst rechnest du aus, wie viel alle 4.000 Kisten zusammen an variablen Kosten verursachen.",
+        "formel": "Kv = kv · m",
+        "rechnung": "12,50 · 4.000 = 50.000,00 €",
+        "wert": 50000,
+        "einheit": "€",
+        "tipp": "Nur die variablen Stückkosten werden mit der Menge multipliziert, die Fixkosten nicht."
+      },
+      {
+        "titel": "Gesamtkosten bei 4.000 Kisten",
+        "warum": "Jetzt legst du die Fixkosten oben drauf, denn sie fallen in jedem Fall an.",
+        "formel": "K = Kf + Kv",
+        "rechnung": "36.000 + 50.000,00 = 86.000,00 €",
+        "wert": 86000,
+        "einheit": "€",
+        "tipp": "Addiere den festen Block zu den variablen Kosten aus dem letzten Schritt."
+      },
+      {
+        "titel": "Stückkosten bei 4.000 Kisten",
+        "warum": "Stückkosten (Durchschnittskosten) sagen dir, was eine Kiste im Schnitt kostet. Dafür verteilst du die Gesamtkosten auf alle Kisten.",
+        "formel": "k = K / m",
+        "rechnung": "86.000,00 / 4.000 = 21,50 € je Kiste",
+        "wert": 21.5,
+        "einheit": "€/Stück",
+        "tipp": "Teile die Gesamtkosten, nicht nur die variablen Kosten, durch die Menge."
+      },
+      {
+        "titel": "Gesamtkosten bei 6.000 Kisten",
+        "warum": "Für die zweite Menge rechnest du die Gesamtkosten genauso aus, nur mit 6.000 statt 4.000 Kisten.",
+        "formel": "K = Kf + kv · m",
+        "rechnung": "36.000 + 12,50 · 6.000 = 36.000 + 75.000,00 = 111.000,00 €",
+        "wert": 111000,
+        "einheit": "€",
+        "tipp": "Die Fixkosten bleiben gleich hoch, nur der variable Teil wächst."
+      },
+      {
+        "titel": "Stückkosten bei 6.000 Kisten",
+        "warum": "Wieder verteilst du die Gesamtkosten auf alle Kisten, um den Durchschnitt je Kiste zu bekommen.",
+        "formel": "k = K / m",
+        "rechnung": "111.000,00 / 6.000 = 18,50 € je Kiste",
+        "wert": 18.5,
+        "einheit": "€/Stück",
+        "tipp": "Gleiche Formel wie bei 4.000 Kisten, nur mit den neuen Gesamtkosten."
+      },
+      {
+        "titel": "Grenzkosten bestimmen",
+        "warum": "Grenzkosten sind die Kosten, die eine einzige zusätzliche Kiste verursacht. Bei einer linearen Kostenfunktion kommt pro Kiste immer derselbe Betrag dazu.",
+        "formel": "Grenzkosten = K(m + 1) − K(m) = kv",
+        "rechnung": "Grenzkosten = kv = 12,50 €",
+        "wert": 12.5,
+        "einheit": "€/Stück",
+        "tipp": "Überlege: Welcher Teil der Kosten steigt, wenn du genau eine Kiste mehr herstellst? Die Fixkosten sind es nicht."
+      },
+      {
+        "titel": "Sinkende Stückkosten begründen",
+        "warum": "Hier erklärst du in Worten, warum eine Kiste bei mehr Menge im Schnitt billiger wird.",
+        "formel": "Fixkosten je Stück = Kf / m",
+        "rechnung": "Die Fixkosten verteilen sich auf mehr Kisten (36.000 / 4.000 = 9,00 € gegenüber 36.000 / 6.000 = 6,00 € je Kiste), das nennt man Fixkostendegression.",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Rechne die Fixkosten je Kiste für beide Mengen aus und vergleiche."
+      }
+    ],
+    "fallen": [
+      "Stückkosten nur aus den variablen Kosten berechnen und die Fixkosten vergessen.",
+      "Grenzkosten mit den Stückkosten (Durchschnittskosten) verwechseln.",
+      "Die Fixkosten mit der Menge multiplizieren."
+    ],
+    "probe": "Beide Stückkosten liegen über 12,50 € und nähern sich mit steigender Menge diesem Wert an, das passt zur Fixkostendegression."
+  },
+  "K1-L2-027": {
+    "ziel": "Gesucht sind das Geldvermögen zu Monatsbeginn, die Einordnung der vier Geschäftsvorfälle sowie Zahlungsmittelbestand und Geldvermögen am Monatsende.",
+    "gegeben": [
+      {
+        "label": "Kasse und Bankguthaben (Anfang)",
+        "wert": "25.000 €"
+      },
+      {
+        "label": "Kurzfristige Forderungen (Anfang)",
+        "wert": "8.000 €"
+      },
+      {
+        "label": "Kurzfristige Verbindlichkeiten (Anfang)",
+        "wert": "12.000 €"
+      },
+      {
+        "label": "(1) Lieferantenverbindlichkeit per Überweisung bezahlt",
+        "wert": "5.000 €"
+      },
+      {
+        "label": "(2) Warenverkauf auf Ziel",
+        "wert": "9.000 €"
+      },
+      {
+        "label": "(3) Warenverkauf bar",
+        "wert": "3.000 €"
+      },
+      {
+        "label": "(4) Rohstoffkauf auf Ziel",
+        "wert": "4.000 €"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Geldvermögen zu Monatsbeginn",
+        "warum": "Das Geldvermögen zeigt, wie viel Geld dir unterm Strich gehört: Bargeld plus das, was andere dir noch zahlen, minus das, was du noch zahlen musst.",
+        "formel": "Geldvermögen = Zahlungsmittel + kurzfristige Forderungen − kurzfristige Verbindlichkeiten",
+        "rechnung": "25.000 + 8.000 − 12.000 = 21.000,00 €",
+        "wert": 21000,
+        "einheit": "€",
+        "tipp": "Forderungen kommen dazu, Verbindlichkeiten werden abgezogen."
+      },
+      {
+        "titel": "Geschäftsvorfälle einordnen",
+        "warum": "Für jeden Vorfall prüfst du zwei Fragen: Ändert sich der Zahlungsmittelbestand (dann Ein- oder Auszahlung)? Ändert sich das Geldvermögen (dann Einnahme oder Ausgabe)?",
+        "formel": "Auszahlung/Einzahlung: Zahlungsmittel ändern sich; Ausgabe/Einnahme: Geldvermögen ändert sich",
+        "rechnung": "(1) Auszahlung, keine Ausgabe; (2) Einnahme, keine Einzahlung; (3) Einzahlung und Einnahme zugleich; (4) Ausgabe, keine Auszahlung.",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Bei (1) sinken Bank und Verbindlichkeiten um denselben Betrag, das Geldvermögen bleibt also gleich."
+      },
+      {
+        "titel": "Zahlungsmittelbestand am Monatsende",
+        "warum": "Jetzt schreibst du den Kassen- und Bankbestand fort. Nur Vorfälle, bei denen wirklich Geld fließt, verändern ihn.",
+        "formel": "Zahlungsmittel Ende = Anfangsbestand + Einzahlungen − Auszahlungen",
+        "rechnung": "25.000 − 5.000 + 3.000 = 23.000,00 €",
+        "wert": 23000,
+        "einheit": "€",
+        "tipp": "Zielverkäufe und Zielkäufe bewegen kein Geld, sie bleiben hier außen vor."
+      },
+      {
+        "titel": "Forderungen am Monatsende",
+        "warum": "Der Verkauf auf Ziel bedeutet: Der Kunde zahlt später. Deine Forderungen steigen.",
+        "formel": "Forderungen Ende = Anfangsbestand + neue Forderungen",
+        "rechnung": "8.000 + 9.000 = 17.000,00 €",
+        "wert": 17000,
+        "einheit": "€",
+        "tipp": "Welcher Vorfall erzeugt einen Anspruch gegenüber einem Kunden?"
+      },
+      {
+        "titel": "Verbindlichkeiten am Monatsende",
+        "warum": "Die bezahlte Lieferantenrechnung senkt deine Schulden, der Rohstoffkauf auf Ziel erhöht sie.",
+        "formel": "Verbindlichkeiten Ende = Anfangsbestand − Tilgung + neue Verbindlichkeiten",
+        "rechnung": "12.000 − 5.000 + 4.000 = 11.000,00 €",
+        "wert": 11000,
+        "einheit": "€",
+        "tipp": "Zwei Vorfälle betreffen die Verbindlichkeiten: einer senkt, einer erhöht sie."
+      },
+      {
+        "titel": "Geldvermögen am Monatsende",
+        "warum": "Zum Schluss setzt du die neuen Bestände in dieselbe Formel wie am Monatsanfang ein.",
+        "formel": "Geldvermögen = Zahlungsmittel + kurzfristige Forderungen − kurzfristige Verbindlichkeiten",
+        "rechnung": "23.000,00 + 17.000,00 − 11.000,00 = 29.000,00 €",
+        "wert": 29000,
+        "einheit": "€",
+        "tipp": "Nimm die drei Endbestände aus den vorherigen Schritten."
+      }
+    ],
+    "fallen": [
+      "Zielverkäufe oder Zielkäufe beim Zahlungsmittelbestand mitzählen.",
+      "Die Tilgung einer Verbindlichkeit als Ausgabe einordnen, obwohl das Geldvermögen gleich bleibt.",
+      "Verbindlichkeiten beim Geldvermögen addieren statt abziehen."
+    ],
+    "probe": "Kontrolle über die Veränderungen: 21.000 + 9.000 (Einnahme) + 3.000 (Einnahme) − 4.000 (Ausgabe) = 29.000 €, die Tilgung ändert das Geldvermögen nicht."
+  },
+  "K1-L3-027": {
+    "ziel": "Gesucht sind die bilanzielle Abschreibung, die kalkulatorische Abschreibung und ihr Unterschied pro Jahr samt kostenrechnerischer Einordnung.",
+    "gegeben": [
+      {
+        "label": "Anschaffungskosten",
+        "wert": "120.000 €"
+      },
+      {
+        "label": "Nutzungsdauer laut AfA-Tabelle",
+        "wert": "10 Jahre"
+      },
+      {
+        "label": "Wiederbeschaffungswert",
+        "wert": "150.000 €"
+      },
+      {
+        "label": "Tatsächliche Nutzungsdauer",
+        "wert": "8 Jahre"
+      },
+      {
+        "label": "Abschreibungsmethode",
+        "wert": "linear"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Bilanzielle Abschreibung (AfA)",
+        "warum": "In der Bilanz wird nach Steuer- und Handelsrecht abgeschrieben: Ausgangspunkt sind die tatsächlich bezahlten Anschaffungskosten, verteilt auf die Jahre laut AfA-Tabelle.",
+        "formel": "AfA = Anschaffungskosten / Nutzungsdauer laut AfA-Tabelle",
+        "rechnung": "120.000 / 10 = 12.000,00 € pro Jahr",
+        "wert": 12000,
+        "einheit": "€",
+        "tipp": "Für die Bilanz zählen die Anschaffungskosten und die Jahre aus der AfA-Tabelle."
+      },
+      {
+        "titel": "Kalkulatorische Abschreibung",
+        "warum": "In der Kostenrechnung willst du so viel verdienen, dass du die Anlage später neu kaufen kannst. Deshalb nimmst du den Wiederbeschaffungswert und die realistische Nutzungsdauer.",
+        "formel": "Kalkulatorische Abschreibung = Wiederbeschaffungswert / tatsächliche Nutzungsdauer",
+        "rechnung": "150.000 / 8 = 18.750,00 € pro Jahr",
+        "wert": 18750,
+        "einheit": "€",
+        "tipp": "Nimm hier die beiden anderen Werte: den Wiederbeschaffungswert und die geschätzte tatsächliche Nutzungsdauer."
+      },
+      {
+        "titel": "Unterschiedsbetrag",
+        "warum": "Jetzt vergleichst du beide Werte: Um wie viel liegt die Kostenrechnung über der Bilanz?",
+        "formel": "Unterschiedsbetrag = kalkulatorische Abschreibung − bilanzielle AfA",
+        "rechnung": "18.750,00 − 12.000,00 = 6.750,00 € pro Jahr",
+        "wert": 6750,
+        "einheit": "€",
+        "tipp": "Ziehe den kleineren vom größeren Wert ab."
+      },
+      {
+        "titel": "Kostenrechnerisch einordnen",
+        "warum": "Du ordnest ein, ob die Abschreibung Grund-, Anders- oder Zusatzkosten ist und welcher Betrag in der Kostenrechnung weiterverrechnet wird.",
+        "formel": "Anderskosten = Kosten, denen Aufwand in anderer Höhe gegenübersteht",
+        "rechnung": "Die kalkulatorische Abschreibung ersetzt die AfA mit einem anderen Wert, es sind Anderskosten, und in der Abgrenzungsrechnung werden 18.750,00 € weiterverrechnet.",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Es gibt einen Aufwand in der GuV, nur in anderer Höhe. Welcher Kostenbegriff passt dazu?"
+      }
+    ],
+    "fallen": [
+      "Für die kalkulatorische Abschreibung die Anschaffungskosten oder die AfA-Nutzungsdauer verwenden.",
+      "Den Unterschiedsbetrag als Zusatzkosten einordnen, obwohl in der GuV ein Aufwand vorhanden ist.",
+      "Nur die 6.750 € statt der vollen 18.750 € als Kosten ansetzen."
+    ],
+    "probe": "18.750 € · 8 Jahre = 150.000 € decken genau den Wiederbeschaffungswert, und der Wert liegt erwartungsgemäß über der AfA von 12.000 €."
+  },
+  "K1-L3-028": {
+    "ziel": "Gesucht sind die jährlichen kalkulatorischen Zinsen nach der Durchschnittswertmethode.",
+    "gegeben": [
+      {
+        "label": "Maschine Anschaffungswert",
+        "wert": "200.000 €"
+      },
+      {
+        "label": "Maschine Restwert",
+        "wert": "0 €"
+      },
+      {
+        "label": "Grundstück (nicht abnutzbar)",
+        "wert": "150.000 €"
+      },
+      {
+        "label": "Durchschnittlicher Vorratsbestand",
+        "wert": "60.000 €"
+      },
+      {
+        "label": "Durchschnittlicher Forderungsbestand",
+        "wert": "40.000 €"
+      },
+      {
+        "label": "Kundenanzahlungen",
+        "wert": "20.000 €"
+      },
+      {
+        "label": "Lieferantenkredite",
+        "wert": "30.000 €"
+      },
+      {
+        "label": "Kalkulatorischer Zinssatz",
+        "wert": "6 %"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Maschine mit dem Durchschnittswert ansetzen",
+        "warum": "Eine Maschine verliert jedes Jahr an Wert. Im Durchschnitt ist über die Nutzungsdauer also nur ungefähr die Hälfte des Kapitals gebunden.",
+        "formel": "Durchschnittswert = (Anschaffungswert + Restwert) / 2",
+        "rechnung": "(200.000 + 0) / 2 = 100.000,00 €",
+        "wert": 100000,
+        "einheit": "€",
+        "tipp": "Abnutzbares Anlagevermögen wird gehalbiert, wenn der Restwert null ist."
+      },
+      {
+        "titel": "Umlaufvermögen zusammenfassen",
+        "warum": "Vorräte und Forderungen binden ebenfalls Kapital. Sie werden mit ihrem Durchschnittsbestand voll angesetzt. Das Grundstück nutzt sich nicht ab und zählt mit seinem vollen Wert von 150.000 €.",
+        "formel": "Umlaufvermögen = Ø Vorräte + Ø Forderungen",
+        "rechnung": "60.000 + 40.000 = 100.000,00 €",
+        "wert": 100000,
+        "einheit": "€",
+        "tipp": "Hier wird nichts halbiert, die Werte sind schon Durchschnittsbestände."
+      },
+      {
+        "titel": "Betriebsnotwendiges Vermögen",
+        "warum": "Jetzt addierst du alles, was der Betrieb zum Arbeiten braucht.",
+        "formel": "Betriebsnotwendiges Vermögen = Maschine (Ø) + Grundstück + Umlaufvermögen",
+        "rechnung": "100.000,00 + 150.000 + 100.000,00 = 350.000,00 €",
+        "wert": 350000,
+        "einheit": "€",
+        "tipp": "Das Grundstück geht mit dem vollen Wert ein, nicht halbiert."
+      },
+      {
+        "titel": "Abzugskapital",
+        "warum": "Manches Kapital bekommst du zinsfrei, zum Beispiel Anzahlungen von Kunden oder Lieferantenkredite. Dafür darfst du keine Zinsen verrechnen.",
+        "formel": "Abzugskapital = Kundenanzahlungen + Lieferantenkredite",
+        "rechnung": "20.000 + 30.000 = 50.000,00 €",
+        "wert": 50000,
+        "einheit": "€",
+        "tipp": "Zähle alle zinsfrei überlassenen Beträge zusammen."
+      },
+      {
+        "titel": "Betriebsnotwendiges Kapital",
+        "warum": "Nur das Kapital, das nach Abzug der zinsfreien Mittel übrig bleibt, wird verzinst.",
+        "formel": "Betriebsnotwendiges Kapital = betriebsnotwendiges Vermögen − Abzugskapital",
+        "rechnung": "350.000,00 − 50.000,00 = 300.000,00 €",
+        "wert": 300000,
+        "einheit": "€",
+        "tipp": "Das Abzugskapital wird abgezogen, nicht addiert."
+      },
+      {
+        "titel": "Kalkulatorische Zinsen",
+        "warum": "Zum Schluss wendest du den kalkulatorischen Zinssatz auf das betriebsnotwendige Kapital an.",
+        "formel": "Kalkulatorische Zinsen = betriebsnotwendiges Kapital · Zinssatz",
+        "rechnung": "300.000,00 · 0,06 = 18.000,00 € pro Jahr",
+        "wert": 18000,
+        "einheit": "€",
+        "tipp": "6 % als Dezimalzahl ist 0,06."
+      }
+    ],
+    "fallen": [
+      "Die Maschine mit dem vollen Anschaffungswert statt dem Durchschnittswert ansetzen.",
+      "Das nicht abnutzbare Grundstück ebenfalls halbieren.",
+      "Das Abzugskapital vergessen und das gesamte Vermögen verzinsen."
+    ],
+    "probe": "Die Zinsen von 18.000 € sind 6 % von 300.000 €; mit vollem Maschinenwert wären es 24.000 €, also ist die Durchschnittswertmethode richtig angewendet."
+  },
+  "K1-L3-029": {
+    "ziel": "Gesucht sind die Verbrauchsmenge und ihre Bewertung mit dem periodischen Durchschnittspreis, nach Fifo und nach Lifo.",
+    "gegeben": [
+      {
+        "label": "Anfangsbestand",
+        "wert": "200 kg zu 4,00 €/kg"
+      },
+      {
+        "label": "Zugang 1",
+        "wert": "300 kg zu 4,60 €/kg"
+      },
+      {
+        "label": "Zugang 2",
+        "wert": "500 kg zu 4,20 €/kg"
+      },
+      {
+        "label": "Inventurbestand am Monatsende",
+        "wert": "250 kg"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Verfügbare Gesamtmenge",
+        "warum": "Zuerst schaust du, wie viel Material im Mai insgesamt zur Verfügung stand: Anfangsbestand plus alle Zugänge.",
+        "formel": "Verfügbare Menge = Anfangsbestand + Zugänge",
+        "rechnung": "200 + 300 + 500 = 1.000 kg",
+        "wert": 1000,
+        "einheit": "kg",
+        "tipp": "Zähle den Anfangsbestand und beide Zugänge zusammen."
+      },
+      {
+        "titel": "Verbrauchsmenge nach dem Inventurverfahren",
+        "warum": "Was am Monatsende noch im Lager liegt, wurde nicht verbraucht. Der Rest ist der Verbrauch.",
+        "formel": "Verbrauch = Anfangsbestand + Zugänge − Inventurbestand",
+        "rechnung": "1.000 − 250 = 750 kg",
+        "wert": 750,
+        "einheit": "kg",
+        "tipp": "Ziehe den gezählten Endbestand von der verfügbaren Menge ab."
+      },
+      {
+        "titel": "Gesamtwert aller verfügbaren Mengen",
+        "warum": "Für den gewogenen Durchschnittspreis brauchst du den Wert aller Mengen: jede Menge mal ihren Preis.",
+        "formel": "Gesamtwert = Σ (Menge · Preis)",
+        "rechnung": "200 · 4,00 + 300 · 4,60 + 500 · 4,20 = 800 + 1.380 + 2.100 = 4.280,00 €",
+        "wert": 4280,
+        "einheit": "€",
+        "tipp": "Gewogen heißt: Große Mengen zählen stärker. Multipliziere also jede Menge mit ihrem Preis."
+      },
+      {
+        "titel": "Periodischer Durchschnittspreis",
+        "warum": "Jetzt teilst du den Gesamtwert durch die Gesamtmenge. So bekommst du den durchschnittlichen Preis je Kilogramm.",
+        "formel": "Durchschnittspreis = Gesamtwert / Gesamtmenge",
+        "rechnung": "4.280,00 / 1.000 = 4,28 €/kg",
+        "wert": 4.28,
+        "einheit": "€/kg",
+        "tipp": "Teile durch die gesamte verfügbare Menge, nicht durch die Verbrauchsmenge."
+      },
+      {
+        "titel": "Materialkosten zum Durchschnittspreis",
+        "warum": "Die Materialkosten sind der Verbrauch, bewertet mit dem Durchschnittspreis.",
+        "formel": "Materialkosten = Verbrauchsmenge · Durchschnittspreis",
+        "rechnung": "750 · 4,28 = 3.210,00 €",
+        "wert": 3210,
+        "einheit": "€",
+        "tipp": "Nimm die Verbrauchsmenge aus Schritt 2 und den Preis aus Schritt 4."
+      },
+      {
+        "titel": "Materialkosten nach Fifo",
+        "warum": "Fifo heißt first in, first out: Das zuerst eingelagerte Material wird zuerst verbraucht. Du gehst also von oben nach unten durch die Liste, bis 750 kg erreicht sind.",
+        "formel": "Fifo: Verbrauch aus Anfangsbestand, dann Zugang 1, dann Zugang 2",
+        "rechnung": "200 · 4,00 + 300 · 4,60 + 250 · 4,20 = 800 + 1.380 + 1.050 = 3.230,00 €",
+        "wert": 3230,
+        "einheit": "€",
+        "tipp": "Nach Anfangsbestand und Zugang 1 fehlen noch 250 kg, die aus Zugang 2 kommen."
+      },
+      {
+        "titel": "Materialkosten nach Lifo",
+        "warum": "Lifo heißt last in, first out: Das zuletzt eingelagerte Material wird zuerst verbraucht. Du gehst also von unten nach oben durch die Liste.",
+        "formel": "Lifo: Verbrauch aus Zugang 2, dann Zugang 1, dann Anfangsbestand",
+        "rechnung": "500 · 4,20 + 250 · 4,60 = 2.100 + 1.150 = 3.250,00 €",
+        "wert": 3250,
+        "einheit": "€",
+        "tipp": "Zugang 2 deckt 500 kg ab, die restlichen 250 kg kommen aus Zugang 1."
+      }
+    ],
+    "fallen": [
+      "Den Durchschnittspreis ungewogen aus den drei Preisen bilden ((4,00 + 4,60 + 4,20) / 3).",
+      "Den Gesamtwert durch die Verbrauchsmenge statt durch die Gesamtmenge teilen.",
+      "Bei Fifo und Lifo die Reihenfolge der Zugänge vertauschen."
+    ],
+    "probe": "Alle drei Werte liegen nah beieinander zwischen 750 · 4,00 € und 750 · 4,60 €, und der Durchschnittspreis 4,28 € liegt zwischen dem niedrigsten und dem höchsten Einkaufspreis."
+  },
+  "K1-L3-030": {
+    "ziel": "Gesucht sind der Fertigungslohn und die Sozialkosten je Gerät sowie die gesamten Personaleinzelkosten für 5.000 Geräte.",
+    "gegeben": [
+      {
+        "label": "Stundenlohn",
+        "wert": "24,00 €"
+      },
+      {
+        "label": "Zeit je Gerät (Akkordvorgabe)",
+        "wert": "90 Sekunden"
+      },
+      {
+        "label": "Arbeitgeberanteil gesetzliche Sozialabgaben",
+        "wert": "20 % des Lohns"
+      },
+      {
+        "label": "Auftragsmenge",
+        "wert": "5.000 Geräte"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Geräte pro Stunde",
+        "warum": "Der Lohn ist pro Stunde angegeben, die Zeit in Sekunden. Damit beides zusammenpasst, rechnest du zuerst aus, wie viele Geräte der Mitarbeiter in einer Stunde schafft.",
+        "formel": "Geräte je Stunde = 3.600 s / Sekunden je Gerät",
+        "rechnung": "3.600 / 90 = 40 Geräte",
+        "wert": 40,
+        "einheit": "Stück",
+        "tipp": "Eine Stunde hat 60 · 60 Sekunden."
+      },
+      {
+        "titel": "Fertigungslohn je Gerät",
+        "warum": "Den Stundenlohn verteilst du auf die Geräte, die in dieser Stunde entstehen. Das ist der Lohn, der in einem Gerät steckt.",
+        "formel": "Fertigungslohn = Stundenlohn / Geräte je Stunde (= Stundenlohn / 3.600 · Sekunden)",
+        "rechnung": "24,00 / 40 = 24,00 / 3.600 · 90 = 0,60 €",
+        "wert": 0.6,
+        "einheit": "€/Stück",
+        "tipp": "Du kannst auch rechnen: Stundenlohn geteilt durch 3.600, mal 90."
+      },
+      {
+        "titel": "Gesetzliche Sozialkosten je Gerät",
+        "warum": "Der Arbeitgeber zahlt zusätzlich zum Lohn einen Anteil an die Sozialversicherung. Den rechnest du als Prozentsatz vom Lohn.",
+        "formel": "Sozialkosten = Fertigungslohn · 20 %",
+        "rechnung": "0,60 · 0,20 = 0,12 €",
+        "wert": 0.12,
+        "einheit": "€/Stück",
+        "tipp": "20 % entsprechen dem Faktor 0,20."
+      },
+      {
+        "titel": "Einzel- oder Gemeinkosten?",
+        "warum": "Du begründest, ob die Sozialkosten einem Gerät direkt zugerechnet werden können.",
+        "formel": "Sozialkosten folgen der Einordnung des Lohns, auf den sie berechnet werden",
+        "rechnung": "Die gesetzlichen Sozialkosten hängen direkt am Fertigungslohn, der als Einzelkosten erfasst wird, deshalb sind sie ebenfalls Einzelkosten.",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Kannst du den Betrag genau einem Gerät zuordnen? Dann sind es Einzelkosten."
+      },
+      {
+        "titel": "Personaleinzelkosten je Gerät",
+        "warum": "Lohn und Sozialkosten zusammen sind die Personalkosten, die ein Gerät direkt verursacht.",
+        "formel": "Personaleinzelkosten je Stück = Fertigungslohn + Sozialkosten",
+        "rechnung": "0,60 + 0,12 = 0,72 €",
+        "wert": 0.72,
+        "einheit": "€/Stück",
+        "tipp": "Addiere die beiden Ergebnisse der Schritte 2 und 3."
+      },
+      {
+        "titel": "Personaleinzelkosten des Auftrags",
+        "warum": "Zum Schluss rechnest du hoch auf alle Geräte des Auftrags.",
+        "formel": "Personaleinzelkosten Auftrag = Menge · Personaleinzelkosten je Stück",
+        "rechnung": "5.000 · 0,72 = 3.600,00 €",
+        "wert": 3600,
+        "einheit": "€",
+        "tipp": "Nimm die Kosten je Gerät mal die Auftragsmenge."
+      }
+    ],
+    "fallen": [
+      "Den Stundenlohn durch 60 statt durch 3.600 teilen (Minuten statt Sekunden).",
+      "Die Sozialkosten vergessen und nur den Fertigungslohn hochrechnen.",
+      "Gesetzliche Sozialkosten auf Fertigungslöhne als Gemeinkosten einordnen."
+    ],
+    "probe": "5.000 Geräte · 90 s = 125 Stunden; 125 h · 24,00 € · 1,20 = 3.600 €, das bestätigt das Ergebnis."
+  },
+  "K1-L4-027": {
+    "ziel": "Gesucht sind die Gemeinkostenzuschlagssätze für Material, Fertigung, Verwaltung und Vertrieb.",
+    "gegeben": [
+      {
+        "label": "Materialeinzelkosten (MEK)",
+        "wert": "80.000 €"
+      },
+      {
+        "label": "Materialgemeinkosten (MGK)",
+        "wert": "12.000 €"
+      },
+      {
+        "label": "Fertigungseinzelkosten (FEK)",
+        "wert": "100.000 €"
+      },
+      {
+        "label": "Fertigungsgemeinkosten (FGK)",
+        "wert": "150.000 €"
+      },
+      {
+        "label": "Verwaltungsgemeinkosten (VwGK)",
+        "wert": "33.000 €"
+      },
+      {
+        "label": "Vertriebsgemeinkosten (VtGK)",
+        "wert": "16.500 €"
+      },
+      {
+        "label": "Bestandsveränderungen",
+        "wert": "keine"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Materialgemeinkostenzuschlag",
+        "warum": "Der Zuschlagssatz sagt dir, wie viel Prozent Gemeinkosten auf jeden Euro Einzelkosten kommen. Im Materialbereich sind die Materialeinzelkosten die Bezugsgröße.",
+        "formel": "MGK-Zuschlag = MGK / MEK · 100",
+        "rechnung": "12.000 / 80.000 · 100 = 15,00 %",
+        "wert": 15,
+        "einheit": "%",
+        "tipp": "Gemeinkosten stehen im Zähler, die Einzelkosten im Nenner."
+      },
+      {
+        "titel": "Fertigungsgemeinkostenzuschlag",
+        "warum": "In der Fertigung ist die Bezugsgröße entsprechend die Fertigungseinzelkosten.",
+        "formel": "FGK-Zuschlag = FGK / FEK · 100",
+        "rechnung": "150.000 / 100.000 · 100 = 150,00 %",
+        "wert": 150,
+        "einheit": "%",
+        "tipp": "Ein Zuschlag über 100 % ist möglich, wenn die Gemeinkosten größer als die Einzelkosten sind."
+      },
+      {
+        "titel": "Herstellkosten",
+        "warum": "Verwaltung und Vertrieb haben keine eigenen Einzelkosten. Deshalb nimmst du die Herstellkosten als Bezugsgröße: alles aus Material und Fertigung zusammen.",
+        "formel": "Herstellkosten = MEK + MGK + FEK + FGK",
+        "rechnung": "80.000 + 12.000 + 100.000 + 150.000 = 342.000,00 €",
+        "wert": 342000,
+        "einheit": "€",
+        "tipp": "Ohne Bestandsveränderungen sind Herstellkosten der Fertigung und des Umsatzes gleich."
+      },
+      {
+        "titel": "Verwaltungsgemeinkostenzuschlag",
+        "warum": "Jetzt setzt du die Verwaltungsgemeinkosten ins Verhältnis zu den Herstellkosten.",
+        "formel": "VwGK-Zuschlag = VwGK / Herstellkosten · 100",
+        "rechnung": "33.000 / 342.000,00 · 100 = 9,6491 ≈ 9,65 %",
+        "wert": 9.65,
+        "einheit": "%",
+        "tipp": "Runde erst am Ende auf zwei Nachkommastellen."
+      },
+      {
+        "titel": "Vertriebsgemeinkostenzuschlag",
+        "warum": "Genauso gehst du beim Vertrieb vor, wieder mit den Herstellkosten als Bezugsgröße.",
+        "formel": "VtGK-Zuschlag = VtGK / Herstellkosten · 100",
+        "rechnung": "16.500 / 342.000,00 · 100 = 4,8246 ≈ 4,82 %",
+        "wert": 4.82,
+        "einheit": "%",
+        "tipp": "Gleiche Bezugsgröße wie bei der Verwaltung."
+      }
+    ],
+    "fallen": [
+      "Verwaltungs- und Vertriebsgemeinkosten auf die Einzelkosten statt auf die Herstellkosten beziehen.",
+      "Zähler und Nenner vertauschen (Einzelkosten / Gemeinkosten).",
+      "Bei den Herstellkosten die Gemeinkosten von Material oder Fertigung vergessen."
+    ],
+    "probe": "Der Vertriebszuschlag ist genau halb so groß wie der Verwaltungszuschlag, weil 16.500 € die Hälfte von 33.000 € sind."
+  },
+  "K1-L4-028": {
+    "ziel": "Gesucht sind die sekundären Gemeinkosten jeder Endkostenstelle nach dem Stufenleiterverfahren (erst Energie, dann Reparatur).",
+    "gegeben": [
+      {
+        "label": "Energie primäre Gemeinkosten",
+        "wert": "12.000 €"
+      },
+      {
+        "label": "Energie Leistung gesamt",
+        "wert": "40.000 kWh"
+      },
+      {
+        "label": "Energie an Reparatur / Material / Fertigung / Verwaltung / Vertrieb",
+        "wert": "4.000 / 6.000 / 24.000 / 4.000 / 2.000 kWh"
+      },
+      {
+        "label": "Reparatur primäre Gemeinkosten",
+        "wert": "18.000 €"
+      },
+      {
+        "label": "Reparatur Leistung gesamt",
+        "wert": "500 h"
+      },
+      {
+        "label": "Reparatur an Energie / Material / Fertigung / Verwaltung / Vertrieb",
+        "wert": "50 / 50 / 300 / 60 / 40 h"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Verrechnungspreis Energie",
+        "warum": "Energie wird zuerst umgelegt. Dafür rechnest du aus, was eine kWh kostet: Kosten der Stelle geteilt durch alle abgegebenen kWh.",
+        "formel": "Verrechnungspreis = primäre Gemeinkosten / abgegebene Leistungseinheiten",
+        "rechnung": "12.000 / 40.000 = 0,30 €/kWh",
+        "wert": 0.3,
+        "einheit": "€/kWh",
+        "tipp": "Energie ist die erste Stufe, sie bekommt noch nichts von Reparatur angerechnet."
+      },
+      {
+        "titel": "Energieumlage an die Reparatur",
+        "warum": "Die Reparatur hat 4.000 kWh bezogen. Diese Kosten wandern zur Reparatur, bevor sie selbst umgelegt wird.",
+        "formel": "Umlage = bezogene kWh · Verrechnungspreis",
+        "rechnung": "4.000 · 0,30 = 1.200,00 €",
+        "wert": 1200,
+        "einheit": "€",
+        "tipp": "Genauso bekommen die Endstellen ihre Energieumlage: Material 1.800 €, Fertigung 7.200 €, Verwaltung 1.200 €, Vertrieb 600 €."
+      },
+      {
+        "titel": "Gesamtkosten der Reparatur",
+        "warum": "Die Reparatur hat jetzt ihre eigenen Kosten plus die Energie, die sie bekommen hat.",
+        "formel": "Gesamtkosten Reparatur = primäre GK + empfangene Umlage",
+        "rechnung": "18.000 + 1.200,00 = 19.200,00 €",
+        "wert": 19200,
+        "einheit": "€",
+        "tipp": "Addiere die primären Gemeinkosten der Reparatur und die Energieumlage aus Schritt 2."
+      },
+      {
+        "titel": "Zu verrechnende Reparaturstunden",
+        "warum": "Beim Stufenleiterverfahren wird nur nach hinten verrechnet. Die 50 Stunden für die bereits abgerechnete Energie bleiben deshalb unberücksichtigt.",
+        "formel": "Verrechnungsmenge = Gesamtleistung − Leistung an vorgelagerte Stellen",
+        "rechnung": "500 − 50 = 450 h",
+        "wert": 450,
+        "einheit": "h",
+        "tipp": "Energie ist schon fertig umgelegt und bekommt nichts mehr zurück."
+      },
+      {
+        "titel": "Verrechnungspreis Reparatur",
+        "warum": "Jetzt verteilst du die Gesamtkosten der Reparatur auf die Stunden, die an die Endstellen gehen.",
+        "formel": "Verrechnungspreis = Gesamtkosten Reparatur / verrechnete Stunden",
+        "rechnung": "19.200,00 / 450 = 42,6667 ≈ 42,67 €/h",
+        "wert": 42.67,
+        "einheit": "€/h",
+        "tipp": "Teile durch 450 h, nicht durch 500 h. Rechne danach mit dem ungerundeten Wert weiter."
+      },
+      {
+        "titel": "Sekundäre Gemeinkosten Material",
+        "warum": "Material bekommt Kosten aus beiden Vorkostenstellen: die Energieumlage und die Reparaturumlage.",
+        "formel": "Sekundäre GK = Energieumlage + Reparaturstunden · Verrechnungspreis Reparatur",
+        "rechnung": "6.000 · 0,30 + 50 · 42,6667 = 1.800,00 + 2.133,33 = 3.933,33 €",
+        "wert": 3933.33,
+        "einheit": "€",
+        "tipp": "Rechne 50 · 19.200 / 450, dann vermeidest du Rundungsfehler."
+      },
+      {
+        "titel": "Sekundäre Gemeinkosten Fertigung",
+        "warum": "Für die Fertigung gehst du genauso vor.",
+        "formel": "Sekundäre GK = Energieumlage + Reparaturstunden · Verrechnungspreis Reparatur",
+        "rechnung": "24.000 · 0,30 + 300 · 42,6667 = 7.200,00 + 12.800,00 = 20.000,00 €",
+        "wert": 20000,
+        "einheit": "€",
+        "tipp": "300 h sind zwei Drittel der 450 h."
+      },
+      {
+        "titel": "Sekundäre Gemeinkosten Verwaltung",
+        "warum": "Auch die Verwaltung bekommt beide Umlagen.",
+        "formel": "Sekundäre GK = Energieumlage + Reparaturstunden · Verrechnungspreis Reparatur",
+        "rechnung": "4.000 · 0,30 + 60 · 42,6667 = 1.200,00 + 2.560,00 = 3.760,00 €",
+        "wert": 3760,
+        "einheit": "€",
+        "tipp": "Gleiches Muster wie bei Material und Fertigung."
+      },
+      {
+        "titel": "Sekundäre Gemeinkosten Vertrieb",
+        "warum": "Zum Schluss der Vertrieb.",
+        "formel": "Sekundäre GK = Energieumlage + Reparaturstunden · Verrechnungspreis Reparatur",
+        "rechnung": "2.000 · 0,30 + 40 · 42,6667 = 600,00 + 1.706,67 = 2.306,67 €",
+        "wert": 2306.67,
+        "einheit": "€",
+        "tipp": "Gleiches Muster wie bei den anderen Endstellen."
+      }
+    ],
+    "fallen": [
+      "Den Verrechnungspreis der Reparatur durch 500 h statt durch 450 h teilen.",
+      "Die Energieumlage von 1.200 € bei den Kosten der Reparatur vergessen.",
+      "Mit dem gerundeten Preis 42,67 €/h weiterrechnen; das ergibt Rundungsdifferenzen (z. B. Material 3.933,50 € statt 3.933,33 €)."
+    ],
+    "probe": "Die vier sekundären Gemeinkosten ergeben zusammen 30.000 €, genau die primären Gemeinkosten von Energie und Reparatur (12.000 + 18.000)."
+  },
+  "K1-L4-029": {
+    "ziel": "Gesucht sind die Verrechnungspreise für Strom und Wasser nach dem Gleichungsverfahren und die insgesamt auf die Endkostenstellen umgelegten sekundären Gemeinkosten.",
+    "gegeben": [
+      {
+        "label": "Strom primäre Gemeinkosten",
+        "wert": "9.000 €"
+      },
+      {
+        "label": "Strom Abgabe gesamt",
+        "wert": "10.000 kWh"
+      },
+      {
+        "label": "Strom an Wasserversorgung / an Endkostenstellen",
+        "wert": "1.000 kWh / 9.000 kWh"
+      },
+      {
+        "label": "Wasser primäre Gemeinkosten",
+        "wert": "4.000 €"
+      },
+      {
+        "label": "Wasser Abgabe gesamt",
+        "wert": "2.000 m³"
+      },
+      {
+        "label": "Wasser an Stromerzeugung / an Endkostenstellen",
+        "wert": "400 m³ / 1.600 m³"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Gleichung für die Stromerzeugung",
+        "warum": "Die Idee: Alles, was eine Stelle abgibt, muss wertmäßig so viel sein wie ihre eigenen Kosten plus das, was sie von der anderen Stelle bekommt.",
+        "formel": "abgegebene Menge · Preis = primäre GK + empfangene Menge · Preis der anderen Stelle",
+        "rechnung": "10.000 · s = 9.000 + 400 · w",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Links steht die gesamte Abgabe der Stromerzeugung, rechts ihre Kosten plus das bezogene Wasser."
+      },
+      {
+        "titel": "Gleichung für die Wasserversorgung",
+        "warum": "Dieselbe Logik stellst du für die Wasserversorgung auf.",
+        "formel": "abgegebene Menge · Preis = primäre GK + empfangene Menge · Preis der anderen Stelle",
+        "rechnung": "2.000 · w = 4.000 + 1.000 · s",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Die Wasserversorgung bezieht 1.000 kWh Strom."
+      },
+      {
+        "titel": "Wassergleichung nach w auflösen",
+        "warum": "Um das System zu lösen, stellst du eine Gleichung nach einer Unbekannten um.",
+        "formel": "w = (4.000 + 1.000 · s) / 2.000",
+        "rechnung": "w = 2 + 0,5 · s",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Teile beide Seiten der Wassergleichung durch 2.000."
+      },
+      {
+        "titel": "Einsetzen und s berechnen",
+        "warum": "Den Ausdruck für w setzt du in die Stromgleichung ein. Dann bleibt nur noch s übrig.",
+        "formel": "10.000 · s = 9.000 + 400 · (2 + 0,5 · s)",
+        "rechnung": "10.000 s = 9.800 + 200 s → 9.800 s = 9.800 → s = 1,00 €/kWh",
+        "wert": 1,
+        "einheit": "€/kWh",
+        "tipp": "Multipliziere die Klammer aus und bringe alle s auf eine Seite."
+      },
+      {
+        "titel": "w berechnen",
+        "warum": "Mit dem Strompreis kannst du jetzt den Wasserpreis ausrechnen.",
+        "formel": "w = 2 + 0,5 · s",
+        "rechnung": "2 + 0,5 · 1,00 = 2,50 €/m³",
+        "wert": 2.5,
+        "einheit": "€/m³",
+        "tipp": "Setze s in die umgestellte Wassergleichung ein."
+      },
+      {
+        "titel": "Stromkosten an die Endkostenstellen",
+        "warum": "Jetzt bewertest du den Strom, der an die Endkostenstellen geht, mit dem Verrechnungspreis.",
+        "formel": "Umlage = Menge an Endkostenstellen · Verrechnungspreis",
+        "rechnung": "9.000 · 1,00 = 9.000,00 €",
+        "wert": 9000,
+        "einheit": "€",
+        "tipp": "Nur die 9.000 kWh an die Endkostenstellen zählen hier."
+      },
+      {
+        "titel": "Wasserkosten an die Endkostenstellen",
+        "warum": "Dasselbe machst du für das Wasser.",
+        "formel": "Umlage = Menge an Endkostenstellen · Verrechnungspreis",
+        "rechnung": "1.600 · 2,50 = 4.000,00 €",
+        "wert": 4000,
+        "einheit": "€",
+        "tipp": "Nur die 1.600 m³ an die Endkostenstellen zählen hier."
+      },
+      {
+        "titel": "Sekundäre Gemeinkosten insgesamt",
+        "warum": "Zum Schluss addierst du beide Umlagen.",
+        "formel": "Summe = Stromumlage + Wasserumlage",
+        "rechnung": "9.000,00 + 4.000,00 = 13.000,00 €",
+        "wert": 13000,
+        "einheit": "€",
+        "tipp": "Addiere die Ergebnisse der beiden letzten Schritte."
+      }
+    ],
+    "fallen": [
+      "In der Gleichung links nur die Menge an die Endkostenstellen statt der gesamten Abgabe ansetzen.",
+      "Vergessen, dass jede Stelle auch die Leistung der anderen Stelle als Kosten übernimmt.",
+      "Beim Ausmultiplizieren 400 · 0,5 · s falsch berechnen."
+    ],
+    "probe": "Die Summe von 13.000 € entspricht genau den primären Gemeinkosten beider Vorkostenstellen (9.000 + 4.000), es geht also nichts verloren."
+  },
+  "K1-L4-030": {
+    "ziel": "Gesucht sind die Normal-Gemeinkosten je Bereich, die Normal-Herstellkosten sowie die Über- bzw. Unterdeckung je Bereich und insgesamt.",
+    "gegeben": [
+      {
+        "label": "Materialeinzelkosten",
+        "wert": "50.000 €"
+      },
+      {
+        "label": "Ist-Materialgemeinkosten",
+        "wert": "8.000 €"
+      },
+      {
+        "label": "Fertigungseinzelkosten",
+        "wert": "90.000 €"
+      },
+      {
+        "label": "Ist-Fertigungsgemeinkosten",
+        "wert": "108.000 €"
+      },
+      {
+        "label": "Ist-Verwaltungsgemeinkosten",
+        "wert": "24.000 €"
+      },
+      {
+        "label": "Ist-Vertriebsgemeinkosten",
+        "wert": "14.000 €"
+      },
+      {
+        "label": "Normalzuschlag Material (auf MEK)",
+        "wert": "15 %"
+      },
+      {
+        "label": "Normalzuschlag Fertigung (auf FEK)",
+        "wert": "125 %"
+      },
+      {
+        "label": "Normalzuschlag Verwaltung (auf Normal-Herstellkosten)",
+        "wert": "10 %"
+      },
+      {
+        "label": "Normalzuschlag Vertrieb (auf Normal-Herstellkosten)",
+        "wert": "5 %"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Normal-Materialgemeinkosten",
+        "warum": "Normal-Gemeinkosten sind die Gemeinkosten, die mit den üblichen Erfahrungssätzen verrechnet werden. Im Material ist die Basis die Materialeinzelkosten.",
+        "formel": "Normal-MGK = MEK · Normalzuschlag Material",
+        "rechnung": "50.000 · 0,15 = 7.500,00 €",
+        "wert": 7500,
+        "einheit": "€",
+        "tipp": "15 % als Faktor ist 0,15."
+      },
+      {
+        "titel": "Abweichung Material",
+        "warum": "Du vergleichst, was verrechnet wurde (normal) mit dem, was tatsächlich angefallen ist (ist). Ist das Ergebnis negativ, wurde zu wenig verrechnet.",
+        "formel": "Abweichung = Normal-GK − Ist-GK (positiv = Überdeckung, negativ = Unterdeckung)",
+        "rechnung": "7.500,00 − 8.000 = −500,00 € (Unterdeckung)",
+        "wert": -500,
+        "einheit": "€",
+        "tipp": "Rechne immer Normal minus Ist, dann zeigt das Vorzeichen die Richtung."
+      },
+      {
+        "titel": "Normal-Fertigungsgemeinkosten",
+        "warum": "In der Fertigung ist die Basis die Fertigungseinzelkosten.",
+        "formel": "Normal-FGK = FEK · Normalzuschlag Fertigung",
+        "rechnung": "90.000 · 1,25 = 112.500,00 €",
+        "wert": 112500,
+        "einheit": "€",
+        "tipp": "125 % als Faktor ist 1,25."
+      },
+      {
+        "titel": "Abweichung Fertigung",
+        "warum": "Wieder vergleichst du Normal mit Ist.",
+        "formel": "Abweichung = Normal-FGK − Ist-FGK",
+        "rechnung": "112.500,00 − 108.000 = 4.500,00 € (Überdeckung)",
+        "wert": 4500,
+        "einheit": "€",
+        "tipp": "Positives Ergebnis heißt: Es wurde mehr verrechnet als tatsächlich angefallen ist."
+      },
+      {
+        "titel": "Normal-Herstellkosten",
+        "warum": "Verwaltung und Vertrieb werden auf die Herstellkosten bezogen. Dafür brauchst du die Herstellkosten mit den Normal-Gemeinkosten.",
+        "formel": "Normal-HK = MEK + Normal-MGK + FEK + Normal-FGK",
+        "rechnung": "50.000 + 7.500,00 + 90.000 + 112.500,00 = 260.000,00 €",
+        "wert": 260000,
+        "einheit": "€",
+        "tipp": "Nimm hier die Normal-Gemeinkosten, nicht die Ist-Gemeinkosten."
+      },
+      {
+        "titel": "Normal-Verwaltungsgemeinkosten",
+        "warum": "Jetzt wendest du den Verwaltungszuschlag auf die Normal-Herstellkosten an.",
+        "formel": "Normal-VwGK = Normal-HK · 10 %",
+        "rechnung": "260.000,00 · 0,10 = 26.000,00 €",
+        "wert": 26000,
+        "einheit": "€",
+        "tipp": "Die Basis sind die Normal-Herstellkosten aus dem letzten Schritt."
+      },
+      {
+        "titel": "Abweichung Verwaltung",
+        "warum": "Vergleich Normal mit Ist für die Verwaltung.",
+        "formel": "Abweichung = Normal-VwGK − Ist-VwGK",
+        "rechnung": "26.000,00 − 24.000 = 2.000,00 € (Überdeckung)",
+        "wert": 2000,
+        "einheit": "€",
+        "tipp": "Normal minus Ist."
+      },
+      {
+        "titel": "Normal-Vertriebsgemeinkosten",
+        "warum": "Genauso für den Vertrieb mit 5 %.",
+        "formel": "Normal-VtGK = Normal-HK · 5 %",
+        "rechnung": "260.000,00 · 0,05 = 13.000,00 €",
+        "wert": 13000,
+        "einheit": "€",
+        "tipp": "Gleiche Basis wie bei der Verwaltung."
+      },
+      {
+        "titel": "Abweichung Vertrieb",
+        "warum": "Vergleich Normal mit Ist für den Vertrieb.",
+        "formel": "Abweichung = Normal-VtGK − Ist-VtGK",
+        "rechnung": "13.000,00 − 14.000 = −1.000,00 € (Unterdeckung)",
+        "wert": -1000,
+        "einheit": "€",
+        "tipp": "Ein negatives Ergebnis ist hier richtig."
+      },
+      {
+        "titel": "Über- oder Unterdeckung insgesamt",
+        "warum": "Zum Schluss fasst du alle vier Abweichungen zusammen. Das Vorzeichen zeigt dir, ob insgesamt zu viel oder zu wenig verrechnet wurde.",
+        "formel": "Gesamtabweichung = Summe der Abweichungen = Summe Normal-GK − Summe Ist-GK",
+        "rechnung": "−500 + 4.500 + 2.000 − 1.000 = 5.000,00 € Überdeckung (Kontrolle: 159.000 − 154.000)",
+        "wert": 5000,
+        "einheit": "€",
+        "tipp": "Achte auf die Vorzeichen der vier Abweichungen."
+      }
+    ],
+    "fallen": [
+      "Den Verwaltungs- und Vertriebszuschlag auf die Ist-Herstellkosten statt auf die Normal-Herstellkosten anwenden.",
+      "Über- und Unterdeckung verwechseln: Istkosten größer als Normalkosten bedeutet Unterdeckung.",
+      "Material- und Fertigungszuschlag auf die Herstellkosten statt auf die Einzelkosten beziehen."
+    ],
+    "probe": "Summe Normal-Gemeinkosten 159.000 € minus Summe Ist-Gemeinkosten 154.000 € ergibt ebenfalls 5.000 € Überdeckung."
+  },
+  "K1-L5-003": {
+    "ziel": "Gesucht sind Barverkaufspreis, Zielverkaufspreis, Listenverkaufspreis netto und Angebotspreis brutto.",
+    "gegeben": [
+      {
+        "label": "Selbstkosten pro Stück",
+        "wert": "600 €"
+      },
+      {
+        "label": "Gewinnzuschlag",
+        "wert": "30 %"
+      },
+      {
+        "label": "Kundenskonto",
+        "wert": "3 %"
+      },
+      {
+        "label": "Rabatt",
+        "wert": "12 %"
+      },
+      {
+        "label": "Mehrwertsteuer",
+        "wert": "19 %"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Gewinnaufschlag berechnen",
+        "warum": "Auf die Selbstkosten schlägst du deinen Gewinn auf. Der Prozentsatz bezieht sich auf die Selbstkosten.",
+        "formel": "Gewinn = Selbstkosten · Gewinnzuschlag",
+        "rechnung": "600 · 0,30 = 180,00 €",
+        "wert": 180,
+        "einheit": "€",
+        "tipp": "Der Gewinn wird vom Hundert der Selbstkosten gerechnet, also einfach mal 0,30."
+      },
+      {
+        "titel": "Barverkaufspreis",
+        "warum": "Selbstkosten plus Gewinn ergeben den Preis, den du nach Abzug von Skonto mindestens in der Kasse haben willst.",
+        "formel": "Barverkaufspreis = Selbstkosten + Gewinn",
+        "rechnung": "600 + 180,00 = 780,00 €",
+        "wert": 780,
+        "einheit": "€",
+        "tipp": "Addiere den Gewinn zu den Selbstkosten."
+      },
+      {
+        "titel": "Zielverkaufspreis",
+        "warum": "Der Kunde darf später 3 % Skonto vom Zielverkaufspreis abziehen. Damit nach dem Abzug noch der Barverkaufspreis übrig bleibt, rechnest du im Hundert: Der Barverkaufspreis entspricht 97 % des Zielverkaufspreises.",
+        "formel": "Zielverkaufspreis = Barverkaufspreis / (1 − Skontosatz)",
+        "rechnung": "780,00 / 0,97 = 804,1237 ≈ 804,12 €",
+        "wert": 804.12,
+        "einheit": "€",
+        "tipp": "Skonto wird im Hundert gerechnet: Teile durch 0,97 statt mal 1,03."
+      },
+      {
+        "titel": "Skontobetrag",
+        "warum": "Der Unterschied zwischen Ziel- und Barverkaufspreis ist der Skontobetrag.",
+        "formel": "Skonto = Zielverkaufspreis − Barverkaufspreis",
+        "rechnung": "804,12 − 780,00 = 24,12 €",
+        "wert": 24.12,
+        "einheit": "€",
+        "tipp": "Kontrolle: Der Betrag muss 3 % des Zielverkaufspreises sein."
+      },
+      {
+        "titel": "Listenverkaufspreis netto",
+        "warum": "Auch der Rabatt wird vom höheren Listenpreis abgezogen. Der Zielverkaufspreis entspricht also 88 % des Listenverkaufspreises.",
+        "formel": "Listenverkaufspreis = Zielverkaufspreis / (1 − Rabattsatz)",
+        "rechnung": "804,12 / 0,88 = 913,7727 ≈ 913,77 €",
+        "wert": 913.77,
+        "einheit": "€",
+        "tipp": "Wie beim Skonto im Hundert rechnen: teile durch 0,88."
+      },
+      {
+        "titel": "Rabattbetrag",
+        "warum": "Der Unterschied zwischen Listen- und Zielverkaufspreis ist der Rabatt.",
+        "formel": "Rabatt = Listenverkaufspreis − Zielverkaufspreis",
+        "rechnung": "913,77 − 804,12 = 109,65 €",
+        "wert": 109.65,
+        "einheit": "€",
+        "tipp": "Kontrolle: Der Betrag muss 12 % des Listenverkaufspreises sein."
+      },
+      {
+        "titel": "Mehrwertsteuer",
+        "warum": "Die Mehrwertsteuer kommt oben drauf. Sie wird auf den Nettopreis gerechnet, also auf Hundert.",
+        "formel": "MwSt = Listenverkaufspreis netto · 19 %",
+        "rechnung": "913,77 · 0,19 = 173,6163 ≈ 173,62 €",
+        "wert": 173.62,
+        "einheit": "€",
+        "tipp": "Hier wird ganz normal multipliziert, nicht geteilt."
+      },
+      {
+        "titel": "Angebotspreis brutto",
+        "warum": "Nettopreis plus Mehrwertsteuer ergibt den Preis, den der Kunde auf dem Angebot sieht.",
+        "formel": "Angebotspreis brutto = Listenverkaufspreis netto + MwSt",
+        "rechnung": "913,77 + 173,62 = 1.087,39 €",
+        "wert": 1087.39,
+        "einheit": "€",
+        "tipp": "Addiere die Mehrwertsteuer zum Nettopreis."
+      }
+    ],
+    "fallen": [
+      "Skonto und Rabatt auf Hundert rechnen (mal 1,03 bzw. 1,12) statt im Hundert (geteilt durch 0,97 bzw. 0,88).",
+      "Die Reihenfolge vertauschen: Erst Skonto, dann Rabatt, dann Mehrwertsteuer.",
+      "Zu früh runden; runde jeden Zwischenwert erst auf zwei Nachkommastellen, wenn er fertig berechnet ist."
+    ],
+    "probe": "Rückwärts gerechnet: 1.087,39 / 1,19 ≈ 913,77; minus 12 % ≈ 804,12; minus 3 % ≈ 780,00, also wieder der Barverkaufspreis."
+  },
+  "K1-L5-004": {
+    "ziel": "Gesucht sind der Beitrag jedes Produkts zum Betriebsergebnis und das Betriebsergebnis insgesamt nach dem Umsatzkostenverfahren sowie dessen Voraussetzungen.",
+    "gegeben": [
+      {
+        "label": "Selbstkosten je Stück A / B / C",
+        "wert": "2,36 € / 1,66 € / 2,00 €"
+      },
+      {
+        "label": "Produkt A",
+        "wert": "60.000 Stück zu 2,90 €"
+      },
+      {
+        "label": "Produkt B",
+        "wert": "48.000 Stück zu 2,04 €"
+      },
+      {
+        "label": "Produkt C",
+        "wert": "15.000 Stück zu 2,23 €"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Umsatz Produkt A",
+        "warum": "Der Umsatz ist die abgesetzte Menge mal den Verkaufspreis.",
+        "formel": "Umsatz = Absatzmenge · Stückpreis",
+        "rechnung": "60.000 · 2,90 = 174.000,00 €",
+        "wert": 174000,
+        "einheit": "€",
+        "tipp": "Nimm den Verkaufspreis, nicht die Selbstkosten."
+      },
+      {
+        "titel": "Kosten Produkt A",
+        "warum": "Beim Umsatzkostenverfahren ziehst du nur die Selbstkosten der verkauften Menge ab.",
+        "formel": "Kosten = Absatzmenge · Selbstkosten je Stück",
+        "rechnung": "60.000 · 2,36 = 141.600,00 €",
+        "wert": 141600,
+        "einheit": "€",
+        "tipp": "Gleiche Menge wie beim Umsatz, aber mit den Selbstkosten je Stück."
+      },
+      {
+        "titel": "Beitrag Produkt A zum Betriebsergebnis",
+        "warum": "Umsatz minus Kosten zeigt dir, wie viel dieses Produkt zum Ergebnis beiträgt.",
+        "formel": "Beitrag = Umsatz − Kosten",
+        "rechnung": "174.000,00 − 141.600,00 = 32.400,00 €",
+        "wert": 32400,
+        "einheit": "€",
+        "tipp": "Alternativ: Menge · (Preis − Selbstkosten je Stück)."
+      },
+      {
+        "titel": "Umsatz Produkt B",
+        "warum": "Für Produkt B rechnest du genauso: Menge mal Preis.",
+        "formel": "Umsatz = Absatzmenge · Stückpreis",
+        "rechnung": "48.000 · 2,04 = 97.920,00 €",
+        "wert": 97920,
+        "einheit": "€",
+        "tipp": "Nimm den Verkaufspreis, nicht die Selbstkosten."
+      },
+      {
+        "titel": "Kosten Produkt B",
+        "warum": "Die Selbstkosten der verkauften Menge von Produkt B.",
+        "formel": "Kosten = Absatzmenge · Selbstkosten je Stück",
+        "rechnung": "48.000 · 1,66 = 79.680,00 €",
+        "wert": 79680,
+        "einheit": "€",
+        "tipp": "Gleiche Menge wie beim Umsatz, aber mit den Selbstkosten je Stück."
+      },
+      {
+        "titel": "Beitrag Produkt B zum Betriebsergebnis",
+        "warum": "Umsatz minus Kosten zeigt dir, wie viel dieses Produkt zum Ergebnis beiträgt.",
+        "formel": "Beitrag = Umsatz − Kosten",
+        "rechnung": "97.920,00 − 79.680,00 = 18.240,00 €",
+        "wert": 18240,
+        "einheit": "€",
+        "tipp": "Alternativ: Menge · (Preis − Selbstkosten je Stück)."
+      },
+      {
+        "titel": "Umsatz Produkt C",
+        "warum": "Für Produkt C rechnest du genauso: Menge mal Preis.",
+        "formel": "Umsatz = Absatzmenge · Stückpreis",
+        "rechnung": "15.000 · 2,23 = 33.450,00 €",
+        "wert": 33450,
+        "einheit": "€",
+        "tipp": "Nimm den Verkaufspreis, nicht die Selbstkosten."
+      },
+      {
+        "titel": "Kosten Produkt C",
+        "warum": "Die Selbstkosten der verkauften Menge von Produkt C.",
+        "formel": "Kosten = Absatzmenge · Selbstkosten je Stück",
+        "rechnung": "15.000 · 2,00 = 30.000,00 €",
+        "wert": 30000,
+        "einheit": "€",
+        "tipp": "Gleiche Menge wie beim Umsatz, aber mit den Selbstkosten je Stück."
+      },
+      {
+        "titel": "Beitrag Produkt C zum Betriebsergebnis",
+        "warum": "Umsatz minus Kosten zeigt dir, wie viel dieses Produkt zum Ergebnis beiträgt.",
+        "formel": "Beitrag = Umsatz − Kosten",
+        "rechnung": "33.450,00 − 30.000,00 = 3.450,00 €",
+        "wert": 3450,
+        "einheit": "€",
+        "tipp": "Alternativ: Menge · (Preis − Selbstkosten je Stück)."
+      },
+      {
+        "titel": "Betriebsergebnis insgesamt",
+        "warum": "Das Betriebsergebnis ist die Summe der Beiträge aller Produkte.",
+        "formel": "Betriebsergebnis = Beitrag A + Beitrag B + Beitrag C",
+        "rechnung": "32.400,00 + 18.240,00 + 3.450,00 = 54.090,00 €",
+        "wert": 54090,
+        "einheit": "€",
+        "tipp": "Addiere die drei Produktbeiträge."
+      },
+      {
+        "titel": "Voraussetzungen des Umsatzkostenverfahrens",
+        "warum": "Du erklärst, welche Teile der Kostenrechnung vorhanden sein müssen, damit man die Selbstkosten je Stück überhaupt kennt.",
+        "formel": "Selbstkosten je Stück stammen aus der Kalkulation",
+        "rechnung": "Es müssen eine Kostenartenrechnung, eine Kostenstellenrechnung und eine Kostenträgerstückrechnung eingerichtet sein.",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Überlege, woher die Selbstkosten je Stück kommen: Wer erfasst die Kosten, wer verteilt sie, wer kalkuliert das Stück?"
+      }
+    ],
+    "fallen": [
+      "Preise und Selbstkosten vertauschen.",
+      "Nur die Stückerfolge addieren, ohne sie mit der Menge zu multiplizieren.",
+      "Bei den Voraussetzungen die Kostenträgerstückrechnung vergessen."
+    ],
+    "probe": "Über die Stückerfolge: 60.000 · 0,54 + 48.000 · 0,38 + 15.000 · 0,23 = 32.400 + 18.240 + 3.450 = 54.090 €."
+  },
+  "K1-L5-026": {
+    "ziel": "Gesucht sind die Selbstkosten je Hektoliter und die Gesamtkosten je Biersorte mit der Äquivalenzziffernkalkulation.",
+    "gegeben": [
+      {
+        "label": "Pils",
+        "wert": "20.000 hl, Äquivalenzziffer 1,0"
+      },
+      {
+        "label": "Export",
+        "wert": "10.000 hl, Äquivalenzziffer 1,2"
+      },
+      {
+        "label": "Bock",
+        "wert": "5.000 hl, Äquivalenzziffer 1,6"
+      },
+      {
+        "label": "Gesamtkosten",
+        "wert": "636.000 €"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Recheneinheiten Export",
+        "warum": "Die Sorten verursachen unterschiedlich hohe Kosten. Mit der Äquivalenzziffer rechnest du jede Sorte in eine gemeinsame Einheit um. Pils hat die Ziffer 1,0 und bleibt bei 20.000 Recheneinheiten.",
+        "formel": "Recheneinheiten = Menge · Äquivalenzziffer",
+        "rechnung": "10.000 · 1,2 = 12.000",
+        "wert": 12000,
+        "einheit": "",
+        "tipp": "Ein Hektoliter Export kostet 1,2-mal so viel wie ein Hektoliter Pils."
+      },
+      {
+        "titel": "Recheneinheiten Bock",
+        "warum": "Dasselbe machst du für das Bockbier.",
+        "formel": "Recheneinheiten = Menge · Äquivalenzziffer",
+        "rechnung": "5.000 · 1,6 = 8.000",
+        "wert": 8000,
+        "einheit": "",
+        "tipp": "Menge mal Äquivalenzziffer."
+      },
+      {
+        "titel": "Summe der Recheneinheiten",
+        "warum": "Jetzt addierst du die Recheneinheiten aller drei Sorten.",
+        "formel": "Summe RE = RE Pils + RE Export + RE Bock",
+        "rechnung": "20.000 + 12.000 + 8.000 = 40.000",
+        "wert": 40000,
+        "einheit": "",
+        "tipp": "Vergiss die 20.000 Recheneinheiten von Pils nicht."
+      },
+      {
+        "titel": "Kosten je Recheneinheit",
+        "warum": "Die Gesamtkosten verteilst du gleichmäßig auf alle Recheneinheiten.",
+        "formel": "Kosten je RE = Gesamtkosten / Summe RE",
+        "rechnung": "636.000 / 40.000 = 15,90 €",
+        "wert": 15.9,
+        "einheit": "€",
+        "tipp": "Teile durch die Recheneinheiten, nicht durch die Hektoliter (35.000)."
+      },
+      {
+        "titel": "Selbstkosten je hl Pils",
+        "warum": "Jetzt rechnest du zurück: Kosten je Recheneinheit mal Äquivalenzziffer der Sorte.",
+        "formel": "Selbstkosten je hl = Kosten je RE · Äquivalenzziffer",
+        "rechnung": "15,90 · 1,0 = 15,90 €/hl",
+        "wert": 15.9,
+        "einheit": "€/hl",
+        "tipp": "Bei der Ziffer 1,0 sind die Werte gleich."
+      },
+      {
+        "titel": "Selbstkosten je hl Export",
+        "warum": "Gleiche Rechnung mit der Ziffer von Export.",
+        "formel": "Selbstkosten je hl = Kosten je RE · Äquivalenzziffer",
+        "rechnung": "15,90 · 1,2 = 19,08 €/hl",
+        "wert": 19.08,
+        "einheit": "€/hl",
+        "tipp": "Multipliziere mit 1,2."
+      },
+      {
+        "titel": "Selbstkosten je hl Bock",
+        "warum": "Gleiche Rechnung mit der Ziffer von Bock.",
+        "formel": "Selbstkosten je hl = Kosten je RE · Äquivalenzziffer",
+        "rechnung": "15,90 · 1,6 = 25,44 €/hl",
+        "wert": 25.44,
+        "einheit": "€/hl",
+        "tipp": "Multipliziere mit 1,6."
+      },
+      {
+        "titel": "Gesamtkosten Pils",
+        "warum": "Die Gesamtkosten einer Sorte sind Menge mal Selbstkosten je Hektoliter.",
+        "formel": "Gesamtkosten Sorte = Menge · Selbstkosten je hl",
+        "rechnung": "20.000 · 15,90 = 318.000,00 €",
+        "wert": 318000,
+        "einheit": "€",
+        "tipp": "Menge in hl mal Kosten je hl."
+      },
+      {
+        "titel": "Gesamtkosten Export",
+        "warum": "Dieselbe Rechnung für Export.",
+        "formel": "Gesamtkosten Sorte = Menge · Selbstkosten je hl",
+        "rechnung": "10.000 · 19,08 = 190.800,00 €",
+        "wert": 190800,
+        "einheit": "€",
+        "tipp": "Menge in hl mal Kosten je hl."
+      },
+      {
+        "titel": "Gesamtkosten Bock",
+        "warum": "Dieselbe Rechnung für Bock.",
+        "formel": "Gesamtkosten Sorte = Menge · Selbstkosten je hl",
+        "rechnung": "5.000 · 25,44 = 127.200,00 €",
+        "wert": 127200,
+        "einheit": "€",
+        "tipp": "Menge in hl mal Kosten je hl."
+      }
+    ],
+    "fallen": [
+      "Die Gesamtkosten durch die Hektoliter (35.000) statt durch die Recheneinheiten (40.000) teilen.",
+      "Vergessen, die Kosten je Recheneinheit wieder mit der Äquivalenzziffer zu multiplizieren.",
+      "Die Äquivalenzziffer bei der Rückrechnung durch die Menge ersetzen."
+    ],
+    "probe": "Die Gesamtkosten der Sorten ergeben 318.000 + 190.800 + 127.200 = 636.000 €, also genau die vorgegebenen Gesamtkosten."
+  },
+  "K1-L5-027": {
+    "ziel": "Gesucht sind Herstellkosten, Verwaltungs- und Vertriebskosten sowie Selbstkosten je abgesetzter Kiste mit der zweistufigen Divisionskalkulation.",
+    "gegeben": [
+      {
+        "label": "Produktionsmenge",
+        "wert": "120.000 Kisten"
+      },
+      {
+        "label": "Absatzmenge",
+        "wert": "100.000 Kisten"
+      },
+      {
+        "label": "Herstellkosten der Periode",
+        "wert": "480.000 €"
+      },
+      {
+        "label": "Verwaltungs- und Vertriebskosten",
+        "wert": "90.000 €"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Herstellkosten je Kiste",
+        "warum": "Herstellkosten entstehen für jede produzierte Kiste, auch für die eingelagerten. Deshalb teilst du durch die Produktionsmenge.",
+        "formel": "Herstellkosten je Stück = Herstellkosten / Produktionsmenge",
+        "rechnung": "480.000 / 120.000 = 4,00 €",
+        "wert": 4,
+        "einheit": "€/Stück",
+        "tipp": "Welche Menge wurde hergestellt?"
+      },
+      {
+        "titel": "Verwaltungs- und Vertriebskosten je Kiste",
+        "warum": "Verwaltung und Vertrieb kümmern sich um das, was verkauft wird. Diese Kosten verteilst du daher nur auf die abgesetzten Kisten.",
+        "formel": "VwVt-Kosten je Stück = Verwaltungs- und Vertriebskosten / Absatzmenge",
+        "rechnung": "90.000 / 100.000 = 0,90 €",
+        "wert": 0.9,
+        "einheit": "€/Stück",
+        "tipp": "Welche Menge wurde verkauft?"
+      },
+      {
+        "titel": "Selbstkosten je abgesetzter Kiste",
+        "warum": "Die Selbstkosten sind beide Teile zusammen.",
+        "formel": "Selbstkosten je Stück = Herstellkosten je Stück + VwVt-Kosten je Stück",
+        "rechnung": "4,00 + 0,90 = 4,90 €",
+        "wert": 4.9,
+        "einheit": "€/Stück",
+        "tipp": "Addiere die Ergebnisse der beiden vorherigen Schritte."
+      },
+      {
+        "titel": "Unterschiedliche Divisoren begründen",
+        "warum": "Du erklärst, warum in den beiden Stufen durch verschiedene Mengen geteilt wird.",
+        "formel": "Herstellkosten ↔ Produktionsmenge; Verwaltungs- und Vertriebskosten ↔ Absatzmenge",
+        "rechnung": "Herstellkosten fallen für alle produzierten Kisten an (die eingelagerten werden mit 4,00 € bewertet), Verwaltungs- und Vertriebskosten werden nur den abgesetzten Kisten angelastet.",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Denk an die 20.000 eingelagerten Kisten: Welche Kosten haben sie schon verursacht und welche nicht?"
+      }
+    ],
+    "fallen": [
+      "Alle Kosten (570.000 €) durch eine einzige Menge teilen.",
+      "Die Herstellkosten durch die Absatzmenge teilen.",
+      "Die Verwaltungs- und Vertriebskosten auch den eingelagerten Kisten zurechnen."
+    ],
+    "probe": "100.000 · 4,90 € + 20.000 · 4,00 € (Lager) = 490.000 + 80.000 = 570.000 €, das sind genau alle Kosten der Periode."
+  },
+  "K1-L5-028": {
+    "ziel": "Gesucht sind die Herstellkosten und die Selbstkosten je Stück mit der differenzierten Zuschlagskalkulation.",
+    "gegeben": [
+      {
+        "label": "Materialeinzelkosten (MEK)",
+        "wert": "120,00 €"
+      },
+      {
+        "label": "Materialgemeinkostenzuschlag",
+        "wert": "10 % auf MEK"
+      },
+      {
+        "label": "Fertigungseinzelkosten (FEK)",
+        "wert": "80,00 €"
+      },
+      {
+        "label": "Fertigungsgemeinkostenzuschlag",
+        "wert": "150 % auf FEK"
+      },
+      {
+        "label": "Sondereinzelkosten der Fertigung",
+        "wert": "8,00 €"
+      },
+      {
+        "label": "Verwaltungsgemeinkostenzuschlag",
+        "wert": "12 % auf Herstellkosten"
+      },
+      {
+        "label": "Vertriebsgemeinkostenzuschlag",
+        "wert": "5 % auf Herstellkosten"
+      },
+      {
+        "label": "Sondereinzelkosten des Vertriebs",
+        "wert": "4,00 €"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Materialgemeinkosten",
+        "warum": "Die Gemeinkosten des Materialbereichs rechnest du als Zuschlag auf die Materialeinzelkosten.",
+        "formel": "MGK = MEK · MGK-Zuschlag",
+        "rechnung": "120,00 · 0,10 = 12,00 €",
+        "wert": 12,
+        "einheit": "€",
+        "tipp": "10 % als Faktor ist 0,10."
+      },
+      {
+        "titel": "Fertigungsgemeinkosten",
+        "warum": "Die Gemeinkosten der Fertigung rechnest du als Zuschlag auf die Fertigungseinzelkosten.",
+        "formel": "FGK = FEK · FGK-Zuschlag",
+        "rechnung": "80,00 · 1,50 = 120,00 €",
+        "wert": 120,
+        "einheit": "€",
+        "tipp": "150 % als Faktor ist 1,50."
+      },
+      {
+        "titel": "Herstellkosten",
+        "warum": "Herstellkosten sind alles, was bis zum fertigen Produkt anfällt: Material, Fertigung und die Sondereinzelkosten der Fertigung.",
+        "formel": "HK = MEK + MGK + FEK + FGK + SEK der Fertigung",
+        "rechnung": "120,00 + 12,00 + 80,00 + 120,00 + 8,00 = 340,00 €",
+        "wert": 340,
+        "einheit": "€",
+        "tipp": "Das Spezialwerkzeug (SEK der Fertigung) gehört in die Herstellkosten."
+      },
+      {
+        "titel": "Verwaltungsgemeinkosten",
+        "warum": "Die Verwaltung wird als Zuschlag auf die Herstellkosten verrechnet.",
+        "formel": "VwGK = HK · VwGK-Zuschlag",
+        "rechnung": "340,00 · 0,12 = 40,80 €",
+        "wert": 40.8,
+        "einheit": "€",
+        "tipp": "Basis sind die Herstellkosten aus dem letzten Schritt."
+      },
+      {
+        "titel": "Vertriebsgemeinkosten",
+        "warum": "Auch der Vertrieb wird als Zuschlag auf die Herstellkosten verrechnet.",
+        "formel": "VtGK = HK · VtGK-Zuschlag",
+        "rechnung": "340,00 · 0,05 = 17,00 €",
+        "wert": 17,
+        "einheit": "€",
+        "tipp": "Gleiche Basis wie bei der Verwaltung."
+      },
+      {
+        "titel": "Selbstkosten",
+        "warum": "Zu den Herstellkosten kommen Verwaltung, Vertrieb und die Sondereinzelkosten des Vertriebs.",
+        "formel": "SK = HK + VwGK + VtGK + SEK des Vertriebs",
+        "rechnung": "340,00 + 40,80 + 17,00 + 4,00 = 401,80 €",
+        "wert": 401.8,
+        "einheit": "€",
+        "tipp": "Die Produktwerbung (SEK des Vertriebs) wird ohne Zuschlag direkt addiert."
+      }
+    ],
+    "fallen": [
+      "Die Sondereinzelkosten der Fertigung erst nach den Herstellkosten addieren.",
+      "Auf die Sondereinzelkosten noch Gemeinkosten aufschlagen.",
+      "Den Vertriebszuschlag auf die Herstellkosten plus Verwaltungsgemeinkosten beziehen."
+    ],
+    "probe": "Die Selbstkosten liegen mit 401,80 € etwas über den Herstellkosten von 340,00 €, die Differenz 61,80 € besteht aus 40,80 + 17,00 + 4,00."
+  },
+  "K1-L5-029": {
+    "ziel": "Gesucht sind durch Rückwärtskalkulation Angebotspreis netto, Zielverkaufspreis, Barverkaufspreis und der Gewinn je Stück in € und in % der Selbstkosten.",
+    "gegeben": [
+      {
+        "label": "Angebotspreis brutto (Konkurrenzpreis)",
+        "wert": "1.190 €"
+      },
+      {
+        "label": "Mehrwertsteuer",
+        "wert": "19 %"
+      },
+      {
+        "label": "Rabatt",
+        "wert": "10 %"
+      },
+      {
+        "label": "Skonto",
+        "wert": "2 %"
+      },
+      {
+        "label": "Selbstkosten je Stück",
+        "wert": "800 €"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Angebotspreis netto",
+        "warum": "Im Bruttopreis steckt die Mehrwertsteuer. Der Bruttopreis entspricht 119 % des Nettopreises, also teilst du durch 1,19.",
+        "formel": "Angebotspreis netto = Angebotspreis brutto / 1,19",
+        "rechnung": "1.190 / 1,19 = 1.000,00 €",
+        "wert": 1000,
+        "einheit": "€",
+        "tipp": "Nicht 19 % vom Bruttopreis abziehen, sondern durch 1,19 teilen."
+      },
+      {
+        "titel": "Zielverkaufspreis",
+        "warum": "Rückwärts ziehst du den Rabatt ab. Er bezieht sich auf den Angebotspreis netto, den du gerade kennst, also vom Hundert.",
+        "formel": "Zielverkaufspreis = Angebotspreis netto · (1 − Rabattsatz)",
+        "rechnung": "1.000,00 · 0,90 = 900,00 € (Rabatt 100,00 €)",
+        "wert": 900,
+        "einheit": "€",
+        "tipp": "Rückwärts wird multipliziert: mal 0,90."
+      },
+      {
+        "titel": "Barverkaufspreis",
+        "warum": "Danach ziehst du das Skonto ab. Es bezieht sich auf den Zielverkaufspreis, also wieder vom Hundert.",
+        "formel": "Barverkaufspreis = Zielverkaufspreis · (1 − Skontosatz)",
+        "rechnung": "900,00 · 0,98 = 882,00 € (Skonto 18,00 €)",
+        "wert": 882,
+        "einheit": "€",
+        "tipp": "Rückwärts wird multipliziert: mal 0,98."
+      },
+      {
+        "titel": "Gewinn je Stück in €",
+        "warum": "Was nach Abzug der Selbstkosten vom Barverkaufspreis übrig bleibt, ist dein Gewinn.",
+        "formel": "Gewinn = Barverkaufspreis − Selbstkosten",
+        "rechnung": "882,00 − 800,00 = 82,00 €",
+        "wert": 82,
+        "einheit": "€",
+        "tipp": "Der Barverkaufspreis ist das, was tatsächlich in der Kasse ankommt."
+      },
+      {
+        "titel": "Gewinn in % der Selbstkosten",
+        "warum": "Der Gewinnzuschlag wird immer auf die Selbstkosten bezogen.",
+        "formel": "Gewinnzuschlag in % = Gewinn / Selbstkosten · 100",
+        "rechnung": "82,00 / 800 · 100 = 10,25 %",
+        "wert": 10.25,
+        "einheit": "%",
+        "tipp": "Teile durch die Selbstkosten, nicht durch den Barverkaufspreis."
+      }
+    ],
+    "fallen": [
+      "Die Mehrwertsteuer mit 1.190 · 0,81 oder 1.190 − 19 % herausrechnen statt durch 1,19 zu teilen.",
+      "Rabatt und Skonto in der Rückwärtskalkulation durch 0,90 bzw. 0,98 teilen.",
+      "Den Gewinn in % auf den Barverkaufspreis statt auf die Selbstkosten beziehen."
+    ],
+    "probe": "Vorwärts gerechnet: 800 · 1,1025 = 882; 882 / 0,98 = 900; 900 / 0,90 = 1.000; 1.000 · 1,19 = 1.190 €."
+  },
+  "K1-L5-030": {
+    "ziel": "Gesucht ist das Betriebsergebnis nach dem Gesamtkostenverfahren und nach dem Umsatzkostenverfahren sowie ein Vergleich.",
+    "gegeben": [
+      {
+        "label": "Produktionsmenge",
+        "wert": "10.000 Stück"
+      },
+      {
+        "label": "Absatzmenge",
+        "wert": "8.000 Stück"
+      },
+      {
+        "label": "Verkaufspreis",
+        "wert": "60 € je Stück"
+      },
+      {
+        "label": "Herstellkosten je Stück",
+        "wert": "40 €"
+      },
+      {
+        "label": "Verwaltungs- und Vertriebsgemeinkosten",
+        "wert": "100.000 €"
+      },
+      {
+        "label": "Bewertung Lagerbestand",
+        "wert": "zu Herstellkosten"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Umsatzerlöse",
+        "warum": "Der Umsatz ist die verkaufte Menge mal den Preis. Er ist bei beiden Verfahren gleich.",
+        "formel": "Umsatzerlöse = Absatzmenge · Preis",
+        "rechnung": "8.000 · 60 = 480.000,00 €",
+        "wert": 480000,
+        "einheit": "€",
+        "tipp": "Nur verkaufte Stück bringen Umsatz."
+      },
+      {
+        "titel": "Bestandsmehrung",
+        "warum": "Beim Gesamtkostenverfahren zählen auch die produzierten, aber noch nicht verkauften Stück als Leistung. Du bewertest sie mit den Herstellkosten.",
+        "formel": "Bestandsmehrung = (Produktion − Absatz) · Herstellkosten je Stück",
+        "rechnung": "(10.000 − 8.000) · 40 = 80.000,00 €",
+        "wert": 80000,
+        "einheit": "€",
+        "tipp": "Bewerte das Lager mit den Herstellkosten, nicht mit dem Verkaufspreis."
+      },
+      {
+        "titel": "Gesamte Leistungen",
+        "warum": "Umsatz und Bestandsmehrung zusammen sind die gesamte Leistung der Periode.",
+        "formel": "Gesamtleistung = Umsatzerlöse + Bestandsmehrung",
+        "rechnung": "480.000,00 + 80.000,00 = 560.000,00 €",
+        "wert": 560000,
+        "einheit": "€",
+        "tipp": "Die Bestandsmehrung wird addiert."
+      },
+      {
+        "titel": "Gesamte Kosten der Periode",
+        "warum": "Beim Gesamtkostenverfahren stehen alle Kosten der Periode gegenüber: Herstellkosten aller produzierten Stück plus Verwaltung und Vertrieb.",
+        "formel": "Gesamtkosten = Produktionsmenge · Herstellkosten je Stück + VwVt-GK",
+        "rechnung": "10.000 · 40 + 100.000 = 500.000,00 €",
+        "wert": 500000,
+        "einheit": "€",
+        "tipp": "Hier zählt die produzierte Menge, nicht die verkaufte."
+      },
+      {
+        "titel": "Betriebsergebnis nach dem Gesamtkostenverfahren",
+        "warum": "Leistungen minus Kosten ergibt das Betriebsergebnis.",
+        "formel": "Betriebsergebnis GKV = Gesamtleistung − Gesamtkosten",
+        "rechnung": "560.000,00 − 500.000,00 = 60.000,00 €",
+        "wert": 60000,
+        "einheit": "€",
+        "tipp": "Ziehe die Gesamtkosten von der Gesamtleistung ab."
+      },
+      {
+        "titel": "Herstellkosten des Umsatzes",
+        "warum": "Beim Umsatzkostenverfahren zählen nur die Herstellkosten der verkauften Stück.",
+        "formel": "Herstellkosten des Umsatzes = Absatzmenge · Herstellkosten je Stück",
+        "rechnung": "8.000 · 40 = 320.000,00 €",
+        "wert": 320000,
+        "einheit": "€",
+        "tipp": "Jetzt die verkaufte Menge verwenden."
+      },
+      {
+        "titel": "Betriebsergebnis nach dem Umsatzkostenverfahren",
+        "warum": "Vom Umsatz ziehst du die Herstellkosten des Umsatzes und die Verwaltungs- und Vertriebskosten ab.",
+        "formel": "Betriebsergebnis UKV = Umsatzerlöse − Herstellkosten des Umsatzes − VwVt-GK",
+        "rechnung": "480.000,00 − 320.000,00 − 100.000 = 60.000,00 €",
+        "wert": 60000,
+        "einheit": "€",
+        "tipp": "Die Verwaltungs- und Vertriebskosten werden hier voll abgezogen."
+      },
+      {
+        "titel": "Ergebnisse vergleichen",
+        "warum": "Du beschreibst, was der Vergleich beider Verfahren zeigt.",
+        "formel": "GKV und UKV im Vergleich",
+        "rechnung": "Beide Verfahren führen bei gleicher Bewertung der Bestände zum gleichen Betriebsergebnis, sie unterscheiden sich nur in Art und Umfang der verrechneten Kosten und Leistungen.",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Vergleiche die beiden Ergebnisse und überlege, warum die Lagerbewertung dafür entscheidend ist."
+      }
+    ],
+    "fallen": [
+      "Die Bestandsmehrung mit dem Verkaufspreis statt mit den Herstellkosten bewerten.",
+      "Beim Gesamtkostenverfahren nur die Herstellkosten der verkauften Menge ansetzen.",
+      "Beim Umsatzkostenverfahren die Verwaltungs- und Vertriebskosten vergessen."
+    ],
+    "probe": "Je Stück verdient man 60 − 40 = 20 €, also 8.000 · 20 = 160.000 € minus 100.000 € VwVt-Kosten = 60.000 €."
+  },
+  "K1-L2-019": {
+    "ziel": "Gesucht sind die Gesamtkosten bei 4.000 Stück.",
+    "gegeben": [
+      {
+        "label": "Fixe Kosten",
+        "wert": "20.000 € pro Monat"
+      },
+      {
+        "label": "Variable Stückkosten",
+        "wert": "5,00 €"
+      },
+      {
+        "label": "Ausbringungsmenge",
+        "wert": "4.000 Stück"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Variable Kosten",
+        "warum": "Die variablen Kosten wachsen mit jedem Stück. Du multiplizierst also die variablen Stückkosten mit der Menge.",
+        "formel": "Kv = kv · m",
+        "rechnung": "5,00 · 4.000 = 20.000,00 €",
+        "wert": 20000,
+        "einheit": "€",
+        "tipp": "Nur der variable Teil hängt von der Menge ab."
+      },
+      {
+        "titel": "Gesamtkosten",
+        "warum": "Die Fixkosten fallen immer an. Du addierst sie zu den variablen Kosten.",
+        "formel": "K = Kf + kv · m",
+        "rechnung": "20.000 + 20.000,00 = 40.000,00 €",
+        "wert": 40000,
+        "einheit": "€",
+        "tipp": "Fixkosten plus variable Kosten."
+      }
+    ],
+    "fallen": [
+      "Fixkosten und variable Stückkosten einfach addieren (20.005 €).",
+      "Auch die Fixkosten mit der Menge multiplizieren."
+    ],
+    "probe": "Die Gesamtkosten liegen über den Fixkosten von 20.000 €, und 40.000 / 4.000 = 10 € je Stück ist mehr als die variablen 5 €."
+  },
+  "K1-L3-004": {
+    "ziel": "Gesucht ist der jährliche kalkulatorische Abschreibungsbetrag des Pkw.",
+    "gegeben": [
+      {
+        "label": "Anschaffungswert",
+        "wert": "30.000 €"
+      },
+      {
+        "label": "Abschreibungsdauer laut AfA-Tabelle",
+        "wert": "6 Jahre"
+      },
+      {
+        "label": "Wiederbeschaffungswert",
+        "wert": "36.000 €"
+      },
+      {
+        "label": "Geschätzte Nutzungsdauer",
+        "wert": "4 Jahre"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Zum Vergleich: bilanzielle AfA",
+        "warum": "Zuerst siehst du dir an, was in der Bilanz abgeschrieben würde. Das ist aber nicht gesucht und hilft dir nur, die falschen Werte zu erkennen.",
+        "formel": "AfA = Anschaffungswert / Nutzungsdauer laut AfA-Tabelle",
+        "rechnung": "30.000 / 6 = 5.000,00 €",
+        "wert": 5000,
+        "einheit": "€",
+        "tipp": "Diese Werte gelten für die Bilanz, nicht für die Kostenrechnung."
+      },
+      {
+        "titel": "Kalkulatorische Abschreibung",
+        "warum": "In der Kostenrechnung willst du so viel verdienen, dass du den Pkw später neu kaufen kannst. Deshalb nimmst du den Wiederbeschaffungswert und die geschätzte tatsächliche Nutzungsdauer.",
+        "formel": "Kalkulatorische Abschreibung = Wiederbeschaffungswert / tatsächliche Nutzungsdauer",
+        "rechnung": "36.000 / 4 = 9.000,00 €",
+        "wert": 9000,
+        "einheit": "€",
+        "tipp": "Nimm die beiden Werte, die nicht aus Anschaffung und AfA-Tabelle stammen."
+      }
+    ],
+    "fallen": [
+      "Anschaffungswert und AfA-Nutzungsdauer verwenden (5.000 €).",
+      "Werte mischen, z. B. Wiederbeschaffungswert durch AfA-Dauer (6.000 €)."
+    ],
+    "probe": "9.000 € · 4 Jahre = 36.000 €, das deckt genau den Wiederbeschaffungswert."
+  },
+  "K1-L3-005": {
+    "ziel": "Gesucht ist der Fertigungslohn (Einzelkosten), der einem verpackten Produkt zugerechnet wird.",
+    "gegeben": [
+      {
+        "label": "Stundenlohn",
+        "wert": "15 €"
+      },
+      {
+        "label": "Zeit je Produkt",
+        "wert": "80 Sekunden"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Lohn je Minute",
+        "warum": "Der Lohn ist pro Stunde angegeben, die Zeit in Sekunden. Als Zwischenschritt rechnest du den Lohn je Minute aus.",
+        "formel": "Lohn je Minute = Stundenlohn / 60",
+        "rechnung": "15 / 60 = 0,25 €/min",
+        "wert": 0.25,
+        "einheit": "€/min",
+        "tipp": "Eine Stunde hat 60 Minuten."
+      },
+      {
+        "titel": "Fertigungslohn je Produkt",
+        "warum": "80 Sekunden sind 80/60 Minuten. Diesen Zeitanteil multiplizierst du mit dem Lohn je Minute.",
+        "formel": "Fertigungslohn = Stundenlohn / 3.600 · Sekunden",
+        "rechnung": "0,25 · 80 / 60 = 15 / 3.600 · 80 = 0,3333 ≈ 0,33 €",
+        "wert": 0.33,
+        "einheit": "€/Stück",
+        "tipp": "Du kannst auch direkt rechnen: Stundenlohn geteilt durch 3.600 Sekunden, mal 80."
+      }
+    ],
+    "fallen": [
+      "Den Stundenlohn nur durch 60 teilen und mit 80 multiplizieren (Sekunden wie Minuten behandeln).",
+      "Das Komma falsch setzen (3,30 € statt 0,33 €)."
+    ],
+    "probe": "In einer Stunde schafft der Arbeiter 45 Produkte; 45 · 0,33 € ≈ 15 € entspricht dem Stundenlohn."
+  },
+  "K1-L3-008": {
+    "ziel": "Gesucht ist der Betrag der Versicherungsprämie, der im März als Kosten zu erfassen ist.",
+    "gegeben": [
+      {
+        "label": "Jahresprämie Betriebsversicherung",
+        "wert": "12.000 €"
+      },
+      {
+        "label": "Zahlung",
+        "wert": "im Januar"
+      },
+      {
+        "label": "Abrechnungsmonat",
+        "wert": "März"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Periodengerechte Zuordnung klären",
+        "warum": "Kosten werden dem Zeitraum zugeordnet, in dem die Leistung genutzt wird, nicht dem Monat der Zahlung.",
+        "formel": "Kosten je Monat = Jahresbetrag / 12",
+        "rechnung": "Die Prämie sichert das ganze Jahr ab, also bekommt jeder Monat und damit auch der März ein Zwölftel.",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Der Zahlungszeitpunkt spielt für die Kosten keine Rolle."
+      },
+      {
+        "titel": "Monatsanteil berechnen",
+        "warum": "Du verteilst die Jahresprämie gleichmäßig auf zwölf Monate.",
+        "formel": "Kosten März = 12.000 / 12",
+        "rechnung": "12.000 / 12 = 1.000,00 €",
+        "wert": 1000,
+        "einheit": "€",
+        "tipp": "Ein Jahr hat zwölf Abrechnungsmonate."
+      }
+    ],
+    "fallen": [
+      "Die gesamte Prämie im Zahlungsmonat Januar als Kosten erfassen.",
+      "Im März gar keine Kosten ansetzen, weil dort nichts gezahlt wurde."
+    ],
+    "probe": "12 Monate · 1.000 € = 12.000 €, die ganze Prämie ist damit über das Jahr verteilt."
+  },
+  "K1-L3-012": {
+    "ziel": "Gesucht ist das Betriebsergebnis aus der Abgrenzungsrechnung.",
+    "gegeben": [
+      {
+        "label": "Erträge",
+        "wert": "500.000 €"
+      },
+      {
+        "label": "Aufwendungen",
+        "wert": "470.000 €"
+      },
+      {
+        "label": "Darin neutrale Erträge",
+        "wert": "8.000 €"
+      },
+      {
+        "label": "Darin neutrale Aufwendungen",
+        "wert": "3.000 €"
+      },
+      {
+        "label": "Kalkulatorische Kosten ohne Aufwand (Zusatzkosten)",
+        "wert": "20.000 €"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Leistungen ermitteln",
+        "warum": "Leistungen sind die Erträge, die aus dem eigentlichen Betriebszweck stammen. Neutrale Erträge gehören nicht dazu.",
+        "formel": "Leistungen = Erträge − neutrale Erträge",
+        "rechnung": "500.000 − 8.000 = 492.000,00 €",
+        "wert": 492000,
+        "einheit": "€",
+        "tipp": "Neutrale Erträge werden herausgenommen."
+      },
+      {
+        "titel": "Grundkosten ermitteln",
+        "warum": "Von den Aufwendungen bleiben nach Abzug der neutralen Aufwendungen die Grundkosten übrig.",
+        "formel": "Grundkosten = Aufwendungen − neutrale Aufwendungen",
+        "rechnung": "470.000 − 3.000 = 467.000,00 €",
+        "wert": 467000,
+        "einheit": "€",
+        "tipp": "Neutrale Aufwendungen sind keine Kosten."
+      },
+      {
+        "titel": "Kosten insgesamt",
+        "warum": "Zu den Grundkosten kommen die Zusatzkosten, denen in der GuV kein Aufwand gegenübersteht.",
+        "formel": "Kosten = Grundkosten + Zusatzkosten",
+        "rechnung": "467.000,00 + 20.000 = 487.000,00 €",
+        "wert": 487000,
+        "einheit": "€",
+        "tipp": "Zusatzkosten werden addiert."
+      },
+      {
+        "titel": "Betriebsergebnis",
+        "warum": "Das Betriebsergebnis ist Leistungen minus Kosten.",
+        "formel": "Betriebsergebnis = Leistungen − Kosten",
+        "rechnung": "492.000,00 − 487.000,00 = 5.000,00 €",
+        "wert": 5000,
+        "einheit": "€",
+        "tipp": "Nimm die Ergebnisse aus den Schritten 1 und 3."
+      }
+    ],
+    "fallen": [
+      "Das GuV-Ergebnis (30.000 €) ohne Abgrenzung als Betriebsergebnis nehmen.",
+      "Die Zusatzkosten vergessen (25.000 €).",
+      "Neutrale Aufwendungen addieren statt abziehen."
+    ],
+    "probe": "GuV-Ergebnis 30.000 € − neutrales Ergebnis 5.000 € − Zusatzkosten 20.000 € = 5.000 €."
+  },
+  "K1-L3-014": {
+    "ziel": "Gesucht ist die Materialverbrauchsmenge nach dem Inventurverfahren.",
+    "gegeben": [
+      {
+        "label": "Anfangsbestand",
+        "wert": "1.200 kg"
+      },
+      {
+        "label": "Lagerzugänge",
+        "wert": "4.300 kg"
+      },
+      {
+        "label": "Endbestand laut Inventur",
+        "wert": "900 kg"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Verfügbare Menge",
+        "warum": "Zuerst addierst du, was insgesamt im Lager zur Verfügung stand.",
+        "formel": "Verfügbare Menge = Anfangsbestand + Zugänge",
+        "rechnung": "1.200 + 4.300 = 5.500 kg",
+        "wert": 5500,
+        "einheit": "kg",
+        "tipp": "Anfangsbestand und Zugänge zusammenzählen."
+      },
+      {
+        "titel": "Verbrauchsmenge",
+        "warum": "Was am Ende noch im Lager liegt, wurde nicht verbraucht. Das ziehst du ab.",
+        "formel": "Verbrauch = Anfangsbestand + Zugänge − Inventurbestand",
+        "rechnung": "5.500 − 900 = 4.600 kg",
+        "wert": 4600,
+        "einheit": "kg",
+        "tipp": "Der Endbestand wird abgezogen, nicht addiert."
+      }
+    ],
+    "fallen": [
+      "Den Endbestand addieren statt abziehen (6.400 kg).",
+      "Nur die Zugänge als Verbrauch ansehen (4.300 kg)."
+    ],
+    "probe": "4.600 kg Verbrauch + 900 kg Rest = 5.500 kg = 1.200 + 4.300 kg verfügbar."
+  },
+  "K1-L4-016": {
+    "ziel": "Gesucht sind die Heizungskosten, die auf eine Kostenstelle mit 150 m² entfallen.",
+    "gegeben": [
+      {
+        "label": "Heizungskosten pro Monat",
+        "wert": "3.000 €"
+      },
+      {
+        "label": "Raumfläche gesamt",
+        "wert": "600 m²"
+      },
+      {
+        "label": "Fläche der Kostenstelle",
+        "wert": "150 m²"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Kosten je Quadratmeter (Schlüsseleinheit)",
+        "warum": "Du rechnest aus, wie viel Heizung ein Quadratmeter kostet.",
+        "formel": "Kosten je m² = Gesamtkosten / Gesamtfläche",
+        "rechnung": "3.000 / 600 = 5,00 €/m²",
+        "wert": 5,
+        "einheit": "€/m²",
+        "tipp": "Teile die Kosten durch die gesamte Fläche."
+      },
+      {
+        "titel": "Anteil der Kostenstelle",
+        "warum": "Die Kostenstelle bekommt so viel, wie ihre Fläche mal den Preis je m² ergibt.",
+        "formel": "Gemeinkosten der Stelle = Fläche der Stelle · Kosten je m²",
+        "rechnung": "150 · 5,00 = 750,00 €",
+        "wert": 750,
+        "einheit": "€",
+        "tipp": "Fläche der Kostenstelle mal Schlüsseleinheit."
+      }
+    ],
+    "fallen": [
+      "Die Kosten durch die Fläche der Kostenstelle statt durch die Gesamtfläche teilen.",
+      "Mit dem falschen Verhältnis rechnen, z. B. 600 / 150 statt 150 / 600."
+    ],
+    "probe": "150 m² sind ein Viertel von 600 m², und ein Viertel von 3.000 € sind 750 €."
+  },
+  "K1-L4-020": {
+    "ziel": "Gesucht ist der passende Kalkulationssatz für die Fertigungskostenstelle.",
+    "gegeben": [
+      {
+        "label": "Gemeinkosten der Kostenstelle",
+        "wert": "9.600 €"
+      },
+      {
+        "label": "Einzelkosten der Kostenstelle",
+        "wert": "keine"
+      },
+      {
+        "label": "Maschinenlaufzeit",
+        "wert": "120 Stunden"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Art des Kalkulationssatzes bestimmen",
+        "warum": "Ein Zuschlagssatz in % braucht Einzelkosten als Basis. Hier gibt es keine, aber eine Mengengröße (Maschinenstunden).",
+        "formel": "Mengengröße als Bezugsgröße → Verrechnungssatz in € je Einheit",
+        "rechnung": "Ohne Einzelkosten, aber mit Maschinenstunden bildest du einen Gemeinkostenverrechnungssatz in € je Maschinenstunde.",
+        "wert": null,
+        "einheit": "",
+        "tipp": "Prozent geht nur, wenn die Basis ein Eurobetrag ist."
+      },
+      {
+        "titel": "Verrechnungssatz berechnen",
+        "warum": "Du verteilst die Gemeinkosten auf die Maschinenstunden.",
+        "formel": "Verrechnungssatz = Gemeinkosten / Maschinenstunden",
+        "rechnung": "9.600 / 120 = 80,00 € je Maschinenstunde",
+        "wert": 80,
+        "einheit": "€/h",
+        "tipp": "Gemeinkosten geteilt durch Stunden."
+      }
+    ],
+    "fallen": [
+      "Einen Zuschlagssatz in % bilden, obwohl keine Einzelkosten vorhanden sind.",
+      "Zähler und Nenner vertauschen."
+    ],
+    "probe": "120 h · 80 €/h = 9.600 €, damit werden genau die Gemeinkosten verrechnet."
+  },
+  "K1-L4-022": {
+    "ziel": "Gesucht ist, ob im Materialbereich eine Über- oder Unterdeckung vorliegt und in welcher Höhe.",
+    "gegeben": [
+      {
+        "label": "Ist-Gemeinkosten Material",
+        "wert": "5.880,15 €"
+      },
+      {
+        "label": "Normal-Gemeinkosten Material",
+        "wert": "5.000,00 €"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Abweichung berechnen",
+        "warum": "Du vergleichst die verrechneten Normalkosten mit den tatsächlichen Istkosten. Ein negatives Ergebnis heißt: Es wurde zu wenig verrechnet.",
+        "formel": "Abweichung = Normal-Gemeinkosten − Ist-Gemeinkosten",
+        "rechnung": "5.000,00 − 5.880,15 = −880,15 €",
+        "wert": -880.15,
+        "einheit": "€",
+        "tipp": "Rechne Normal minus Ist, dann zeigt das Vorzeichen die Richtung."
+      },
+      {
+        "titel": "Über- oder Unterdeckung einordnen",
+        "warum": "Die Istkosten sind höher als die Normalkosten. Die Kalkulation hat also weniger Kosten gedeckt, als tatsächlich angefallen sind.",
+        "formel": "Ist > Normal → Unterdeckung; Ist < Normal → Überdeckung",
+        "rechnung": "Es liegt eine Kostenunterdeckung von 880,15 € vor.",
+        "wert": 880.15,
+        "einheit": "€",
+        "tipp": "Gib den Betrag der Abweichung ohne Vorzeichen ein."
+      }
+    ],
+    "fallen": [
+      "Über- und Unterdeckung verwechseln.",
+      "Die Abweichung als Ist minus Normal rechnen und dann das Vorzeichen falsch deuten."
+    ],
+    "probe": "5.000,00 € + 880,15 € = 5.880,15 €, die Lücke entspricht genau den Istkosten."
+  },
+  "K1-L5-002": {
+    "ziel": "Gesucht ist das Betriebsergebnis des Zwei-Produkt-Unternehmens.",
+    "gegeben": [
+      {
+        "label": "Selbstkosten je Stück Produkt A",
+        "wert": "6,40 €"
+      },
+      {
+        "label": "Absatz Produkt A",
+        "wert": "50.000 Stück zu 6,00 €"
+      },
+      {
+        "label": "Beitrag Produkt B zum Betriebsergebnis",
+        "wert": "30.000 €"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Stückerfolg Produkt A",
+        "warum": "Du vergleichst, was ein Stück A einbringt, mit dem, was es kostet.",
+        "formel": "Stückerfolg = Preis − Selbstkosten je Stück",
+        "rechnung": "6,00 − 6,40 = −0,40 €",
+        "wert": -0.4,
+        "einheit": "€/Stück",
+        "tipp": "Achte auf das Vorzeichen: Der Preis liegt unter den Selbstkosten."
+      },
+      {
+        "titel": "Beitrag Produkt A",
+        "warum": "Den Stückerfolg multiplizierst du mit der verkauften Menge.",
+        "formel": "Beitrag A = Absatzmenge · Stückerfolg",
+        "rechnung": "50.000 · (−0,40) = −20.000,00 €",
+        "wert": -20000,
+        "einheit": "€",
+        "tipp": "Ein negativer Stückerfolg ergibt einen negativen Beitrag."
+      },
+      {
+        "titel": "Betriebsergebnis",
+        "warum": "Das Betriebsergebnis ist die Summe der Beiträge beider Produkte.",
+        "formel": "Betriebsergebnis = Beitrag A + Beitrag B",
+        "rechnung": "−20.000,00 + 30.000 = 10.000,00 €",
+        "wert": 10000,
+        "einheit": "€",
+        "tipp": "Den Verlust von A mit dem Gewinn von B verrechnen."
+      }
+    ],
+    "fallen": [
+      "Den Beitrag von A positiv rechnen (50.000 €).",
+      "Nur den Beitrag von B als Ergebnis angeben (30.000 €)."
+    ],
+    "probe": "Produkt A macht 20.000 € Verlust, Produkt B 30.000 € Gewinn, also bleiben 10.000 € übrig."
+  },
+  "K1-L5-015": {
+    "ziel": "Gesucht sind die Materialgemeinkosten je Leistungseinheit.",
+    "gegeben": [
+      {
+        "label": "Materialeinzelkosten je Leistungseinheit",
+        "wert": "400 €"
+      },
+      {
+        "label": "Materialgemeinkostenzuschlagssatz",
+        "wert": "12,5 %"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Ein Prozent der Materialeinzelkosten",
+        "warum": "Prozentrechnung wird einfach, wenn du zuerst ausrechnest, wie viel ein Prozent ist.",
+        "formel": "1 % = Materialeinzelkosten / 100",
+        "rechnung": "400 / 100 = 4,00 €",
+        "wert": 4,
+        "einheit": "€",
+        "tipp": "Teile die Materialeinzelkosten durch 100."
+      },
+      {
+        "titel": "Materialgemeinkosten",
+        "warum": "Der Zuschlag wird auf die Materialeinzelkosten gerechnet: 12,5-mal ein Prozent.",
+        "formel": "MGK = MEK · Zuschlagssatz = 1 % · 12,5",
+        "rechnung": "4,00 · 12,5 = 400 · 0,125 = 50,00 €",
+        "wert": 50,
+        "einheit": "€",
+        "tipp": "Nur den Zuschlag berechnen, nicht MEK plus Zuschlag."
+      }
+    ],
+    "fallen": [
+      "Materialeinzelkosten und Gemeinkosten addieren und 450 € angeben.",
+      "Den Prozentsatz falsch umwandeln (z. B. 0,0125)."
+    ],
+    "probe": "10 % von 400 € sind 40 €, 2,5 % sind 10 €, zusammen 50 €."
+  },
+  "K1-L5-017": {
+    "ziel": "Gesucht ist der Zielverkaufspreis bei einem Barverkaufspreis von 970 € und 3 % Skonto.",
+    "gegeben": [
+      {
+        "label": "Barverkaufspreis",
+        "wert": "970 €"
+      },
+      {
+        "label": "Skontosatz (vom Zielverkaufspreis)",
+        "wert": "3 %"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Anteil des Barverkaufspreises",
+        "warum": "Das Skonto wird vom Zielverkaufspreis abgezogen. Der Barverkaufspreis ist also der Teil, der nach Abzug von 3 % übrig bleibt.",
+        "formel": "Anteil = 1 − Skontosatz",
+        "rechnung": "1 − 0,03 = 0,97",
+        "wert": 0.97,
+        "einheit": "",
+        "tipp": "Wie viel Prozent des Zielverkaufspreises bleiben nach dem Skonto übrig?"
+      },
+      {
+        "titel": "Zielverkaufspreis",
+        "warum": "Weil der Barverkaufspreis 97 % des Zielverkaufspreises ist, teilst du durch 0,97.",
+        "formel": "Zielverkaufspreis = Barverkaufspreis / (1 − Skontosatz)",
+        "rechnung": "970 / 0,97 = 1.000,00 €",
+        "wert": 1000,
+        "einheit": "€",
+        "tipp": "Skonto wird im Hundert gerechnet: teile statt mal 1,03 zu rechnen."
+      }
+    ],
+    "fallen": [
+      "970 · 1,03 rechnen (999,10 €).",
+      "Das Skonto abziehen statt aufschlagen (940,90 €)."
+    ],
+    "probe": "3 % von 1.000 € sind 30 €; 1.000 − 30 = 970 €, also wieder der Barverkaufspreis."
+  },
+  "K1-L5-018": {
+    "ziel": "Gesucht ist der Barverkaufspreis durch Rückwärtskalkulation.",
+    "gegeben": [
+      {
+        "label": "Angebotspreis netto",
+        "wert": "1.000 €"
+      },
+      {
+        "label": "Rabatt",
+        "wert": "10 %"
+      },
+      {
+        "label": "Skonto",
+        "wert": "2 %"
+      }
+    ],
+    "steps": [
+      {
+        "titel": "Rabattbetrag",
+        "warum": "Rückwärts gehst du vom bekannten Angebotspreis aus. Der Rabatt bezieht sich genau auf diesen Preis.",
+        "formel": "Rabatt = Angebotspreis netto · Rabattsatz",
+        "rechnung": "1.000 · 0,10 = 100,00 €",
+        "wert": 100,
+        "einheit": "€",
+        "tipp": "Rückwärts wird vom Hundert gerechnet."
+      },
+      {
+        "titel": "Zielverkaufspreis",
+        "warum": "Nach Abzug des Rabatts bleibt der Zielverkaufspreis.",
+        "formel": "Zielverkaufspreis = Angebotspreis netto − Rabatt",
+        "rechnung": "1.000 − 100,00 = 900,00 €",
+        "wert": 900,
+        "einheit": "€",
+        "tipp": "Ziehe den Rabatt ab."
+      },
+      {
+        "titel": "Skontobetrag",
+        "warum": "Das Skonto bezieht sich auf den Zielverkaufspreis, nicht auf den Angebotspreis.",
+        "formel": "Skonto = Zielverkaufspreis · Skontosatz",
+        "rechnung": "900,00 · 0,02 = 18,00 €",
+        "wert": 18,
+        "einheit": "€",
+        "tipp": "Nimm den Zielverkaufspreis als Basis."
+      },
+      {
+        "titel": "Barverkaufspreis",
+        "warum": "Nach Abzug des Skontos bleibt der Barverkaufspreis.",
+        "formel": "Barverkaufspreis = Zielverkaufspreis − Skonto",
+        "rechnung": "900,00 − 18,00 = 882,00 €",
+        "wert": 882,
+        "einheit": "€",
+        "tipp": "Ziehe das Skonto ab."
+      }
+    ],
+    "fallen": [
+      "Rabatt und Skonto addieren und 12 % vom Angebotspreis abziehen (880,00 €).",
+      "Das Skonto vergessen (900,00 €)."
+    ],
+    "probe": "Vorwärts gerechnet: 882 / 0,98 = 900 und 900 / 0,90 = 1.000 €."
+  }
+}

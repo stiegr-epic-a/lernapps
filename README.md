@@ -9,7 +9,10 @@ Klausurtrainer für die IU-Kurse **BKLR01-01 Kosten- und Leistungsrechnung I** u
 - 289 Fragen im Stil der Musterklausuren: Multiple Choice (3 P), offene Aufgaben (6/8/10 P), Rechenaufgaben mit Rechenweg, Zuordnungsaufgaben
 - Alle Fragen der sechs Musterklausuren mit Original-Musterlösung, der Rest aus den Kursbüchern abgeleitet
 - Modi: Sprint, Blitz, Klausur-Simulation mit Notenschlüssel, Schwächentraining, Lernkarten
-- Wiederholung nach Leitner-System, Fortschritt pro Lektion
+- Zu jeder Frage eine aufklappbare Erklärung „Für Dummies“ mit Alltagsbild und Merksatz
+- Geführte Rechenwege für alle 78 Rechenaufgaben: Schritt für Schritt mit Tipp, Formel und Eingabeprüfung je Zwischenwert
+- Modus „Rechentraining“ nur mit Rechenaufgaben
+- Wiederholung nach Leitner-System, Fortschritt pro Lektion; mit Hilfe gelöste Fragen steigen nicht auf
 
 → [App öffnen](https://stiegr-epic-a.github.io/lernapps/klr-sprint/)
 
@@ -19,7 +22,7 @@ Adresse in Safari öffnen, Teilen-Symbol, „Zum Home-Bildschirm“. Danach star
 
 ## Aufbau
 
-Statische Dateien, kein Build-Schritt. Jede App liegt in einem eigenen Ordner mit `index.html`, `manifest.webmanifest` und `sw.js`.
+Jede App liegt in einem eigenen Ordner mit `index.html`, `manifest.webmanifest` und `sw.js`. Die Quellen von KLR Sprint liegen in `_src/klr-sprint`: Fragen (`questions_*.json`), Erklärungen und Rechenwege (`patch_*.json`), Oberfläche (`app.html`). `python3 _src/klr-sprint/build.py` baut daraus `klr-sprint/index.html`.
 
 ## Hinweis zu den Inhalten
 

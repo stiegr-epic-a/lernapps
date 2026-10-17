@@ -1,0 +1,3815 @@
+[
+ {
+  "id": "K1-L1-001",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Was ist für Gläubiger zutreffend?",
+  "explanation": "Gläubiger stellen Fremdkapital (z. B. Darlehen) zur Verfügung und sind an einer pünktlichen und verzinsten Rückzahlung interessiert; die Rentabilität/interne Verzinsung interessiert dagegen die Eigentümer (Kursbuch S. 15).",
+  "options": [
+   "Sie wünschen eine \"Verrentung\" ihres eingesetzten Kapitals durch ausgeschüttete Gewinne.",
+   "Sie stellen Kapital ohne ein bestimmtes Fälligkeitsdatum zur Verfügung.",
+   "Sie haben ein Interesse an der langfristigen internen Verzinsung des Kapitals.",
+   "Sie wünschen die pünktliche und vollständige Rückzahlung der Kredite."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L1-002",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Worauf bezieht sich die Kosten- und Leistungsrechnung typischerweise bei Vermögensgegenständen?",
+  "explanation": "Die KLR folgt dem Prinzip der substanziellen Kapitalerhaltung und geht statt von Anschaffungspreisen von Wiederbeschaffungswerten aus (Kursbuch S. 16, Tabelle 1).",
+  "options": [
+   "Buchwert",
+   "Anschaffungswert",
+   "Barwert",
+   "Wiederbeschaffungswert"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L1-003",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "open",
+  "points": 6,
+  "source": "exam",
+  "question": "1. Nennen Sie die drei rechtlichen Normen, die das externe Rechnungswesen regeln.\n2. Benennen Sie die drei übergeordneten ökonomischen Ziele eines Unternehmens.",
+  "explanation": "Rechtsgrundlagen des externen Rechnungswesens (Kursbuch S. 15) und übergeordnete ökonomische Ziele (Kursbuch S. 13).",
+  "modelAnswer": "1. Das Dritte Buch des Handelsgesetzbuches (HGB), die Abgabenordnung (AO) und einzelgesetzliche Steuervorschriften (je 1 Punkt, insgesamt 3 Punkte).\n2. Gewinnmaximierung, Liquidität und Nachhaltigkeit (3 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Drittes Buch des HGB",
+    "pts": 1
+   },
+   {
+    "text": "Abgabenordnung (AO)",
+    "pts": 1
+   },
+   {
+    "text": "Einzelgesetzliche Steuervorschriften",
+    "pts": 1
+   },
+   {
+    "text": "Gewinn(maximierung)",
+    "pts": 1
+   },
+   {
+    "text": "Liquidität",
+    "pts": 1
+   },
+   {
+    "text": "Nachhaltigkeit",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K1-L1-004",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.1 Überblick: Notwendigkeit und Einordnung des betrieblichen Rechnungswesens",
+  "type": "open",
+  "points": 8,
+  "source": "exam",
+  "question": "Definieren Sie betriebliches Rechnungswesen in Anlehnung an Däumler und Grabe.",
+  "explanation": "Wörtliche Definition nach Däumler/Grabe 2013, S. 3, zitiert im Kursbuch S. 13.",
+  "modelAnswer": "Das betriebliche Rechnungswesen ist die „systematische, regelmäßig und/oder fallweise durchgeführte Erfassung, Aufbereitung, Auswertung und Übermittlung (2 Punkte) der das Betriebsgeschehen betreffenden Daten (Mengen- und Wertgrößen) (2 Punkte) mit dem Ziel, sie intern für Planungs-, Steuerungs- und Kontrollzwecke (2 Punkte) und extern zur Information und Beeinflussung Außenstehender zu verwenden (2 Punkte)“.",
+  "keyPoints": [
+   {
+    "text": "Systematische, regelmäßig und/oder fallweise durchgeführte Erfassung, Aufbereitung, Auswertung und Übermittlung",
+    "pts": 2
+   },
+   {
+    "text": "der das Betriebsgeschehen betreffenden Daten (Mengen- und Wertgrößen)",
+    "pts": 2
+   },
+   {
+    "text": "intern für Planungs-, Steuerungs- und Kontrollzwecke",
+    "pts": 2
+   },
+   {
+    "text": "extern zur Information und Beeinflussung Außenstehender",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L1-005",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.1 Überblick: Notwendigkeit und Einordnung des betrieblichen Rechnungswesens",
+  "type": "open",
+  "points": 6,
+  "source": "exam",
+  "question": "1. Erläutern Sie die Aufgabe des Managementsystems in einem Betrieb.\n2. Benennen Sie drei grundsätzliche Fragestellungen, die Managemententscheidungen betreffen.",
+  "explanation": "Managementsystem und grundsätzliche Managemententscheidungen, Kursbuch S. 13.",
+  "modelAnswer": "1. Das Managementsystem des Betriebes hat die Aufgabe, den betrieblichen Wertschöpfungsprozess im Hinblick auf die Unternehmensziele zu planen, zu steuern und zu kontrollieren (3 Punkte).\n2. Fragestellungen wie Märkte, Strategien, Produkte, Produktsortiment, Wertschöpfungskette, Wertschöpfungstiefe, Standort, Rechtsform und Organisation des Betriebes (je Aspekt 1 Punkt, max. 3 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Aufgabe: Wertschöpfungsprozess im Hinblick auf die Unternehmensziele planen, steuern und kontrollieren",
+    "pts": 3
+   },
+   {
+    "text": "Fragestellung 1 (z. B. Märkte, Strategien, Produkte)",
+    "pts": 1
+   },
+   {
+    "text": "Fragestellung 2 (z. B. Produktsortiment, Wertschöpfungskette/-tiefe)",
+    "pts": 1
+   },
+   {
+    "text": "Fragestellung 3 (z. B. Standort, Rechtsform, Organisation)",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K1-L1-006",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.1 Überblick: Notwendigkeit und Einordnung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Welches der genannten Ziele gehört nicht zu den übergeordneten ökonomischen Zielen eines Unternehmens?",
+  "explanation": "Übergeordnete ökonomische Ziele sind Gewinn(maximierung), Liquidität und Nachhaltigkeit; Kapitalfreisetzung ist ein Vorgang im Investitionsprozess, kein Ziel (Kursbuch S. 13).",
+  "options": [
+   "Gewinn",
+   "Nachhaltigkeit",
+   "Liquidität",
+   "Kapitalfreisetzung"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L1-007",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Zum handels- und steuerrechtlichen Jahresabschluss gehören…",
+  "explanation": "Das externe Rechnungswesen hat den Jahresabschluss mit Bilanz sowie Gewinn- und Verlustrechnung als zentrale Elemente zum Gegenstand (Kursbuch S. 15).",
+  "options": [
+   "Bilanz und Gewinn- und Verlustrechnung.",
+   "Kurzfristige Erfolgsrechnung und Betriebsergebnisrechnung.",
+   "Umsatz- und Körperschaftssteuererklärung.",
+   "Kostenträgerstückrechnung bzw. Kalkulation."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L1-008",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "open",
+  "points": 10,
+  "source": "exam",
+  "question": "1. Erläutern Sie die Dokumentationsfunktion des nach außen gerichteten Rechnungswesens.\n2. Erläutern Sie die Rechenschaftslegungsfunktion des nach außen gerichteten Rechnungswesens.\n3. Benennen Sie zwei weitere Funktionen des nach außen gerichteten Rechnungswesens.\n4. Benennen Sie zwei Funktionen der Kosten- und Leistungsrechnung.",
+  "explanation": "Funktionen des externen Rechnungswesens (Kursbuch S. 15) und der KLR (Kursbuch S. 17).",
+  "modelAnswer": "1. Die Dokumentationsfunktion des externen Rechnungswesens besteht in der chronologischen und logischen Aufzeichnung aller Geschäftsvorfälle auf der Basis von Belegen und Buchungen in der „doppelten Buchführung in Konten“, abgekürzt „Doppik“ (3 Punkte).\n2. Mindestens in Jahresfrist abzulegende Rechenschaft über die Vermögens-, Schulden- und Erfolgslage des Unternehmens (3 Punkte).\n3. Steuerbemessungsgrundlage und Abgabenbemessungsgrundlage (2 Punkte).\n4. Planungs- bzw. Steuerungsfunktion, Dokumentationsfunktion, Informationsfunktion und Kontrollfunktion (je 1 Punkt, max. 2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Dokumentationsfunktion: chronologische und logische Aufzeichnung aller Geschäftsvorfälle (Belege, Doppik)",
+    "pts": 3
+   },
+   {
+    "text": "Rechenschaftslegungsfunktion: mindestens jährliche Rechenschaft über Vermögens-, Schulden- und Erfolgslage",
+    "pts": 3
+   },
+   {
+    "text": "Steuerbemessungsgrundlage und Abgabenbemessungsgrundlage",
+    "pts": 2
+   },
+   {
+    "text": "Zwei Funktionen der KLR (Informations-, Kontroll-, Planungs-/Steuerungs-, Dokumentationsfunktion)",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L1-009",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.1 Überblick: Notwendigkeit und Einordnung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche der folgenden Aussagen zur Definition des betrieblichen Rechnungswesens nach Däumler und Grabe ist korrekt?",
+  "explanation": "Nach Däumler/Grabe dient das Rechnungswesen intern Planungs-, Steuerungs- und Kontrollzwecken und extern der Information und Beeinflussung Außenstehender; erfasst werden Mengen- und Wertgrößen, regelmäßig und/oder fallweise (Kursbuch S. 13).",
+  "options": [
+   "Das Rechnungswesen erfasst ausschließlich Wertgrößen, Mengengrößen sind Gegenstand der Produktionswirtschaft.",
+   "Die erfassten Daten werden intern für Planungs-, Steuerungs- und Kontrollzwecke und extern zur Information und Beeinflussung Außenstehender verwendet.",
+   "Die Erfassung erfolgt ausschließlich regelmäßig; fallweise Auswertungen gehören nicht zum Rechnungswesen.",
+   "Das Rechnungswesen dient ausschließlich der Rechenschaftslegung gegenüber externen Adressaten."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L1-010",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.1 Überblick: Notwendigkeit und Einordnung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum Unternehmensziel „Liquidität“ ist korrekt?",
+  "explanation": "Die ständige Sicherstellung der Zahlungsfähigkeit ist kurzfristig die vorrangigste Aufgabe; wegen der Drohung der Zahlungsunfähigkeit hat sie Vorrang vor Erfolgserwägungen (Kursbuch S. 13).",
+  "options": [
+   "Liquidität ist ein langfristiges Ziel, das dem Gewinnziel stets untergeordnet ist.",
+   "Die ständige Sicherstellung der Zahlungsfähigkeit ist kurzfristig die vorrangigste Aufgabe und hat Vorrang vor Erfolgserwägungen.",
+   "Zu den liquiden Mitteln zählen neben Bargeld und Kontoguthaben auch Vorräte und Forderungen.",
+   "Liquidität bezeichnet die Erzielung eines größtmöglichen Gewinns aus dem eingesetzten Kapital."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L1-011",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.1 Überblick: Notwendigkeit und Einordnung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Frage kennzeichnet die strategischen Aspekte von Managemententscheidungen?",
+  "explanation": "Strategische Aspekte (Märkte, Strategien, Produkte, Standort, Rechtsform etc.) fragen „Tun wir die richtigen Dinge?“, operative Entscheidungen des Tagesgeschäfts fragen „Tun wir die Dinge richtig?“ (Kursbuch S. 13).",
+  "options": [
+   "„Tun wir die Dinge richtig?“",
+   "„Tun wir die richtigen Dinge?“",
+   "„Wo sind die Kosten angefallen?“",
+   "„Wofür sind die Kosten angefallen?“"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L1-012",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welcher der folgenden Adressaten des Rechnungswesens ist ein interner Adressat?",
+  "explanation": "Aus Sicht des Managements werden die Adressaten in interne Adressaten, d. h. das Management selbst, und externe Adressaten (Eigentümer, Gläubiger, Staat, Mitarbeiter etc.) unterteilt (Kursbuch S. 14–15).",
+  "options": [
+   "Die Sozialversicherungsträger",
+   "Das Management des Unternehmens",
+   "Die Gläubiger des Unternehmens",
+   "Der Staat als Steuergläubiger"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L1-013",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Woran sind Eigentümer als Eigenkapitalgeber (Gesellschafter bzw. Aktionäre) laut Kursbuch in erster Linie interessiert?",
+  "explanation": "Eigentümer sind an der Rentabilität des eingesetzten Kapitals, also der langfristigen internen Verzinsung des von ihnen zur Verfügung gestellten Kapitals, interessiert (Kursbuch S. 15).",
+  "options": [
+   "An der pünktlichen und verzinsten Rückzahlung des bereitgestellten Kapitals",
+   "An der Rentabilität des eingesetzten Kapitals, d. h. der langfristigen internen Verzinsung des Kapitals",
+   "An der Bemessung von Steuern auf Basis der Ertragslage",
+   "An der Sicherheit ihres Arbeitsplatzes"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L1-014",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie lautet der handelsrechtliche Erfolgsbegriff des externen Rechnungswesens?",
+  "explanation": "Der handelsrechtliche Erfolgsbegriff ist der Jahresüberschuss/Jahresfehlbetrag (§ 275 HGB), der sich aus der Gegenüberstellung von Erträgen und Aufwendungen ergibt; Betriebsergebnis = Leistungen − Kosten ist der interne Erfolg (Kursbuch S. 15–16).",
+  "options": [
+   "Betriebsergebnis als Differenz von Leistungen und Kosten",
+   "Jahresüberschuss bzw. Jahresfehlbetrag als Differenz von Erträgen und Aufwendungen",
+   "Deckungsbeitrag als Differenz von Erlösen und variablen Kosten",
+   "Einzahlungsüberschuss als Differenz von Einzahlungen und Auszahlungen"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L1-015",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche der folgenden Aussagen zum internen Rechnungswesen ist falsch?",
+  "explanation": "Das interne Rechnungswesen ist keinen gesetzlichen Vorschriften unterworfen, hat reinen Selbstinformationsgehalt und wird als Betriebsgeheimnis gehütet; die Rechnungsperiode richtet sich nach Bedarf (Kursbuch S. 16–17).",
+  "options": [
+   "Es hat reinen Selbstinformationsgehalt und wird als Betriebsgeheimnis streng gehütet.",
+   "Es unterliegt den Vorschriften des Dritten Buches des HGB und der Abgabenordnung.",
+   "Der interne Erfolg errechnet sich als Differenz von Leistungen und Kosten.",
+   "Die Rechnungsperiode wird nach Bedarf festgelegt (z. B. monatlich oder quartalsweise)."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L1-016",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum Prinzip der Kapitalerhaltung ist korrekt?",
+  "explanation": "Das externe Rechnungswesen folgt der nominalen Kapitalerhaltung („Euro bleibt Euro“), die KLR der substanziellen Kapitalerhaltung mit dem Ziel der Aufrechterhaltung der Leistungsfähigkeit (Kursbuch S. 16).",
+  "options": [
+   "Das externe Rechnungswesen folgt der substanziellen Kapitalerhaltung und bewertet daher zu Wiederbeschaffungswerten.",
+   "Die nominale Kapitalerhaltung („Euro bleibt Euro“) ist das Bewertungsprinzip der Betriebsbuchhaltung.",
+   "Beide Rechnungskreise folgen zwingend demselben Prinzip der Kapitalerhaltung.",
+   "Die Kosten- und Leistungsrechnung folgt der substanziellen Kapitalerhaltung, deren Ziel die Aufrechterhaltung der Leistungsfähigkeit ist."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L1-017",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche der folgenden Funktionen gehört nicht zu den Funktionen der Kosten- und Leistungsrechnung?",
+  "explanation": "Funktionen der KLR sind Informations-, Kontroll-, Planungs- bzw. Steuerungs- und Dokumentationsfunktion; die Steuerbemessungsgrundlage ist eine Funktion des externen Rechnungswesens (Kursbuch S. 15 und 17).",
+  "options": [
+   "Informationsfunktion",
+   "Funktion als Steuer- und Abgabenbemessungsgrundlage",
+   "Kontrollfunktion",
+   "Planungs- bzw. Steuerungsfunktion"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L1-018",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was bedeutet der Begriff „pagatorisch“ im Zusammenhang mit den Wertansätzen des Jahresabschlusses?",
+  "explanation": "Pagatorische Wertansätze beruhen rein auf realen Zahlungsströmen; kalkulatorische Werte berücksichtigen dagegen die tatsächlichen Wertveränderungen und sind nicht zwingend deckungsgleich damit (Kursbuch S. 16).",
+  "options": [
+   "Die Wertansätze berücksichtigen die tatsächlichen Wertveränderungen unabhängig von Zahlungen.",
+   "Die Wertansätze orientieren sich am Wiederbeschaffungswert der Vermögensgegenstände.",
+   "Die Wertansätze beruhen ausschließlich auf realen Zahlungsströmen.",
+   "Die Wertansätze werden nach Bedarf des Managements frei gewählt."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L1-019",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.1 Überblick: Notwendigkeit und Einordnung des betrieblichen Rechnungswesens",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Erläutern Sie die beiden übergeordneten ökonomischen Ziele „Liquidität“ und „Nachhaltigkeit“ eines Unternehmens.",
+  "explanation": "Übergeordnete ökonomische Ziele neben der Gewinnmaximierung, Kursbuch S. 13.",
+  "modelAnswer": "Liquidität: Die ständige Sicherstellung der Zahlungsfähigkeit ist kurzfristig die vorrangigste Aufgabe. Wegen der Drohung der sofortigen Beendigung des Geschäftsbetriebs bei Zahlungsunfähigkeit oder Überschuldung muss der Bestand an liquiden Mitteln (Bargeld, Guthaben auf Giro- und Tagesgeldkonten) stets mindestens in Höhe der Auszahlungsverpflichtungen gehalten werden; dies hat Vorrang vor Erfolgserwägungen (3 Punkte).\nNachhaltigkeit: Nachhaltigkeit im ökonomischen Sinn schafft die Voraussetzungen für zukünftige Erfolge. Das Unternehmen ist so auszurichten, dass Risiken und Chancen bewältigt bzw. genutzt werden können. Damit verbunden ist die Berücksichtigung ökologischer und sozialer Nachhaltigkeitsziele, da ökonomische Nachhaltigkeit nicht losgelöst davon erreicht werden kann (3 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Liquidität: ständige Zahlungsfähigkeit, liquide Mittel mindestens in Höhe der Auszahlungsverpflichtungen, Vorrang vor Erfolgserwägungen",
+    "pts": 3
+   },
+   {
+    "text": "Nachhaltigkeit: Voraussetzungen für zukünftige Erfolge, Risiken/Chancen, Einbeziehung ökologischer und sozialer Ziele",
+    "pts": 3
+   }
+  ]
+ },
+ {
+  "id": "K1-L1-020",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Stellen Sie vier Unterschiede zwischen dem externen Rechnungswesen und der Kosten- und Leistungsrechnung anhand der Kriterien Grundlage, Bewertungsprinzip, Rechnungsperiode und Erfolgsbegriff dar.",
+  "explanation": "Tabelle 1 „Unterschiede zwischen externem und internem Rechnungswesen“, Kursbuch S. 16–17.",
+  "modelAnswer": "Grundlage: Das externe Rechnungswesen (Finanzbuchhaltung) beruht auf Handels- und Steuerrecht, die KLR (Betriebsbuchhaltung) kennt keine juristischen Vorgaben (2 Punkte). Bewertungsprinzip: extern nominelle Kapitalerhaltung und Anschaffungswert, intern substanzielle Kapitalerhaltung und Wiederbeschaffungswert (2 Punkte). Rechnungsperiode: extern ein (Geschäfts-)Jahr, intern nach Bedarf (2 Punkte). Erfolgsbegriff: extern Gewinn = Ertrag − Aufwand, intern Ergebnis = Leistungen − Kosten (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Grundlage: Handels-/Steuerrecht vs. keine juristischen Vorgaben",
+    "pts": 2
+   },
+   {
+    "text": "Bewertungsprinzip: nominelle Kapitalerhaltung/Anschaffungswert vs. substanzielle Kapitalerhaltung/Wiederbeschaffungswert",
+    "pts": 2
+   },
+   {
+    "text": "Rechnungsperiode: ein Geschäftsjahr vs. nach Bedarf",
+    "pts": 2
+   },
+   {
+    "text": "Erfolgsbegriff: Gewinn = Ertrag − Aufwand vs. Ergebnis = Leistungen − Kosten",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L1-021",
+  "course": "BKLR01",
+  "lesson": 1,
+  "topic": "1.2 Gliederung des betrieblichen Rechnungswesens",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "1. Erläutern Sie die vier Funktionen der Kosten- und Leistungsrechnung.\n2. Erläutern Sie, warum bei der Kommunikation von Daten an Außenstehende nur das gesetzlich Vorgeschriebene bekannt gegeben wird.",
+  "explanation": "Funktionen der KLR nach Coenenberg/Fischer/Günther (Kursbuch S. 17) und externe Adressaten (Kursbuch S. 15).",
+  "modelAnswer": "1. Informationsfunktion: Im Rahmen der Betriebsergebnisrechnung stellt die KLR laufend Informationen über die Lage des Unternehmens bereit (Wochen-, Monats-, Quartalsauswertungen) (2 Punkte). Kontrollfunktion: Auf Basis der Informationen kann eine Wirtschaftlichkeitskontrolle der betrieblichen Bezugsobjekte (Produkte, Kunden, Absatzgebiete, Projekte) erfolgen (2 Punkte). Planungs- bzw. Steuerungsfunktion: Die KLR stellt die für operative Entscheidungen (Produkte, Produktionsverfahren, Preise, Sortiment, Kunden, Vertriebskanäle) benötigten Daten und Berechnungen bereit (2 Punkte). Dokumentationsfunktion: Sie ergibt sich aus handels- und steuerrechtlichen Vorschriften, z. B. zur Ermittlung der Herstellungskosten für die Aktivierung von Eigenleistungen und Bestandsveränderungen (2 Punkte).\n2. Neben Eigentümern, Gläubigern und Staat haben auch Mitarbeiter, Kunden, Lieferanten, Wettbewerber und die Gesellschaft Informationsinteressen; um Wettbewerbern und anderen Außenstehenden keine Einblicke zu gewähren, wird nur das absolut Nötige, also das gesetzlich Vorgeschriebene, bekannt gegeben; das interne Rechnungswesen bleibt Betriebsgeheimnis (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Informationsfunktion (laufende Informationen, Betriebsergebnisrechnung)",
+    "pts": 2
+   },
+   {
+    "text": "Kontrollfunktion (Wirtschaftlichkeitskontrolle der Bezugsobjekte)",
+    "pts": 2
+   },
+   {
+    "text": "Planungs-/Steuerungsfunktion (Daten für operative Entscheidungen)",
+    "pts": 2
+   },
+   {
+    "text": "Dokumentationsfunktion (Herstellungskosten, Eigenleistungen, Bestandsveränderungen)",
+    "pts": 2
+   },
+   {
+    "text": "Nur gesetzlich Vorgeschriebenes nach außen: Vielzahl externer Adressaten inkl. Wettbewerber, Betriebsgeheimnis",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-001",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "assign",
+  "points": 10,
+  "source": "exam",
+  "question": "Entscheiden Sie, ob in einem Industrieunternehmen, das elektrische Geräte herstellt, folgende Aufwendungen \"Zweckaufwendungen\" oder \"neutrale Aufwendungen\" darstellen:",
+  "explanation": "Zweckaufwand ist betriebsbedingt, ordentlich und periodengerecht; betriebsfremde (Spende, Wertpapierverluste, Wohnungsvermietung), außerordentliche (unversicherter Brandschaden) und periodenfremde Aufwendungen (Gewerbesteuernachzahlung) sind neutral (Kursbuch S. 25, Tabelle 2). 1 Punkt je richtiger Zuordnung.",
+  "categories": [
+   "Zweckaufwand",
+   "Neutraler Aufwand"
+  ],
+  "items": [
+   {
+    "text": "(1) Nachzahlung von Gewerbesteuer für das Vorjahr",
+    "cat": 1
+   },
+   {
+    "text": "(2) Instandhaltungskosten für Fertigungsmaschinen",
+    "cat": 0
+   },
+   {
+    "text": "(3) Zins-Aufwendungen für Fremdkapital",
+    "cat": 0
+   },
+   {
+    "text": "(4) Brandschäden im Materiallager, das nicht versichert ist",
+    "cat": 1
+   },
+   {
+    "text": "(5) Aufwendungen für Rohstoffe",
+    "cat": 0
+   },
+   {
+    "text": "(6) Verluste aus Wertpapiergeschäften",
+    "cat": 1
+   },
+   {
+    "text": "(7) Aufwendungen für Wohnungen, die das Unternehmen an Mitarbeiter vermietet hat",
+    "cat": 1
+   },
+   {
+    "text": "(8) Gesetzliche Sozialabgaben",
+    "cat": 0
+   },
+   {
+    "text": "(9) Spende an das Rote Kreuz",
+    "cat": 1
+   },
+   {
+    "text": "(10) Löhne und Gehälter für Mitarbeiter",
+    "cat": 0
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-002",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Zur Ebene der liquiden Mittel zählen…",
+  "explanation": "Ebene 1 (Zahlungsmittelbestand = Bargeld + sofort verfügbares Buchgeld) wird durch Auszahlungen und Einzahlungen verändert (Kursbuch S. 21).",
+  "options": [
+   "Auszahlungen und Einzahlungen.",
+   "Aufwendungen und Erträge.",
+   "Kosten und Leistungen.",
+   "Ausgaben und Einnahmen."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L2-003",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.2 Grundlagen der Kostentheorie",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Wie ist die richtige Darstellung der linearen Kostenfunktion K(x)?",
+  "explanation": "Gesamtkosten = fixe Kosten + variable Stückkosten · Ausbringungsmenge, also K = Kf + kv · x (Kursbuch S. 28).",
+  "options": [
+   "K(x) = Kv + kf · x",
+   "Keine der anderen Formeln ist korrekt.",
+   "K(x) = Kf + kv · x",
+   "K(x) = K(x)'"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L2-004",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Beim Kauf eines Firmenwagens gegen Rechnung handelt es sich…",
+  "explanation": "Der Kauf ist eine Ausgabe (Verbindlichkeit entsteht), aber kein Aufwand, da das Fahrzeug aktiviert wird; Aufwand und Kosten entstehen erst durch die Abschreibungen (Kursbuch S. 24).",
+  "options": [
+   "um neutralen Aufwand.",
+   "um Zweckaufwand.",
+   "weder um Kosten noch Aufwand.",
+   "sowohl um Kosten als auch Aufwand."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L2-005",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "open",
+  "points": 8,
+  "source": "exam",
+  "question": "Geben Sie für die unten stehenden Punkte 1 – 8 jeweils ein Beispiel an.\n1. Einzahlung nicht Einnahme\n2. Einzahlung = Einnahme\n3. Einnahme nicht Einzahlung\n4. Einnahme nicht Ertrag\n5. Einnahme = Ertrag\n6. Ertrag nicht Einnahme\n7. Ertrag nicht Leistung\n8. Ertrag = Leistung",
+  "explanation": "Abgrenzung der Ebenen Zahlungsmittel, Geldvermögen, Reinvermögen und Betriebsvermögen (Kursbuch S. 21–26).",
+  "modelAnswer": "1. Einzahlung nicht Einnahme: Bareinlage. 2. Einzahlung = Einnahme: Barverkauf von Produkten. 3. Einnahme nicht Einzahlung: Verkauf von Waren auf Ziel. 4. Einnahme nicht Ertrag: Erhaltene Anzahlungen. 5. Einnahme = Ertrag: Verkauf von Produkten in der gleichen Periode. 6. Ertrag nicht Einnahme: Erhöhung des Lagerbestandes an erstellten Waren. 7. Ertrag nicht Leistung: Regelmäßige Finanzerträge, z. B. aus Beteiligung an anderen Unternehmen. 8. Ertrag = Leistung: Umsatzerlöse für erzeugte Leistungen. (Je Beispiel 1 Punkt, max. 1 Punkt je Bereich)",
+  "keyPoints": [
+   {
+    "text": "Einzahlung nicht Einnahme (z. B. Bareinlage)",
+    "pts": 1
+   },
+   {
+    "text": "Einzahlung = Einnahme (z. B. Barverkauf)",
+    "pts": 1
+   },
+   {
+    "text": "Einnahme nicht Einzahlung (z. B. Verkauf auf Ziel)",
+    "pts": 1
+   },
+   {
+    "text": "Einnahme nicht Ertrag (z. B. erhaltene Anzahlung)",
+    "pts": 1
+   },
+   {
+    "text": "Einnahme = Ertrag (z. B. Verkauf in gleicher Periode)",
+    "pts": 1
+   },
+   {
+    "text": "Ertrag nicht Einnahme (z. B. Bestandserhöhung)",
+    "pts": 1
+   },
+   {
+    "text": "Ertrag nicht Leistung (z. B. Beteiligungserträge)",
+    "pts": 1
+   },
+   {
+    "text": "Ertrag = Leistung (z. B. Umsatzerlöse)",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-006",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie wird das Geldvermögen eines Unternehmens ermittelt?",
+  "explanation": "Geldvermögen = Zahlungsmittelbestand + kurzfristige Forderungen − kurzfristige Verbindlichkeiten (Kursbuch S. 22).",
+  "options": [
+   "Zahlungsmittelbestand + Anlagevermögen + Vorräte − Verbindlichkeiten",
+   "Bargeld + sofort verfügbares Buchgeld",
+   "Zahlungsmittelbestand − kurzfristige Forderungen + kurzfristige Verbindlichkeiten",
+   "Zahlungsmittelbestand + kurzfristige Forderungen − kurzfristige Verbindlichkeiten"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L2-007",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welches Begriffspaar wird auf der Ebene des Geldvermögens (Ebene 2 des Rechnungswesens) gegenübergestellt?",
+  "explanation": "Ebene 2 ist das Finanzmanagement: Jeder Geschäftsvorgang, der das Geldvermögen erhöht, ist eine Einnahme, jeder, der es schmälert, eine Ausgabe (Kursbuch S. 21–22).",
+  "options": [
+   "Ausgabe und Einnahme",
+   "Auszahlung und Einzahlung",
+   "Aufwand und Ertrag",
+   "Kosten und Leistung"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L2-008",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Unternehmen begleicht eine bestehende Lieferantenverbindlichkeit über 3.000 € per Banküberweisung. Wie ist dieser Vorgang einzuordnen?",
+  "explanation": "Der Zahlungsmittelbestand sinkt (Auszahlung), gleichzeitig sinken die Verbindlichkeiten in gleicher Höhe, sodass das Geldvermögen unverändert bleibt – keine Ausgabe (Kursbuch S. 22–23).",
+  "options": [
+   "Auszahlung und Ausgabe zugleich",
+   "Auszahlung, aber keine Ausgabe",
+   "Ausgabe, aber keine Auszahlung",
+   "Weder Auszahlung noch Ausgabe"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L2-009",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Unternehmen kauft Waren auf Ziel (Zahlungsziel 30 Tage). Welche Aussage ist korrekt?",
+  "explanation": "Der Zielkauf vergrößert den Bestand an Verbindlichkeiten und verringert damit das Geldvermögen (Ausgabe), ohne den Zahlungsmittelbestand zu verändern (keine Auszahlung) (Kursbuch S. 23).",
+  "options": [
+   "Es liegt eine Auszahlung, aber keine Ausgabe vor.",
+   "Es liegen Auszahlung und Ausgabe zugleich vor.",
+   "Es liegt eine Ausgabe, aber keine Auszahlung vor.",
+   "Es liegt weder eine Ausgabe noch eine Auszahlung vor."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L2-010",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Betrieb kauft ein Fahrzeug für den eigenen Fuhrpark für 50.000 € gegen Banküberweisung. Welche Aussage ist korrekt?",
+  "explanation": "Es liegt eine Ausgabe vor; da das Fahrzeug mit diesem Wert in der Bilanz erfasst wird (Reduzierung Geldvermögen = Erhöhung Anlagevermögen), entsteht kein Aufwand; erst die planmäßigen Abschreibungen führen zu Aufwand (Kursbuch S. 24).",
+  "options": [
+   "Es liegt ein Aufwand in Höhe von 50.000 € in der Periode des Kaufs vor.",
+   "Es liegt weder eine Ausgabe noch eine Auszahlung vor, da nur ein Aktivtausch stattfindet.",
+   "Es liegen Kosten in Höhe von 50.000 € vor, da das Fahrzeug betriebsbedingt genutzt wird.",
+   "Es liegt eine Ausgabe, aber kein Aufwand vor; Aufwand entsteht erst durch die planmäßigen Abschreibungen."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L2-011",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "In der laufenden Periode werden Rohstoffe verbraucht, die bereits in der Vorperiode beschafft und bezahlt wurden. Wie ist der Verbrauch in der laufenden Periode einzuordnen?",
+  "explanation": "Der Verbrauch bereits beschaffter Rohstoffe ist per definitionem ein Aufwand (Wertverzehr), dem in dieser Periode keine Ausgabe gegenübersteht (Kursbuch S. 24, Abbildung 4, Fall 3).",
+  "options": [
+   "Aufwand, aber keine Ausgabe",
+   "Ausgabe, aber kein Aufwand",
+   "Aufwand und Ausgabe zugleich",
+   "Auszahlung, aber kein Aufwand"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L2-012",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was wird in der Kosten- und Leistungsrechnung unter „Kosten“ verstanden?",
+  "explanation": "Kosten sind der bewertete Verzehr von Produktionsfaktoren im betrieblichen Leistungsprozess; Leistungen sind der Wert aller im betrieblichen Leistungsprozess erzeugten Sach- und Dienstleistungen (Kursbuch S. 24).",
+  "options": [
+   "Jede Verringerung des Zahlungsmittelbestandes eines Unternehmens",
+   "Der bewertete Verzehr von Produktionsfaktoren im betrieblichen Leistungsprozess",
+   "Der gesetzlich in § 275 HGB definierte Wertverzehr des Reinvermögens",
+   "Alle Ausgaben einer Periode, die durch Belege nachgewiesen sind"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L2-013",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welches der folgenden Kriterien gehört nicht zu den Abgrenzungskriterien, nach denen Aufwendungen zu Kosten abgegrenzt werden?",
+  "explanation": "Abgrenzungskriterien sind betriebsbedingte Tätigkeit, ordentlicher Anfall und periodengerechter Anfall; die handelsrechtliche Zulässigkeit spielt für die KLR keine Rolle (Kursbuch S. 24–25).",
+  "options": [
+   "Betriebsbedingte Tätigkeit",
+   "Ordentlicher Anfall",
+   "Handelsrechtliche Zulässigkeit des Wertansatzes",
+   "Periodengerechter Anfall"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L2-014",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie ist eine Gewerbesteuernachzahlung für ein früheres Geschäftsjahr in der Kosten- und Leistungsrechnung einzuordnen?",
+  "explanation": "Gewerbesteuernachzahlungen sind periodenfremde und damit neutrale Aufwendungen, die in der KLR nicht berücksichtigt werden (Kursbuch S. 25, Tabelle 2).",
+  "options": [
+   "Als Zweckaufwand, der unverändert als Grundkosten übernommen wird",
+   "Als außerordentlicher Aufwand, der als Anderskosten korrigiert wird",
+   "Als Zusatzkosten, da ihm kein Aufwand in der Finanzbuchhaltung gegenübersteht",
+   "Als periodenfremder neutraler Aufwand, der in der KLR nicht berücksichtigt wird"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L2-015",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu kalkulatorischen Zinsen auf das Eigenkapital ist korrekt?",
+  "explanation": "Zinsen für das Eigenkapital werden weder der Sache noch der Höhe nach in der GuV geführt; sie sind daher Zusatzkosten auf Basis eines Opportunitätskostenkalküls (Kursbuch S. 26).",
+  "options": [
+   "Sie sind Zusatzkosten, da ihnen in der Gewinn- und Verlustrechnung kein Aufwand gegenübersteht.",
+   "Sie sind Grundkosten, da sie aufwandsgleich aus der Finanzbuchhaltung übernommen werden.",
+   "Sie sind neutrale Aufwendungen, da sie nicht betriebsbedingt sind.",
+   "Sie sind Anderskosten, da sie in der GuV lediglich in anderer Höhe erfasst werden."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L2-016",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welches der folgenden Beispiele ist ein Beispiel für Anderskosten?",
+  "explanation": "Anderskosten liegen vor, wenn Zweckaufwand zu anderen Wertansätzen berücksichtigt wird, z. B. Abschreibungen auf Wiederbeschaffungswert statt Anschaffungspreis; Unternehmerlohn und kalkulatorische Miete sind Zusatzkosten (Kursbuch S. 25–26).",
+  "options": [
+   "Kalkulatorischer Unternehmerlohn eines Einzelunternehmers",
+   "Kalkulatorische Abschreibungen, die vom Wiederbeschaffungswert statt vom Anschaffungspreis berechnet werden",
+   "Kalkulatorische Miete für vom Inhaber bereitgestellte Privaträume",
+   "Spende an einen Sportverein"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L2-017",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.3 Systeme der Kosten- und Leistungsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Teilkostenrechnung ist korrekt?",
+  "explanation": "Die Teilkostenrechnung unterscheidet fixe und variable Kosten und verrechnet nur die variablen Kosten auf die Kostenträger; die Deckungsbeitragsrechnung prüft, welcher Fixkostenanteil durch Erlöse abzüglich variabler Kosten gedeckt wird (Kursbuch S. 29).",
+  "options": [
+   "Es werden alle anfallenden Kosten einer Periode auf die Kostenträger verrechnet.",
+   "Sie unterscheidet zwischen Einzel- und Gemeinkosten.",
+   "Es werden nur die variablen Kostenbestandteile auf die Kostenträger verrechnet.",
+   "Sie ist die Mindestform einer kurzfristigen Erfolgsrechnung auf Vollkostenbasis."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L2-018",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.2 Grundlagen der Kostentheorie",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage über fixe Kosten ist korrekt?",
+  "explanation": "Fixe Kosten weisen innerhalb bestimmter Beschäftigungsgrade keine Veränderung auf und fallen auch bei Stillstand an (z. B. Mieten, Gehälter); variable Kosten betragen bei Stillstand null (Kursbuch S. 27).",
+  "options": [
+   "Sie verlaufen in Abhängigkeit von der Ausbringungsmenge veränderlich.",
+   "Sie betragen bei Stillstand des Betriebs null (z. B. Fertigungslöhne, Rohstoffe).",
+   "Sie sind identisch mit den Gemeinkosten eines Betriebs.",
+   "Sie fallen auch dann an, wenn keine Leistungsproduktion stattfindet (z. B. Mieten, Gehälter)."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L2-019",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.2 Grundlagen der Kostentheorie",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Betrieb hat fixe Kosten von 20.000 € pro Monat und variable Stückkosten von 5,00 €. Wie hoch sind die Gesamtkosten bei einer Ausbringungsmenge von 4.000 Stück?",
+  "explanation": "K = Kf + kv · m = 20.000 € + 5,00 € · 4.000 = 40.000 € (Kursbuch S. 28).",
+  "options": [
+   "40.000 €",
+   "20.000 €",
+   "20.005 €",
+   "100.000 €"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L2-020",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.3 Systeme der Kosten- und Leistungsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Normalkostenrechnung ist korrekt?",
+  "explanation": "Normalkosten werden aus Durchschnittswerten der Istkosten mehrerer vergangener Perioden gebildet; Vorteil ist die Glättung saisonaler und konjunktureller Schwankungen (Kursbuch S. 29).",
+  "options": [
+   "Normalkosten sind zukunftsbezogene Kosten, die unter Erwartung künftiger Bedingungen ermittelt werden.",
+   "Normalkosten werden aus Durchschnittswerten der Istkosten mehrerer vergangener Perioden gebildet und glätten saisonale und konjunkturelle Schwankungen.",
+   "Normalkosten sind die in der abgelaufenen Periode tatsächlich angefallenen Kosten.",
+   "Normalkosten werden nur für die variablen Kostenbestandteile ermittelt."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L2-021",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.3 Systeme der Kosten- und Leistungsrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welches der folgenden Konzepte zählt nicht zu den neueren Kostenrechnungskonzepten?",
+  "explanation": "Neuere Konzepte sind Prozesskostenrechnung (Activity Based Costing), Zielkostenrechnung (Target Costing) und Lebenszykluskostenrechnung (Life Cycle Costing); die Plankostenrechnung ist ein klassisches zeitbezogenes System (Kursbuch S. 29).",
+  "options": [
+   "Prozesskostenrechnung (Activity Based Costing)",
+   "Zielkostenrechnung (Target Costing)",
+   "Plankostenrechnung",
+   "Lebenszykluskostenrechnung (Life Cycle Costing)"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L2-022",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Erläutern Sie die drei Kriterien, nach denen Aufwendungen und Erträge zu Kosten und Leistungen abgegrenzt werden, und nennen Sie die Bezeichnung für Aufwendungen, die diese Kriterien nicht erfüllen.",
+  "explanation": "Abgrenzungskriterien Aufwand/Kosten, Kursbuch S. 24–25.",
+  "modelAnswer": "Betriebsbedingte Tätigkeit: Nur Aufwendungen und Erträge, die mit der typischen Tätigkeit des Betriebs verbunden sind, werden als Kosten bzw. Leistungen erfasst (2 Punkte). Ordentlicher Anfall: Nur regelmäßig anfallende Aufwendungen und Erträge werden erfasst (2 Punkte). Periodengerechter Anfall: Nur Aufwendungen und Erträge, die zur laufenden Betrachtungsperiode gehören, werden erfasst (1 Punkt). Sind die Kriterien erfüllt, liegt Zweckaufwand bzw. Zweckertrag vor; betriebsfremde, außerordentliche oder periodenfremde Aufwendungen sind neutrale Aufwendungen (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Betriebsbedingte Tätigkeit erläutert",
+    "pts": 2
+   },
+   {
+    "text": "Ordentlicher Anfall erläutert",
+    "pts": 2
+   },
+   {
+    "text": "Periodengerechter Anfall erläutert",
+    "pts": 1
+   },
+   {
+    "text": "Nicht erfüllte Kriterien → neutrale Aufwendungen/Erträge",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-023",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Unterscheiden Sie Grundkosten, Anderskosten, Zusatzkosten und Zusatzleistungen und geben Sie jeweils ein Beispiel.",
+  "explanation": "Grund-, Anders- und Zusatzkosten bzw. -leistungen, Kursbuch S. 25–26.",
+  "modelAnswer": "Grundkosten: Zweckaufwendungen, die unverändert (aufwandsgleich) aus der Finanzbuchhaltung übernommen werden, z. B. Rohstoffverbrauch, Energieaufwendungen, Versicherungsprämien, Personalaufwand, Miete (2 Punkte). Anderskosten: Zweckaufwendungen, die in der KLR mit einem anderen Wertansatz berücksichtigt werden, z. B. Abschreibungen auf Basis des Wiederbeschaffungswerts statt des Anschaffungspreises oder kalkulatorische Wagnisse (2 Punkte). Zusatzkosten: Kosten, denen kein Aufwand in der Finanzbuchhaltung gegenübersteht; ihnen liegt ein Opportunitätskostenkalkül zugrunde, z. B. kalkulatorischer Unternehmerlohn, kalkulatorische Miete für Eigenräume, kalkulatorische Zinsen auf Eigenkapital (2 Punkte). Zusatzleistungen: Leistungen, denen kein Ertrag gegenübersteht, z. B. unentgeltlich abgegebene Sachgüter oder selbst geschaffene, nicht vermarktete Patente (2 Punkte). Anders- und Zusatzkosten bilden zusammen die kalkulatorischen Kosten.",
+  "keyPoints": [
+   {
+    "text": "Grundkosten: aufwandsgleich übernommen + Beispiel",
+    "pts": 2
+   },
+   {
+    "text": "Anderskosten: anderer Wertansatz + Beispiel",
+    "pts": 2
+   },
+   {
+    "text": "Zusatzkosten: kein Aufwand, Opportunitätskosten + Beispiel",
+    "pts": 2
+   },
+   {
+    "text": "Zusatzleistungen: kein Ertrag + Beispiel",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-024",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Erläutern Sie die vier Ebenen des betrieblichen Rechnungswesens. Nennen Sie jeweils die Bestandsgröße, das zugehörige Begriffspaar und das Rechnungsziel der Ebene.",
+  "explanation": "Ebenen des betrieblichen Rechnungswesens, Kursbuch S. 21–24 (Abbildung 2).",
+  "modelAnswer": "Ebene 1 (Liquiditätsüberwachung/Kassenhaltung): Bestandsgröße Zahlungsmittelbestand (Bargeld und sofort verfügbares Buchgeld); Begriffspaar Auszahlung – Einzahlung (2 Punkte). Ebene 2 (Finanzmanagement): Geldvermögen = Zahlungsmittelbestand + kurzfristige Forderungen − kurzfristige Verbindlichkeiten; Begriffspaar Ausgabe – Einnahme (2 Punkte). Ebene 3 (Gewinn- und Verlustrechnung, externer Erfolg): Reinvermögen/Gesamtvermögen (Eigenkapital inkl. Anlagevermögen, Vorräte, Rückstellungen); Begriffspaar Aufwand – Ertrag, Ziel Jahresüberschuss/-fehlbetrag (2 Punkte). Ebene 4 (Betriebsabrechnung, interner Erfolg): Betriebsvermögen; Begriffspaar Kosten – Leistung, Ziel Betriebsergebnis (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Ebene 1: Zahlungsmittelbestand, Auszahlung/Einzahlung, Liquidität",
+    "pts": 2
+   },
+   {
+    "text": "Ebene 2: Geldvermögen, Ausgabe/Einnahme, Finanzmanagement",
+    "pts": 2
+   },
+   {
+    "text": "Ebene 3: Reinvermögen, Aufwand/Ertrag, GuV/Unternehmenserfolg",
+    "pts": 2
+   },
+   {
+    "text": "Ebene 4: Betriebsvermögen, Kosten/Leistung, Betriebsergebnis",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-025",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.3 Systeme der Kosten- und Leistungsrechnung",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "Beschreiben Sie die Systeme der Kosten- und Leistungsrechnung: 1. die umfangbezogenen Systeme, 2. die zeitbezogenen Systeme und 3. nennen Sie drei neuere Kostenrechnungskonzepte.",
+  "explanation": "Systeme der KLR nach Olfert, Kursbuch S. 28–29.",
+  "modelAnswer": "1. Umfangbezogene Systeme: In der Vollkostenrechnung werden alle anfallenden Kosten einer Periode auf die Kostenträger verrechnet (Unterscheidung Einzel-/Gemeinkosten) (2 Punkte). Die Teilkostenrechnung unterscheidet fixe und variable Kosten und verrechnet nur die variablen Kosten; die Deckungsbeitragsrechnung prüft, welcher Anteil der Fixkosten durch Erlöse abzüglich variabler Kosten gedeckt wird (2 Punkte).\n2. Zeitbezogene Systeme: Istkostenrechnung betrachtet die in der Vergangenheit tatsächlich angefallenen Kosten (1 Punkt); Normalkostenrechnung bildet Durchschnittswerte der Istkosten mehrerer Perioden und glättet Schwankungen (1,5 Punkte); Plankostenrechnung weist in die Zukunft und ermittelt Kosten aus Erfahrungen und erwarteten inner- und außerbetrieblichen Bedingungen (1,5 Punkte).\n3. Prozesskostenrechnung (Activity Based Costing), Zielkostenrechnung (Target Costing), Lebenszykluskostenrechnung (Life Cycle Costing) (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Vollkostenrechnung: alle Kosten, Einzel-/Gemeinkosten",
+    "pts": 2
+   },
+   {
+    "text": "Teilkostenrechnung: nur variable Kosten, Deckungsbeitrag",
+    "pts": 2
+   },
+   {
+    "text": "Istkostenrechnung",
+    "pts": 1
+   },
+   {
+    "text": "Normalkostenrechnung",
+    "pts": 1.5
+   },
+   {
+    "text": "Plankostenrechnung",
+    "pts": 1.5
+   },
+   {
+    "text": "Drei neuere Konzepte (Prozesskosten-, Zielkosten-, Lebenszykluskostenrechnung)",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-026",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.2 Grundlagen der Kostentheorie",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "Ein Getränkehersteller hat monatliche fixe Kosten von 36.000 € (Miete, Gehälter, kalkulatorische Abschreibungen). Die variablen Stückkosten (Rohstoffe, Fertigungslöhne) betragen 12,50 € je Kiste.\na) Stellen Sie die lineare Gesamtkostenfunktion auf und berechnen Sie die Gesamtkosten bei 4.000 Kisten.\nb) Berechnen Sie die Stückkosten (Durchschnittskosten) bei 4.000 und bei 6.000 Kisten.\nc) Wie hoch sind die Grenzkosten einer zusätzlichen Kiste? Begründen Sie kurz, warum die Stückkosten mit steigender Menge sinken.",
+  "explanation": "Lineare Gesamtkostenfunktion K = Kf + kv · m (Kursbuch S. 27–28); fixe Kosten fallen unabhängig von der Menge an, variable Kosten proportional zur Ausbringungsmenge.",
+  "keyPoints": [
+   {
+    "text": "Kostenfunktion K = Kf + kv · m aufgestellt",
+    "pts": 1
+   },
+   {
+    "text": "Gesamtkosten 86.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Stückkosten 21,50 €",
+    "pts": 1
+   },
+   {
+    "text": "Gesamtkosten 111.000 € und Stückkosten 18,50 €",
+    "pts": 1
+   },
+   {
+    "text": "Grenzkosten 12,50 €",
+    "pts": 1
+   },
+   {
+    "text": "Fixkostendegression begründet",
+    "pts": 1
+   }
+  ],
+  "given": "Fixe Kosten Kf = 36.000 €/Monat\nVariable Stückkosten kv = 12,50 €/Kiste\nMengen: 4.000 bzw. 6.000 Kisten",
+  "steps": [
+   "K(m) = Kf + kv · m = 36.000 € + 12,50 € · m (1 P)",
+   "K(4.000) = 36.000 + 12,50 · 4.000 = 36.000 + 50.000 = 86.000,00 € (1 P)",
+   "k(4.000) = 86.000 / 4.000 = 21,50 € je Kiste (1 P)",
+   "K(6.000) = 36.000 + 12,50 · 6.000 = 111.000,00 €; k(6.000) = 111.000 / 6.000 = 18,50 € je Kiste (1 P)",
+   "Grenzkosten = kv = 12,50 € (bei linearem Verlauf sind die Grenzkosten konstant gleich den variablen Stückkosten) (1 P)",
+   "Die Stückkosten sinken, weil die fixen Kosten auf eine größere Menge verteilt werden (Fixkostendegression: 36.000/4.000 = 9,00 € vs. 36.000/6.000 = 6,00 € Fixkosten je Kiste) (1 P)"
+  ],
+  "result": "K(4.000) = 86.000 €; k(4.000) = 21,50 €; k(6.000) = 18,50 €; Grenzkosten 12,50 €",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Gesamtkosten bei 4.000 Kisten (€)",
+    "value": 86000
+   },
+   {
+    "label": "Stückkosten bei 4.000 Kisten (€)",
+    "value": 21.5
+   },
+   {
+    "label": "Stückkosten bei 6.000 Kisten (€)",
+    "value": 18.5
+   },
+   {
+    "label": "Grenzkosten (€)",
+    "value": 12.5
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-027",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Zu Beginn eines Monats weist ein Unternehmen folgende Bestände auf: Kasse und Bankguthaben 25.000 €, kurzfristige Forderungen 8.000 €, kurzfristige Verbindlichkeiten 12.000 €.\nIm Monat ereignen sich folgende Geschäftsvorfälle:\n(1) Eine Lieferantenverbindlichkeit über 5.000 € wird per Überweisung beglichen.\n(2) Waren werden für 9.000 € auf Ziel verkauft.\n(3) Waren werden für 3.000 € bar verkauft.\n(4) Rohstoffe werden für 4.000 € auf Ziel gekauft.\na) Ermitteln Sie das Geldvermögen zu Monatsbeginn.\nb) Ordnen Sie jeden Geschäftsvorfall den Begriffen Ein-/Auszahlung bzw. Einnahme/Ausgabe zu.\nc) Ermitteln Sie Zahlungsmittelbestand und Geldvermögen am Monatsende.",
+  "explanation": "Zahlungsmittelbestand (Ebene 1) und Geldvermögen = Zahlungsmittel + kurzfristige Forderungen − kurzfristige Verbindlichkeiten (Ebene 2), Kursbuch S. 21–23.",
+  "keyPoints": [
+   {
+    "text": "Geldvermögen Beginn 21.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Vorfall (1) Auszahlung, keine Ausgabe",
+    "pts": 1
+   },
+   {
+    "text": "Vorfall (2) Einnahme, keine Einzahlung",
+    "pts": 1
+   },
+   {
+    "text": "Vorfall (3) Einzahlung = Einnahme",
+    "pts": 1
+   },
+   {
+    "text": "Vorfall (4) Ausgabe, keine Auszahlung",
+    "pts": 1
+   },
+   {
+    "text": "Zahlungsmittelbestand Ende 23.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Forderungen 17.000 € und Verbindlichkeiten 11.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Geldvermögen Ende 29.000 €",
+    "pts": 1
+   }
+  ],
+  "given": "Zahlungsmittelbestand 25.000 €\nkurzfristige Forderungen 8.000 €\nkurzfristige Verbindlichkeiten 12.000 €\nVorfälle: (1) Tilgung Verbindlichkeit 5.000 € (2) Zielverkauf 9.000 € (3) Barverkauf 3.000 € (4) Zielkauf 4.000 €",
+  "steps": [
+   "a) Geldvermögen = 25.000 + 8.000 − 12.000 = 21.000 € (1 P)",
+   "b) (1) Auszahlung, keine Ausgabe (Zahlungsmittel −5.000, Verbindlichkeiten −5.000, Geldvermögen unverändert) (1 P)",
+   "(2) Einnahme, keine Einzahlung (Forderungen +9.000) (1 P)",
+   "(3) Einzahlung und Einnahme zugleich (Zahlungsmittel +3.000) (1 P)",
+   "(4) Ausgabe, keine Auszahlung (Verbindlichkeiten +4.000) (1 P)",
+   "c) Zahlungsmittelbestand = 25.000 − 5.000 + 3.000 = 23.000 € (1 P)",
+   "Forderungen = 8.000 + 9.000 = 17.000 €; Verbindlichkeiten = 12.000 − 5.000 + 4.000 = 11.000 € (1 P)",
+   "Geldvermögen = 23.000 + 17.000 − 11.000 = 29.000 € (Kontrolle: 21.000 + 9.000 + 3.000 − 4.000 = 29.000) (1 P)"
+  ],
+  "result": "29.000 €",
+  "numeric": 29000,
+  "subResults": [
+   {
+    "label": "Geldvermögen zu Monatsbeginn (€)",
+    "value": 21000
+   },
+   {
+    "label": "Zahlungsmittelbestand am Monatsende (€)",
+    "value": 23000
+   },
+   {
+    "label": "Geldvermögen am Monatsende (€)",
+    "value": 29000
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-028",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "assign",
+  "points": 10,
+  "source": "book",
+  "question": "Ordnen Sie die folgenden Positionen eines Einzelunternehmens (Metallverarbeitung) im Rahmen der Abgrenzung von Aufwand und Kosten den Kategorien Grundkosten, Anderskosten, Zusatzkosten oder neutraler Aufwand (keine Kosten) zu.",
+  "explanation": "Grundkosten werden aufwandsgleich übernommen; Anderskosten ersetzen Zweckaufwand durch einen anderen Wertansatz (kalk. Abschreibung, Wagnisse); Zusatzkosten (Unternehmerlohn, kalk. Miete, Eigenkapitalzinsen) haben keinen Aufwand als Gegenstück; betriebsfremder Aufwand (Spende, Wertpapierverlust) ist neutral (Kursbuch S. 25–26, 35).",
+  "categories": [
+   "Grundkosten",
+   "Anderskosten",
+   "Zusatzkosten",
+   "Neutraler Aufwand (keine Kosten)"
+  ],
+  "items": [
+   {
+    "text": "Verbrauch von Rohstoffen laut Materialentnahmescheinen",
+    "cat": 0
+   },
+   {
+    "text": "Kalkulatorischer Unternehmerlohn des Inhabers",
+    "cat": 2
+   },
+   {
+    "text": "Kalkulatorische Abschreibung auf Basis des Wiederbeschaffungswerts anstelle der bilanziellen AfA",
+    "cat": 1
+   },
+   {
+    "text": "Spende an das Rote Kreuz",
+    "cat": 3
+   },
+   {
+    "text": "Kalkulatorische Zinsen auf das Eigenkapital",
+    "cat": 2
+   },
+   {
+    "text": "Prämien für die Feuerversicherung der Fertigungshalle",
+    "cat": 0
+   },
+   {
+    "text": "Kalkulatorisches Beständewagnis anstelle der tatsächlich eingetretenen Verluste",
+    "cat": 1
+   },
+   {
+    "text": "Verlust aus dem Verkauf von Wertpapieren des Betriebsvermögens",
+    "cat": 3
+   },
+   {
+    "text": "Kalkulatorische Miete für Privaträume des Inhabers, die betrieblich genutzt werden",
+    "cat": 2
+   },
+   {
+    "text": "Löhne und Gehälter der Fertigungs- und Verwaltungsmitarbeiter",
+    "cat": 0
+   }
+  ]
+ },
+ {
+  "id": "K1-L2-029",
+  "course": "BKLR01",
+  "lesson": 2,
+  "topic": "2.1 Der Kosten- und Leistungsbegriff",
+  "type": "assign",
+  "points": 8,
+  "source": "book",
+  "question": "Ordnen Sie die folgenden Geschäftsvorfälle den zutreffenden Begriffskombinationen der Ebenen Zahlungsmittelbestand und Geldvermögen zu.",
+  "explanation": "Einzahlung/Auszahlung verändern den Zahlungsmittelbestand, Einnahme/Ausgabe das Geldvermögen (Zahlungsmittel + kurzfristige Forderungen − kurzfristige Verbindlichkeiten). Forderungseingang und Darlehensaufnahme erhöhen die Zahlungsmittel bei unverändertem Geldvermögen; Zielgeschäfte verändern nur Forderungen bzw. Verbindlichkeiten (Kursbuch S. 21–23).",
+  "categories": [
+   "Einzahlung, keine Einnahme",
+   "Einzahlung = Einnahme",
+   "Einnahme, keine Einzahlung",
+   "Auszahlung, keine Ausgabe",
+   "Auszahlung = Ausgabe",
+   "Ausgabe, keine Auszahlung"
+  ],
+  "items": [
+   {
+    "text": "Ein Kunde begleicht eine offene Forderung per Banküberweisung.",
+    "cat": 0
+   },
+   {
+    "text": "Barverkauf von Fertigerzeugnissen an einen Laufkunden.",
+    "cat": 1
+   },
+   {
+    "text": "Verkauf von Waren an einen Händler mit einem Zahlungsziel von zwei Wochen.",
+    "cat": 2
+   },
+   {
+    "text": "Aufnahme eines Bankdarlehens, das dem Girokonto gutgeschrieben wird.",
+    "cat": 0
+   },
+   {
+    "text": "Bezahlung einer Lieferantenrechnung aus dem Vormonat per Überweisung.",
+    "cat": 3
+   },
+   {
+    "text": "Barkauf von Büromaterial im Fachgeschäft.",
+    "cat": 4
+   },
+   {
+    "text": "Kauf von Rohstoffen auf Ziel.",
+    "cat": 5
+   },
+   {
+    "text": "Kauf eines Firmenwagens gegen Rechnung mit 30 Tagen Zahlungsziel.",
+    "cat": 5
+   }
+  ]
+ },
+ {
+  "id": "K1-L3-001",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.4 Erfassung und Bewertung von Personalkosten, Dienstleistungskosten und Abgaben",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Welche der folgenden Aussagen ist korrekt?",
+  "explanation": "Fertigungslöhne sind Einzelkosten, die den Kostenträgern unmittelbar (z. B. per Akkordrechnung) angelastet werden; Hilfslöhne und Gehälter sind in der Regel Gemeinkosten (Kursbuch S. 45–46).",
+  "options": [
+   "Personalkosten sind immer Gemeinkosten.",
+   "Gehälter und die zugehörigen Sozialkosten sind Einzelkosten.",
+   "Fertigungslöhne sind in der Regel Einzelkosten.",
+   "Lohnkosten sind ausschließlich Gemeinkosten."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L3-002",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.1 Aufgabe und Gegenstand der Kostenartenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Eine Kostenartengliederung nach Art der Erfassung unterscheidet als Kostenarten…",
+  "explanation": "Nach Art der Erfassung werden Grundkosten (aufwandsgleich aus der Finanzbuchhaltung übernommen) und kalkulatorische Kosten (Anders- und Zusatzkosten) unterschieden (Kursbuch S. 35).",
+  "options": [
+   "Beschaffungskosten, Fertigungskosten, Verwaltungskosten und Vertriebskosten.",
+   "Personalkosten, Materialkosten, Dienstleistungskosten, Kapitalkosten und kalkulatorische Kosten.",
+   "aufwandsgleiche Kosten und kalkulatorische Kosten.",
+   "direkte/indirekte Kosten und fixe/variable Kosten."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L3-003",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Bei der periodischen Durchschnittspreisbildung…",
+  "explanation": "Bei der periodischen Durchschnittspreisbildung wird lediglich einmal, am Ende der Abrechnungsperiode, ein gewogener Durchschnittspreis gebildet; Vorteil geringer Rechenaufwand, Nachteil Ungenauigkeit (Kursbuch S. 43–44).",
+  "options": [
+   "werden die Durchschnittspreise nach jedem Materialzugang neu gebildet.",
+   "wird der Durchschnittspreis als ungewogener Durchschnitt gebildet.",
+   "wird die hohe Genauigkeit des Verfahrens als Vorteil angesehen.",
+   "wird der Durchschnittspreis einmal am Ende Periode ermittelt."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L3-004",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.5 Erfassung und Bewertung von kalkulatorischen Kosten",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Der Anschaffungswert eines Pkw beträgt 30.000 €, die Abschreibungsdauer laut AfA-Tabelle 6 Jahre. Der Wiederbeschaffungswert wird auf 36.000 €, die Nutzungsdauer auf 4 Jahre geschätzt.\nWas ist der jährliche kalkulatorische Abschreibungsbetrag?",
+  "explanation": "Kalkulatorische Abschreibung = Wiederbeschaffungswert / tatsächliche Nutzungsdauer = 36.000 € / 4 Jahre = 9.000 € (Kursbuch S. 48).",
+  "options": [
+   "9.000 €",
+   "5.000 €",
+   "4.000 €",
+   "6.000 €"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L3-005",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.4 Erfassung und Bewertung von Personalkosten, Dienstleistungskosten und Abgaben",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Ein Arbeiter in der Verpackungsabteilung erhält einen Stundenlohn von 15 € und braucht für die Verpackung eines bestimmten Produkts 80 Sekunden.\nIn welcher Höhe werden diesem Produkt Einzelkosten zugerechnet?",
+  "explanation": "Fertigungslohn je Stück = 15 € / 3.600 s · 80 s = 0,33 € (vgl. Käse-Beispiel Kursbuch S. 45).",
+  "options": [
+   "3,30 €",
+   "15 €",
+   "0,33 €",
+   "0,16 €"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L3-006",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.1 Aufgabe und Gegenstand der Kostenartenrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "exam",
+  "question": "Benennen und erläutern Sie kurz die für die Durchführung der Kostenartenrechnung einzuhaltenden Prinzipien.",
+  "explanation": "Prinzipien der Kostenartenrechnung nach Olfert, Kursbuch S. 34–35.",
+  "modelAnswer": "Eindeutigkeit und Überschneidungsfreiheit: Alle Kostenarten müssen klar und unmissverständlich definiert sein (2 Punkte).\nVollständigkeit: Alle anfallenden Kosten müssen vollständig erfasst werden. Entsprechend darf die Kostenartengliederung keine Lücken aufweisen (2 Punkte).\nPeriodengerechtigkeit: Die Erfassung der Kosten hat periodengerecht zu erfolgen. Die Kosten werden auf die Abrechnungsabschnitte (Monate, Quartale) verteilt, in denen sie entstanden sind (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Eindeutigkeit und Überschneidungsfreiheit erklärt",
+    "pts": 2
+   },
+   {
+    "text": "Vollständigkeit erklärt",
+    "pts": 2
+   },
+   {
+    "text": "Periodengerechtigkeit erklärt",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L3-007",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.1 Aufgabe und Gegenstand der Kostenartenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Aufgabe der Kostenartenrechnung ist korrekt?",
+  "explanation": "Aufgabe der Kostenartenrechnung ist die Erfassung und Gliederung aller anfallenden Kosten in einem Kostenartenplan; dem Wortsinn nach ist sie keine Rechnung, sondern Abgrenzung, Erfassung und Kategorisierung (Kursbuch S. 34).",
+  "options": [
+   "Sie ermittelt, an welchem Ort im Betrieb die Gemeinkosten entstanden sind.",
+   "Sie berechnet die Selbstkosten je Leistungseinheit eines Kostenträgers.",
+   "Sie stellt den handelsrechtlichen Jahresabschluss mit Bilanz und GuV auf.",
+   "Sie erfasst und gliedert alle anfallenden Kosten in einem Kostenartenplan und ist dem Wortsinn nach keine Rechnung."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L3-008",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.1 Aufgabe und Gegenstand der Kostenartenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Unternehmen zahlt im Januar die Jahresprämie für eine Betriebsversicherung in Höhe von 12.000 €. Welcher Betrag ist nach dem Prinzip der Periodengerechtigkeit im Monat März als Kosten zu erfassen?",
+  "explanation": "Periodengerechtigkeit: Kosten werden auf die Abrechnungsabschnitte verteilt, in denen sie entstanden sind; bei Jahresprämien ist für die monatliche Abgrenzung ein Zwölftel zu übernehmen: 12.000 / 12 = 1.000 € (Kursbuch S. 35).",
+  "options": [
+   "1.000 €",
+   "0 €, da die Prämie im Januar bezahlt wurde",
+   "3.000 €",
+   "12.000 €"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L3-009",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.1 Aufgabe und Gegenstand der Kostenartenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche der folgenden Kostenarten zählt bei der Gliederung nach Art der Produktionsfaktoren zu den Kapitalkosten?",
+  "explanation": "Kapitalkosten umfassen u. a. Zinszahlungen, kalkulatorische Zinsen und kalkulatorische Abschreibungen; Frachten sind Dienstleistungskosten, Kammerbeiträge öffentliche Abgaben, Verschleißwerkzeug Materialkosten (Kursbuch S. 35–36).",
+  "options": [
+   "Frachten",
+   "Kalkulatorische Zinsen",
+   "Kammerbeiträge der IHK",
+   "Verschleißwerkzeug"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L3-010",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.1 Aufgabe und Gegenstand der Kostenartenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu „unechten Gemeinkosten“ ist korrekt?",
+  "explanation": "Unechte Gemeinkosten könnten als Einzelkosten erfasst werden, werden aber aus Gründen der Wirtschaftlichkeit und Vereinfachung als Gemeinkosten behandelt, z. B. Hilfsstoffe wie Schrauben oder Leim (Kursbuch S. 36).",
+  "options": [
+   "Sie können einem Kostenträger grundsätzlich nicht direkt zugerechnet werden (z. B. Gehalt der Geschäftsführung).",
+   "Sie entstehen ausschließlich durch innerbetriebliche Leistungsverrechnung.",
+   "Eine Erfassung als Einzelkosten wäre möglich, unterbleibt aber aus Wirtschaftlichkeitsgründen (z. B. Schrauben, Leim).",
+   "Sie sind neutrale Aufwendungen, die in der KLR nicht berücksichtigt werden."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L3-011",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.2 Vorgehen der Kostenartenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welcher Arbeitsschritt steht bei der Abgrenzungsrechnung an erster Stelle?",
+  "explanation": "Vorgehen in vier Schritten: 1. Eliminierung der neutralen Aufwendungen (Erträge), 2. Identifizierung der Grundkosten, 3. Ermittlung der Anderskosten, 4. Hinzufügen der Zusatzkosten (Kursbuch S. 37).",
+  "options": [
+   "Hinzufügen der Zusatzkosten, denen keine Aufwendungen entsprechen",
+   "Ermittlung der Anderskosten durch Modifizierung der Wertansätze der GuV",
+   "Verteilung der Gemeinkosten auf die Kostenstellen",
+   "Eliminierung der neutralen Aufwendungen und Erträge"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L3-012",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.2 Vorgehen der Kostenartenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Aus der Abgrenzungsrechnung eines Unternehmens sind bekannt: Erträge 500.000 €, Aufwendungen 470.000 €, darin enthalten neutrale Erträge 8.000 € und neutrale Aufwendungen 3.000 €. Zusätzlich werden kalkulatorische Kosten von 20.000 € angesetzt, denen kein Aufwand gegenübersteht. Wie hoch ist das Betriebsergebnis?",
+  "explanation": "Leistungen = 500.000 − 8.000 = 492.000 €; Kosten = 470.000 − 3.000 + 20.000 = 487.000 €; Betriebsergebnis = 5.000 €. Kontrolle: Bilanzgewinn 30.000 € − neutrales Ergebnis 5.000 € − Zusatzkosten 20.000 € = 5.000 € (Kursbuch S. 39).",
+  "options": [
+   "5.000 €",
+   "30.000 €",
+   "25.000 €",
+   "10.000 €"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L3-013",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Für welche Situation ist die Zugangsmethode zur Ermittlung der Materialverbrauchsmengen allenfalls geeignet?",
+  "explanation": "Die Zugangsmethode setzt Verbrauchsmenge = Zugangsmenge voraus (keine Lagerhaltung) und eignet sich nur für selten oder einmalig für sofortigen Einsatz beschaffte Materialien, z. B. Lebensmitteleinkauf auf dem Wochenmarkt für eine Kantine (Kursbuch S. 41).",
+  "options": [
+   "Für Materialien mit hohen Lagerbeständen und stark schwankendem Verbrauch",
+   "Für Materialien, die für den sofortigen Einsatz beschafft werden und nicht gelagert werden (z. B. Lebensmittel vom Wochenmarkt für eine Kantine)",
+   "Für die monatliche Kostenrechnung, da Zugangs- und Verbrauchsmengen kurzfristig meist übereinstimmen",
+   "Für die exakte Zuordnung des Verbrauchs zu einzelnen Kostenstellen und Kostenträgern"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L3-014",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Betrieb ermittelt den Materialverbrauch nach dem Inventurverfahren. Anfangsbestand 1.200 kg, Lagerzugänge der Periode 4.300 kg, per Inventur festgestellter Endbestand 900 kg. Wie hoch ist die Materialverbrauchsmenge?",
+  "explanation": "Materialverbrauchsmenge = Anfangsbestand + Lagerzugänge − Inventurbestand = 1.200 + 4.300 − 900 = 4.600 kg (Kursbuch S. 41).",
+  "options": [
+   "6.400 kg",
+   "3.400 kg",
+   "4.600 kg",
+   "4.300 kg"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L3-015",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Skontrationsmethode (Fortschreibungsmethode) ist falsch?",
+  "explanation": "Bei der Skontrationsmethode werden alle Entnahmen per Materialentnahmeschein erfasst; nicht reguläre Bestandsverminderungen werden durch Abgleich des buchmäßigen Endbestands mit dem Inventurbestand transparent (Kursbuch S. 41–42).",
+  "options": [
+   "Für jede Materialentnahme wird ein Materialentnahmeschein mit Kostenstellen- und Kostenträgernummer ausgestellt.",
+   "Es ist das genaueste Verfahren zur Erfassung der Materialverbrauchsmengen.",
+   "Nachteil ist die aufwendige Erfassung der Materialentnahmen.",
+   "Lagerverluste durch Diebstahl oder Schwund bleiben bei diesem Verfahren grundsätzlich unentdeckt."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L3-016",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie wird der Materialverbrauch beim retrograden Verfahren ermittelt?",
+  "explanation": "Beim retrograden Verfahren („Rückwärtsrechnung“) ergibt sich der Verbrauch aus produzierter Stückzahl multipliziert mit der Soll-Verbrauchsmenge pro Stück; das Verfahren ist ungenau, da Gemeinkostenmaterial und Verluste nicht erfasst werden (Kursbuch S. 42).",
+  "options": [
+   "Produzierte Stückzahl multipliziert mit der Soll-Verbrauchsmenge pro Stück",
+   "Anfangsbestand plus Zugänge abzüglich Inventurbestand",
+   "Summe der Entnahmen laut Materialentnahmescheinen",
+   "Materialzugangsmenge der Periode, da von sofortigem Verbrauch ausgegangen wird"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L3-017",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Unter welcher Voraussetzung ist das Festpreisverfahren zur Bewertung der Materialverbrauchsmengen sinnvoll?",
+  "explanation": "Mit gleichbleibenden Festwerten kann gerechnet werden, wenn Materialvorräte regelmäßig und kurzfristig ersetzt werden und nur geringen Preisschwankungen unterliegen (Kursbuch S. 43).",
+  "options": [
+   "Wenn ein deutlicher Preistrend vorliegt, der genau abgebildet werden soll",
+   "Wenn die Vorräte regelmäßig und kurzfristig ersetzt werden und nur geringen Preisschwankungen unterliegen",
+   "Wenn der Verbrauch des Materials in einer bestimmten zeitlichen Reihenfolge (first in, first out) erfolgt",
+   "Wenn die tatsächlichen Einstandspreise jeder Lieferung exakt nachvollzogen werden sollen"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L3-018",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur permanenten Durchschnittspreisbildung ist korrekt?",
+  "explanation": "Bei der permanenten Durchschnittspreisbildung werden die Istdurchschnittspreise nach jedem Materialzugang neu gebildet, sodass sich die Preise bei einem Trend nicht zu weit von den aktuellen Einstandspreisen entfernen (Kursbuch S. 44).",
+  "options": [
+   "Der Durchschnittspreis wird einmal am Ende der Abrechnungsperiode gebildet.",
+   "Es wird mit gleichbleibenden Festwerten gerechnet.",
+   "Die Durchschnittspreise werden nach jedem Materialzugang neu gebildet.",
+   "Die zuletzt beschafften Mengen gelten als zuerst verbraucht."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L3-019",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie sind Betriebsstoffe (z. B. Kraftstoffe, Schmiermittel) in der Kostenartenrechnung zu behandeln?",
+  "explanation": "Betriebsstoffe gehen nicht direkt in die Erzeugnisse ein, sondern dienen dem Betriebsprozess insgesamt; sie können ausschließlich als Gemeinkosten erfasst werden (Kursbuch S. 45).",
+  "options": [
+   "Grundsätzlich als Einzelkosten, da sie direkt dem Kostenträger zurechenbar sind",
+   "Als unechte Gemeinkosten, obwohl eine Einzelkostenerfassung möglich wäre",
+   "Als neutraler Aufwand, da sie nicht in das Produkt eingehen",
+   "Ausschließlich als Gemeinkosten, da sie nicht direkt in die Erzeugnisse eingehen"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L3-020",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.4 Erfassung und Bewertung von Personalkosten, Dienstleistungskosten und Abgaben",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu Sozialkosten (Personalnebenkosten) ist korrekt?",
+  "explanation": "Gesetzliche Sozialkosten sind Einzelkosten, wenn sie sich auf als Einzelkosten eingeordnete Löhne beziehen, sonst Gemeinkosten; Kosten aus freiwilligen Sozialleistungen werden generell als Gemeinkosten behandelt (Kursbuch S. 46).",
+  "options": [
+   "Gesetzliche Sozialkosten auf Fertigungslöhne sind Einzelkosten, freiwillige Sozialleistungen generell Gemeinkosten.",
+   "Sozialkosten sind stets Gemeinkosten, unabhängig davon, auf welche Löhne sie sich beziehen.",
+   "Freiwillige Sozialleistungen sind Einzelkosten, gesetzliche Sozialabgaben Gemeinkosten.",
+   "Sozialkosten sind neutrale Aufwendungen, da sie nicht durch den Leistungsprozess verursacht werden."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L3-021",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.4 Erfassung und Bewertung von Personalkosten, Dienstleistungskosten und Abgaben",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche der folgenden Abgaben ist in der Kosten- und Leistungsrechnung als Kosten anzusetzen?",
+  "explanation": "Nur Betriebssteuern (Kfz-Steuer, Grundsteuer) sind Kosten; Ertragsteuern (Einkommen-, Körperschaftsteuer) sind keine Kosten, ein Verspätungszuschlag ist neutraler Aufwand (Kursbuch S. 47).",
+  "options": [
+   "Körperschaftsteuer auf den Jahresüberschuss",
+   "Kfz-Steuer für die Lkw des betrieblichen Fuhrparks",
+   "Verspätungszuschlag wegen verspäteter Steuerzahlung",
+   "Einkommensteuer des Einzelunternehmers"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L3-022",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.5 Erfassung und Bewertung von kalkulatorischen Kosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum kalkulatorischen Unternehmerlohn ist korrekt?",
+  "explanation": "Bei Kapitalgesellschaften fließen die Gehälter von Vorständen/Geschäftsführern aufwandsgleich als Zweckaufwand ein; Einzelunternehmen und Personengesellschaften zahlen keine Gehälter für die Geschäftsleitung und setzen daher einen kalkulatorischen Unternehmerlohn als Zusatzkosten an (Kursbuch S. 51–52).",
+  "options": [
+   "Er wird bei Kapitalgesellschaften zusätzlich zum Geschäftsführergehalt als Anderskosten angesetzt.",
+   "Er sollte möglichst hoch angesetzt werden, um Preise am Markt abzusichern.",
+   "Er wird bei Einzelunternehmen und Personengesellschaften als Zusatzkosten angesetzt, da dort keine Gehälter für die Geschäftsleitung gezahlt werden.",
+   "Er ist ein neutraler Aufwand, da er nicht betriebsbedingt ist."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L3-023",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.5 Erfassung und Bewertung von kalkulatorischen Kosten",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "1. Nennen Sie die fünf Schritte zur Ermittlung der kalkulatorischen Zinsen.\n2. Erläutern Sie, warum Zinsen auf das Eigenkapital in der KLR als Zusatzkosten angesetzt werden.",
+  "explanation": "Fünf Schritte nach Coenenberg/Fischer/Günther (Kursbuch S. 50) und Zusatzkosten-Charakter der Eigenkapitalzinsen (Kursbuch S. 26, 50).",
+  "modelAnswer": "1. Ermittlung des betriebsnotwendigen Vermögens (1 Punkt); Bewertung des betriebsnotwendigen Vermögens (1 Punkt); Ermittlung des betriebsnotwendigen Kapitals (betriebsnotwendiges Vermögen abzüglich Abzugskapital) (1 Punkt); Ermittlung des kalkulatorischen Zinssatzes (1 Punkt); Ermittlung der kalkulatorischen Zinsen (1 Punkt).\n2. In der Finanzbuchhaltung wird nur der Zinsaufwand für Fremdkapital berücksichtigt. Auch das Eigenkapital muss sich jedoch verzinsen, da sonst Geldanlagen mit höherer Verzinsung attraktiver wären (Opportunitätskosten). Da Eigenkapitalzinsen in der GuV weder der Sache noch der Höhe nach erscheinen, werden sie zusätzlich als kalkulatorische Zinsen (Zusatzkosten) angesetzt (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Ermittlung betriebsnotwendiges Vermögen",
+    "pts": 1
+   },
+   {
+    "text": "Bewertung betriebsnotwendiges Vermögen",
+    "pts": 1
+   },
+   {
+    "text": "Ermittlung betriebsnotwendiges Kapital (abzüglich Abzugskapital)",
+    "pts": 1
+   },
+   {
+    "text": "Ermittlung kalkulatorischer Zinssatz",
+    "pts": 1
+   },
+   {
+    "text": "Ermittlung kalkulatorische Zinsen",
+    "pts": 1
+   },
+   {
+    "text": "Begründung: Opportunitätskosten, Eigenkapitalzinsen nicht in GuV → Zusatzkosten",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K1-L3-024",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Beschreiben Sie die vier Verfahren zur Ermittlung der Materialverbrauchsmengen und nennen Sie jeweils einen Vor- oder Nachteil.",
+  "explanation": "Verfahren zur Ermittlung der Verbrauchsmengen, Kursbuch S. 40–42 (Abbildung 10).",
+  "modelAnswer": "Zugangsmethode: Materialverbrauchsmenge = Materialzugangsmenge, Annahme des zeitnahen Verbrauchs ohne Lagerhaltung; sehr einfach, aber für eine monatliche Kostenrechnung zu ungenau (2 Punkte). Inventurverfahren: Verbrauch = Anfangsbestand + Lagerzugänge − Inventurbestand; genauer, aber Inventuren sind aufwendig, Lagerverluste und die Zuordnung zu Kostenstellen/Kostenträgern sind nicht möglich (2 Punkte). Skontrationsmethode (Fortschreibung): Erfassung aller Entnahmen über Materialentnahmescheine auf Materialbestandskonten; genauestes Verfahren mit Zuordnung zu Kostenstellen und Kostenträgern und Aufdeckung nicht regulärer Bestandsminderungen, aber aufwendige Erfassung (2 Punkte). Retrogrades Verfahren: Verbrauch = Stückzahl · Soll-Verbrauchsmenge pro Stück (Rückwärtsrechnung); sehr ungenau, da Gemeinkostenmaterial nicht zurechenbar ist und Verluste nicht erfasst werden (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Zugangsmethode: Verbrauch = Zugang + Vor-/Nachteil",
+    "pts": 2
+   },
+   {
+    "text": "Inventurverfahren: Formel + Vor-/Nachteil",
+    "pts": 2
+   },
+   {
+    "text": "Skontrationsmethode: Entnahmescheine + Vor-/Nachteil",
+    "pts": 2
+   },
+   {
+    "text": "Retrogrades Verfahren: Rückrechnung + Nachteil",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L3-025",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.5 Erfassung und Bewertung von kalkulatorischen Kosten",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Vergleichen Sie die bilanzielle Abschreibung (AfA) mit der kalkulatorischen Abschreibung hinsichtlich Abschreibungsgrundlage, Nutzungsdauer, Prinzip der Kapitalerhaltung und Abschreibungsdauer.",
+  "explanation": "Abschreibungen nach Handels-/Steuerrecht vs. in der KLR, Kursbuch S. 47–49.",
+  "modelAnswer": "Abschreibungsgrundlage: Die AfA geht von den Anschaffungs- oder Herstellungskosten aus, die kalkulatorische Abschreibung vom Wiederbeschaffungswert (2 Punkte). Nutzungsdauer: Die AfA verwendet die betriebsgewöhnliche Nutzungsdauer laut AfA-Tabelle (§ 7 EStG) als Mindestdauer, die kalkulatorische Abschreibung die tatsächliche, realistisch geschätzte Nutzungsdauer (2 Punkte). Prinzip: Die AfA folgt der nominellen Kapitalerhaltung, die kalkulatorische Abschreibung der substanziellen Kapitalerhaltung (2 Punkte). Abschreibungsdauer: Bilanziell wird bis zum Erinnerungswert von 1 € abgeschrieben, kalkulatorisch so lange, wie die Substanz tatsächlich im Unternehmen verbleibt und genutzt wird; in beiden Fällen wird die lineare Methode empfohlen (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Grundlage: Anschaffungskosten vs. Wiederbeschaffungswert",
+    "pts": 2
+   },
+   {
+    "text": "Nutzungsdauer: AfA-Tabelle vs. tatsächliche Nutzungsdauer",
+    "pts": 2
+   },
+   {
+    "text": "Nominelle vs. substanzielle Kapitalerhaltung",
+    "pts": 2
+   },
+   {
+    "text": "Dauer: bis Erinnerungswert 1 € vs. solange tatsächlich genutzt; lineare Methode",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L3-026",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.5 Erfassung und Bewertung von kalkulatorischen Kosten",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "1. Erläutern Sie, wann und in welcher Höhe eine kalkulatorische Miete anzusetzen ist.\n2. Erläutern Sie, warum das allgemeine Unternehmerwagnis nicht als Kosten angesetzt werden kann.\n3. Nennen Sie vier kalkulatorische Einzelwagnisse mit je einem Beispiel.",
+  "explanation": "Kalkulatorische Wagnisse und kalkulatorische Miete, Kursbuch S. 50–52.",
+  "modelAnswer": "1. Kalkulatorische Miete fällt nur an, wenn das Unternehmen Räume nutzt, für die keine Miete als Betriebsaufwand berechnet wird – in der Regel bei Personengesellschaften, wenn der Inhaber private Räume dem Unternehmen zur Verfügung stellt. Ohne Ansatz ergäbe die Kostenträgerrechnung ein falsches Bild der Konkurrenzfähigkeit; die Höhe orientiert sich an den tatsächlichen Mietpreisen vergleichbarer Objekte (3 Punkte).\n2. Das allgemeine Unternehmerwagnis (Misserfolg, Verlust) ist durch den Gewinn abgegolten; nur Einzelwagnisse, die sich auf konkrete Prozesse beziehen und nicht durch Versicherungsprämien abgedeckt sind, werden kalkulatorisch als Anderskosten angesetzt (3 Punkte).\n3. Gewährleistungswagnis (Garantie, Ersatzlieferung), Entwicklungswagnis (fehlgeschlagene F&E), Vertriebswagnis (Forderungsausfälle, Währungsverluste), Anlagenwagnis (Ausfälle, vorzeitiges Nutzungsende), Beständewagnis (Schwund, Entwertung), Fertigungswagnis (Ausschuss, Nacharbeit) (je 1 Punkt, max. 4 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Kalk. Miete: eigene/private Räume ohne Mietaufwand, Personengesellschaften, Höhe nach Vergleichsmieten",
+    "pts": 3
+   },
+   {
+    "text": "Allgemeines Unternehmerwagnis durch Gewinn abgegolten; nur nicht versicherte Einzelwagnisse als Anderskosten",
+    "pts": 3
+   },
+   {
+    "text": "Vier Einzelwagnisse mit Beispiel (Gewährleistungs-, Entwicklungs-, Vertriebs-, Anlagen-, Bestände-, Fertigungswagnis)",
+    "pts": 4
+   }
+  ]
+ },
+ {
+  "id": "K1-L3-027",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.5 Erfassung und Bewertung von kalkulatorischen Kosten",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "Ein Unternehmen hat eine Abfüllanlage zu Anschaffungskosten von 120.000 € erworben. Laut AfA-Tabelle beträgt die Nutzungsdauer 10 Jahre. Der Wiederbeschaffungswert wird auf 150.000 € geschätzt; die Anlage soll realistisch nach 8 Jahren ersetzt werden. Abgeschrieben wird linear.\na) Berechnen Sie die jährliche bilanzielle Abschreibung (AfA).\nb) Berechnen Sie die jährliche kalkulatorische Abschreibung.\nc) Ermitteln Sie den jährlichen Unterschiedsbetrag und ordnen Sie ihn kostenrechnerisch ein.",
+  "explanation": "AfA = Anschaffungskosten / Nutzungsdauer laut AfA-Tabelle; kalkulatorische Abschreibung = Wiederbeschaffungswert / tatsächliche Nutzungsdauer (substanzielle Kapitalerhaltung), Kursbuch S. 48–49.",
+  "keyPoints": [
+   {
+    "text": "AfA 12.000 €",
+    "pts": 2
+   },
+   {
+    "text": "Kalkulatorische Abschreibung 18.750 €",
+    "pts": 2
+   },
+   {
+    "text": "Differenz 6.750 €",
+    "pts": 1
+   },
+   {
+    "text": "Einordnung als Anderskosten",
+    "pts": 1
+   }
+  ],
+  "given": "Anschaffungskosten 120.000 €\nNutzungsdauer laut AfA-Tabelle 10 Jahre\nWiederbeschaffungswert 150.000 €\nTatsächliche Nutzungsdauer 8 Jahre\nMethode: linear",
+  "steps": [
+   "a) AfA = Anschaffungskosten / Nutzungsdauer laut AfA-Tabelle = 120.000 € / 10 Jahre = 12.000 € pro Jahr (2 P)",
+   "b) Kalkulatorische Abschreibung = Wiederbeschaffungswert / tatsächliche Nutzungsdauer = 150.000 € / 8 Jahre = 18.750 € pro Jahr (2 P)",
+   "c) Unterschiedsbetrag = 18.750 € − 12.000 € = 6.750 € pro Jahr (1 P)",
+   "Die kalkulatorische Abschreibung ersetzt den bilanziellen Aufwand durch einen anderen Wertansatz → Anderskosten; in der Abgrenzungsrechnung werden 18.750 € weiterverrechnet (1 P)"
+  ],
+  "result": "18.750 €",
+  "numeric": 18750,
+  "subResults": [
+   {
+    "label": "Bilanzielle AfA pro Jahr (€)",
+    "value": 12000
+   },
+   {
+    "label": "Kalkulatorische Abschreibung pro Jahr (€)",
+    "value": 18750
+   },
+   {
+    "label": "Unterschiedsbetrag (€)",
+    "value": 6750
+   }
+  ]
+ },
+ {
+  "id": "K1-L3-028",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.5 Erfassung und Bewertung von kalkulatorischen Kosten",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Ermitteln Sie die jährlichen kalkulatorischen Zinsen eines Unternehmens nach der Durchschnittswertmethode.\nBetriebsnotwendiges Vermögen: Eine Produktionsmaschine (Anschaffungswert 200.000 €, Restwert 0 €, Nutzungsdauer 10 Jahre, lineare Abschreibung), ein betrieblich genutztes Grundstück (nicht abnutzbar, Wert 150.000 €), durchschnittlicher Vorratsbestand 60.000 €, durchschnittlicher Forderungsbestand 40.000 €.\nZinsfrei zur Verfügung gestelltes Kapital (Abzugskapital): erhaltene Kundenanzahlungen 20.000 €, Lieferantenkredite 30.000 €. Kalkulatorischer Zinssatz: 6 %.\nHinweis: Abnutzbares Anlagevermögen wird mit dem Durchschnittswert (Anschaffungswert + Restwert) / 2 angesetzt.",
+  "explanation": "Fünf Schritte: betriebsnotwendiges Vermögen ermitteln und bewerten, Abzugskapital abziehen → betriebsnotwendiges Kapital, Zinssatz anwenden (Kursbuch S. 50, 53). Die Durchschnittswertmethode für abnutzbare Anlagen ist das übliche Bewertungsverfahren im Schritt 2.",
+  "keyPoints": [
+   {
+    "text": "Durchschnittswert Maschine 100.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Grundstück und Umlaufvermögen richtig angesetzt",
+    "pts": 1
+   },
+   {
+    "text": "Betriebsnotwendiges Vermögen 350.000 €",
+    "pts": 2
+   },
+   {
+    "text": "Abzugskapital 50.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Betriebsnotwendiges Kapital 300.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Kalkulatorische Zinsen 18.000 €",
+    "pts": 2
+   }
+  ],
+  "given": "Maschine 200.000 € (Restwert 0, abnutzbar)\nGrundstück 150.000 € (nicht abnutzbar)\nVorräte Ø 60.000 €\nForderungen Ø 40.000 €\nAbzugskapital: Anzahlungen 20.000 €, Lieferantenkredite 30.000 €\nZinssatz 6 %",
+  "steps": [
+   "Durchschnittswert Maschine = (200.000 + 0) / 2 = 100.000 € (1 P)",
+   "Grundstück (nicht abnutzbar) zum vollen Wert 150.000 €; Umlaufvermögen 60.000 + 40.000 = 100.000 € (1 P)",
+   "Betriebsnotwendiges Vermögen = 100.000 + 150.000 + 100.000 = 350.000 € (2 P)",
+   "Abzugskapital = 20.000 + 30.000 = 50.000 € (1 P)",
+   "Betriebsnotwendiges Kapital = 350.000 − 50.000 = 300.000 € (1 P)",
+   "Kalkulatorische Zinsen = 300.000 € · 6 % = 18.000 € pro Jahr (2 P)"
+  ],
+  "result": "18.000 €",
+  "numeric": 18000,
+  "subResults": [
+   {
+    "label": "Betriebsnotwendiges Vermögen (€)",
+    "value": 350000
+   },
+   {
+    "label": "Betriebsnotwendiges Kapital (€)",
+    "value": 300000
+   },
+   {
+    "label": "Kalkulatorische Zinsen pro Jahr (€)",
+    "value": 18000
+   }
+  ]
+ },
+ {
+  "id": "K1-L3-029",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.3 Erfassung und Bewertung von Materialkosten",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Für den Rohstoff „Süßungsmittel“ liegen für den Monat Mai folgende Daten vor:\nAnfangsbestand 200 kg zu 4,00 €/kg\nZugang 1: 300 kg zu 4,60 €/kg\nZugang 2: 500 kg zu 4,20 €/kg\nInventurbestand am Monatsende: 250 kg\na) Ermitteln Sie die Materialverbrauchsmenge nach dem Inventurverfahren.\nb) Bewerten Sie den Verbrauch mit dem periodischen Durchschnittspreis (gewogen, auf 2 Nachkommastellen).\nc) Bewerten Sie den Verbrauch zum Vergleich nach dem Fifo- und nach dem (periodischen) Lifo-Verfahren.",
+  "explanation": "Inventurformel (Kursbuch S. 41) und periodische Durchschnittspreisbildung analog Tabelle 3 (Kursbuch S. 43–44); Fifo/Lifo sind Verbrauchsfolgeverfahren, die das Kursbuch nur nennt (S. 44).",
+  "keyPoints": [
+   {
+    "text": "Verbrauchsmenge 750 kg",
+    "pts": 2
+   },
+   {
+    "text": "Gesamtwert 4.280 € für 1.000 kg",
+    "pts": 1
+   },
+   {
+    "text": "Durchschnittspreis 4,28 €/kg",
+    "pts": 1
+   },
+   {
+    "text": "Materialkosten 3.210 €",
+    "pts": 1
+   },
+   {
+    "text": "Fifo 3.230 €",
+    "pts": 1.5
+   },
+   {
+    "text": "Lifo 3.250 €",
+    "pts": 1.5
+   }
+  ],
+  "given": "AB 200 kg à 4,00 €\nZugang 1: 300 kg à 4,60 €\nZugang 2: 500 kg à 4,20 €\nInventurbestand 250 kg",
+  "steps": [
+   "a) Verbrauchsmenge = 200 + 300 + 500 − 250 = 750 kg (2 P)",
+   "b) Gesamtwert = 200 · 4,00 + 300 · 4,60 + 500 · 4,20 = 800 + 1.380 + 2.100 = 4.280,00 € bei 1.000 kg (1 P)",
+   "Durchschnittspreis = 4.280 / 1.000 = 4,28 €/kg (1 P)",
+   "Materialkosten = 750 kg · 4,28 € = 3.210,00 € (1 P)",
+   "c) Fifo: 200 · 4,00 + 300 · 4,60 + 250 · 4,20 = 800 + 1.380 + 1.050 = 3.230,00 € (1,5 P)",
+   "Lifo: 500 · 4,20 + 250 · 4,60 = 2.100 + 1.150 = 3.250,00 € (1,5 P)"
+  ],
+  "result": "3.210,00 €",
+  "numeric": 3210,
+  "subResults": [
+   {
+    "label": "Verbrauchsmenge (kg)",
+    "value": 750
+   },
+   {
+    "label": "Durchschnittspreis (€/kg)",
+    "value": 4.28
+   },
+   {
+    "label": "Materialkosten Durchschnittspreis (€)",
+    "value": 3210
+   },
+   {
+    "label": "Materialkosten Fifo (€)",
+    "value": 3230
+   },
+   {
+    "label": "Materialkosten Lifo (€)",
+    "value": 3250
+   }
+  ]
+ },
+ {
+  "id": "K1-L3-030",
+  "course": "BKLR01",
+  "lesson": 3,
+  "topic": "3.4 Erfassung und Bewertung von Personalkosten, Dienstleistungskosten und Abgaben",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "Ein Mitarbeiter der Endmontage erhält einen Stundenlohn von 24,00 €. Für die Montage eines Geräts benötigt er laut Akkordvorgabe 90 Sekunden. Der Arbeitgeberanteil zu den gesetzlichen Sozialabgaben beträgt 20 % des Lohns.\na) Berechnen Sie den Fertigungslohn je Gerät.\nb) Berechnen Sie die zugehörigen gesetzlichen Sozialkosten je Gerät und begründen Sie, ob es sich um Einzel- oder Gemeinkosten handelt.\nc) Ermitteln Sie die gesamten Personaleinzelkosten für einen Auftrag über 5.000 Geräte.",
+  "explanation": "Fertigungslöhne sind Einzelkosten (Stundenlohn / 3.600 · Sekunden, vgl. Käse-Beispiel Kursbuch S. 45); gesetzliche Sozialkosten auf Einzelkosten-Löhne sind ebenfalls Einzelkosten (Kursbuch S. 46).",
+  "keyPoints": [
+   {
+    "text": "Fertigungslohn 0,60 €",
+    "pts": 2
+   },
+   {
+    "text": "Sozialkosten 0,12 €",
+    "pts": 1
+   },
+   {
+    "text": "Begründung Einzelkosten",
+    "pts": 1
+   },
+   {
+    "text": "Einzelkosten je Gerät 0,72 €",
+    "pts": 1
+   },
+   {
+    "text": "Auftrag 3.600 €",
+    "pts": 1
+   }
+  ],
+  "given": "Stundenlohn 24,00 €\nZeit je Gerät 90 s\nArbeitgeberanteil gesetzliche Sozialabgaben 20 %\nAuftrag 5.000 Geräte",
+  "steps": [
+   "a) Fertigungslohn je Gerät = 24,00 € / 3.600 s · 90 s = 0,60 € (2 P)",
+   "b) Gesetzliche Sozialkosten = 0,60 € · 20 % = 0,12 € je Gerät (1 P)",
+   "Sie beziehen sich auf als Einzelkosten erfasste Fertigungslöhne und sind daher ebenfalls Einzelkosten (1 P)",
+   "c) Personaleinzelkosten je Gerät = 0,60 + 0,12 = 0,72 € (1 P)",
+   "Auftrag: 5.000 · 0,72 € = 3.600,00 € (1 P)"
+  ],
+  "result": "3.600,00 €",
+  "numeric": 3600,
+  "subResults": [
+   {
+    "label": "Fertigungslohn je Gerät (€)",
+    "value": 0.6
+   },
+   {
+    "label": "Sozialkosten je Gerät (€)",
+    "value": 0.12
+   },
+   {
+    "label": "Personaleinzelkosten je Gerät (€)",
+    "value": 0.72
+   },
+   {
+    "label": "Personaleinzelkosten Auftrag (€)",
+    "value": 3600
+   }
+  ]
+ },
+ {
+  "id": "K1-L4-001",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "In der Kostenstellenrechnung stellt man die Frage...",
+  "explanation": "Die Kostenstellenrechnung verteilt die Gemeinkosten auf den Ort ihres Entstehens („Wo sind die Kosten angefallen?“); die Kostenartenrechnung fragt „Welche Kosten?“, die Kostenträgerrechnung „Wofür?“ (Kursbuch S. 31–32).",
+  "options": [
+   "Wo sind die Kosten angefallen?",
+   "Welche Kosten sind angefallen?",
+   "Wofür sind die Kosten angefallen?",
+   "Wann sind die Kosten angefallen?"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L4-002",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.3 Innerbetriebliche Leistungsverrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Im Zuge des Stufenleiterverfahrens wurde eine Hilfskostenstelle A bereits umgelegt. Die zweite Hilfskostenstelle B hat Leistungen an A erbracht.\nWie verfahren Sie mit diesen Leistungen?",
+  "explanation": "Beim Stufenleiterverfahren kann eine Leistungsabgabe an eine vorgelagerte Kostenstelle nicht berücksichtigt werden; die Leistung von B an A bleibt unberücksichtigt und wird von den abgegebenen Leistungseinheiten abgezogen (Kursbuch S. 65–67).",
+  "options": [
+   "Sie bleiben unberücksichtigt.",
+   "Sie werden nach dem Verrechnungspreis der Hilfskostenstelle B umgelegt.",
+   "Sie werden nach dem Verrechnungspreis der Hilfskostenstelle A umgelegt.",
+   "Die Anordnung der Vorkostenstellen spielt keine Rolle."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L4-003",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Die Vertriebskostenstelle in einem Industriebetrieb ist üblicherweise eine…",
+  "explanation": "Endkostenstellen sind Kostenstellen, deren Kosten auf die Kostenträger weiterverrechnet werden – typischerweise Material-, Fertigungs-, Verwaltungs- und Vertriebsbereich (Kursbuch S. 58).",
+  "options": [
+   "Vorkostenstelle.",
+   "Hauptkostenstelle.",
+   "Endkostenstelle.",
+   "interne Kostenstelle."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L4-004",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.4 Vorbereitung der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Welche der folgenden Aussagen ist korrekt?",
+  "explanation": "Herstellkosten (KLR) sind die Summe aus Material- und Fertigungskosten und dienen u. a. der Bewertung von Bestandsveränderungen; Herstellungskosten sind dagegen der bilanzielle Wertansatz nach § 255 Abs. 2 HGB (Kursbuch S. 71–72).",
+  "options": [
+   "Herstellkosten werden zur Bewertung von Bestandsveränderungen des Lagers eingesetzt.",
+   "Herstellungskosten und Herstellkosten sind synonyme Begriffe.",
+   "Herstellkosten sind ein bilanzieller Wertansatz für selbst gefertigte Anlagen im Jahresabschluss.",
+   "Herstellungskosten werden u.a. zur Verrechnung der Vertriebsgemeinkosten genutzt."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L4-005",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.4 Vorbereitung der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Was ist eine übliche Berechnungsgrundlage für einen Material-Gemeinkostenzuschlagssatz?",
+  "explanation": "Gemeinkostenzuschlagssatz = Gemeinkosten der Kostenstelle / Wert der Bezugsgröße · 100; im Materialbereich sind die Materialeinzelkosten die Bezugsgröße (Kursbuch S. 70–71).",
+  "options": [
+   "Materialeinzelkosten / Herstellkosten der Fertigung",
+   "Materialgemeinkosten / Herstellkosten des Umsatzes",
+   "Materialgemeinkosten / Materialeinzelkosten",
+   "Materialeinzelkosten / Materialgemeinkosten"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L4-006",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.4 Vorbereitung der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Welche der folgenden Aussagen ist korrekt?",
+  "explanation": "Herstellkosten des Umsatzes = Herstellkosten der Fertigung + Minderbestand − Mehrbestand; sie unterscheiden sich also genau um die Bestandsveränderungen (Kursbuch S. 72).",
+  "options": [
+   "Die Herstellkosten der Fertigung und die Herstellkosten des Umsatzes unterscheiden sich in Höhe der Bestandsveränderungen des Lagers.",
+   "Die Herstellkosten der Fertigung und die Herstellkosten des Umsatzes unterscheiden sich grundsätzlich nicht.",
+   "Die Herstellungskosten der Fertigung und die Herstellkosten des Umsatzes unterscheiden sich in Höhe der Bestandsveränderungen des Lagers.",
+   "Zur Ermittlung der Herstellkosten des Umsatzes werden keine Bestandsveränderungen des Lagers berücksichtigt."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L4-007",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Kosten stehen im Fokus der Kostenstellenrechnung?",
+  "explanation": "Einzelkosten fließen direkt in die Kostenträgerrechnung; die Gemeinkosten, für die keine direkte Zurechenbarkeit besteht, stehen im Fokus der Kostenstellenrechnung und werden über den BAB abgebildet (Kursbuch S. 58).",
+  "options": [
+   "Die Einzelkosten, da sie über Kalkulationssätze verteilt werden müssen",
+   "Die neutralen Aufwendungen, die auf die Kostenstellen umgelegt werden",
+   "Die variablen Kosten, da nur diese verursachungsgerecht verteilbar sind",
+   "Die Gemeinkosten, da sie den Kostenträgern nicht direkt zugerechnet werden können"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L4-008",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche der folgenden Aussagen zu den Kriterien der Kostenstellenbildung ist falsch?",
+  "explanation": "Kostenstellen müssen eindeutig und überschneidungsfrei definiert sein, um Doppelverrechnungen auszuschließen; sie sollen mit Verantwortlichkeiten korrespondieren und eine sinnvolle Maßgröße für die Kostenverursachung haben (Kursbuch S. 57).",
+  "options": [
+   "Kostenstellen sollten sich möglichst überschneiden, damit alle Gemeinkosten mehrfach erfasst werden.",
+   "Kostenstellen sollten mit einzelnen Verantwortlichkeiten der Kostenverursachung korrespondieren.",
+   "Für jede Kostenstelle bedarf es einer sinnvollen Maßgröße für die Kostenverursachung.",
+   "Wirtschaftlichkeit und Genauigkeit sind bei Anzahl und Tiefe der Kostenstellen abzuwägen."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L4-009",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Zu welchem Bereich gehören Kantine, Fuhrpark und Werksfeuerwehr bei einer Kostenstellengliederung nach Funktionen?",
+  "explanation": "Der allgemeine Bereich umfasst Facility Management, Fuhrpark, Strom- und Wasserversorgung, Kantine, Werksfeuerwehr etc. (Kursbuch S. 57).",
+  "options": [
+   "Materialbereich",
+   "Allgemeiner Bereich",
+   "Fertigungsbereich",
+   "Verwaltungsbereich"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L4-010",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Bei der Kostenstellengliederung nach der Beziehung zur Fertigung betreffen Nebenkostenstellen …",
+  "explanation": "Hauptkostenstellen betreffen die Fertigungsbereiche von Hauptprodukten, Nebenkostenstellen die Fertigungsbereiche von Nebenprodukten; alle anderen Kostenstellen sind Hilfskostenstellen (Kursbuch S. 58).",
+  "options": [
+   "die Fertigungsbereiche von Hauptprodukten.",
+   "alle Kostenstellen des allgemeinen Bereichs.",
+   "die Fertigungsbereiche von Nebenprodukten.",
+   "Kostenstellen, deren Kosten direkt auf Kostenträger verrechnet werden."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L4-011",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu Vorkostenstellen ist korrekt?",
+  "explanation": "Vorkostenstellen erbringen ihre Leistungen nur für andere Kostenstellen; ihre Kosten werden auf andere Kostenstellen weiterverrechnet (z. B. allgemeiner Bereich, Arbeitsvorbereitung) (Kursbuch S. 58).",
+  "options": [
+   "Ihre Kosten werden direkt auf die Kostenträger weiterverrechnet.",
+   "Typische Beispiele sind der Material- und der Vertriebsbereich.",
+   "Sie werden ausschließlich bei einmaligen, eindeutig abgrenzbaren Leistungen eingerichtet.",
+   "Ihre Kosten werden auf andere Kostenstellen weiterverrechnet, da sie Leistungen nur für andere Kostenstellen erbringen."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L4-012",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was geschieht im zweiten Schritt der Kostenstellenrechnung?",
+  "explanation": "1. Schritt: Verteilung der primären Gemeinkosten; 2. Schritt: innerbetriebliche Leistungsverrechnung, d. h. Verteilung der Gemeinkosten von leistenden zu empfangenden Kostenstellen (sekundäre Gemeinkosten); 3. Schritt: Kalkulationssätze (Kursbuch S. 58).",
+  "options": [
+   "Die innerbetriebliche Leistungsverrechnung, d. h. die Verteilung der sekundären Gemeinkosten",
+   "Die Verteilung der primären Gemeinkosten aus der Kostenartenrechnung auf die Kostenstellen",
+   "Die Ermittlung der Kalkulationssätze je Endkostenstelle",
+   "Der Vergleich von Normal- und Istgemeinkosten zur Wirtschaftlichkeitskontrolle"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L4-013",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie ist der Betriebsabrechnungsbogen (BAB) grundsätzlich aufgebaut?",
+  "explanation": "Der BAB hat einen tabellarischen Aufbau, wobei die Kostenstellen horizontal (Spalten) und die Kostenarten vertikal (Zeilen) dargestellt werden; er verbindet Kostenarten- und Kostenträgerrechnung (Kursbuch S. 58, 31).",
+  "options": [
+   "Tabellarisch mit Kostenträgern in den Spalten und Kostenstellen in den Zeilen",
+   "Tabellarisch mit Kostenstellen in den Spalten und Kostenarten in den Zeilen",
+   "Als Konto mit Soll- und Habenseite analog zur doppelten Buchführung",
+   "Als Gleichungssystem mit einer Variablen je Kostenstelle"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L4-014",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.2 Verteilung der primären Gemeinkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu Kostenstelleneinzelkosten ist korrekt?",
+  "explanation": "Kostenstelleneinzelkosten sind – bezogen auf den Kostenträger – Gemeinkosten, die aber direkt und verursachungsgerecht einer Kostenstelle zugeordnet werden können, wenn die Verbindung belegmäßig erfasst wurde (Kursbuch S. 60).",
+  "options": [
+   "Sie sind Einzelkosten des Kostenträgers, die zusätzlich über Kostenstellen geschlüsselt werden.",
+   "Sie müssen über Wert- oder Mengenschlüssel auf die Kostenstellen verteilt werden.",
+   "Sie sind Gemeinkosten des Kostenträgers, die aber einer Kostenstelle direkt zugeordnet werden können.",
+   "Sie entstehen erst durch die innerbetriebliche Leistungsverrechnung."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L4-015",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.2 Verteilung der primären Gemeinkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welcher der folgenden Verteilungsschlüssel ist ein Mengenschlüssel?",
+  "explanation": "Mengenschlüssel basieren auf Mengengrößen (z. B. Raumflächen oder Raumvolumen für Heizkosten), Wertschlüssel auf Geldgrößen (z. B. investiertes Kapital für kalkulatorische Zinsen) (Kursbuch S. 61).",
+  "options": [
+   "Investiertes Kapital zur Verteilung der kalkulatorischen Zinsen",
+   "Materialeinzelkosten zur Verteilung der Materialgemeinkosten",
+   "Herstellkosten zur Verteilung der Verwaltungsgemeinkosten",
+   "Raumfläche in m² zur Verteilung der Heizungskosten"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L4-016",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.2 Verteilung der primären Gemeinkosten",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Die monatlichen Heizungskosten eines Gebäudes von 3.000 € werden nach der Raumfläche (insgesamt 600 m²) verteilt. Welcher Betrag entfällt auf eine Kostenstelle mit 150 m²?",
+  "explanation": "Schlüsseleinheit = 3.000 € / 600 m² = 5 €/m²; Gemeinkosten der Kostenstelle = 150 m² · 5 €/m² = 750 € (Kursbuch S. 61).",
+  "options": [
+   "750 €",
+   "500 €",
+   "600 €",
+   "1.000 €"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L4-017",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.3 Innerbetriebliche Leistungsverrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wann werden Hilfskostenstellen als Vorkostenstellen für die innerbetriebliche Leistungsverrechnung eingerichtet?",
+  "explanation": "Hilfskostenstellen werden nur bei regelmäßig wiederkehrendem, permanentem Leistungsaustausch (Kantine, Energieerzeugung) eingerichtet; bei heterogenen, einmaligen, messbaren Leistungen verzichtet man darauf (Kursbuch S. 64).",
+  "options": [
+   "Nur bei heterogenen, einmalig erbrachten, eindeutig messbaren Leistungen",
+   "Nur bei regelmäßig wiederkehrendem, permanentem Leistungsaustausch (z. B. Kantine, Energieerzeugung)",
+   "Immer, da ohne Vorkostenstellen keine Gemeinkosten verteilt werden können",
+   "Nur, wenn Einzelkosten in der Hilfskostenstelle anfallen"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L4-018",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.3 Innerbetriebliche Leistungsverrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum Anbauverfahren der innerbetrieblichen Leistungsverrechnung ist korrekt?",
+  "explanation": "Beim Anbauverfahren werden die Kosten der Hilfskostenstellen nur auf die Endkostenstellen verteilt; ein Leistungsaustausch zwischen den Hilfskostenstellen bleibt unberücksichtigt, weshalb es mangels Praxisrelevanz im Kursbuch nicht vertieft wird (Kursbuch S. 65).",
+  "options": [
+   "Es berücksichtigt den gegenseitigen Leistungsaustausch simultan über ein Gleichungssystem.",
+   "Es ist das in der Praxis am weitesten verbreitete Verfahren.",
+   "Leistungen zwischen den Hilfskostenstellen bleiben unberücksichtigt; die Kosten werden nur auf die Endkostenstellen verteilt.",
+   "Die Hilfskostenstellen werden hintereinander angeordnet und Stufe für Stufe verrechnet."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L4-019",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.3 Innerbetriebliche Leistungsverrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum mathematischen Gleichungsverfahren ist korrekt?",
+  "explanation": "Beim Gleichungsverfahren („simultanes Verfahren“) werden die Verrechnungspreise der abgebenden und empfangenden Kostenstellen gleichzeitig berechnet; es gibt so viele Variablen wie sich gegenseitig beliefernde Kostenstellen (Kursbuch S. 70).",
+  "options": [
+   "Die Reihenfolge der Kostenstellen entscheidet über das Ergebnis.",
+   "Ein gegenseitiger Leistungsaustausch kann nicht berücksichtigt werden.",
+   "Es wird wegen seines geringen Rechenaufwands in der Praxis bevorzugt.",
+   "Die Verrechnungspreise aller sich gegenseitig beliefernden Kostenstellen werden simultan ermittelt, mit einer Variablen je Kostenstelle."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L4-020",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.4 Vorbereitung der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "In einer Fertigungskostenstelle ohne Einzelkosten fallen Gemeinkosten von 9.600 € an; die Maschine wurde 120 Stunden genutzt. Welcher Kalkulationssatz ist zu bilden?",
+  "explanation": "Bei einer Mengengröße als Bezugsgröße wird ein Gemeinkostenverrechnungssatz in € je Mengeneinheit gebildet: 9.600 € / 120 h = 80 €/h (Kursbuch S. 72–73).",
+  "options": [
+   "Gemeinkostenverrechnungssatz von 80 € je Maschinenstunde",
+   "Gemeinkostenzuschlagssatz von 80 %",
+   "Gemeinkostenzuschlagssatz von 125 %",
+   "Gemeinkostenverrechnungssatz von 120 € je Maschinenstunde"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L4-021",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.4 Vorbereitung der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Bezugsgröße wird für den Gemeinkostenzuschlagssatz des Verwaltungs- und Vertriebsbereichs herangezogen, wenn Bestandsveränderungen an fertigen und unfertigen Erzeugnissen vorliegen?",
+  "explanation": "Da im Verwaltungs- und Vertriebsbereich keine Einzelkosten anfallen, dienen die Herstellkosten als Bezugsgröße; bei Bestandsveränderungen sind die Herstellkosten des Umsatzes (HK der Fertigung + Minderbestand − Mehrbestand) heranzuziehen (Kursbuch S. 71–72).",
+  "options": [
+   "Die Herstellkosten der Fertigung",
+   "Die Herstellkosten des Umsatzes",
+   "Die Fertigungseinzelkosten",
+   "Die Summe aller Einzelkosten"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L4-022",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.5 Kostenkontrolle",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Im Materialbereich betragen die Ist-Gemeinkosten 5.880,15 € und die Normal-Gemeinkosten 5.000,00 €. Welche Aussage ist korrekt?",
+  "explanation": "Sind die Istkosten höher als die Normalkosten, liegt eine Kostenunterdeckung vor (5.000,00 − 5.880,15 = −880,15 €); Überdeckung bedeutet Istkosten < Normalkosten (Kursbuch S. 76–77, Tabelle 6).",
+  "options": [
+   "Es liegt eine Kostenüberdeckung von 880,15 € vor.",
+   "Es liegt eine Kostenüberdeckung vor, da die Normalkosten die erwarteten Kosten unterschreiten.",
+   "Es liegt eine Kostenunterdeckung von 880,15 € vor.",
+   "Es liegt weder Über- noch Unterdeckung vor, da Normalkosten Erfahrungswerte sind."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L4-023",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Erläutern Sie die drei Schritte der Kostenstellenrechnung sowie den zusätzlichen Schritt.",
+  "explanation": "Schritte der Kostenstellenrechnung nach Coenenberg/Fischer/Günther, Kursbuch S. 58.",
+  "modelAnswer": "1. Schritt: Verteilung der Gemeinkosten aus der Kostenartenrechnung (primäre Gemeinkosten) auf die Kostenstellen – direkt als Kostenstelleneinzelkosten oder mittels Verteilungsschlüssel als Kostenstellengemeinkosten (1,5 Punkte). 2. Schritt: Innerbetriebliche Leistungsverrechnung, d. h. Verteilung der Gemeinkosten von leistenden Vorkostenstellen auf empfangende Kostenstellen (sekundäre Gemeinkosten) (1,5 Punkte). 3. Schritt: Ermittlung der Kalkulationssätze (Zuschlags- bzw. Verrechnungssätze) je Endkostenstelle als Vorbereitung der Kostenträgerrechnung (1,5 Punkte). Zusätzlicher Schritt: Kosten- bzw. Wirtschaftlichkeitskontrolle in den einzelnen Kostenstellen durch Vergleich von Normal- und Istgemeinkosten (Über-/Unterdeckung) (1,5 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Verteilung primäre Gemeinkosten",
+    "pts": 1.5
+   },
+   {
+    "text": "Innerbetriebliche Leistungsverrechnung / sekundäre Gemeinkosten",
+    "pts": 1.5
+   },
+   {
+    "text": "Ermittlung Kalkulationssätze je Endkostenstelle",
+    "pts": 1.5
+   },
+   {
+    "text": "Zusätzlicher Schritt Kostenkontrolle",
+    "pts": 1.5
+   }
+  ]
+ },
+ {
+  "id": "K1-L4-024",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Nennen und erläutern Sie vier Kriterien, die bei der Bildung von Kostenstellen zu beachten sind.",
+  "explanation": "Kriterien der Kostenstellenbildung, Kursbuch S. 57.",
+  "modelAnswer": "Eindeutigkeit und Überschneidungsfreiheit: Kostenstellen müssen so definiert sein, dass Doppelverrechnungen ausgeschlossen sind (2 Punkte). Verantwortlichkeit: Kostenstellen sollten mit einzelnen Verantwortlichkeiten der Kostenverursachung (Abteilung, Vertriebsregion) korrespondieren; der Kostenstellenleiter wird in die Planung der Soll-Daten einbezogen, sodass ein Kontrollinstrument entsteht (2 Punkte). Maßgröße: Für jede Kostenstelle bedarf es einer sinnvollen Maßgröße für die Kostenverursachung und damit die Kostenverteilung (2 Punkte). Wirtschaftlichkeit vs. Genauigkeit: Anzahl und Tiefe der Kostenstellen müssen den Ermittlungsaufwand mit der Genauigkeit und Aussagekraft in Einklang bringen; der Mehraufwand muss sich durch verursachungsgerechtere Zuteilung und Einsparpotenzial aufwiegen (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Eindeutig und überschneidungsfrei, keine Doppelverrechnung",
+    "pts": 2
+   },
+   {
+    "text": "Korrespondenz mit Verantwortlichkeiten",
+    "pts": 2
+   },
+   {
+    "text": "Sinnvolle Maßgröße der Kostenverursachung",
+    "pts": 2
+   },
+   {
+    "text": "Abwägung Wirtschaftlichkeit und Genauigkeit",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L4-025",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.3 Innerbetriebliche Leistungsverrechnung",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Vergleichen Sie das Stufenleiterverfahren und das mathematische Gleichungsverfahren der innerbetrieblichen Leistungsverrechnung hinsichtlich Vorgehen und Genauigkeit.",
+  "explanation": "Stufenleiterverfahren (Kursbuch S. 65–68) und Gleichungs-/Iterationsverfahren (Kursbuch S. 70).",
+  "modelAnswer": "Stufenleiterverfahren (Treppenverfahren): Die Vorkostenstellen werden hintereinander angeordnet und Stufe für Stufe verrechnet; der Verrechnungspreis einer Stufe ergibt sich aus primären Gemeinkosten plus empfangenen Umlagen, geteilt durch die an nachgelagerte Kostenstellen abgegebenen Leistungseinheiten (2 Punkte). Genauigkeit: Eigenverbrauch und Leistungsabgaben an vorgelagerte Kostenstellen bleiben unberücksichtigt; bei gegenseitigem Austausch ist das Ergebnis von der Anordnung abhängig und ungenau, das Verfahren ist aber einfach und verbreitet (2 Punkte). Gleichungsverfahren (simultanes Verfahren): Für jede sich gegenseitig beliefernde Kostenstelle wird eine Gleichung mit ihrem Verrechnungspreis als Variable aufgestellt; das Gleichungssystem wird simultan gelöst (2 Punkte). Genauigkeit: Der gegenseitige Leistungsaustausch wird exakt abgebildet, jedoch wird das Verfahren bei vielen Kostenstellen schnell hochkomplex; der Rechenaufwand verhindert eine größere Verbreitung, weshalb häufig iterative Verfahren genutzt werden (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Stufenleiter: Anordnung, stufenweise Umlage, Verrechnungspreis",
+    "pts": 2
+   },
+   {
+    "text": "Stufenleiter: nur einseitiger Austausch, Anordnung entscheidend, Ungenauigkeit",
+    "pts": 2
+   },
+   {
+    "text": "Gleichungsverfahren: Gleichung je Kostenstelle, simultane Lösung",
+    "pts": 2
+   },
+   {
+    "text": "Gleichungsverfahren: exakt, aber hoher Rechenaufwand; Iteration als Alternative",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L4-026",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.1 Aufgaben und Vorgehen der Kostenstellenrechnung",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "Beschreiben Sie die drei im Kursbuch genannten Gliederungsmöglichkeiten von Kostenstellen und nennen Sie jeweils die unterschiedenen Kostenstellenarten bzw. Bereiche.",
+  "explanation": "Gliederung der Kostenstellen nach Plinke/Rese/Utzig, Kursbuch S. 57–58.",
+  "modelAnswer": "Gliederung nach Funktionen (häufigstes Kriterium): mindestens allgemeiner Bereich (Fuhrpark, Kantine, Energie), Materialbereich (Einkauf, Lagerung), Fertigungsbereich (z. B. Dreherei, Schlosserei), Verwaltungsbereich (Geschäftsführung, Rechnungswesen) und Vertriebsbereich (Werbung, Verkauf, Versand) (4 Punkte). Gliederung nach der Beziehung zur Fertigung: Hauptkostenstellen (Fertigung der Hauptprodukte), Nebenkostenstellen (Fertigung der Nebenprodukte) und Hilfskostenstellen (alle anderen) (3 Punkte). Gliederung nach dem Verrechnungsfluss: Endkostenstellen, deren Kosten auf Kostenträger weiterverrechnet werden (Material, Fertigung, Verwaltung, Vertrieb), und Vorkostenstellen, deren Kosten auf andere Kostenstellen verrechnet werden (allgemeiner Bereich, Fertigungshilfsstellen wie Arbeitsvorbereitung) (3 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Nach Funktionen: allgemeiner, Material-, Fertigungs-, Verwaltungs-, Vertriebsbereich",
+    "pts": 4
+   },
+   {
+    "text": "Nach Beziehung zur Fertigung: Haupt-, Neben-, Hilfskostenstellen",
+    "pts": 3
+   },
+   {
+    "text": "Nach Verrechnungsfluss: End- und Vorkostenstellen mit Beispielen",
+    "pts": 3
+   }
+  ]
+ },
+ {
+  "id": "K1-L4-027",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.4 Vorbereitung der Kostenträgerrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Aus dem Betriebsabrechnungsbogen eines Industriebetriebs liegen nach der innerbetrieblichen Leistungsverrechnung folgende Werte einer Periode vor (keine Bestandsveränderungen):\nMaterialeinzelkosten 80.000 €, Materialgemeinkosten 12.000 €\nFertigungseinzelkosten 100.000 €, Fertigungsgemeinkosten 150.000 €\nVerwaltungsgemeinkosten 33.000 €, Vertriebsgemeinkosten 16.500 €\nErmitteln Sie die Gemeinkostenzuschlagssätze für Material, Fertigung, Verwaltung und Vertrieb (auf 2 Nachkommastellen).",
+  "explanation": "Gemeinkostenzuschlagssatz = Gemeinkosten der Kostenstelle / Wert der Bezugsgröße · 100; Bezugsgröße sind die Einzelkosten (Material, Fertigung) bzw. die Herstellkosten (Verwaltung, Vertrieb), Kursbuch S. 70–72.",
+  "keyPoints": [
+   {
+    "text": "MGKZ 15,00 %",
+    "pts": 2
+   },
+   {
+    "text": "FGKZ 150,00 %",
+    "pts": 2
+   },
+   {
+    "text": "Herstellkosten 342.000 €",
+    "pts": 2
+   },
+   {
+    "text": "VwGKZ 9,65 %",
+    "pts": 1
+   },
+   {
+    "text": "VtGKZ 4,82 %",
+    "pts": 1
+   }
+  ],
+  "given": "MEK 80.000 €; MGK 12.000 €\nFEK 100.000 €; FGK 150.000 €\nVwGK 33.000 €; VtGK 16.500 €",
+  "steps": [
+   "Materialgemeinkostenzuschlag = 12.000 / 80.000 · 100 = 15,00 % (2 P)",
+   "Fertigungsgemeinkostenzuschlag = 150.000 / 100.000 · 100 = 150,00 % (2 P)",
+   "Herstellkosten = 80.000 + 12.000 + 100.000 + 150.000 = 342.000 € (2 P)",
+   "Verwaltungsgemeinkostenzuschlag = 33.000 / 342.000 · 100 = 9,65 % (1 P)",
+   "Vertriebsgemeinkostenzuschlag = 16.500 / 342.000 · 100 = 4,82 % (1 P)"
+  ],
+  "result": "MGKZ 15,00 %; FGKZ 150,00 %; VwGKZ 9,65 %; VtGKZ 4,82 %",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Materialgemeinkostenzuschlag (%)",
+    "value": 15
+   },
+   {
+    "label": "Fertigungsgemeinkostenzuschlag (%)",
+    "value": 150
+   },
+   {
+    "label": "Herstellkosten (€)",
+    "value": 342000
+   },
+   {
+    "label": "Verwaltungsgemeinkostenzuschlag (%)",
+    "value": 9.65
+   },
+   {
+    "label": "Vertriebsgemeinkostenzuschlag (%)",
+    "value": 4.82
+   }
+  ]
+ },
+ {
+  "id": "K1-L4-028",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.3 Innerbetriebliche Leistungsverrechnung",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Ein Betrieb verfügt über die beiden Vorkostenstellen „Energie“ (primäre Gemeinkosten 12.000 €) und „Reparatur“ (primäre Gemeinkosten 18.000 €) sowie die Endkostenstellen Material, Fertigung, Verwaltung und Vertrieb.\nEnergie hat 40.000 kWh abgegeben: 4.000 kWh an Reparatur, 6.000 kWh an Material, 24.000 kWh an Fertigung, 4.000 kWh an Verwaltung und 2.000 kWh an Vertrieb.\nReparatur hat 500 Stunden geleistet: 50 h für Energie, 50 h für Material, 300 h für Fertigung, 60 h für Verwaltung und 40 h für Vertrieb.\nFühren Sie die innerbetriebliche Leistungsverrechnung nach dem Stufenleiterverfahren durch (Reihenfolge: zuerst Energie, dann Reparatur) und ermitteln Sie die sekundären Gemeinkosten jeder Endkostenstelle (auf 2 Nachkommastellen).\nHinweis: Den Verrechnungspreis auf 2 Nachkommastellen angeben, für die Umlage aber ungerundet weiterrechnen.",
+  "explanation": "Stufenleiterverfahren: Verrechnungspreis = (primäre GK + empfangene Umlagen) / an nachgelagerte Kostenstellen abgegebene Leistungseinheiten; Leistungen an vorgelagerte Kostenstellen bleiben unberücksichtigt (Kursbuch S. 66–68).",
+  "keyPoints": [
+   {
+    "text": "Verrechnungspreis Energie 0,30 €/kWh",
+    "pts": 1
+   },
+   {
+    "text": "Umlagen Energie (1.200/1.800/7.200/1.200/600)",
+    "pts": 2
+   },
+   {
+    "text": "Gesamtkosten Reparatur 19.200 €",
+    "pts": 1
+   },
+   {
+    "text": "Leistung an Energie unberücksichtigt → 450 h",
+    "pts": 1
+   },
+   {
+    "text": "Verrechnungspreis Reparatur 42,67 €/h",
+    "pts": 1
+   },
+   {
+    "text": "Umlagen Reparatur (2.133,33/12.800/2.560/1.706,67)",
+    "pts": 3
+   },
+   {
+    "text": "Sekundäre GK je Endkostenstelle, Fertigung 20.000 €",
+    "pts": 1
+   }
+  ],
+  "given": "Energie: 12.000 € primäre GK; 40.000 kWh (Reparatur 4.000, Material 6.000, Fertigung 24.000, Verwaltung 4.000, Vertrieb 2.000)\nReparatur: 18.000 € primäre GK; 500 h (Energie 50, Material 50, Fertigung 300, Verwaltung 60, Vertrieb 40)",
+  "steps": [
+   "Verrechnungspreis Energie = 12.000 € / 40.000 kWh = 0,30 €/kWh (1 P)",
+   "Umlage Energie: Reparatur 4.000 · 0,30 = 1.200,00 €; Material 1.800,00 €; Fertigung 7.200,00 €; Verwaltung 1.200,00 €; Vertrieb 600,00 € (2 P)",
+   "Gesamtkosten Reparatur = 18.000 + 1.200 = 19.200,00 € (1 P)",
+   "Zu verrechnende Leistungseinheiten Reparatur = 500 h − 50 h (an vorgelagerte Stelle Energie, bleibt unberücksichtigt) = 450 h (1 P)",
+   "Verrechnungspreis Reparatur = 19.200 € / 450 h = 42,6667 €/h (1 P)",
+   "Umlage Reparatur: Material 50 h → 2.133,33 €; Fertigung 300 h → 12.800,00 €; Verwaltung 60 h → 2.560,00 €; Vertrieb 40 h → 1.706,67 € (3 P)",
+   "Sekundäre Gemeinkosten: Material 3.933,33 €; Fertigung 7.200 + 12.800 = 20.000,00 €; Verwaltung 3.760,00 €; Vertrieb 2.306,67 € (Summe 30.000 € = 12.000 + 18.000) (1 P)"
+  ],
+  "result": "Sekundäre Gemeinkosten Fertigung 20.000,00 €",
+  "numeric": 20000,
+  "subResults": [
+   {
+    "label": "Verrechnungspreis Energie (€/kWh)",
+    "value": 0.3
+   },
+   {
+    "label": "Gesamtkosten Reparatur nach Umlage (€)",
+    "value": 19200
+   },
+   {
+    "label": "Verrechnungspreis Reparatur (€/h)",
+    "value": 42.67
+   },
+   {
+    "label": "Sekundäre GK Material (€)",
+    "value": 3933.33
+   },
+   {
+    "label": "Sekundäre GK Fertigung (€)",
+    "value": 20000
+   },
+   {
+    "label": "Sekundäre GK Verwaltung (€)",
+    "value": 3760
+   },
+   {
+    "label": "Sekundäre GK Vertrieb (€)",
+    "value": 2306.67
+   }
+  ]
+ },
+ {
+  "id": "K1-L4-029",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.3 Innerbetriebliche Leistungsverrechnung",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Zwei Vorkostenstellen beliefern sich gegenseitig. Die Stromerzeugung hat primäre Gemeinkosten von 9.000 € und gibt 10.000 kWh ab, davon 1.000 kWh an die Wasserversorgung und 9.000 kWh an die Endkostenstellen. Die Wasserversorgung hat primäre Gemeinkosten von 4.000 € und gibt 2.000 m³ ab, davon 400 m³ an die Stromerzeugung und 1.600 m³ an die Endkostenstellen.\na) Stellen Sie das Gleichungssystem für die Verrechnungspreise s (€/kWh) und w (€/m³) nach dem mathematischen Gleichungsverfahren auf.\nb) Lösen Sie das Gleichungssystem.\nc) Ermitteln Sie die sekundären Gemeinkosten, die insgesamt auf die Endkostenstellen umgelegt werden.",
+  "explanation": "Mathematisches Gleichungsverfahren (simultanes Verfahren): je sich gegenseitig beliefernder Kostenstelle eine Gleichung „abgegebene Menge · Preis = primäre GK + empfangene Menge · Preis“ (Kursbuch S. 70).",
+  "keyPoints": [
+   {
+    "text": "Gleichung Strom",
+    "pts": 2
+   },
+   {
+    "text": "Gleichung Wasser",
+    "pts": 2
+   },
+   {
+    "text": "Einsetzen/Umformen",
+    "pts": 1
+   },
+   {
+    "text": "s = 1,00 €/kWh",
+    "pts": 1
+   },
+   {
+    "text": "w = 2,50 €/m³",
+    "pts": 2
+   },
+   {
+    "text": "Umlage 9.000 + 4.000 = 13.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Kontrolle Summe = primäre GK",
+    "pts": 1
+   }
+  ],
+  "given": "Strom: 9.000 € primär; 10.000 kWh (1.000 an Wasser, 9.000 an Endkostenstellen)\nWasser: 4.000 € primär; 2.000 m³ (400 an Strom, 1.600 an Endkostenstellen)",
+  "steps": [
+   "a) Strom: 10.000 kWh · s = 9.000 € + 400 m³ · w (2 P)",
+   "Wasser: 2.000 m³ · w = 4.000 € + 1.000 kWh · s (2 P)",
+   "b) Aus der Wassergleichung: w = 2 + 0,5 · s; eingesetzt: 10.000 s = 9.000 + 400 · (2 + 0,5 s) = 9.800 + 200 s (1 P)",
+   "9.800 s = 9.800 → s = 1,00 €/kWh (1 P)",
+   "w = 2 + 0,5 · 1,00 = 2,50 €/m³ (2 P)",
+   "c) Strom an Endkostenstellen: 9.000 kWh · 1,00 = 9.000 €; Wasser: 1.600 m³ · 2,50 = 4.000 €; Summe = 13.000 € (1 P)",
+   "Kontrolle: Die Summe entspricht den primären Gemeinkosten beider Vorkostenstellen (9.000 + 4.000 = 13.000 €) (1 P)"
+  ],
+  "result": "13.000 €",
+  "numeric": 13000,
+  "subResults": [
+   {
+    "label": "Verrechnungspreis Strom s (€/kWh)",
+    "value": 1
+   },
+   {
+    "label": "Verrechnungspreis Wasser w (€/m³)",
+    "value": 2.5
+   },
+   {
+    "label": "Sekundäre GK auf Endkostenstellen gesamt (€)",
+    "value": 13000
+   }
+  ]
+ },
+ {
+  "id": "K1-L4-030",
+  "course": "BKLR01",
+  "lesson": 4,
+  "topic": "4.5 Kostenkontrolle",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Für die Kostenkontrolle eines Betriebs liegen folgende Istdaten einer Periode vor: Materialeinzelkosten 50.000 €, Ist-Materialgemeinkosten 8.000 €, Fertigungseinzelkosten 90.000 €, Ist-Fertigungsgemeinkosten 108.000 €, Ist-Verwaltungsgemeinkosten 24.000 €, Ist-Vertriebsgemeinkosten 14.000 €. Bestandsveränderungen liegen nicht vor.\nNormalzuschlagssätze: Material 15 % (auf die Materialeinzelkosten), Fertigung 125 % (auf die Fertigungseinzelkosten), Verwaltung 10 % und Vertrieb 5 % (jeweils auf die Normal-Herstellkosten).\nErmitteln Sie die Normal-Gemeinkosten je Bereich, die Normal-Herstellkosten sowie die Kostenüber- bzw. -unterdeckung je Bereich und insgesamt.",
+  "explanation": "Normal-Gemeinkosten = Ist-Einzelkosten · Normal-Zuschlagssatz bzw. Normal-Herstellkosten · Normal-Zuschlagssatz; Istkosten < Normalkosten = Überdeckung, Istkosten > Normalkosten = Unterdeckung (Kursbuch S. 75–77).",
+  "keyPoints": [
+   {
+    "text": "Material: Normal 7.500 €, Unterdeckung 500 €",
+    "pts": 1.5
+   },
+   {
+    "text": "Fertigung: Normal 112.500 €, Überdeckung 4.500 €",
+    "pts": 1.5
+   },
+   {
+    "text": "Normal-Herstellkosten 260.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Verwaltung: Normal 26.000 €, Überdeckung 2.000 €",
+    "pts": 1.5
+   },
+   {
+    "text": "Vertrieb: Normal 13.000 €, Unterdeckung 1.000 €",
+    "pts": 1.5
+   },
+   {
+    "text": "Gesamt Überdeckung 5.000 €",
+    "pts": 1
+   }
+  ],
+  "given": "Ist: MEK 50.000; MGK 8.000; FEK 90.000; FGK 108.000; VwGK 24.000; VtGK 14.000\nNormalzuschläge: Material 15 %, Fertigung 125 %, Verwaltung 10 %, Vertrieb 5 %",
+  "steps": [
+   "Normal-MGK = 50.000 · 15 % = 7.500 € → Normal − Ist = 7.500 − 8.000 = -500 € (Unterdeckung) (1,5 P)",
+   "Normal-FGK = 90.000 · 125 % = 112.500 € → 112.500 − 108.000 = 4.500 € (Überdeckung) (1,5 P)",
+   "Normal-Herstellkosten = 50.000 + 7.500 + 90.000 + 112.500 = 260.000 € (1 P)",
+   "Normal-VwGK = 260.000 · 10 % = 26.000 € → 26.000 − 24.000 = 2.000 € (Überdeckung) (1,5 P)",
+   "Normal-VtGK = 260.000 · 5 % = 13.000 € → 13.000 − 14.000 = -1.000 € (Unterdeckung) (1,5 P)",
+   "Gesamt: Normal-GK 159.000 € − Ist-GK 154.000 € = 5.000 € Überdeckung (1 P)"
+  ],
+  "result": "Gesamt-Überdeckung 5.000 €",
+  "numeric": 5000,
+  "subResults": [
+   {
+    "label": "Normal-Materialgemeinkosten (€)",
+    "value": 7500
+   },
+   {
+    "label": "Normal-Fertigungsgemeinkosten (€)",
+    "value": 112500
+   },
+   {
+    "label": "Normal-Herstellkosten (€)",
+    "value": 260000
+   },
+   {
+    "label": "Normal-Verwaltungsgemeinkosten (€)",
+    "value": 26000
+   },
+   {
+    "label": "Normal-Vertriebsgemeinkosten (€)",
+    "value": 13000
+   },
+   {
+    "label": "Über-(+)/Unterdeckung(−) gesamt (€)",
+    "value": 5000
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-001",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.1 Aufgaben und Arten der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Bei welcher Art von Kostenträger wird die Divisionskalkulation typischerweise angewendet?",
+  "explanation": "Die Divisionskalkulation ist das Verfahren der einfachen Massenfertigung im Einproduktunternehmen (z. B. Mineralwasser, Strom, Zement), Kursbuch S. 82, Tabelle 7.",
+  "options": [
+   "Bei keiner der genannten Produktarten",
+   "Mehrere ähnliche Produkte",
+   "Mehrere unterschiedliche Produkte",
+   "Ein einheitliches Produkt"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L5-002",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.3 Kostenträgerzeitrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Für ein Zwei-Produkt-Unternehmen liegen folgende Daten vor:\nSelbstkosten pro Stück von Produkt A: 6,40 €\nAbsatzmenge von Produkt A: 50.000 Stück zu 6,00 € pro Stück\nBeitrag zum Betriebsergebnis von Produkt B: 30.000 €\nWie lautet das Betriebsergebnis des Unternehmens?",
+  "explanation": "Umsatzkostenverfahren: Beitrag A = 50.000 · (6,00 − 6,40) = −20.000 €; Betriebsergebnis = −20.000 + 30.000 = 10.000 € (Kursbuch S. 90).",
+  "options": [
+   "20.000 €",
+   "50.000 €",
+   "30.000 €",
+   "10.000 €"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L5-003",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "exam",
+  "question": "Folgende Informationen eines Unternehmens liegen Ihnen vor:\nSelbstkosten pro Stück: 600 €\nMehrwertsteuer: 19 %\nKundenskonto: 3 %\nGewinnzuschlag: 30 %\nRabatt: 12 %\nErmitteln Sie den Barverkaufspreis, den Zielverkaufspreis, den Listenverkaufspreis netto sowie den Angebotspreis brutto.\n(Hinweis: Runden Sie ggf. immer auf zwei Nachkommastellen)",
+  "explanation": "Absatzkalkulationsschema: Skonto und Rabatt werden „im Hundert“ gerechnet (Division durch 1 − Satz), die Mehrwertsteuer „auf Hundert“ (Kursbuch S. 86–87).",
+  "keyPoints": [
+   {
+    "text": "Gewinnaufschlag 180 €",
+    "pts": 1
+   },
+   {
+    "text": "Barverkaufspreis 780 €",
+    "pts": 1
+   },
+   {
+    "text": "Skonto 24,12 €",
+    "pts": 1
+   },
+   {
+    "text": "Zielverkaufspreis 804,12 €",
+    "pts": 1
+   },
+   {
+    "text": "Rabatt 109,65 €",
+    "pts": 1
+   },
+   {
+    "text": "Listenverkaufspreis netto 913,77 €",
+    "pts": 1
+   },
+   {
+    "text": "Mehrwertsteuer 173,62 €",
+    "pts": 1
+   },
+   {
+    "text": "Angebotspreis brutto 1.087,39 €",
+    "pts": 1
+   }
+  ],
+  "given": "Selbstkosten 600 €\nGewinnzuschlag 30 %\nKundenskonto 3 %\nRabatt 12 %\nMehrwertsteuer 19 %",
+  "steps": [
+   "Selbstkosten 600 €",
+   "+ Gewinnaufschlag (30 % der Selbstkosten) 180,00 € (1 Punkt)",
+   "= Barverkaufspreis 780,00 € (1 Punkt)",
+   "+ Kundenskonto (3 % vom Zielverkaufspreis) 24,12 € (1 Punkt)",
+   "= Zielverkaufspreis 804,12 € (= 780 / 0,97) (1 Punkt)",
+   "+ Kundenrabatt (12 % vom Listenverkaufspreis) 109,65 € (1 Punkt)",
+   "= Listenverkaufspreis netto 913,77 € (= 804,12 / 0,88) (1 Punkt)",
+   "+ Mehrwertsteuer (19 % vom Listenverkaufspreis) 173,62 € (1 Punkt)",
+   "= Angebotspreis brutto 1.087,39 € (1 Punkt)"
+  ],
+  "result": "1.087,39 €",
+  "numeric": 1087.39,
+  "subResults": [
+   {
+    "label": "Barverkaufspreis",
+    "value": 780
+   },
+   {
+    "label": "Zielverkaufspreis",
+    "value": 804.12
+   },
+   {
+    "label": "Listenverkaufspreis netto",
+    "value": 913.77
+   },
+   {
+    "label": "Angebotspreis brutto",
+    "value": 1087.39
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-004",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.3 Kostenträgerzeitrechnung",
+  "type": "calc",
+  "points": 10,
+  "source": "exam",
+  "question": "1. Ein Unternehmen fertigt drei Produkte A, B und C. Folgende Stückkosten sind bekannt:\nSelbstkosten pro Stück von Produkt A: 2,36 €\nSelbstkosten pro Stück von Produkt B: 1,66 €\nSelbstkosten pro Stück von Produkt C: 2,00 €\nFolgende Absatzmengen zu folgenden Stückpreisen wurden erreicht:\nProdukt A: 60.000 Stück zu 2,90 € pro Stück\nProdukt B: 48.000 Stück zu 2,04 € pro Stück\nProdukt C: 15.000 Stück zu 2,23 € pro Stück\nErmitteln Sie nach dem Umsatzkostenverfahren den Beitrag jedes Produkts zum Betriebsergebnis und das Betriebsergebnis insgesamt.\n2. Erläutern Sie, welche kostenrechnerischen Voraussetzungen für die Anwendung des Umsatzkostenverfahrens bestehen.",
+  "explanation": "Umsatzkostenverfahren: Umsatzerlöse je Produkt abzüglich Selbstkosten der abgesetzten Menge; es setzt eine Kostenstellen- und Kostenträgerstückrechnung voraus (Kursbuch S. 89–90).",
+  "keyPoints": [
+   {
+    "text": "Produkt A: Umsatz 174.000 €, Kosten 141.600 €, Beitrag 32.400 €",
+    "pts": 2
+   },
+   {
+    "text": "Produkt B: Umsatz 97.920 €, Kosten 79.680 €, Beitrag 18.240 €",
+    "pts": 2
+   },
+   {
+    "text": "Produkt C: Umsatz 33.450 €, Kosten 30.000 €, Beitrag 3.450 €",
+    "pts": 2
+   },
+   {
+    "text": "Betriebsergebnis insgesamt 54.090 €",
+    "pts": 1
+   },
+   {
+    "text": "Voraussetzungen: Kostenartenrechnung, Kostenstellenrechnung und Kostenträgerstückrechnung müssen eingerichtet sein",
+    "pts": 3
+   }
+  ],
+  "given": "Selbstkosten/Stück: A 2,36 €, B 1,66 €, C 2,00 €\nAbsatz: A 60.000 Stück à 2,90 €; B 48.000 Stück à 2,04 €; C 15.000 Stück à 2,23 €",
+  "steps": [
+   "(Hinweis: Es ist auch der Rechenweg über den Stückerfolg zulässig.)",
+   "Produkt A: Umsatz = 60.000 · 2,90 = 174.000,00 € (0,5 Punkte)",
+   "Produkt A: Kosten = 60.000 · 2,36 = 141.600,00 € (0,5 Punkte)",
+   "Produkt A: Beitrag zum Betriebsergebnis = 174.000,00 € − 141.600,00 € = 32.400,00 € (1 Punkt)",
+   "Produkt B: Umsatz = 48.000 · 2,04 = 97.920,00 € (0,5 Punkte)",
+   "Produkt B: Kosten = 48.000 · 1,66 = 79.680,00 € (0,5 Punkte)",
+   "Produkt B: Beitrag zum Betriebsergebnis = 97.920,00 € − 79.680,00 € = 18.240,00 € (1 Punkt)",
+   "Produkt C: Umsatz = 15.000 · 2,23 = 33.450,00 € (0,5 Punkte)",
+   "Produkt C: Kosten = 15.000 · 2,00 = 30.000,00 € (0,5 Punkte)",
+   "Produkt C: Beitrag zum Betriebsergebnis = 33.450,00 € − 30.000,00 € = 3.450,00 € (1 Punkt)",
+   "Betriebsergebnis insgesamt = 32.400 + 18.240 + 3.450 = 54.090,00 € (1 Punkt)",
+   "2. Es müssen eine Kostenartenrechnung, eine Kostenstellenrechnung und eine Kostenträgerstückrechnung eingerichtet sein (3 Punkte)."
+  ],
+  "result": "54.090,00 €",
+  "numeric": 54090,
+  "subResults": [
+   {
+    "label": "Beitrag Produkt A",
+    "value": 32400
+   },
+   {
+    "label": "Beitrag Produkt B",
+    "value": 18240
+   },
+   {
+    "label": "Beitrag Produkt C",
+    "value": 3450
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-005",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.1 Aufgaben und Arten der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "exam",
+  "question": "Bei welchem Fertigungsverfahren wird die Äquivalenzziffernkalkulation typischerweise angewendet?",
+  "explanation": "Die Äquivalenzziffernkalkulation gehört zur Sortenfertigung, d. h. Mehrfachfertigung artverwandter Produkte (z. B. Bier- oder Joghurtsorten), Kursbuch S. 82, Tabelle 7.",
+  "options": [
+   "Mehrfachfertigung artverwandter Produkte (Sorten)",
+   "einfacher Massenfertigung",
+   "Bei keinem der genannten Verfahren.",
+   "Mehrfachfertigung artverschiedener Produkte (Serien)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L5-006",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.1 Aufgaben und Arten der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum Begriff „Kostenträger“ ist korrekt?",
+  "explanation": "Ein Kostenträger ist jede Leistung im Sinne der KLR, die Kosten verursacht – ein Stück, eine Dienstleistungseinheit oder ein Auftrag (z. B. Behandlungsfall, Hotelübernachtung, Bauauftrag) (Kursbuch S. 80–81).",
+  "options": [
+   "Ein Kostenträger ist ausschließlich ein physisches Stück eines Sachguts.",
+   "Ein Kostenträger ist eine eigenständig abrechnende organisatorische Einheit des Betriebs.",
+   "Ein Kostenträger ist eine Kostenart, die im Kostenartenplan geführt wird.",
+   "Ein Kostenträger ist jede Leistung, die Kosten verursacht – auch ein Auftrag, ein Behandlungsfall oder eine Übernachtung."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L5-007",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.1 Aufgaben und Arten der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was ist die zentrale Aufgabe der Kostenträgerstückrechnung?",
+  "explanation": "Die Kostenträgerstückrechnung (Kalkulation) ermittelt die Selbstkosten eines Kostenträgers je Ausbringungs- bzw. Verkaufseinheit (Kursbuch S. 81).",
+  "options": [
+   "Die Ermittlung der Selbstkosten eines Kostenträgers je Leistungseinheit",
+   "Die Ermittlung des Betriebsergebnisses einer Abrechnungsperiode",
+   "Die Verteilung der primären Gemeinkosten auf die Kostenstellen",
+   "Die Abgrenzung der neutralen Aufwendungen aus der GuV"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L5-008",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.1 Aufgaben und Arten der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wodurch wird die langfristige Preisuntergrenze eines Kostenträgers gebildet?",
+  "explanation": "Die langfristige Preisuntergrenze wird durch die Selbstkosten eines Kostenträgers gebildet; sie ist Ausgangsbasis preispolitischer Entscheidungen (Kursbuch S. 81, 91).",
+  "options": [
+   "Durch die Herstellkosten des Kostenträgers",
+   "Durch die Selbstkosten des Kostenträgers",
+   "Durch die variablen Kosten des Kostenträgers",
+   "Durch den Barverkaufspreis"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L5-009",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.1 Aufgaben und Arten der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welches Kalkulationsverfahren eignet sich für ein Unternehmen des Schiffsbaus, das Einzelaufträge fertigt?",
+  "explanation": "Bei Einzelfertigung (z. B. Schiffsbau, Kraftwerke) kommen Zuschlagskalkulation bzw. Verrechnungssatzkalkulation zum Einsatz (Kursbuch S. 82, Tabelle 7).",
+  "options": [
+   "Divisionskalkulation",
+   "Äquivalenzziffernkalkulation",
+   "Zuschlags- bzw. Verrechnungssatzkalkulation",
+   "Restwertmethode der Kuppelkalkulation"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L5-010",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.1 Aufgaben und Arten der Kostenträgerrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zur Kalkulation bei Kuppelproduktion ist korrekt?",
+  "explanation": "Kuppelproduktion ist die Mehrfachfertigung technisch verbundener Produkte (Benzin, Schweröl, Heizöl; Milch und Käse); kalkuliert wird mit Spezialverfahren wie Restwert- und Verteilungsmethode (Kursbuch S. 82).",
+  "options": [
+   "Kuppelprodukte werden stets mit der einfachen Divisionskalkulation kalkuliert.",
+   "Kuppelproduktion bezeichnet die Fertigung artverwandter Sorten wie Biersorten.",
+   "Bei Kuppelproduktion ist keine Kalkulation möglich, da die Produkte nicht trennbar sind.",
+   "Für technisch verbundene Produkte wie Benzin, Schweröl und Heizöl werden Spezialverfahren wie Restwert- oder Verteilungsmethode eingesetzt."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L5-011",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Was kennzeichnet die summarische Zuschlagskalkulation?",
+  "explanation": "Bei der summarischen Zuschlagskalkulation werden alle Gemeinkosten mit einem einheitlichen Zuschlagssatz auf alle Kostenträger verrechnet, unter Verzicht auf eine Kostenstellenrechnung (Kursbuch S. 83).",
+  "options": [
+   "Ein einziger Gemeinkostenzuschlagssatz für alle Gemeinkosten unter Verzicht auf eine Kostenstellenrechnung",
+   "Je Endkostenstelle ein eigener Gemeinkostenzuschlagssatz auf Basis des BAB",
+   "Mengenbezogene Verrechnungssätze je Maschinenstunde",
+   "Verteilung der Gesamtkosten durch Division durch die Ausbringungsmenge"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L5-012",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Voraussetzung gilt für die differenzierte Zuschlagskalkulation?",
+  "explanation": "Die differenzierte Zuschlagskalkulation folgt Aufbau und Rechenprinzip des BAB und benutzt die dort je Endkostenstelle ermittelten Zuschlagssätze; eine Kostenstellenrechnung ist daher zuvor notwendig (Kursbuch S. 83).",
+  "options": [
+   "Es dürfen ausschließlich Einzelkosten anfallen.",
+   "Es muss zuvor eine Kostenstellenrechnung mit Zuschlagssätzen je Endkostenstelle durchgeführt worden sein.",
+   "Das Unternehmen darf nur ein einheitliches Produkt herstellen.",
+   "Es müssen Bestandsveränderungen an fertigen Erzeugnissen vorliegen."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L5-013",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Worin unterscheidet sich die Verrechnungssatzkalkulation von der Zuschlagskalkulation?",
+  "explanation": "Bei der Verrechnungssatzkalkulation werden die Gemeinkosten statt über einen prozentualen Zuschlagssatz über einen mengenbezogenen Verrechnungssatz (z. B. € je Maschinenstunde) berücksichtigt (Kursbuch S. 84).",
+  "options": [
+   "Sie verzichtet vollständig auf die Verrechnung von Gemeinkosten.",
+   "Sie ist nur bei Einproduktunternehmen anwendbar.",
+   "Die Gemeinkosten werden über einen mengenbezogenen Verrechnungssatz statt eines prozentualen Zuschlagssatzes verrechnet.",
+   "Sie verwendet Äquivalenzziffern zur Gewichtung der Produkte."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L5-014",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Wie werden Sondereinzelkosten des Vertriebs (z. B. eine Werbekampagne für ein bestimmtes Produkt) in der Zuschlagskalkulation behandelt?",
+  "explanation": "Sondereinzelkosten der Fertigung (z. B. Spezialwerkzeug) und des Vertriebs (z. B. produktbezogene Werbekampagne) werden jeweils zu den Fertigungs- bzw. Vertriebsgemeinkosten hinzuaddiert (Kursbuch S. 84).",
+  "options": [
+   "Sie werden den Materialeinzelkosten zugeschlagen, da sie Einzelkosten sind.",
+   "Sie bleiben in der Kalkulation unberücksichtigt, da sie nicht regelmäßig anfallen.",
+   "Sie werden über den Verwaltungsgemeinkostenzuschlag verrechnet.",
+   "Sie werden bei der Ermittlung der Selbstkosten zu den Vertriebsgemeinkosten hinzuaddiert."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L5-015",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Die Materialeinzelkosten für eine Leistungseinheit betragen 400 €, der Materialgemeinkostenzuschlagssatz 12,5 %. Wie hoch sind die Materialgemeinkosten je Leistungseinheit?",
+  "explanation": "Kostenstellen-Gemeinkosten je LE = Zuschlagssatz · Einzelkosten = 12,5 % · 400 € = 50 € (Kursbuch S. 83–84).",
+  "options": [
+   "50,00 €",
+   "450,00 €",
+   "32,00 €",
+   "5,00 €"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L5-016",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zu Skonto und Rabatt in der Absatzkalkulation ist korrekt?",
+  "explanation": "Skonto ist ein Preisnachlass, der nur bei frühzeitiger Bezahlung der Rechnung gewährt wird; Rabatt ist ein Preisnachlass, der beim Erwerb der Leistung vereinbart wird (Kursbuch S. 86).",
+  "options": [
+   "Rabatt wird nur bei frühzeitiger Bezahlung gewährt, Skonto beim Erwerb vereinbart.",
+   "Skonto wird nur bei frühzeitiger Bezahlung gewährt, Rabatt wird beim Erwerb der Leistung vereinbart.",
+   "Skonto und Rabatt werden beide in Prozent der Selbstkosten berechnet.",
+   "Skonto und Rabatt mindern den Gewinn immer, unabhängig von ihrer Einplanung."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L5-017",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Der Barverkaufspreis eines Produkts beträgt 970 €, der Skontosatz 3 % (vom Zielverkaufspreis). Wie hoch ist der Zielverkaufspreis?",
+  "explanation": "Zielverkaufspreis = Barverkaufspreis / (1 − Skontosatz) = 970 / 0,97 = 1.000 € (Kursbuch S. 87).",
+  "options": [
+   "999,10 €",
+   "940,90 €",
+   "1.000,00 €",
+   "1.030,00 €"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L5-018",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Ein Händler kann ein Produkt zu einem Angebotspreis netto von 1.000 € absetzen. Er gewährt 10 % Rabatt und 2 % Skonto. Wie hoch ist der Barverkaufspreis (Rückwärtskalkulation)?",
+  "explanation": "Zielverkaufspreis = 1.000 · (1 − 0,10) = 900 €; Barverkaufspreis = 900 · (1 − 0,02) = 882 € (Umkehrung des Schemas Kursbuch S. 86–87).",
+  "options": [
+   "880,00 €",
+   "900,00 €",
+   "1.020,00 €",
+   "882,00 €"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "K1-L5-019",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.3 Kostenträgerzeitrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum Gesamtkostenverfahren ist korrekt?",
+  "explanation": "Im Gesamtkostenverfahren werden alle Kosten der Periode den gesamten Leistungen (Umsatz + Bestandsmehrung − Bestandsminderung + aktivierte Eigenleistungen) gegenübergestellt; es genügt eine Kostenartenrechnung (Kursbuch S. 88–89).",
+  "options": [
+   "Bestandsmehrungen werden zu den Umsatzerlösen addiert; für die Durchführung genügt eine Kostenartenrechnung.",
+   "Es werden nur die Kosten der tatsächlich abgesetzten Produkte berücksichtigt.",
+   "Es erfordert zwingend eine Kostenstellen- und Kostenträgerstückrechnung.",
+   "Es weist den Erfolgsbeitrag jedes einzelnen Kostenträgers aus."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "K1-L5-020",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.3 Kostenträgerzeitrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Welche Aussage zum Umsatzkostenverfahren ist falsch?",
+  "explanation": "Im Umsatzkostenverfahren werden Umsätze den Selbstkosten der abgesetzten Einheiten gegenübergestellt; Bestandsveränderungen und aktivierte Eigenleistungen werden nicht berücksichtigt (Kursbuch S. 89–91).",
+  "options": [
+   "Es setzt eine Kostenstellen- und Kostenträgerstückrechnung voraus.",
+   "Bestandsmehrungen an fertigen Erzeugnissen werden zu den Umsatzerlösen addiert.",
+   "Der Beitrag jedes Produkts zum Betriebsergebnis kann ausgewiesen werden.",
+   "Die Kosten werden auf Basis der Selbstkosten pro Stück der abgesetzten Menge ermittelt."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "K1-L5-021",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "mc",
+  "points": 3,
+  "source": "book",
+  "question": "Auf welche Basis bezieht sich der Gewinnaufschlag im Schema der Absatzkalkulation?",
+  "explanation": "Gewinnaufschlag in % der Selbstkosten; Skonto in % vom Zielverkaufspreis; Rabatt in % vom Angebotspreis netto; Mehrwertsteuer in % vom Netto-Angebotspreis (Kursbuch S. 86).",
+  "options": [
+   "Auf den Zielverkaufspreis",
+   "Auf den Angebotspreis netto",
+   "Auf die Selbstkosten",
+   "Auf die Herstellkosten des Umsatzes"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "K1-L5-022",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.1 Aufgaben und Arten der Kostenträgerrechnung",
+  "type": "open",
+  "points": 6,
+  "source": "book",
+  "question": "Grenzen Sie die Kostenträgerstückrechnung und die Kostenträgerzeitrechnung hinsichtlich Aufgabe, Bezeichnung und zeitlichem Bezug voneinander ab.",
+  "explanation": "Aufgaben von Kostenträgerstück- und Kostenträgerzeitrechnung, Kursbuch S. 81–82.",
+  "modelAnswer": "Kostenträgerstückrechnung: auch Kalkulation genannt; Aufgabe ist die Ermittlung der Selbstkosten eines Kostenträgers je Ausbringungs- bzw. Verkaufseinheit als Basis für preis- und sortimentspolitische Entscheidungen (langfristige Preisuntergrenze, Aufnahme/Herausnahme von Produkten) (3 Punkte). Kostenträgerzeitrechnung: auch kurzfristige Erfolgsrechnung oder Betriebsergebnisrechnung; sie stellt Leistungen und Kosten einer Abrechnungsperiode (monatlich, quartalsweise) gegenüber und schlüsselt beim Umsatzkostenverfahren die Erfolgsquellen nach Kostenträgern auf (3 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Stückrechnung = Kalkulation, Selbstkosten je Einheit, preis-/sortimentspolitische Entscheidungen",
+    "pts": 3
+   },
+   {
+    "text": "Zeitrechnung = kurzfristige Erfolgs-/Betriebsergebnisrechnung, Periode, Leistungen vs. Kosten",
+    "pts": 3
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-023",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.1 Aufgaben und Arten der Kostenträgerrechnung",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Ordnen Sie den Fertigungsverfahren einfache Massenfertigung, Sortenfertigung, Serien-/Einzelfertigung und Kuppelproduktion jeweils das passende Kalkulationsverfahren zu und nennen Sie je ein Beispiel für den Kostenträger.",
+  "explanation": "Tabelle 7 „Fertigungsverfahren und Kalkulationsmethoden“, Kursbuch S. 82.",
+  "modelAnswer": "Einfache Massenfertigung (Einproduktunternehmen): Divisionskalkulation; ein einheitliches Produkt wie Mineralwasser, Strom, Zement (2 Punkte). Sortenfertigung (Mehrfachfertigung artverwandter Produkte): Äquivalenzziffernkalkulation; ähnliche Produkte wie Bier- oder Joghurtsorten (2 Punkte). Serienfertigung (artverschiedene Produkte) und Einzelfertigung: Zuschlags- bzw. Verrechnungssatzkalkulation; z. B. Pkw, Waschmaschinen bzw. Einzelaufträge im Schiffsbau oder Kraftwerksbau (2 Punkte). Kuppelproduktion (technisch verbundene Produkte): Spezialverfahren wie Restwertmethode und Verteilungsmethode; z. B. Milch und Käse, Benzin, Schweröl und Heizöl (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "Massenfertigung → Divisionskalkulation + Beispiel",
+    "pts": 2
+   },
+   {
+    "text": "Sortenfertigung → Äquivalenzziffernkalkulation + Beispiel",
+    "pts": 2
+   },
+   {
+    "text": "Serien-/Einzelfertigung → Zuschlags-/Verrechnungssatzkalkulation + Beispiel",
+    "pts": 2
+   },
+   {
+    "text": "Kuppelproduktion → Restwert-/Verteilungsmethode + Beispiel",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-024",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.3 Kostenträgerzeitrechnung",
+  "type": "open",
+  "points": 8,
+  "source": "book",
+  "question": "Vergleichen Sie Gesamtkostenverfahren und Umsatzkostenverfahren hinsichtlich der kostenrechnerischen Voraussetzungen, der Behandlung von Bestandsveränderungen und der Aussagekraft.",
+  "explanation": "Gesamtkosten- und Umsatzkostenverfahren, Kursbuch S. 82, 88–91.",
+  "modelAnswer": "Voraussetzungen: Für das Gesamtkostenverfahren genügt eine Kostenartenrechnung, da keine Zuschlags- oder Verrechnungssätze benötigt werden (2 Punkte); das Umsatzkostenverfahren erfordert Kostenstellen- und Kostenträgerstückrechnung, weil die Selbstkosten je Stück der abgesetzten Produkte bekannt sein müssen (2 Punkte). Bestandsveränderungen: Im Gesamtkostenverfahren werden Bestandsmehrungen zu den Umsatzerlösen addiert und Bestandsminderungen abgezogen (Bewertung zu Herstellkosten, ggf. Schätzung); im Umsatzkostenverfahren spielen Bestandsveränderungen keine Rolle, da nur die Kosten der abgesetzten Einheiten angesetzt werden (2 Punkte). Aussagekraft: Das Gesamtkostenverfahren zeigt nur den kurzfristigen Erfolg des gesamten Unternehmens (ausreichend für Einproduktunternehmen); das Umsatzkostenverfahren weist den Beitrag jedes Produkts zum Betriebsergebnis aus und erlaubt weitere Untergliederungen (Absatzgebiete, Kundengruppen); bei gleicher Bestandsbewertung ergibt sich dasselbe Betriebsergebnis (2 Punkte).",
+  "keyPoints": [
+   {
+    "text": "GKV: nur Kostenartenrechnung nötig",
+    "pts": 2
+   },
+   {
+    "text": "UKV: Kostenstellen- und Kostenträgerstückrechnung nötig",
+    "pts": 2
+   },
+   {
+    "text": "Bestandsveränderungen: GKV ±, UKV ohne",
+    "pts": 2
+   },
+   {
+    "text": "Aussagekraft: Gesamterfolg vs. Produkterfolg; gleiches Ergebnis",
+    "pts": 2
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-025",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "open",
+  "points": 10,
+  "source": "book",
+  "question": "1. Stellen Sie das allgemeine Schema der differenzierten Zuschlagskalkulation zur Ermittlung der Selbstkosten je Leistungseinheit dar.\n2. Nennen und erläutern Sie die vier Komponenten, die in der Absatzkalkulation zu den Selbstkosten hinzukommen.",
+  "explanation": "Schema der differenzierten Zuschlagskalkulation (Kursbuch S. 84) und Komponenten der Absatzkalkulation (Kursbuch S. 86).",
+  "modelAnswer": "1. Materialeinzelkosten lt. Beleg + Materialgemeinkosten lt. Zuschlagssatz + Fertigungseinzelkosten lt. Beleg + Fertigungsgemeinkosten lt. Zuschlagssatz (ggf. + Sondereinzelkosten der Fertigung) = Herstellkosten pro Leistungseinheit; + Verwaltungsgemeinkosten lt. Zuschlagssatz (Basis Herstellkosten) + Vertriebsgemeinkosten lt. Zuschlagssatz (ggf. + Sondereinzelkosten des Vertriebs) = Selbstkosten pro Leistungseinheit (6 Punkte).\n2. Gewinnaufschlag: Anteil an den Selbstkosten, den der Betrieb darüber hinaus als Gewinn bzw. für Erweiterungsinvestitionen oder neutrale Aufwendungen erwirtschaften will (1 Punkt). Skonto: Preisnachlass, der nur bei frühzeitiger Bezahlung der Rechnung gewährt wird (1 Punkt). Rabatt: Preisnachlass, der beim Erwerb der Leistung vereinbart wird (1 Punkt). Mehrwertsteuer: wird bei Umsatzsteuerpflicht auf den Netto-Angebotspreis aufgeschlagen (1 Punkt).",
+  "keyPoints": [
+   {
+    "text": "Material-EK + Material-GK",
+    "pts": 1
+   },
+   {
+    "text": "Fertigungs-EK + Fertigungs-GK (+ SEK Fertigung)",
+    "pts": 1.5
+   },
+   {
+    "text": "= Herstellkosten",
+    "pts": 1
+   },
+   {
+    "text": "+ Verwaltungs-GK auf Herstellkosten",
+    "pts": 1
+   },
+   {
+    "text": "+ Vertriebs-GK (+ SEK Vertrieb)",
+    "pts": 1
+   },
+   {
+    "text": "= Selbstkosten",
+    "pts": 0.5
+   },
+   {
+    "text": "Gewinnaufschlag erläutert",
+    "pts": 1
+   },
+   {
+    "text": "Skonto erläutert",
+    "pts": 1
+   },
+   {
+    "text": "Rabatt erläutert",
+    "pts": 1
+   },
+   {
+    "text": "Mehrwertsteuer erläutert",
+    "pts": 1
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-026",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Eine Brauerei stellt drei Biersorten her. In der Periode wurden 20.000 hl Pils, 10.000 hl Export und 5.000 hl Bock produziert und abgesetzt; die Gesamtkosten betrugen 636.000 €. Der Kostenverursachung entsprechend wurden die Äquivalenzziffern Pils 1,0, Export 1,2 und Bock 1,6 festgelegt.\nErmitteln Sie mit der Äquivalenzziffernkalkulation die Selbstkosten je Hektoliter jeder Sorte sowie die Gesamtkosten je Sorte.",
+  "explanation": "Äquivalenzziffernkalkulation für Sortenfertigung (Kursbuch S. 82): Mengen werden mit Äquivalenzziffern in Recheneinheiten umgerechnet, die Gesamtkosten durch die Recheneinheiten dividiert und mit der Ziffer je Sorte zurückgerechnet.",
+  "keyPoints": [
+   {
+    "text": "Recheneinheiten 20.000 / 12.000 / 8.000, Summe 40.000",
+    "pts": 3
+   },
+   {
+    "text": "Kosten je Recheneinheit 15,90 €",
+    "pts": 2
+   },
+   {
+    "text": "Selbstkosten je hl 15,90 / 19,08 / 25,44 €",
+    "pts": 2
+   },
+   {
+    "text": "Gesamtkosten je Sorte, Summe 636.000 €",
+    "pts": 1
+   }
+  ],
+  "given": "Pils 20.000 hl, ÄZ 1,0\nExport 10.000 hl, ÄZ 1,2\nBock 5.000 hl, ÄZ 1,6\nGesamtkosten 636.000 €",
+  "steps": [
+   "Recheneinheiten: Pils 20.000 · 1,0 = 20.000; Export 10.000 · 1,2 = 12.000; Bock 5.000 · 1,6 = 8.000; Summe 40.000 Recheneinheiten (3 P)",
+   "Kosten je Recheneinheit = 636.000 € / 40.000 = 15,90 € (2 P)",
+   "Selbstkosten je hl: Pils 15,90 · 1,0 = 15,90 €; Export 15,90 · 1,2 = 19,08 €; Bock 15,90 · 1,6 = 25,44 € (2 P)",
+   "Gesamtkosten je Sorte: Pils 20.000 · 15,90 = 318.000 €; Export 10.000 · 19,08 = 190.800 €; Bock 5.000 · 25,44 = 127.200 € (Summe 636.000 €) (1 P)"
+  ],
+  "result": "Pils 15,90 €/hl, Export 19,08 €/hl, Bock 25,44 €/hl",
+  "numeric": null,
+  "subResults": [
+   {
+    "label": "Summe Recheneinheiten",
+    "value": 40000
+   },
+   {
+    "label": "Kosten je Recheneinheit (€)",
+    "value": 15.9
+   },
+   {
+    "label": "Selbstkosten Pils (€/hl)",
+    "value": 15.9
+   },
+   {
+    "label": "Selbstkosten Export (€/hl)",
+    "value": 19.08
+   },
+   {
+    "label": "Selbstkosten Bock (€/hl)",
+    "value": 25.44
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-027",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "calc",
+  "points": 6,
+  "source": "book",
+  "question": "Ein Mineralwasserabfüller (Einproduktunternehmen) hat in einer Periode 120.000 Kisten produziert, aber nur 100.000 Kisten abgesetzt; der Rest wurde eingelagert. Die Herstellkosten der Periode betrugen 480.000 €, die Verwaltungs- und Vertriebskosten 90.000 €.\nErmitteln Sie mit der zweistufigen Divisionskalkulation die Herstellkosten je Kiste, die Verwaltungs- und Vertriebskosten je Kiste sowie die Selbstkosten je abgesetzter Kiste. Begründen Sie die unterschiedlichen Divisoren.",
+  "explanation": "Divisionskalkulation für Einproduktunternehmen (Kursbuch S. 82); die zweistufige Form trennt Herstellkosten (Divisor Produktionsmenge) und Verwaltungs-/Vertriebskosten (Divisor Absatzmenge), analog zur Unterscheidung von Herstellkosten der Fertigung und des Umsatzes (Kursbuch S. 72).",
+  "keyPoints": [
+   {
+    "text": "Herstellkosten 4,00 €/Kiste",
+    "pts": 2
+   },
+   {
+    "text": "VwVt-Kosten 0,90 €/Kiste",
+    "pts": 2
+   },
+   {
+    "text": "Selbstkosten 4,90 €",
+    "pts": 1
+   },
+   {
+    "text": "Begründung der Divisoren (Produktion vs. Absatz)",
+    "pts": 1
+   }
+  ],
+  "given": "Produktion 120.000 Kisten; Absatz 100.000 Kisten\nHerstellkosten 480.000 €\nVerwaltungs- und Vertriebskosten 90.000 €",
+  "steps": [
+   "Herstellkosten je Kiste = 480.000 € / 120.000 produzierte Kisten = 4,00 € (2 P)",
+   "Verwaltungs- und Vertriebskosten je Kiste = 90.000 € / 100.000 abgesetzte Kisten = 0,90 € (2 P)",
+   "Selbstkosten je abgesetzter Kiste = 4,00 + 0,90 = 4,90 € (1 P)",
+   "Begründung: Herstellkosten entstehen für alle produzierten Einheiten (auch die eingelagerten, die zu 4,00 € bewertet werden), Verwaltungs- und Vertriebskosten werden nur den abgesetzten Einheiten angelastet (1 P)"
+  ],
+  "result": "4,90 €",
+  "numeric": 4.9,
+  "subResults": [
+   {
+    "label": "Herstellkosten je Kiste (€)",
+    "value": 4
+   },
+   {
+    "label": "Verwaltungs-/Vertriebskosten je Kiste (€)",
+    "value": 0.9
+   },
+   {
+    "label": "Selbstkosten je Kiste (€)",
+    "value": 4.9
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-028",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Für ein Küchengerät liegen je Stück folgende Daten vor: Materialeinzelkosten 120,00 €, Fertigungseinzelkosten 80,00 €, Sondereinzelkosten der Fertigung 8,00 € (Spezialwerkzeug), Sondereinzelkosten des Vertriebs 4,00 € (Produktwerbung).\nAus dem BAB stammen die Zuschlagssätze: Material 10 % (auf MEK), Fertigung 150 % (auf FEK), Verwaltung 12 % und Vertrieb 5 % (jeweils auf die Herstellkosten).\nErmitteln Sie mit der differenzierten Zuschlagskalkulation die Herstellkosten und die Selbstkosten je Stück.",
+  "explanation": "Schema der differenzierten Zuschlagskalkulation mit Sondereinzelkosten der Fertigung und des Vertriebs, Kursbuch S. 83–85.",
+  "keyPoints": [
+   {
+    "text": "MGK 12,00 €",
+    "pts": 1
+   },
+   {
+    "text": "FGK 120,00 €",
+    "pts": 2
+   },
+   {
+    "text": "Herstellkosten 340,00 € inkl. SEK Fertigung",
+    "pts": 2
+   },
+   {
+    "text": "VwGK 40,80 €",
+    "pts": 1.5
+   },
+   {
+    "text": "VtGK 17,00 €",
+    "pts": 1.5
+   },
+   {
+    "text": "Selbstkosten 401,80 € inkl. SEK Vertrieb",
+    "pts": 2
+   }
+  ],
+  "given": "MEK 120,00 €; MGKZ 10 %\nFEK 80,00 €; FGKZ 150 %; SEK Fertigung 8,00 €\nVwGKZ 12 %; VtGKZ 5 %; SEK Vertrieb 4,00 €",
+  "steps": [
+   "Materialgemeinkosten = 120,00 · 10 % = 12,00 € (1 P)",
+   "Fertigungsgemeinkosten = 80,00 · 150 % = 120,00 € (2 P)",
+   "Herstellkosten = 120,00 + 12,00 + 80,00 + 120,00 + 8,00 (SEK Fertigung) = 340,00 € (2 P)",
+   "Verwaltungsgemeinkosten = 340,00 · 12 % = 40,80 € (1,5 P)",
+   "Vertriebsgemeinkosten = 340,00 · 5 % = 17,00 € (1,5 P)",
+   "Selbstkosten = 340,00 + 40,80 + 17,00 + 4,00 (SEK Vertrieb) = 401,80 € (2 P)"
+  ],
+  "result": "401,80 €",
+  "numeric": 401.8,
+  "subResults": [
+   {
+    "label": "Materialgemeinkosten (€)",
+    "value": 12
+   },
+   {
+    "label": "Fertigungsgemeinkosten (€)",
+    "value": 120
+   },
+   {
+    "label": "Herstellkosten (€)",
+    "value": 340
+   },
+   {
+    "label": "Verwaltungsgemeinkosten (€)",
+    "value": 40.8
+   },
+   {
+    "label": "Vertriebsgemeinkosten (€)",
+    "value": 17
+   },
+   {
+    "label": "Selbstkosten (€)",
+    "value": 401.8
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-029",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.2 Kostenträgerstückrechnung",
+  "type": "calc",
+  "points": 8,
+  "source": "book",
+  "question": "Ein Hersteller von Gartenmöbeln stellt fest, dass ein Konkurrenzprodukt zu einem Bruttopreis von 1.190 € (inkl. 19 % Mehrwertsteuer) angeboten wird. Er will diesen Preis übernehmen und seinen Händlern 10 % Rabatt sowie 2 % Skonto einräumen. Die Selbstkosten je Stück betragen 800 €.\nErmitteln Sie durch Rückwärtskalkulation den Angebotspreis netto, den Zielverkaufspreis, den Barverkaufspreis sowie den erzielbaren Gewinn je Stück in € und in % der Selbstkosten.",
+  "explanation": "Rückwärtskalkulation kehrt das Absatzkalkulationsschema um: Mehrwertsteuer herausrechnen, Rabatt und Skonto „vom Hundert“ abziehen (Kursbuch S. 86–87).",
+  "keyPoints": [
+   {
+    "text": "Netto 1.000 €",
+    "pts": 2
+   },
+   {
+    "text": "Zielverkaufspreis 900 €",
+    "pts": 2
+   },
+   {
+    "text": "Barverkaufspreis 882 €",
+    "pts": 2
+   },
+   {
+    "text": "Gewinn 82 €",
+    "pts": 1
+   },
+   {
+    "text": "Gewinnaufschlag 10,25 %",
+    "pts": 1
+   }
+  ],
+  "given": "Angebotspreis brutto 1.190 €; MwSt 19 %\nRabatt 10 %; Skonto 2 %\nSelbstkosten 800 €",
+  "steps": [
+   "Angebotspreis netto = 1.190 / 1,19 = 1.000,00 € (2 P)",
+   "Zielverkaufspreis = 1.000 · (1 − 0,10) = 900,00 € (Rabatt 100,00 €) (2 P)",
+   "Barverkaufspreis = 900 · (1 − 0,02) = 882,00 € (Skonto 18,00 €) (2 P)",
+   "Gewinn je Stück = 882,00 − 800,00 = 82,00 € (1 P)",
+   "Gewinnaufschlag = 82 / 800 · 100 = 10,25 % der Selbstkosten (1 P)"
+  ],
+  "result": "82,00 €",
+  "numeric": 82,
+  "subResults": [
+   {
+    "label": "Angebotspreis netto (€)",
+    "value": 1000
+   },
+   {
+    "label": "Zielverkaufspreis (€)",
+    "value": 900
+   },
+   {
+    "label": "Barverkaufspreis (€)",
+    "value": 882
+   },
+   {
+    "label": "Gewinn je Stück (€)",
+    "value": 82
+   },
+   {
+    "label": "Gewinn in % der Selbstkosten",
+    "value": 10.25
+   }
+  ]
+ },
+ {
+  "id": "K1-L5-030",
+  "course": "BKLR01",
+  "lesson": 5,
+  "topic": "5.3 Kostenträgerzeitrechnung",
+  "type": "calc",
+  "points": 10,
+  "source": "book",
+  "question": "Ein Einproduktunternehmen hat in einer Periode 10.000 Stück produziert und 8.000 Stück zu 60 € je Stück verkauft. Die Herstellkosten je Stück betragen 40 € (Materialeinzelkosten 15 €, Materialgemeinkosten 3 €, Fertigungseinzelkosten 12 €, Fertigungsgemeinkosten 10 €). Die Verwaltungs- und Vertriebsgemeinkosten der Periode betragen 100.000 €. Der Lagerbestand wird zu Herstellkosten bewertet.\na) Ermitteln Sie das Betriebsergebnis nach dem Gesamtkostenverfahren.\nb) Ermitteln Sie das Betriebsergebnis nach dem Umsatzkostenverfahren.\nc) Vergleichen Sie die Ergebnisse.",
+  "explanation": "Gesamtkostenverfahren (Umsatz + Bestandsmehrung − gesamte Kosten) und Umsatzkostenverfahren (Umsatz − Selbstkosten der abgesetzten Menge) liefern bei gleicher Bestandsbewertung dasselbe Betriebsergebnis (Kursbuch S. 82, 88–90).",
+  "keyPoints": [
+   {
+    "text": "Umsatz 480.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Bestandsmehrung 80.000 €",
+    "pts": 2
+   },
+   {
+    "text": "Leistungen 560.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Gesamtkosten 500.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Betriebsergebnis GKV 60.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Herstellkosten des Umsatzes 320.000 €",
+    "pts": 2
+   },
+   {
+    "text": "Betriebsergebnis UKV 60.000 €",
+    "pts": 1
+   },
+   {
+    "text": "Vergleich: gleiches Ergebnis, unterschiedlicher Kostenumfang",
+    "pts": 1
+   }
+  ],
+  "given": "Produktion 10.000 Stück; Absatz 8.000 Stück à 60 €\nHerstellkosten 40 €/Stück\nVerwaltungs-/Vertriebs-GK 100.000 €",
+  "steps": [
+   "a) Umsatzerlöse = 8.000 · 60 = 480.000 € (1 P)",
+   "Bestandsmehrung = (10.000 − 8.000) · 40 € = 80.000 € (2 P)",
+   "Gesamte Leistungen = 480.000 + 80.000 = 560.000 € (1 P)",
+   "Gesamte Kosten = 10.000 · 40 + 100.000 = 500.000 € (1 P)",
+   "Betriebsergebnis GKV = 560.000 − 500.000 = 60.000 € (1 P)",
+   "b) Herstellkosten des Umsatzes = 8.000 · 40 = 320.000 € (2 P)",
+   "Betriebsergebnis UKV = 480.000 − 320.000 − 100.000 = 60.000 € (1 P)",
+   "c) Beide Verfahren führen bei gleicher Bewertung der Bestände zum gleichen Betriebsergebnis; sie unterscheiden sich nur in Art und Umfang der verrechneten Kosten und Leistungen (1 P)"
+  ],
+  "result": "60.000 €",
+  "numeric": 60000,
+  "subResults": [
+   {
+    "label": "Bestandsmehrung (€)",
+    "value": 80000
+   },
+   {
+    "label": "Gesamte Leistungen (€)",
+    "value": 560000
+   },
+   {
+    "label": "Betriebsergebnis GKV (€)",
+    "value": 60000
+   },
+   {
+    "label": "Herstellkosten des Umsatzes (€)",
+    "value": 320000
+   },
+   {
+    "label": "Betriebsergebnis UKV (€)",
+    "value": 60000
+   }
+  ]
+ }
+]

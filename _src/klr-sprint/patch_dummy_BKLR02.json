@@ -1,0 +1,747 @@
+{
+ "K2-L1-001": {
+  "kurz": "Gefragt ist, nach welchem Merkmal man Kostenrechnungen sortiert, wenn es darum geht, wie viele der Kosten man auf die Produkte verteilt: wirklich alle Kosten oder nur einen Teil davon, nämlich die Kosten, die mit der Menge mitwachsen.",
+  "bild": "Stell dir eine WG-Abrechnung vor: Entweder legst du die komplette Miete samt Strom auf alle um, oder jeder zahlt nur das, was er selbst verbraucht hat. Ganz oder teilweise, darum geht es hier.",
+  "merke": "Nach dem Umfang der verrechneten Kosten unterscheidet man, ob alle Kosten oder nur die variablen Kosten auf die Kostenträger, also die Produkte, verteilt werden."
+ },
+ "K2-L1-002": {
+  "kurz": "Es geht um zwei verschiedene Sortierungen: fix (bleibt gleich, egal wie viel du produzierst) gegen variabel (wächst mit der Menge) und Einzelkosten (direkt einem Produkt zuordenbar) gegen Gemeinkosten (betreffen mehrere Produkte zusammen). Prüfe, welche Richtung der Aussage immer gilt.",
+  "bild": "In der Bäckerei ist die Ladenmiete fix und lässt sich keinem einzelnen Brötchen zuordnen. Der Strom für den Ofen ist auch für alle Brötchen gemeinsam, steigt aber, je mehr gebacken wird.",
+  "merke": "Prüfe immer die Richtung: Was fix ist, lässt sich keinem einzelnen Stück zuordnen, es gibt aber auch Gemeinkosten, die mit der Menge schwanken (z. B. Energie)."
+ },
+ "K2-L1-003": {
+  "kurz": "Der Stückdeckungsbeitrag ist der Verkaufspreis eines Stücks minus die Kosten, die nur wegen genau dieses Stücks anfallen (variable Kosten). Überlege, in welchem Rechenteil man auf ein einzelnes Stück schaut und nicht auf einen ganzen Zeitraum, eine Kostenart oder eine Abteilung.",
+  "bild": "Der Food-Truck-Besitzer fragt: Was bleibt mir von diesem einen Burger für 9 € übrig, wenn ich Brötchen, Patty und Soße abziehe? Das ist eine Rechnung pro Stück, nicht pro Monat.",
+  "merke": "Stückdeckungsbeitrag = Stückerlös − variable Selbstkosten pro Stück; er ist eine Größe je Stück, nicht je Periode, Kostenart oder Kostenstelle."
+ },
+ "K2-L1-004": {
+  "kurz": "Die klassische Vollkostenrechnung, also die Rechnung, die alle Kosten auf die Produkte verteilt, startet mit der Frage: Kann ich diese Kosten direkt einem Produkt zuordnen oder nicht? Die Trennung in fix und variabel ist dagegen der Startpunkt der Teilkostenrechnung.",
+  "bild": "Im Fahrradladen kann der Rahmen direkt einem bestimmten Rad zugeordnet werden, die Werkstattmiete aber nur allen Rädern zusammen. Genau diese Frage stellt die Vollkostenrechnung zuerst.",
+  "merke": "Vollkostenrechnung fragt zuerst „direkt zurechenbar oder nicht?“, Teilkostenrechnung zuerst „fix oder variabel?“."
+ },
+ "K2-L1-005": {
+  "kurz": "Das Differenzen-Quotienten-Verfahren findet aus alten Zahlen heraus, welcher Teil der Kosten mit der Leistung steigt. Du vergleichst zwei Zeiträume: Wie stark haben sich die Kosten verändert und wie stark die Beschäftigung, also die Auslastung? Dann teilst du das eine durch das andere.",
+  "bild": "Deine Stromrechnung war im Winter höher als im Sommer. Teilst du den Mehrbetrag durch die zusätzlich verbrauchten Heizstunden, weißt du, was eine Stunde kostet. Nimm dafür möglichst unterschiedliche, aber normale Monate.",
+  "merke": "Variable Kosten je Einheit = Kostendifferenz / Beschäftigungsdifferenz, mit Wertepaaren, die weit auseinanderliegen und repräsentativ sind."
+ },
+ "K2-L1-006": {
+  "kurz": "Das Fixkostenproblem: Die Vollkostenrechnung verteilt die fixen Kosten, die unabhängig von der Menge immer anfallen, auf jedes Stück. Was ein Stück dann kostet, hängt von der produzierten Menge ab, das Ergebnis stimmt also nur für genau diese Menge.",
+  "bild": "Das Fitnessstudio zahlt 10.000 € Miete. Bei 500 Mitgliedern trägt jedes 20 €, bei 250 Mitgliedern schon 40 €. Wer nur auf den Wert von 20 € schaut, entscheidet bei weniger Mitgliedern falsch.",
+  "merke": "Weil Fixkosten proportional verrechnet werden, gilt der Stückerfolg der Vollkostenrechnung nur für einen Beschäftigungsgrad, was zu Fehlentscheidungen führen kann."
+ },
+ "K2-L1-007": {
+  "kurz": "Gesucht ist die falsche Aussage. Erinnere dich: Fixe Kosten fallen an, egal wie viel produziert wird, variable Kosten entstehen nur, wenn wirklich etwas hergestellt wird. Prüfe jede Aussage: Was passiert mit welcher Kostenart, wenn die Maschinen komplett stillstehen?",
+  "bild": "Auch wenn deine Pizzeria wegen Urlaub geschlossen ist, musst du Miete und Versicherung zahlen. Nur Mehl und Käse kaufst du in dieser Zeit nicht.",
+  "merke": "Bei Stillstand sind die variablen Kosten null, die fixen Kosten fallen trotzdem weiter an."
+ },
+ "K2-L1-008": {
+  "kurz": "Der Beschäftigungsgrad sagt, wie stark ein Betrieb ausgelastet ist, also wie viel von dem, was er höchstens schaffen könnte, er gerade tatsächlich leistet. Es geht nicht um die Zahl der Mitarbeiter.",
+  "bild": "Ein Kino mit 200 Plätzen, in dem 150 Leute sitzen, ist zu 75 % ausgelastet. Je voller der Saal, desto weniger Miete entfällt auf jedes einzelne Ticket.",
+  "merke": "Beschäftigungsgrad = wie stark die vorhandene Kapazität tatsächlich genutzt wird; von ihm hängen die fixen Stückkosten ab."
+ },
+ "K2-L1-009": {
+  "kurz": "Gefragt ist der Deckungsbeitrag, also das, was vom Verkaufspreis übrig bleibt, nachdem die Kosten bezahlt sind, die nur wegen dieses Produkts anfallen. Rechne Preis minus variable Kosten pro Stück, mal verkaufte Menge; die Fixkosten spielen dafür keine Rolle.",
+  "bild": "Ein Eisverkäufer zahlt die Standmiete sowieso. Jede Kugel, die mehr einbringt als Eis und Waffel kosten, hilft ihm, diese Miete zu bezahlen, auch wenn die Kugel auf dem Papier einen Verlust zeigt.",
+  "merke": "Deckungsbeitrag = (Preis − variable Stückkosten) · Menge; ein positiver Deckungsbeitrag hilft, die Fixkosten zu decken, auch wenn die Vollkostenrechnung einen Verlust zeigt."
+ },
+ "K2-L1-010": {
+  "kurz": "Gemeinkosten sind Kosten, die mehrere Produkte zusammen betreffen, etwa die Hallenmiete. Das Problem: Niemand kann genau sagen, welcher Anteil auf welches Produkt fällt. Also verteilt man sie mit Hilfsregeln (Schlüsseln), die man mehr oder weniger frei wählen kann.",
+  "bild": "Beim Catering für eine Firmenfeier: Wie verteilst du die Kosten für den Lieferwagen auf Suppe, Salat und Dessert? Nach Gewicht, nach Preis, nach Portionen? Jede Wahl gibt ein anderes Ergebnis.",
+  "merke": "Gemeinkostenproblem: Weil sich Gemeinkosten keinem Produkt exakt zuordnen lassen, hängt das Ergebnis vom gewählten Schlüssel ab, und die Selbstkosten sind nie objektiv richtig."
+ },
+ "K2-L1-011": {
+  "kurz": "Bei der Vollkostenrechnung werden die fixen Kosten, die immer gleich hoch sind, auf die produzierten Stücke verteilt. Überlege, was mit dem Anteil pro Stück passiert, wenn weniger Stücke hergestellt werden, und welchen Preisschritt die Rechnung dann nahelegt.",
+  "bild": "Ein Taxifahrer muss die Leasingrate fürs Auto zahlen. Hat er weniger Fahrten, fällt auf jede Fahrt ein größerer Teil der Rate. Die Rechnung sagt „teurer werden“, obwohl die Kunden gerade ohnehin wegbleiben.",
+  "merke": "Sinkt die Beschäftigung, steigen die fixen Stückkosten; die Vollkostenrechnung legt dann Preiserhöhungen nahe, obwohl der Markt eher Preissenkungen verlangt."
+ },
+ "K2-L1-012": {
+  "kurz": "Kostenauflösung heißt: Man nimmt Gemeinkosten, also Kosten, die mehrere Produkte gemeinsam betreffen, und teilt sie in einen Teil, der immer gleich bleibt (fix), und einen Teil, der mit der Menge steigt (variabel). Einzelkosten muss man nicht auflösen, sie sind ohnehin immer variabel.",
+  "bild": "Dein Handyvertrag besteht aus einer festen Grundgebühr und einem Betrag pro Gigabyte. Wer die Rechnung in diese zwei Teile zerlegt, macht genau das, was Kostenauflösung meint.",
+  "merke": "Kostenauflösung = Aufspaltung der Gemeinkosten in fixe und variable Bestandteile."
+ },
+ "K2-L1-013": {
+  "kurz": "Die Kostenauflösung, also das Aufteilen von Gemeinkosten in einen festen und einen mengenabhängigen Teil, kann an zwei Stellen im System passieren: entweder schon beim Sortieren nach Kostenart (etwa Strom, Löhne) oder erst, wenn die Kosten auf die Abteilungen verteilt wurden.",
+  "bild": "Du kannst deine Haushaltskosten entweder pro Ausgabenart aufteilen (alles für Strom, alles für Wasser) oder erst pro Zimmer der Wohnung. Beides ist möglich, das Kursbuch wählt den zweiten Weg.",
+  "merke": "Kostenauflösung geschieht je Kostenart oder je Kostenart und Kostenstelle, also vor der Kalkulation und nicht erst in der Ergebnisrechnung."
+ },
+ "K2-L1-014": {
+  "kurz": "Es gibt zwei Wege der Kostenauflösung: Statistische Verfahren schauen in alte Zahlen der Vergangenheit. Analytische Verfahren schauen nach vorne und untersuchen genau, wie viel verbraucht wird, etwa durch Messen, Analysen und Schätzen von Fachleuten.",
+  "bild": "Statistisch ist es, wenn du aus alten Tankquittungen ausrechnest, was dein Auto verbraucht. Analytisch ist es, wenn ein Mechaniker den Motor durchmisst und dir sagt, was es künftig braucht.",
+  "merke": "Statistische Verfahren nutzen Vergangenheitsdaten, analytische Verfahren arbeiten mit Plandaten aus Messungen, Verbrauchsanalysen und Schätzungen."
+ },
+ "K2-L1-015": {
+  "kurz": "Beim Differenzen-Quotienten-Verfahren vergleichst du zwei Zeiträume mit unterschiedlicher Auslastung. Überlege: Wann ist der Vergleich aussagekräftig, wenn die Werte fast gleich sind oder wenn sie deutlich verschieden sind? Und sollten es normale oder außergewöhnliche Zeiträume sein?",
+  "bild": "Willst du wissen, wie viel Wasser ein Spaziergang mit dem Hund kostet, vergleichst du einen Tag mit 1 km und einen mit 10 km, nicht 5 und 5,2 km. Und nicht den Tag, an dem es 40 Grad heiß war.",
+  "merke": "Gute Wertepaare haben einen großen Abstand in der Beschäftigung und stammen aus normalen, nicht außergewöhnlichen Perioden."
+ },
+ "K2-L1-016": {
+  "kurz": "Du sollst Kostenarten in zwei Raster einordnen: direkt einem Produkt zurechenbar oder nicht (Einzel- oder Gemeinkosten) und mit der Menge steigend oder nicht (variabel oder fix). Merke: Was direkt einem Produkt zugerechnet werden kann, wächst auch immer mit der Menge.",
+  "bild": "In der Schreinerei: Holz und der Lohn für die Arbeitsstunden am Tisch gehören direkt zum Tisch und steigen mit jedem Tisch. Leim und Schleifpapier steigen auch, gehören aber allen Möbeln. Miete und Bürogehalt bleiben gleich.",
+  "merke": "Einzelkosten sind immer variabel; Hilfs- und Betriebsstoffe sind variable Gemeinkosten, Gehälter und Miete fixe Gemeinkosten."
+ },
+ "K2-L1-017": {
+  "kurz": "Der variable Gemeinkostenzuschlagssatz sagt, wie viel Prozent mengenabhängige Gemeinkosten auf die direkt zurechenbaren Kosten (Einzelkosten) draufkommen. Nimm nur den variablen Teil der Gemeinkosten, teile ihn durch die Einzelkosten und mal 100. Die fixen Gemeinkosten lässt du weg.",
+  "bild": "Ein Friseur schlägt auf jede Haarschnitt-Arbeitszeit einen Anteil für Shampoo und Strom drauf. Die Ladenmiete gehört hier nicht dazu, denn die zählt in der Teilkostenrechnung nicht pro Kunde.",
+  "merke": "Variabler Gemeinkostenzuschlagssatz = variable Gemeinkosten / Einzelkosten · 100."
+ },
+ "K2-L1-018": {
+  "kurz": "Eine Bezugsgröße ist der Maßstab, an dem man Gemeinkosten festmacht. Ist sie ein Geldbetrag (z. B. Einzelkosten in €), ergibt sich ein Prozentsatz. Ist sie eine Menge (z. B. Stunden, Kilo), ergibt sich ein Betrag pro Einheit, also z. B. Euro pro Stunde.",
+  "bild": "Der Fahrradverleih rechnet entweder 10 % auf den Kaufpreis des Rads (Wertgröße) oder 2 € pro Ausleihstunde (Mengengröße). Das eine ist ein Zuschlag, das andere ein Satz pro Stunde.",
+  "merke": "Wertgröße als Bezugsgröße ergibt einen variablen Zuschlagssatz in %, Mengengröße einen variablen Verrechnungssatz je Einheit."
+ },
+ "K2-L1-019": {
+  "kurz": "In der Kalkulation pro Stück auf Teilkostenbasis rechnest du erst Material und Fertigung zusammen, das ergibt die variablen Herstellkosten, also alles, was mengenabhängig für das Herstellen anfällt. Überlege, worauf dann die Kosten für Verwaltung und Vertrieb als Prozentaufschlag draufkommen.",
+  "bild": "Wie beim Kuchenbacken für den Verkauf: Erst addierst du Zutaten und Backzeit zum fertigen Kuchen, und auf diesen Gesamtwert kommt der Aufschlag für Verpackung und Auslieferung.",
+  "merke": "Schema: variable Material- plus variable Fertigungskosten ergeben die variablen Herstellkosten; mit dem Verwaltungs- und Vertriebszuschlag darauf entstehen die variablen Selbstkosten."
+ },
+ "K2-L1-020": {
+  "kurz": "Gesucht ist die falsche Aussage. Die Kostenträgerzeitrechnung ermittelt das Ergebnis eines Zeitraums, entweder mit dem Gesamtkostenverfahren (alle Kosten der Periode gegen die Gesamtleistung) oder dem Umsatzkostenverfahren (Kosten der verkauften Produkte gegen die Umsätze). Überlege, welches Verfahren mit vielen verschiedenen Produkten gut klarkommt.",
+  "bild": "Ein Café mit nur einer Sorte Kaffee kann alles in einen Topf werfen. Ein Café mit 30 Getränken braucht eine Rechnung pro Getränk, um zu sehen, welches sich lohnt.",
+  "merke": "Das Gesamtkostenverfahren auf Teilkostenbasis passt nur für einen einzigen homogenen Kostenträger; praxisrelevant ist das Umsatzkostenverfahren auf Teilkostenbasis."
+ },
+ "K2-L1-021": {
+  "kurz": "Gemeinkosten sind Kosten, die mehrere Produkte zusammen verursachen. Das Gemeinkostenproblem: Man kann sie nicht exakt zurechnen und verteilt sie mit selbst gewählten Schlüsseln. Je nach Schlüssel wirkt ein Produkt teurer oder billiger, und das kann zu falschen Entscheidungen führen.",
+  "bild": "Drei Freunde teilen ein Taxi zu verschiedenen Zielen. Teilt man nach Köpfen, nach Kilometern oder nach Minuten? Jeder Schlüssel lässt einen anderen als „teuersten Fahrgast“ erscheinen.",
+  "merke": "Gemeinkosten werden im Mehrproduktbetrieb über Ersatzprinzipien verteilt; die Schlüsselwahl ist subjektiv, prägt die Selbstkosten und kann Fehlentscheidungen auslösen."
+ },
+ "K2-L1-022": {
+  "kurz": "Die Vollkostenrechnung will, dass jedes Produkt alle Kosten trägt, die für es anfallen. Deshalb trennt sie zuerst in direkt zurechenbare Kosten (Einzelkosten) und solche, die nur über die Abteilungen verteilt werden können (Gemeinkosten). Im zweiten Teil geht es darum, wie fixe Kosten und Gemeinkosten zusammenhängen.",
+  "bild": "Beim Fahrradladen: Reifen und Kette gehen direkt aufs Rad, Licht und Heizung der Werkstatt über die Werkstatt auf alle Räder. Die Heizung ist dabei kein fixer Betrag, sie wächst mit den Stunden, in denen geschraubt wird.",
+  "merke": "Stückerfolg = Stückerlös − Stückkosten (Einzelkosten + Gemeinkostenanteil); fixe Kosten sind immer Gemeinkosten, Gemeinkosten nicht immer fix."
+ },
+ "K2-L1-023": {
+  "kurz": "Bei der Kostenauflösung, also dem Aufteilen von Gemeinkosten in einen festen und einen mengenabhängigen Teil, gibt es zwei Familien: Die einen rechnen mit Zahlen aus der Vergangenheit, die anderen planen nach vorne, indem sie Verbräuche untersuchen, messen und schätzen. Überlege, welche davon Fachleute braucht.",
+  "bild": "Wie beim Kochen fürs Catering: Entweder schaust du in alte Einkaufslisten, wie viel Reis du für 100 Gäste gebraucht hast, oder ein Koch rechnet das Rezept Gramm für Gramm neu durch.",
+  "merke": "Statistische Verfahren nutzen Ist-Daten der Vergangenheit (z. B. Differenzen-Quotienten-Verfahren), analytische Verfahren Plandaten und brauchen qualifizierte Fachkräfte."
+ },
+ "K2-L1-024": {
+  "kurz": "Beschreibe den ganzen Weg der Teilkostenrechnung, die nur die mengenabhängigen Kosten auf die Produkte verteilt. Die Schritte: Kosten in fix und variabel trennen, in den Abteilungen variable Zuschlagssätze bilden, pro Stück kalkulieren und am Ende für den Zeitraum Erlöse und variable Kosten gegenüberstellen.",
+  "bild": "Stell dir eine Eisdiele vor: Erst sortierst du Ausgaben in „immer da“ und „pro Kugel“, dann rechnest du pro Kugel, und am Monatsende schaust du, ob alle Kugel-Überschüsse zusammen die Miete decken.",
+  "merke": "Ablauf: Kostenauflösung, variable Kalkulationssätze in der Kostenstellenrechnung, variable Selbstkosten pro Stück, Deckungsbeitrag der Periode gegen Fixkosten."
+ },
+ "K2-L1-025": {
+  "kurz": "Mit dem Differenzen-Quotienten-Verfahren findest du heraus, was eine Fertigungsstunde an mengenabhängigen Kosten verursacht: Kostendifferenz geteilt durch Stundendifferenz. Ziehst du die variablen Kosten von den Gesamtkosten einer Periode ab, bleiben die Fixkosten. Mit beidem baust du die Kostenformel für die neue Stundenzahl.",
+  "bild": "Wie beim Stromtarif: Aus zwei Monatsrechnungen mit unterschiedlichem Verbrauch rechnest du den Preis pro Kilowattstunde aus, und der Rest ist die Grundgebühr.",
+  "merke": "kv = ΔK / Δm, Kf = K − kv · m, Kostenfunktion K = Kf + kv · m."
+ },
+ "K2-L1-026": {
+  "kurz": "Du rechnest dasselbe Produkt bei zwei Mengen durch. Vollkosten: Fixkosten durch Menge teilen, zu den variablen Stückkosten addieren und vom Preis abziehen; Teilkosten: Preis minus variable Stückkosten ergibt den Stückdeckungsbeitrag, also den Beitrag jedes Stücks zu den Fixkosten. Vergleiche, welche Größe sich mit der Menge ändert.",
+  "bild": "Ein Food-Truck auf einem Festival zahlt eine feste Standgebühr. An einem schwachen Tag wirkt jeder Burger plötzlich wie ein Verlustgeschäft, obwohl er pro Stück genauso viel übrig lässt wie am guten Tag.",
+  "merke": "Der Stückerfolg der Vollkostenrechnung schwankt mit der Beschäftigung, der Stückdeckungsbeitrag bleibt gleich."
+ },
+ "K2-L1-027": {
+  "kurz": "Zuerst trennst du jede Gemeinkostenart in ihren mengenabhängigen und ihren festen Teil und addierst jeweils. Dann teilst du die variablen Gemeinkosten durch die Fertigungseinzelkosten, also die direkt zurechenbaren Lohnkosten, und erhältst einen Prozentsatz. Diesen Satz wendest du auf den Auftrag an.",
+  "bild": "Eine Autowerkstatt rechnet: Auf jeden Euro Mechanikerlohn kommen soundso viel Cent für Schmiermittel und Strom. Die Gehälter im Büro zählen dabei nicht mit, die sind fix.",
+  "merke": "Variabler Fertigungsgemeinkostenzuschlag = variable Fertigungsgemeinkosten / Fertigungseinzelkosten · 100."
+ },
+ "K2-L2-001": {
+  "kurz": "Bei der Programmoptimierung entscheidest du, welche Produkte in welcher Menge hergestellt werden. Der Stückdeckungsbeitrag, also Preis minus die Kosten, die nur wegen dieses Stücks anfallen, reicht als Kriterium nur dann, wenn nichts knapp ist. Überlege, in welcher Situation es keine knappe Maschine und kein knappes Material gibt.",
+  "bild": "Eine Pizzeria mit riesigem Ofen und genug Teig backt einfach jede Pizza, die mehr einbringt als ihre Zutaten. Erst wenn der Ofen voll ist, muss sie überlegen, welche Pizza den Platz am besten nutzt.",
+  "merke": "Kein Engpass: Stückdeckungsbeitrag; ein Engpass: relativer Deckungsbeitrag; mehrere Engpässe: lineare Optimierung (Simplex)."
+ },
+ "K2-L2-002": {
+  "kurz": "Gesucht ist die falsche Aussage. Die mehrstufige Deckungsbeitragsrechnung zieht die Fixkosten, also die mengenunabhängigen Kosten, Stufe für Stufe ab: erst beim Produkt, dann bei der Produktgruppe, dann beim Bereich. Überlege, ob das nur in Fabriken funktioniert oder auch im Handel, in Filialen oder an einer Hochschule.",
+  "bild": "Eine Bäckereikette kann so rechnen: Was bringt jede Filiale nach ihrer eigenen Miete, was jede Region nach den Kosten für den Gebietsleiter? Dafür braucht man keine Fabrik.",
+  "merke": "Die mehrstufige DB-Rechnung schichtet die Fixkosten stufenweise ab und ist branchenübergreifend einsetzbar, z. B. in Vertrieb, Filialplanung oder Dienstleistung."
+ },
+ "K2-L2-003": {
+  "kurz": "Die kurzfristige Preisuntergrenze ist der niedrigste Preis, den du gerade noch nehmen kannst, ohne mit jedem verkauften Stück direkt Geld zu verlieren. Kurzfristig fallen die Fixkosten sowieso an. Überlege also, welche Kosten ein einzelnes Stück mindestens wieder einbringen muss.",
+  "bild": "Ein Taxifahrer, der ohnehin auf Kunden wartet, nimmt eine Fahrt an, solange sie mindestens das Benzin dafür bezahlt. Die Leasingrate fürs Auto zahlt er sowieso.",
+  "merke": "Ohne Engpass ist die kurzfristige Preisuntergrenze gleich den variablen Stückkosten."
+ },
+ "K2-L2-004": {
+  "kurz": "Lineare Programmierung ist ein mathematisches Verfahren, das viele Bedingungen gleichzeitig berücksichtigt. Überlege, wann einfache Regeln wie „nimm das Produkt mit dem höchsten Überschuss pro Minute“ nicht mehr funktionieren, weil gleich mehrere Dinge knapp sind.",
+  "bild": "Plant ein Caterer ein Buffet, bei dem nur der Ofen knapp ist, reicht eine Rangliste. Sind Ofen, Kühlraum und Personal gleichzeitig knapp, braucht er eine richtige Optimierungsrechnung.",
+  "merke": "Kein Engpass: Stückdeckungsbeitrag; ein Engpass: relativer Deckungsbeitrag; mehrere Engpässe: lineare Optimierung (Simplex)."
+ },
+ "K2-L2-005": {
+  "kurz": "Das Betriebsergebnis ist der Gewinn oder Verlust. Rechne zuerst, was jedes Stück über seine variablen Kosten hinaus einbringt (Stückdeckungsbeitrag), nimm das mal die verkaufte Menge und ziehe dann die Fixkosten ab, also die Kosten, die unabhängig von der Menge anfallen.",
+  "bild": "Ein Kiosk verkauft Getränke: Was pro Flasche nach dem Einkaufspreis übrig bleibt, sammelt er den Monat über. Davon zahlt er die Miete, der Rest ist sein Gewinn.",
+  "merke": "Gewinn = (Preis − variable Stückkosten) · Menge − Fixkosten."
+ },
+ "K2-L2-006": {
+  "kurz": "Wieder geht es darum, in welcher Lage der Stückdeckungsbeitrag, also Preis minus variable Stückkosten, allein für die Wahl der Produkte ausreicht. Das klappt nur, solange keine Maschine, kein Material und kein Personal knapp ist und du jedes lohnende Produkt bis zur Absatzgrenze herstellen kannst.",
+  "bild": "Ein Fahrradladen mit genug Werkstattzeit repariert jedes Rad, bei dem der Preis über den Ersatzteilkosten liegt. Erst wenn der Mechaniker ausgebucht ist, muss er Aufträge vergleichen.",
+  "merke": "Kein Engpass: Stückdeckungsbeitrag; ein Engpass: relativer Deckungsbeitrag; mehrere Engpässe: lineare Optimierung (Simplex)."
+ },
+ "K2-L2-007": {
+  "kurz": "Der Sortendeckungsbeitrag ist das, was eine ganze Produktsorte über ihre variablen Kosten hinaus einbringt; du kannst vom Umsatz der Sorte oder vom Überschuss pro Stück ausgehen. Der Deckungsfaktor zeigt den Überschuss pro Stück als Prozentanteil vom Preis. Überlege, wann das nützt, wenn der Kunde ein festes Budget vorgibt.",
+  "bild": "Ein Catering-Kunde sagt: „Ich zahle 2.000 € für das Buffet.“ Dann füllt der Caterer es mit Speisen, bei denen von jedem Euro Umsatz möglichst viel übrig bleibt.",
+  "merke": "Sortendeckungsbeitrag = Sortenumsatz − variable Sortenkosten = Stück-DB · Menge; Deckungsfaktor = Stück-DB / Preis · 100."
+ },
+ "K2-L2-008": {
+  "kurz": "Die Break-even-Menge ist die Stückzahl, bei der du weder Gewinn noch Verlust machst. Rechne den Überschuss pro Stück (Preis minus variable Stückkosten) und teile die Fixkosten dadurch. Überlege dann, was passiert, wenn der Preis sinkt und damit der Überschuss pro Stück kleiner wird.",
+  "bild": "Ein Fitnessstudio fragt: Wie viele Mitglieder brauche ich, damit ihre Beiträge abzüglich Handtuch- und Duschkosten die Miete decken? Senke ich den Beitrag, brauche ich mehr Mitglieder.",
+  "merke": "Break-even-Menge = Fixkosten / Stückdeckungsbeitrag; sinkt der Stück-DB, steigt die Break-even-Menge."
+ },
+ "K2-L2-009": {
+  "kurz": "In der mehrstufigen Deckungsbeitragsrechnung nach Mellerowicz werden die Fixkosten in fünf Schichten zerlegt, vom Konkreten zum Allgemeinen: Was gehört nur zu einem Produkt, was zu einer Produktgruppe, was zu einer Abteilung, was zu einem größeren Bereich und was bleibt fürs ganze Unternehmen übrig?",
+  "bild": "Wie bei einer Zwiebel aus Kosten: Innen das Spezialwerkzeug für ein Produkt, dann die Werbung für die Produktgruppe, dann die Abteilung, dann der Bereich und außen die Geschäftsführung, die zu allen gehört.",
+  "merke": "Reihenfolge nach Mellerowicz: Erzeugnisfixkosten, Erzeugnisgruppenfixkosten, Kostenstellenfixkosten, Bereichsfixkosten, Unternehmensfixkosten."
+ },
+ "K2-L2-010": {
+  "kurz": "Der Deckungsbeitrag ist ein Grundbegriff: Er sagt, wie viel vom Umsatz übrig bleibt, wenn du nur die Kosten abziehst, die mit der Menge steigen. Überlege, wozu dieser Rest gebraucht wird und warum die Fixkosten hier noch nicht abgezogen werden.",
+  "bild": "Bei einem Limonadenstand: Du verkaufst einen Becher für 2 €, Zitrone und Zucker kosten 0,50 €. Die 1,50 € wandern in einen Topf, aus dem du später den Standplatz bezahlst.",
+  "merke": "Deckungsbeitrag = Umsatz − variable Kosten; er dient zur Deckung der Fixkosten und, was darüber hinausgeht, ist Gewinn."
+ },
+ "K2-L2-011": {
+  "kurz": "Der Deckungsfaktor zeigt, welcher Anteil des Verkaufspreises nach Abzug der variablen Stückkosten übrig bleibt. Rechne erst den Überschuss pro Stück aus, teile ihn durch den Preis und nimm das Ganze mal 100. Achte darauf, dass das Ergebnis ein Prozentwert ist.",
+  "bild": "Kostet ein Haarschnitt 50 € und verbrauchst du dafür 20 € an Material, bleiben 30 €. Das sind drei Fünftel des Preises, also der Anteil, der in die Ladenmiete fließen kann.",
+  "merke": "Deckungsfaktor = Stückdeckungsbeitrag / Preis · 100 in Prozent."
+ },
+ "K2-L2-012": {
+  "kurz": "„Direct Costing“ ist ein englischer Begriff aus den USA. Er steht für die Variante der Deckungsbeitragsrechnung, bei der man vom Umsatz nur die variablen Kosten abzieht und den Rest gegen alle Fixkosten auf einmal stellt, ohne die Fixkosten weiter aufzuteilen.",
+  "bild": "Wie ein Handyvertrag mit Pauschale: Alle Grundgebühren landen in einem Block, ohne nach Telefonie, SMS und Daten zu trennen. Nur die Verbrauchskosten werden einzeln abgerechnet.",
+  "merke": "Direct Costing zieht vom Erlös nur die variablen Kosten ab und deckt die Fixkosten als einen Block; wer die Fixkosten in Schichten zerlegt, rechnet mehrstufig."
+ },
+ "K2-L2-013": {
+  "kurz": "Gesucht ist die falsche Aussage. Die einstufige Deckungsbeitragsrechnung (Direct Costing) behandelt alle Fixkosten als einen großen Block, obwohl sich manche über längere Zeit abbauen lassen, etwa durch Kündigung von Mietverträgen. Überlege, ob eine Rechnung, die das nicht abbildet, für langfristige Entscheidungen taugt.",
+  "bild": "Wer seinen Fitnessvertrag nur als einen Monatsblock sieht, kann gut entscheiden, ob er diese Woche öfter trainiert. Ob er nächstes Jahr kündigt, sagt ihm diese Sicht aber nicht.",
+  "merke": "Direct Costing eignet sich nur für kurzfristige Entscheidungen, weil es den Fixkostenblock nicht aufschlüsselt und Fixkosten langfristig abbaubar sind."
+ },
+ "K2-L2-014": {
+  "kurz": "Gesucht ist die Bedingung, die NICHT passt. Die mehrstufige Deckungsbeitragsrechnung teilt die Fixkosten in Schichten auf. Überlege, wann sich dieser Aufwand lohnt: bei vielen Produkten und vielen Fixkosten, die man sinnvoll Gruppen und Bereichen zuordnen kann, oder wenn kaum Fixkosten da sind?",
+  "bild": "Wer nur einen Eiswagen hat, braucht keine Stockwerk-für-Stockwerk-Aufteilung seiner Kosten. Eine Kette mit 20 Eisdielen und vielen gemeinsamen Kosten aber schon.",
+  "merke": "Voraussetzungen der mehrstufigen DB-Rechnung: Mehrproduktunternehmen, hoher Anteil nicht produktspezifischer Fixkosten und verursachungsgemäße Zurechenbarkeit auf die Stufen."
+ },
+ "K2-L2-015": {
+  "kurz": "Gesucht ist das Einsatzgebiet, das NICHT zur mehrstufigen Rechnung passt. Die mehrstufige Deckungsbeitragsrechnung schichtet Fixkosten ab und hilft bei längerfristigen Fragen, etwa welche Filiale oder Produktgruppe sich trägt. Überlege, welche Aufgabe eher eine schnelle, kurzfristige Rechnung ist, bei der die Fixkosten keine Rolle spielen.",
+  "bild": "Ob ein Buchladen eine Filiale schließt, prüft er mit allen ihr zurechenbaren Kosten. Ob er heute ein Buch mit Rabatt verkauft, braucht nur den Einkaufspreis.",
+  "merke": "Einstufige DB-Rechnung für Kurzfristiges (Break-even, Preisuntergrenze, Zusatzauftrag), mehrstufige für Programm- und Absatzplanung, Vertriebserfolg und Filialen."
+ },
+ "K2-L2-016": {
+  "kurz": "Die Gewinnschwelle (Break-even) ist der Punkt, an dem weder Gewinn noch Verlust entsteht. Im Deckungsbeitragsmodell schaut man nur auf zwei Größen: den gesammelten Überschuss aller Stücke über ihre variablen Kosten und die Fixkosten. Überlege, wie diese beiden genau an der Schwelle zueinander stehen.",
+  "bild": "Ein Food-Truck füllt mit jedem Burger ein Sparschwein. Genau dann, wenn das Sparschwein so voll ist wie die Standgebühr, ist er bei plus minus null.",
+  "merke": "An der Gewinnschwelle gilt: gesamter Deckungsbeitrag deckt genau die Fixkosten, Gewinn = 0."
+ },
+ "K2-L2-017": {
+  "kurz": "Die Break-even-Menge ist die Stückzahl, ab der kein Verlust mehr entsteht. Rechne zuerst Preis minus variable Stückkosten, das ist der Überschuss pro Stück, und teile dann die Fixkosten dadurch, nicht durch den Preis.",
+  "bild": "Ein Konzertveranstalter zahlt die Hallenmiete fest. Jedes Ticket bringt nach Abzug der Ticketgebühr einen bestimmten Rest. Wie viele Tickets braucht er, bis die Miete drin ist?",
+  "merke": "Break-even-Menge = Fixkosten / (Preis − variable Stückkosten)."
+ },
+ "K2-L2-018": {
+  "kurz": "Der Break-even-Umsatz ist der Umsatz, bei dem du gerade alle Kosten deckst. Bestimme erst die Break-even-Menge, also Fixkosten geteilt durch den Überschuss pro Stück, und rechne diese Menge dann mit dem Verkaufspreis in Euro um.",
+  "bild": "Ein Fahrradverleih weiß, wie viele Ausleihen er für die Ladenmiete braucht. Multipliziert er diese Zahl mit dem Mietpreis pro Rad, kennt er den Mindestumsatz für den Monat.",
+  "merke": "Break-even-Umsatz = Break-even-Menge · Preis."
+ },
+ "K2-L2-019": {
+  "kurz": "Hier soll nicht nur die Gewinnschwelle, sondern ein bestimmter Gewinn erreicht werden. Der Überschuss pro Stück muss also nicht nur die Fixkosten, sondern zusätzlich den gewünschten Gewinn abdecken. Addiere beides und teile durch Preis minus variable Stückkosten.",
+  "bild": "Eine Yoga-Lehrerin will nicht nur die Raummiete reinholen, sondern auch etwas für den Urlaub zurücklegen. Also braucht sie so viele Teilnehmer, dass Miete plus Urlaubsgeld gedeckt sind.",
+  "merke": "Zielmenge = (Fixkosten + Zielgewinn) / Stückdeckungsbeitrag."
+ },
+ "K2-L2-020": {
+  "kurz": "Hat ein Unternehmen mehrere Produkte, gibt es keine einzelne Gewinnschwelle mehr, sondern viele mögliche Mengen-Kombinationen. Bei zwei Produkten liegen sie auf einer Linie, bei mehr Produkten wird es unübersichtlich. Überlege, welcher Ausweg praktisch genutzt wird und welche Voraussetzung dafür nötig ist.",
+  "bild": "Ein Café verkauft Kaffee und Kuchen. Die Miete kann es mit viel Kaffee und wenig Kuchen decken oder umgekehrt. Einfach wird es nur, wenn jedes Produkt eigene, klar zuordenbare Fixkosten hat.",
+  "merke": "Im Mehrproduktunternehmen rechnet man oft produktweise Break-even-Analysen, das setzt zurechenbare Fixkosten voraus."
+ },
+ "K2-L2-021": {
+  "kurz": "Sprungfixe Kosten sind fixe Kosten, also Kosten, die nicht mit jedem Stück steigen, die aber auf eine höhere Stufe springen, sobald du die Kapazität erweiterst. Sie wachsen also in Treppenstufen, nicht gleichmäßig.",
+  "bild": "Ein Lieferdienst hat einen Transporter. Reicht er nicht mehr, muss ein zweiter her, und die Leasingkosten springen auf einmal nach oben, nicht pro Paket ein bisschen.",
+  "merke": "Sprungfixe Kosten bleiben innerhalb einer Kapazitätsstufe konstant und steigen bei Kapazitätsausweitung treppenartig an."
+ },
+ "K2-L2-022": {
+  "kurz": "Ein Engpass ist etwas, das im Betrieb knapp ist. Es geht um Produktionsfaktoren wie Maschinenzeit, Material, Personal oder Raum. Überlege, was es heißt, wenn der Betrieb von etwas mehr braucht, als er zur Verfügung hat.",
+  "bild": "In einer Bäckerei mit einem einzigen Ofen wollen Brot, Brötchen und Kuchen gleichzeitig hinein. Der Ofen ist der Engpass, weil der Bedarf größer ist als sein Platz.",
+  "merke": "Engpass = ein Produktionsfaktor (Maschine, Material, Personal, Raum) reicht nicht für alles, was der Betrieb damit machen möchte."
+ },
+ "K2-L2-023": {
+  "kurz": "Der relative Deckungsbeitrag zeigt, wie viel Überschuss ein Produkt pro Minute der knappen Maschine bringt. Teile den Stückdeckungsbeitrag (Preis minus variable Stückkosten) durch die Engpasszeit, die ein Stück braucht. Achte auf die Einheit: Euro pro Minute.",
+  "bild": "Ein Fotostudio hat nur wenige Stunden Studiozeit. Ein Shooting, das viel einbringt, aber ewig dauert, kann schlechter sein als ein kurzes. Es zählt der Ertrag pro Studiostunde.",
+  "merke": "Relativer Deckungsbeitrag = Stückdeckungsbeitrag / Engpassbeanspruchung pro Stück."
+ },
+ "K2-L2-024": {
+  "kurz": "Wenn eine Maschine knapp ist, zählt nicht, welches Produkt pro Stück am meisten einbringt, sondern welches pro Minute Maschinenzeit am meisten einbringt. Rechne für jedes Produkt den Stückdeckungsbeitrag geteilt durch die Minuten und sortiere absteigend.",
+  "bild": "Ein Taxi am Flughafen: Eine lange Fahrt bringt mehr Geld, aber drei kurze Fahrten in derselben Zeit bringen vielleicht mehr pro Stunde. Knapp ist hier die Zeit, nicht die Zahl der Fahrten.",
+  "merke": "Bei einem Engpass wird nach fallendem relativen Deckungsbeitrag belegt, nicht nach dem absoluten Stückdeckungsbeitrag."
+ },
+ "K2-L2-025": {
+  "kurz": "Hier geht es um die Denkweise der Vollkostenrechnung, die jedem Stück auch einen Anteil der Fixkosten zuschlägt; der Stückerfolg ist dann Preis minus volle Stückkosten. Überlege, was diese Logik mit einem Produkt macht, das laut Rechnung pro Stück Verlust bringt, und welche Grenzen (Mindestmengen) zu beachten sind.",
+  "bild": "Ein Restaurant rechnet die Miete auf jedes Gericht um. Das Salatgericht sieht dann wie ein Verlustbringer aus und fliegt von der Karte, außer es gibt Stammkunden, denen man es zugesagt hat.",
+  "merke": "Vollkostenlogik: positiver Stückerfolg ausweiten, negativer Stückerfolg einstellen (Mindestmengen beachten); das kann schlechter sein als die Teilkostenlogik mit dem Deckungsbeitrag."
+ },
+ "K2-L2-026": {
+  "kurz": "Ein Zusatzauftrag ist eine Bestellung, die zum normalen Geschäft dazukommt, oft zu einem niedrigeren Preis. Überlege zwei Dinge: Hast du überhaupt noch freie Kapazität? Und kannst du den Sonderpreis geben, ohne dass deine normalen Kunden ihn auch verlangen, weil sie in einem anderen Teilmarkt sind?",
+  "bild": "Ein Hotel vermietet in der Nebensaison leere Zimmer günstig an eine Reisegruppe. Das klappt nur, wenn noch Zimmer frei sind und die Stammgäste den Gruppenpreis nicht auch bekommen.",
+  "merke": "Zusatzaufträge rechnen sich bei freier Kapazität und möglicher Preisdifferenzierung, solange der Preis über den variablen Kosten liegt."
+ },
+ "K2-L2-027": {
+  "kurz": "Mellerowicz teilt Fixkosten in Schichten: für ein Produkt, für eine Produktgruppe, für eine Kostenstelle bzw. Abteilung, für einen Bereich und für das ganze Unternehmen. Überlege, wem das Sekretariat einer Abteilung dient: einem Produkt oder genau dieser Abteilung?",
+  "bild": "In einem Sportverein gehört der Trikotsatz zur Fußballmannschaft, die Hallenmiete der Tennis-Abteilung aber zur ganzen Abteilung, und der Vereinsvorstand zum gesamten Verein.",
+  "merke": "Kosten, die eindeutig einer Abteilung, aber keinem einzelnen Produkt zuzuordnen sind, sind Kostenstellenfixkosten."
+ },
+ "K2-L2-028": {
+  "kurz": "„Brutto“ heißt hier: noch bevor Fixkosten abgezogen sind. Das Bruttoergebnis einer Sorte ist also ein anderer Name für eine Größe, die du schon kennst, nämlich den Umsatz der Sorte minus die Kosten, die nur wegen dieser Sorte und ihrer Menge anfallen.",
+  "bild": "Ein Marktstand verkauft Äpfel. Brutto ist, was nach dem Einkauf der Äpfel übrig bleibt. Netto wird es erst, wenn auch die Standmiete abgezogen ist.",
+  "merke": "Bruttoergebnis einer Sorte = Sortendeckungsbeitrag; das Nettoergebnis entsteht erst nach Abzug der Fixkosten von der Summe aller Bruttoergebnisse."
+ },
+ "K2-L2-029": {
+  "kurz": "Es gibt vier Arten, den Überschuss über die variablen Kosten auszudrücken: pro Stück, pro Sorte, für das ganze Unternehmen und als Prozentanteil vom Preis. Für jede sollst du sagen, wie man sie rechnet und was sie aussagt.",
+  "bild": "Im Eiscafé: Was bringt eine Kugel, was die ganze Sorte Schoko, was alle Sorten zusammen? Und wie viel Prozent vom Kugelpreis bleiben übrig, das ist der Deckungsfaktor.",
+  "merke": "d = p − kv; Sorten-DB = d · Menge; Gesamt-DB = Summe der Sorten-DB; Deckungsfaktor = d / p · 100."
+ },
+ "K2-L2-030": {
+  "kurz": "Beide Rechnungen ziehen erst die variablen Kosten vom Umsatz ab. Der Unterschied liegt bei den Fixkosten: Die einstufige stellt alles gegen einen großen Fixkostenblock, die mehrstufige verteilt ihn Schicht für Schicht auf Produkte, Gruppen und Bereiche. Daraus folgen unterschiedliche Grenzen und Einsatzgebiete.",
+  "bild": "Einstufig ist wie ein Kontoauszug mit nur einer Zeile „Fixkosten“. Mehrstufig ist wie ein Haushaltsbuch, in dem Auto, Wohnung und Hobbys jeweils eigene Fixkosten haben, die man einzeln kündigen könnte.",
+  "merke": "Einstufig: Fixkosten en bloc, nur kurzfristig nutzbar; mehrstufig: Fixkosten stufenweise zugerechnet, für längerfristige Programm-, Vertriebs- und Filialentscheidungen."
+ },
+ "K2-L2-031": {
+  "kurz": "Bei der Programmplanung, also der Frage, welche Produkte in welcher Menge hergestellt werden, spielen drei Rahmenbedingungen mit: wie weit in die Zukunft geplant wird, welche Mengen höchstens verkauft oder mindestens geliefert werden müssen und ob etwas knapp ist. Danach unterscheidet man drei Fälle mit jeweils eigenem Entscheidungsmaß.",
+  "bild": "Ein Bäcker plant den Tag: Der Ofen ist nicht beliebig groß (Engpass), manche Kunden haben feste Bestellungen (Mindestmenge), mehr als 200 Croissants kauft niemand (Höchstmenge), und der neue Ofen kommt erst nächstes Jahr (Planungsfrist).",
+  "merke": "Rahmenbedingungen: Planungsfrist, Höchst- und Mindestmengen, Engpässe; Kriterien: Stück-DB, relativer DB, lineare Optimierung."
+ },
+ "K2-L2-032": {
+  "kurz": "Die kurzfristige Preisuntergrenze ist der niedrigste Preis, bei dem ein Verkauf gerade nicht direkt Geld kostet; ohne Engpass hilft alles über den variablen Stückkosten bei den Fixkosten. Im zweiten Teil begründest du, warum man trotzdem nicht ständig so billig verkaufen sollte.",
+  "bild": "Eine Fluggesellschaft verkauft Restplätze billig, weil der Flug ohnehin startet. Würde sie das immer tun, zahlt niemand mehr den Normalpreis, und die Flugzeuge wären bald nicht mehr bezahlt.",
+  "merke": "Ohne Engpass: kurzfristige Preisuntergrenze = variable Stückkosten; sie ist nur ein Teilkriterium, weil langfristig die Fixkosten gedeckt werden müssen und Preise schwer wieder anzuheben sind."
+ },
+ "K2-L2-033": {
+  "kurz": "Bei einer knappen Maschine reicht der Überschuss pro Stück nicht, denn ein Produkt kann viel einbringen, aber auch viel Maschinenzeit fressen. Du brauchst ein Maß, das beides verbindet, nämlich Überschuss pro Engpasseinheit, und belegst danach die Kapazität in festen Schritten. Bei mehreren knappen Maschinen wird ein mathematisches Verfahren nötig.",
+  "bild": "Ein Tattoo-Studio mit einem Stuhl: Ein großes Motiv bringt viel Geld, blockiert aber den ganzen Tag. Entscheidend ist der Verdienst pro Stuhlstunde, nachdem feste Zusagen bedient sind.",
+  "merke": "Schritte: relative DB berechnen, Kapazität für Mindestmengen reservieren, Restkapazität ermitteln, nach fallendem relativen DB belegen; bei mehreren Engpässen Simplex."
+ },
+ "K2-L2-034": {
+  "kurz": "Der Stückdeckungsbeitrag ist Preis minus variable Stückkosten; Fixkosten geteilt dadurch ergibt die Break-even-Menge, mal Preis den Break-even-Umsatz. Für den Zielgewinn gibt es zwei Wege: Gewinn zu den Fixkosten addieren und teilen, oder die Zusatzmenge für den Gewinn ausrechnen und zur Break-even-Menge addieren.",
+  "bild": "Eine Kletterhalle weiß, wie viele Eintritte sie für die Miete braucht. Für das Geld einer neuen Kletterwand braucht sie zusätzlich so viele Eintritte, wie die Wand geteilt durch den Überschuss pro Eintritt ergibt.",
+  "merke": "Zielmenge = (Kf + G) / d oder Break-even-Menge + G / d."
+ },
+ "K2-L2-035": {
+  "kurz": "Erst die Break-even-Menge: Fixkosten geteilt durch den Überschuss pro Stück. Dann den gesamten Deckungsbeitrag bei der geplanten Menge und davon die Fixkosten abziehen. Der Sicherheitskoeffizient zeigt, um wie viel Prozent der Absatz sinken darf, bevor Verlust entsteht: Abstand zwischen Plan- und Break-even-Menge, bezogen auf die Planmenge.",
+  "bild": "Ein Skilift plant mit vielen Tagesgästen. Der Sicherheitskoeffizient ist wie ein Puffer: Wie viel Prozent der Gäste dürfen bei schlechtem Wetter wegbleiben, bis der Lift ins Minus rutscht?",
+  "merke": "Sicherheitskoeffizient = (Planmenge − Break-even-Menge) / Planmenge · 100."
+ },
+ "K2-L2-036": {
+  "kurz": "Alle Produkte teilen sich eine knappe Maschine. Rechne je Produkt den Stückdeckungsbeitrag (Preis minus variable Stückkosten) geteilt durch die Maschinenstunden pro Stück und belege die Stunden nach dem höchsten Ertrag pro Stunde, jeweils bis zur Absatzhöchstmenge. Zum Schluss Deckungsbeiträge addieren und Fixkosten abziehen.",
+  "bild": "Ein Cateringbetrieb mit einem einzigen Profi-Ofen: Erst kommen die Gerichte, die pro Ofenstunde am meisten bringen, so viele, wie bestellt werden, dann die nächsten, bis der Ofen voll ist.",
+  "merke": "Bei einem Engpass: nach relativem DB sortieren, bis zur Höchstmenge belegen, Restkapazität dem nächsten Produkt geben, Betriebsergebnis = Summe DB − Fixkosten."
+ },
+ "K2-L2-037": {
+  "kurz": "Der Sortendeckungsbeitrag ist, was eine Sorte nach Abzug ihrer variablen Kosten übrig lässt: Umsatz minus variable Kosten oder Überschuss pro Stück mal Menge. Die Sorten zusammen ergeben den Gesamtdeckungsbeitrag, davon gehen die Fixkosten ab. Der Deckungsfaktor ist Deckungsbeitrag geteilt durch Umsatz bzw. Preis, in Prozent.",
+  "bild": "Ein Saftladen verkauft Orange und Mango. Du schaust, was jede Sorte nach den Früchten übrig lässt, legst beides zusammen und zahlst davon die Ladenmiete.",
+  "merke": "Gesamt-DB = Summe der Sorten-DB; Betriebsergebnis = Gesamt-DB − Fixkosten; Deckungsfaktor = DB / Umsatz · 100."
+ },
+ "K2-L2-038": {
+  "kurz": "Bei der mehrstufigen Deckungsbeitragsrechnung ziehst du Stufe für Stufe ab: variable Kosten je Produkt (DB I), Fixkosten nur dieses Produkts (DB II), Fixkosten der Produktgruppe (DB III) und zum Schluss die Unternehmensfixkosten (DB IV). Für die Beurteilung schau, ob ein Produkt seine eigenen Fixkosten deckt und was ohne es fehlen würde.",
+  "bild": "Wie eine Familie im Sportverein: Erst zahlt jedes Kind seine Ausrüstung, dann die Familie den Vereinsbeitrag, und was bleibt, ist das Familienbudget.",
+  "merke": "Ein Produkt mit positivem DB II deckt seine eigenen Fixkosten und trägt zu den übrigen bei; seine Eliminierung würde das Ergebnis um diesen Betrag verschlechtern."
+ },
+ "K2-L2-039": {
+  "kurz": "Die kurzfristige Preisuntergrenze sind die variablen Stückkosten; beim Zusatzauftrag kommen einmalige Sonderkosten dazu, die du auf die Auftragsmenge umlegst. Prüfe, ob genug freie Kapazität da ist, und rechne den Deckungsbeitrag des Auftrags: Überschuss über die variablen Kosten mal Menge, minus Sonderkosten. Diesen Betrag addierst du zum bisherigen Ergebnis.",
+  "bild": "Ein Busunternehmen mit freien Bussen bekommt eine günstige Anfrage für eine Schulfahrt. Sie lohnt sich, wenn Sprit, Fahrer und die extra Reinigung gedeckt sind.",
+  "merke": "Preisuntergrenze Zusatzauftrag = variable Stückkosten + auftragsbezogene Sonderkosten je Stück; bei freier Kapazität lohnt jeder Auftrag mit positivem Deckungsbeitrag."
+ },
+ "K2-L3-001": {
+  "kurz": "Kostentreiber, auch Prozessgrößen genannt, sind die Zählgrößen, die erklären, warum in einem Ablauf Kosten entstehen, zum Beispiel die Zahl der Bestellungen. Überlege, in welchem Kostenrechnungssystem sie die Hauptrolle spielen und ob es dabei um Geldbeträge oder um die Anzahl von Vorgängen geht.",
+  "bild": "In einem Paketdienst steigen die Kosten nicht mit dem Wert der Pakete, sondern mit der Zahl der Zustellungen. Diese Zahl ist der Kostentreiber.",
+  "merke": "Kostentreiber sind die Bezugsgröße der Prozesskostenrechnung; sie werden prozessorientiert ermittelt und messen die Anzahl der Prozessdurchführungen."
+ },
+ "K2-L3-002": {
+  "kurz": "Gesucht ist die Größe, die NICHT vorkommt. In der Prozesskostenrechnung werden Gemeinkosten, also Kosten mehrerer Produkte, nach Abläufen (Prozessen) verteilt, und nur der Rest, der keinem Prozess zuzuordnen ist, wird noch per Zuschlag verrechnet. Überlege, welcher Posten aus der klassischen Zuschlagskalkulation stammt.",
+  "bild": "Statt beim Lieferdienst pauschal 10 % Liefergebühr auf den Bestellwert zu nehmen, zahlst du pro Fahrt einen festen Betrag. Nur ein kleiner Rest für die Zentrale kommt noch als Prozent drauf.",
+  "merke": "Prozessorientierte Selbstkosten = Herstellkosten + anteilige Prozesskosten und Restgemeinkosten aus Verwaltung und Vertrieb; klassische Gemeinkostenzuschläge entfallen."
+ },
+ "K2-L3-003": {
+  "kurz": "Gesucht ist das, was NICHT dazugehört. Ein Kostentreiber, also die Zählgröße, die Kosten in einem Ablauf verursacht, muss im Alltag funktionieren: leicht aus vorhandenen Daten ablesbar, verständlich und im Verhältnis zur Beanspruchung und zur Produktmenge. Überlege, welche der Aussagen kein sachliches, sondern nur ein formales Kriterium ist.",
+  "bild": "Ein guter Kilometerzähler im Mietwagen ist leicht abzulesen, jeder versteht ihn und er wächst mit der Nutzung. Ob er in einem Lehrbuch erwähnt wird, ist für seine Eignung egal.",
+  "merke": "Kostentreiber: einfach ableitbar, proportional zur Ressourcenbeanspruchung und zur Ausbringungsmenge, transparent und verständlich."
+ },
+ "K2-L3-004": {
+  "kurz": "Die Prozesskostenrechnung verteilt Gemeinkosten, also Kosten, die mehrere Produkte zusammen betreffen, nach den Abläufen, die sie verursachen. Überlege: Werden dabei am Ende alle Kosten auf die Produkte verteilt oder nur ein Teil davon? Daran erkennst du, zu welcher Familie sie gehört.",
+  "bild": "Ein Handwerker rechnet nicht nur Material und Arbeitszeit ab, sondern verteilt auch Anfahrt, Büro und Planung auf die Kunden. Am Ende landet jeder Euro irgendwo auf einer Rechnung.",
+  "merke": "Die Prozesskostenrechnung ist eine Vollkostenrechnung, die die Gemeinkostenverteilung an Prozessen ausrichtet und die traditionellen Systeme ergänzt."
+ },
+ "K2-L3-005": {
+  "kurz": "Gesucht ist die falsche Aussage. Die Prozesskostenrechnung entstand, weil sich Betriebe verändert haben: mehr Maschinen und Automatisierung, mehr Varianten, mehr Planung und Steuerung. Überlege, ob dabei Kosten, die direkt einem Produkt zugerechnet werden (z. B. Fertigungslöhne), wichtiger oder unwichtiger wurden.",
+  "bild": "Früher stand in der Autowerkstatt ein Mechaniker pro Auto. Heute macht ein Diagnosegerät viel Arbeit, dafür gibt es mehr Software, Planung und Terminverwaltung, die alle Kunden gemeinsam betreffen.",
+  "merke": "Durch Automatisierung und Variantenvielfalt sinkt der Anteil der Einzelkosten (Fertigungslöhne), der Gemeinkostenanteil steigt."
+ },
+ "K2-L3-006": {
+  "kurz": "Activity Based Costing ist der englische Name der Prozesskostenrechnung. Überlege, wo und wann sie entstanden ist und ob sie die bisherige Kostenrechnung abschafft oder auf ihr aufbaut. Einzelkosten, also direkt zurechenbare Kosten, werden weiter direkt den Produkten zugerechnet.",
+  "bild": "Wie ein neues Navi im alten Auto: Es ersetzt weder Motor noch Lenkrad, zeigt aber genauer, wohin das Geld fließt.",
+  "merke": "Activity Based Costing baut auf Kostenarten- und Kostenstellenrechnung auf, ergänzt sie und rechnet Einzelkosten weiterhin direkt zu."
+ },
+ "K2-L3-007": {
+  "kurz": "Die klassische Kostenrechnung verteilt Gemeinkosten nach Geldwerten, etwa nach den Einzelkosten. Die Prozesskostenrechnung will davon weg und fragt stattdessen: Wie oft wurde ein bestimmter Arbeitsgang gemacht? Überlege, welche Bezugsgröße zu dieser Denkweise passt.",
+  "bild": "Ein Copyshop rechnet nicht nach dem Wert deiner Unterlagen ab, sondern nach der Zahl der Kopien. Eine Seite Liebesbrief kostet genauso viel wie eine Seite Vertrag.",
+  "merke": "Die Prozesskostenrechnung zählt, wie oft ein Vorgang anfällt, statt Gemeinkosten nach Wert- oder Volumengrößen zu verteilen."
+ },
+ "K2-L3-008": {
+  "kurz": "Die Prozesskostenrechnung braucht Abläufe, die man zählen und immer gleich wiederholen kann. Überlege, ob das eher auf kreative Einzelarbeit oder auf Routinearbeit zutrifft, und wo besonders viele Gemeinkosten, also schwer zuordenbare Kosten, anfallen.",
+  "bild": "In einem Versandlager wird jede Bestellung gleich gepackt, gezählt und verschickt. In einem Forschungslabor ist jede Idee anders. Nur im Lager kann man sinnvoll „Kosten pro Paket“ ausrechnen.",
+  "merke": "Prozesskostenrechnung lohnt sich bei repetitiven, standardisierten Tätigkeiten mit hohen Gemeinkosten und geringer Kostentransparenz."
+ },
+ "K2-L3-009": {
+  "kurz": "Gesucht ist das Ziel, das NICHT stimmt. Die Prozesskostenrechnung will Gemeinkosten genauer verteilen, den Einsatz von Personal und Material besser kontrollieren, nutzlose Tätigkeiten sichtbar machen und Rationalisierung fördern. Prüfe bei jeder Aussage die Richtung: Weg vom Prozentzuschlag nach Wert, hin zur Abrechnung nach Menge der Vorgänge.",
+  "bild": "Ein Fitnessstudio, das bisher pauschal Prozente auf den Beitrag aufschlägt, will künftig pro Kursbesuch abrechnen. Die umgekehrte Richtung wäre ein Rückschritt.",
+  "merke": "Ziel der Prozesskostenrechnung: die wertabhängige Zuschlagskalkulation durch eine leistungsmengenabhängige Kalkulation ersetzen."
+ },
+ "K2-L3-010": {
+  "kurz": "Es gibt drei Ebenen: Eine Tätigkeit ist der kleinste einzelne Arbeitsschritt, ein Teilprozess bündelt zusammengehörige Tätigkeiten innerhalb einer Abteilung (Kostenstelle), ein Hauptprozess verbindet Teilprozesse über mehrere Abteilungen hinweg. Prüfe die Aussagen an dieser Ordnung.",
+  "bild": "Im Restaurant: Zwiebeln schneiden ist eine Tätigkeit. „Vorspeise zubereiten“ in der Küche ist ein Teilprozess. „Gast bewirten“ von Empfang über Küche bis Kasse ist der Hauptprozess.",
+  "merke": "Tätigkeit = kleinste Einheit; Teilprozess = Tätigkeiten in einer Kostenstelle; Hauptprozess = Teilprozesse über mehrere Kostenstellen."
+ },
+ "K2-L3-011": {
+  "kurz": "Leistungsmengenneutral (lmn) heißt: Die Kosten dieses Ablaufs ändern sich nicht, wenn mehr oder weniger Vorgänge bearbeitet werden. Leistungsmengeninduziert (lmi) heißt das Gegenteil. Überlege, welcher Ablauf auch dann gleich viel Arbeit macht, wenn doppelt so viele Bestellungen eingehen.",
+  "bild": "In einer Fahrschule steigt die Zahl der Fahrstunden mit der Schülerzahl. Die Chefin, die das Team führt, arbeitet aber gleich viel, egal ob 50 oder 60 Schüler da sind.",
+  "merke": "Lmi-Prozesse wachsen mit der Leistungsmenge, lmn-Prozesse nicht; lmn-Prozesse sind meist Leitungs- und Unterstützungsaufgaben."
+ },
+ "K2-L3-012": {
+  "kurz": "Die Prozesse werden in vier Schritten ermittelt. Überlege logisch: Du musst erst wissen, welche Abläufe es überhaupt gibt, bevor du sie zu großen Prozessen bündeln kannst. Erst dann kannst du fragen, was diese großen Prozesse antreibt, und zum Schluss zählen, wie oft das vorkommt.",
+  "bild": "Wie beim Planen einer Hochzeit: Erst alle Aufgaben sammeln, dann zu Blöcken wie „Essen“ oder „Musik“ zusammenfassen, dann festlegen, was die Kosten treibt (Gästezahl), und dann die Gäste zählen.",
+  "merke": "Reihenfolge: Prozesse ermitteln, zu Hauptprozessen bündeln, Kostentreiber bestimmen, Prozessmengen festlegen."
+ },
+ "K2-L3-013": {
+  "kurz": "Der Prozesskostensatz sagt, was eine einmalige Durchführung eines Ablaufs im Schnitt kostet. Teile die gesamten Kosten des Prozesses durch die Zahl, wie oft er durchgeführt wurde, hier also durch die Zahl der Bestellpositionen.",
+  "bild": "Kostet die Spülküche eines Caterers im Monat einen bestimmten Betrag und werden dabei so und so viele Kisten Geschirr gespült, weißt du nach dem Teilen, was eine Kiste kostet.",
+  "merke": "Prozesskostensatz = Prozesskosten / Prozessmenge."
+ },
+ "K2-L3-014": {
+  "kurz": "Neben den mengenabhängigen Prozessen (lmi) gibt es Kosten, die sich nicht mit der Menge ändern (lmn), etwa die Abteilungsleitung. Diese werden prozentual auf den lmi-Satz aufgeschlagen. Rechne erst den Prozentsatz aus (lmn-Kosten geteilt durch lmi-Kosten) und schlage ihn dann auf den lmi-Satz drauf.",
+  "bild": "Eine Putzfirma rechnet pro Wohnung einen festen Betrag. Für die Bürochefin, die nicht pro Wohnung arbeitet, kommt ein Prozentaufschlag auf jeden Wohnungspreis dazu.",
+  "merke": "lmn-Zuschlagssatz = lmn-Kosten / lmi-Kosten; Gesamtprozesskostensatz = lmi-Satz · (1 + lmn-Zuschlagssatz)."
+ },
+ "K2-L3-015": {
+  "kurz": "Gesucht ist die falsche Aussage. Der Prozesskostensatz ist Kosten (Input) geteilt durch Anzahl Vorgänge (Output), Produktivität dagegen Output geteilt durch Input. Überlege, wie die beiden zueinander stehen.",
+  "bild": "Kostet eine Taxifahrt im Schnitt 20 €, ist das der Kostensatz. Die Produktivität wäre, wie viele Fahrten man pro Euro schafft, also genau umgekehrt.",
+  "merke": "Prozesskostensatz = Input / Output, also der Kehrwert der Produktivität."
+ },
+ "K2-L3-016": {
+  "kurz": "Leistungsmengenneutrale Kosten (lmn), die nicht mit der Zahl der Vorgänge schwanken, kann man nicht pro Vorgang berechnen. Es gibt zwei Wege: einen eigenen Zuschlagssatz oder einen Aufschlag im Verhältnis zu den mengenabhängigen Prozesskosten; überlege für jeden Weg Vorteil und Nachteil.",
+  "bild": "In einer Tanzschule: Die Kursstunden lassen sich pro Teilnehmer abrechnen. Für die Leitung kannst du entweder eine eigene Pauschale festlegen (bequem, aber gesetzt) oder sie anteilig auf die Kursgebühr aufschlagen (einfach, aber unterstellt Gleichlauf).",
+  "merke": "Lmn-Kosten haben keinen eigenen Prozesskostensatz; beide Verrechnungswege haben einen Haken: eigene Zuschläge sind gesetzt, die proportionale Verrechnung unterstellt einen Gleichlauf mit den lmi-Kosten."
+ },
+ "K2-L3-017": {
+  "kurz": "Die Prozesskostenrechnung hat drei Vorteile, die man „Effekte“ nennt. Einer betrifft komplexe Produkte, einer sinkende Kosten pro Stück bei großer Menge, und einer die Frage, nach welchem Maßstab Gemeinkosten zugeteilt werden. Überlege, welcher Name zum Zuteilen nach tatsächlicher Nutzung passt.",
+  "bild": "Im Coworking-Space zahlt jeder nach den Stunden, die er wirklich am Schreibtisch sitzt, nicht nach seinem Gehalt. Die Kosten werden also dorthin verteilt, wo sie entstehen.",
+  "merke": "Allokationseffekt = Zurechnung nach tatsächlicher Ressourcennutzung; Komplexitätseffekt = komplexe Produkte tragen mehr; Degressionseffekt = Prozesskosten pro Stück sinken mit der Menge."
+ },
+ "K2-L3-018": {
+  "kurz": "Erkläre, warum man eine neue Methode brauchte: Maschinen ersetzen Handarbeit, direkt zurechenbare Kosten wie Fertigungslöhne schrumpfen, gemeinsame Kosten wie Planung, Steuerung und Abschreibungen wachsen, dazu kommen viele Varianten. Die alte Zuschlagsrechnung verteilt diese Kosten nach Einzelkosten, und das passt nicht mehr.",
+  "bild": "Ein Fahrradladen, der früher nur Standardräder montierte, bietet jetzt 50 Varianten an. Lager, Bestellung und Beratung explodieren, aber die Zuschlagsrechnung verteilt diese Kosten nach dem Rahmenpreis, also falsch.",
+  "merke": "Die Prozesskostenrechnung reagiert auf steigende Gemeinkostenanteile durch Automatisierung und Variantenvielfalt sowie auf falsche Preissignale der Zuschlagskalkulation."
+ },
+ "K2-L3-019": {
+  "kurz": "Die Prozesskostenrechnung verfolgt vier Ziele: genauer rechnen, den Einsatz von Personal, Material und Maschinen besser kontrollieren, markt- und kundenorientiert nutzlose Tätigkeiten aufspüren und durch mehr Durchblick gezielt Kosten sparen. Zu jedem sollst du kurz erklären, was gemeint ist.",
+  "bild": "Wie beim Aufräumen deiner Handyrechnung: Erst genau sehen, wofür du zahlst, dann kontrollieren, dann unnötige Abos erkennen und am Ende gezielt kündigen.",
+  "merke": "Vier Ziele: verursachungsgerechtere Kalkulation, bessere Ressourcenkontrolle, markt- und kundenorientierte Kostenbeurteilung, Förderung von Rationalisierung."
+ },
+ "K2-L3-020": {
+  "kurz": "Beschreibe die vier Schritte: Tätigkeiten erheben und zu Teilprozessen je Abteilung bündeln, dabei mengenabhängige (lmi) und mengenunabhängige (lmn) trennen; Teilprozesse zu abteilungsübergreifenden Hauptprozessen zusammenfassen; je Hauptprozess den Kostentreiber, also die Zählgröße, bestimmen; zum Schluss die Prozessmenge festlegen, also wie oft der Prozess vorkommt.",
+  "bild": "Bei einer Pizzeria mit Lieferdienst: Teig kneten, belegen, backen und ausliefern sind Teilprozesse. „Bestellung erfüllen“ ist der Hauptprozess, die Zahl der Bestellungen der Kostentreiber und die Bestellungen im Monat die Prozessmenge.",
+  "merke": "Kostentreiber müssen einfach ableitbar, proportional zu Ressourcenbeanspruchung und Ausbringungsmenge sowie transparent sein; die Prozessmenge ist die messbare Leistung je Kostentreiber."
+ },
+ "K2-L3-021": {
+  "kurz": "Erkläre die drei Vorteile: Verteilung nach tatsächlicher Nutzung der Ressourcen (Allokationseffekt), höhere Belastung komplexer Produkte (Komplexitätseffekt) und sinkende Prozesskosten pro Stück bei großen Mengen (Degressionseffekt). Danach die Kritik: Nur ein Teil der Gemeinkosten wird wirklich besser verteilt, und der Aufwand ist hoch.",
+  "bild": "Eine Druckerei: Ein Sonderauftrag mit vielen Korrekturen belastet mehr (Komplexität), eine Großauflage wird pro Stück billiger (Degression), und jeder zahlt nach seinen Maschinenläufen (Allokation). Aber das Zählen kostet auch Zeit.",
+  "merke": "Allokations-, Komplexitäts- und Degressionseffekt sind die Stärken; Kritik: nur prozessbezogene Gemeinkosten werden besser verrechnet, und der Erfassungsaufwand ist hoch."
+ },
+ "K2-L3-022": {
+  "kurz": "Teile zuerst die Prozesskosten durch die Zahl der Aufträge, das ergibt den Satz pro Auftrag. Dann rechnest du den Aufschlag für die mengenunabhängigen (lmn) Kosten aus, also lmn-Kosten geteilt durch lmi-Kosten, und schlägst ihn auf. Zum Schluss verteilst du die Kosten eines Auftrags auf die Stücke darin.",
+  "bild": "Ein Umzugsunternehmen kennt die Kosten pro Umzug. Kommt der Anteil fürs Büro dazu und hat ein Umzug im Schnitt 20 Kartons, weißt du, was ein Karton an Abwicklung kostet.",
+  "merke": "Prozesskosten pro Stück = Gesamtprozesskostensatz / Stückzahl je Prozessdurchführung."
+ },
+ "K2-L3-023": {
+  "kurz": "Baue die Selbstkosten Schritt für Schritt: Einzelkosten plus Prozesskosten pro Stück (Kosten je Vorgang mal Anzahl Vorgänge, geteilt durch Stücke pro Vorgang) plus Restgemeinkosten in Prozent der Einzelkosten ergibt die Herstellkosten. Darauf kommen die Vertriebsprozesskosten pro Stück und der Restzuschlag auf die Herstellkosten.",
+  "bild": "Wie bei einer Cateringbestellung: Zutaten und Kochzeit zählen direkt, die Einkaufsfahrt wird auf alle Portionen der Fahrt verteilt, das Aufbauen auf die Portionen des Events, und für die Zentrale gibt es noch einen kleinen Prozentaufschlag.",
+  "merke": "Prozesskosten pro Stück = Prozesskostensatz · Anzahl Vorgänge / Stückzahl je Vorgang; Restgemeinkosten kommen per Zuschlag hinzu."
+ },
+ "K2-L3-024": {
+  "kurz": "Rechne zuerst pro Produkt die Beschaffungskosten pro Stück: Bestellpositionen mal Kosten je Position, geteilt durch die Stücke je Bestellung. Dann alle Materialgemeinkosten zusammenzählen und durch die gesamten Materialeinzelkosten teilen, das ist der klassische Zuschlagssatz. Vergleiche, welches Produkt mit welcher Methode zu viel oder zu wenig Kosten bekommt.",
+  "bild": "Ein Bäcker backt Standardbrötchen in Riesenmengen und eine Hochzeitstorte mit 20 Zutaten. Nach Zuschlag auf den Materialwert zahlt die Torte zu wenig für den Einkaufsaufwand, die Brötchen zu viel.",
+  "merke": "Die Zuschlagskalkulation subventioniert komplexe Kleinserien durch Standardprodukte; die Prozesskostenrechnung macht das über Allokations-, Komplexitäts- und Degressionseffekt sichtbar."
+ },
+ "K2-L4-001": {
+  "kurz": "Nutzkosten sind der Teil der Fixkosten, der auf tatsächlich genutzte Kapazität entfällt, Leerkosten der Teil für ungenutzte Kapazität. Überlege, welche drei Zahlen du für die Rechnung brauchst und wie sich beide Teile verändern, wenn die Menge von null bis zur Planmenge steigt.",
+  "bild": "Ein Kino mit 100 Plätzen zahlt eine feste Miete. Bei leerem Saal ist die ganze Miete „Leerkosten“, bei vollem Saal ist alles „Nutzkosten“. Dazwischen verschiebt es sich gleichmäßig.",
+  "merke": "Nutzkosten = Istmenge / Planmenge · Fixkosten, Leerkosten = Fixkosten − Nutzkosten; bei Menge 0 sind alle Fixkosten Leerkosten, bei Planmenge alle Nutzkosten."
+ },
+ "K2-L4-002": {
+  "kurz": "Gesucht ist die falsche Aussage. Der Beschäftigungsgrad ist die Auslastung, also Istmenge geteilt durch Kapazität; mal Fixkosten ergibt er den Teil der Fixkosten, der durch genutzte Kapazität getragen wird. Überlege, ob das die genutzten oder die ungenutzten Fixkosten sind.",
+  "bild": "Ein Fitnessstudio ist zu 70 % ausgelastet. 70 % der Miete sind durch Training „genutzt“, die restlichen 30 % zahlst du für leere Geräte.",
+  "merke": "Beschäftigungsgrad · Fixkosten = Nutzkosten; Leerkosten = Fixkosten − Nutzkosten."
+ },
+ "K2-L4-003": {
+  "kurz": "Gesucht ist die falsche Aussage. Istkosten, Normalkosten und Plankosten unterscheiden sich darin, auf welchen Zeitraum sie sich beziehen: gerade abgelaufen, Durchschnitt der Vergangenheit oder Zukunft. Überlege, ob die Plankostenrechnung sich durch den Zeitbezug oder durch die Menge der eingerechneten Kosten (alle oder nur variable) unterscheidet.",
+  "bild": "Beim Urlaubsbudget: Istkosten sind, was dich der letzte Urlaub gekostet hat, Normalkosten der Durchschnitt der letzten fünf Urlaube, Plankosten das, was du für den nächsten einplanst.",
+  "merke": "Plankostenrechnung unterscheidet sich durch den Zeitbezug (Zukunft); der Umfang der Kosten unterscheidet Voll- und Teilkostenrechnung."
+ },
+ "K2-L4-004": {
+  "kurz": "Die flexible Plankostenrechnung trennt die Kosten in einen festen und einen mengenabhängigen Teil, so kann man für jede tatsächliche Auslastung sagen, wie hoch die Kosten sein sollten (Sollkosten). Auf Vollkostenbasis passiert diese Trennung aber nur in der Kostenstelle, auf die Produkte wird wieder ein Gesamtsatz verrechnet.",
+  "bild": "Wie ein Handytarif mit Grundgebühr und Minutenpreis: Für jeden Monat kannst du berechnen, was die Rechnung sein sollte. Trotzdem rechnest du intern mit einem Durchschnittspreis pro Minute weiter.",
+  "merke": "Flexible Plankostenrechnung auf Vollkostenbasis: Trennung fix/variabel nur in der Kostenstellenrechnung für die Soll-Ist-Kontrolle; der Plankostenverrechnungssatz bleibt ein Vollkostensatz."
+ },
+ "K2-L4-005": {
+  "kurz": "Leerkosten und Nutzkosten teilen die Fixkosten, also die mengenunabhängigen Kosten, in den genutzten und den ungenutzten Anteil der Kapazität. Für die Rechnung bildest du erst den Beschäftigungsgrad (Istmenge geteilt durch Planmenge), nimmst ihn mal die Fixkosten und ziehst das Ergebnis von den Fixkosten ab.",
+  "bild": "Ein Lieferwagen ist für 40 Pakete gebaut, fährt aber nur mit 32. Der Teil der Leasingrate für die leeren Plätze sind Leerkosten, der Rest Nutzkosten.",
+  "merke": "Nutzkosten = (Istmenge / Planmenge) · Fixkosten; Leerkosten = Fixkosten − Nutzkosten; ergänzend nutzbar in der flexiblen Plankostenrechnung auf Voll- und Teilkostenbasis."
+ },
+ "K2-L4-006": {
+  "kurz": "Gesucht ist das, was NICHT zu den Aufgaben gehört. Die Plankostenrechnung schaut nach vorne: Sie plant Kosten vorab, kontrolliert hinterher die Wirtschaftlichkeit und sucht Ursachen für Abweichungen. Überlege, welche Aufgabe eher zu einer Rechnung mit Durchschnittswerten aus der Vergangenheit gehört.",
+  "bild": "Ein Konditor plant für die Hochzeitstorte vorab die Kosten, prüft danach, ob er im Rahmen geblieben ist, und sucht nach Gründen, wenn nicht. Einen Durchschnitt der Torten der letzten Jahre zu bilden, ist eine andere Rechnung.",
+  "merke": "Aufgaben der Plankostenrechnung: Wirtschaftlichkeitskontrolle ex post, Ursachenanalyse von Soll-Ist-Abweichungen und Vorkalkulation; Durchschnitte vergangener Perioden sind Normalkosten."
+ },
+ "K2-L4-007": {
+  "kurz": "Kostenmanagement heißt, Kosten aktiv zu steuern: ihre Höhe, Zusammensetzung und Entwicklung zu beeinflussen. Überlege, was dafür nötig ist: Du brauchst eine Vorstellung, was Kosten sein sollten, und musst das später mit der Wirklichkeit vergleichen, um gegensteuern zu können.",
+  "bild": "Wie beim Fitnessziel: Erst wenn du dir vornimmst, 5 kg abzunehmen, und dich regelmäßig wiegst, kannst du gegensteuern. Nur wiegen ohne Ziel bringt wenig.",
+  "merke": "Kostenrechnung wird zum Kostenmanagement-Instrument, wenn Plan- mit Istwerten verglichen und Abweichungen zur Gegensteuerung genutzt werden."
+ },
+ "K2-L4-008": {
+  "kurz": "Plankosten sind vorausgeplante Kosten. Sie werden vorab mit technischen Berechnungen ermittelt, für Mengen und Preise der Produktionsfaktoren bei einer erwarteten Produktionsmenge. Prüfe jede Aussage: Blickt sie in die Vergangenheit oder in die Zukunft, und enthält sie nur einen Teil der Kosten?",
+  "bild": "Ein Bauleiter rechnet vor dem Hausbau aus Bauplan und aktuellen Preisen aus, wie viel Beton, Ziegel und Arbeitsstunden er braucht. Das sind Plankosten, nicht die Kosten vom letzten Haus.",
+  "merke": "Plankosten sind zukunftsbezogen und technisch vorab berechnet (Mengen und Preise bei geplanter Ausbringung)."
+ },
+ "K2-L4-009": {
+  "kurz": "Die Grenzplankostenrechnung ist die Plankostenrechnung, die nur die mengenabhängigen (variablen) Kosten betrachtet. Überlege, welche Größe pro Stück sie deshalb liefern kann und was die Deckungsbeitragsrechnung braucht, also die Rechnung, die Preis minus variable Kosten betrachtet.",
+  "bild": "Ein Food-Truck plant, was ein Burger an Zutaten kosten wird. Mit diesem geplanten Wert pro Stück kann er entscheiden, ob ein Rabattangebot für ein Firmenevent noch lohnt.",
+  "merke": "Die Grenzplankostenrechnung liefert über die Kostenträgerrechnung genau die Plan-Daten, die die Deckungsbeitragsrechnung für Programmplanung, Preisuntergrenzen und Zusatzaufträge braucht."
+ },
+ "K2-L4-010": {
+  "kurz": "Bei der Basisplanbeschäftigung geht es um die Auslastung, mit der man für die Planperiode rechnet und die man als fest annimmt. Darauf baut die Planung auf. Prüfe, ob die Aussagen eine geplante, eine vergangene oder eine technisch maximal mögliche Auslastung meinen.",
+  "bild": "Ein Hotel plant für den Sommer mit 80 % belegten Zimmern und rechnet alle Planwerte auf diese Zahl. Was letztes Jahr war oder was maximal ginge, ist etwas anderes.",
+  "merke": "Basisplanbeschäftigung = die geplante Auslastung, auf die in der Planperiode alle Plankosten bezogen werden."
+ },
+ "K2-L4-011": {
+  "kurz": "Gesucht ist die falsche Aussage. Die starre Plankostenrechnung legt die Plankosten einmal für eine geplante Auslastung fest und trennt nicht in fixe und variable Kosten. Überlege: Kann eine Rechnung, die gar nicht zwischen festen und mengenabhängigen Kosten unterscheidet, auch nur mit den variablen Kosten arbeiten?",
+  "bild": "Ein Pauschalbudget für eine Party, das nicht zwischen Saalmiete und Getränken pro Gast unterscheidet, kann man auch nicht auf „nur Getränke“ umstellen.",
+  "merke": "Die starre Plankostenrechnung ist immer Vollkostenrechnung; nur die flexible Plankostenrechnung gibt es auf Voll- und auf Teilkostenbasis."
+ },
+ "K2-L4-012": {
+  "kurz": "Gefragt ist der zweite Name für die flexible Plankostenrechnung auf Teilkostenbasis. Teilkostenbasis heißt, man betrachtet nur die variablen Kosten, also die Kosten, die mit jeder zusätzlichen Einheit dazukommen. Diese zusätzlichen Kosten pro Einheit nennt man auch Grenzkosten.",
+  "bild": "Wenn ein Taxifahrer nur fragt „Was kostet mich die nächste Fahrt zusätzlich an Sprit?“, schaut er auf die Kosten an der Grenze, nicht auf die Leasingrate.",
+  "merke": "Teilkostenbasis heißt in der Plankostenrechnung: Es zählen nur die variablen Plankosten, also die Grenzkosten, die Fixkosten bleiben außen vor."
+ },
+ "K2-L4-013": {
+  "kurz": "Die verrechneten Plankosten sind die Kosten, die tatsächlich auf die Produkte „gebucht“ werden. Dafür nimmst du einen Satz pro Stunde oder Stück und multiplizierst ihn mit der tatsächlichen Auslastung. Unterscheide davon die Sollkosten, also die Kosten, die bei dieser Auslastung eigentlich anfallen sollten.",
+  "bild": "Eine Werkstatt berechnet jedem Kunden 50 € pro Arbeitsstunde. Was über alle Kunden zusammen so in Rechnung gestellt wird, sind die verrechneten Kosten, egal was die Werkstatt wirklich ausgegeben hat.",
+  "merke": "Verrechnete Plankosten = Plankostenverrechnungssatz · Istbeschäftigung; Sollkosten = fixe Plankosten + variabler Satz · Istbeschäftigung."
+ },
+ "K2-L4-014": {
+  "kurz": "Sollkosten sind die Kosten, die bei der tatsächlichen Auslastung eigentlich anfallen müssten. Die festen Kosten fallen in voller Höhe an, die variablen passen sich der tatsächlichen Auslastung an; überlege, welche Formel genau das abbildet.",
+  "bild": "Dein Stromtarif hat 10 € Grundgebühr und 30 Cent pro kWh. Hast du 200 kWh verbraucht, sollte deine Rechnung Grundgebühr plus 200 mal 30 Cent sein, das sind deine Sollkosten.",
+  "merke": "Sollkosten: Fixkosten in voller Höhe ansetzen, variable Kosten nur für die tatsächlich erreichte Beschäftigung."
+ },
+ "K2-L4-015": {
+  "kurz": "Die verrechneten Plankosten sind das, was über einen Gesamtsatz auf die Produkte gebucht wird. Rechne zuerst den Plankostenverrechnungssatz: Plankosten geteilt durch Planbeschäftigung. Diesen Satz nimmst du mit der tatsächlich erreichten Beschäftigung mal, nicht mit der geplanten.",
+  "bild": "Ein Bootsverleih kalkuliert einen Stundenpreis aus seinen geplanten Kosten und geplanten Stunden. Verliehen hat er aber weniger Stunden, also stellt er auch nur diese Stunden zum Satz in Rechnung.",
+  "merke": "Verrechnete Plankosten = (Plankosten / Planbeschäftigung) · Istbeschäftigung."
+ },
+ "K2-L4-016": {
+  "kurz": "Sollkosten sind die Kosten, die bei der tatsächlichen Auslastung anfallen sollten. Die fixen Plankosten bleiben voll stehen. Für die variablen Kosten rechnest du einen Satz pro Stunde (variable Plankosten geteilt durch Planstunden) und nimmst ihn mal die tatsächlichen Stunden.",
+  "bild": "Ein Musikstudio hat eine feste Monatsmiete und Stromkosten pro Aufnahmestunde. Bei weniger Stunden als geplant bleibt die Miete gleich, nur der Stromanteil schrumpft.",
+  "merke": "Sollkosten = fixe Plankosten + (variable Plankosten / Planbeschäftigung) · Istbeschäftigung."
+ },
+ "K2-L4-017": {
+  "kurz": "Die Beschäftigungsabweichung zeigt, wie viel Kostenunterschied allein durch eine andere Auslastung entsteht: Sollkosten minus verrechnete Plankosten. Wird weniger gearbeitet als geplant, bucht der Gesamtsatz weniger Fixkosten auf die Produkte, als tatsächlich anfallen; überlege, welches Vorzeichen sich ergibt.",
+  "bild": "Ein Fitnessstudio verteilt die Miete über einen Satz pro Besuch. Kommen weniger Leute, wird zu wenig Miete „eingesammelt“. Diese Lücke ist die Beschäftigungsabweichung.",
+  "merke": "Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten; bei Unterbeschäftigung positiv, bei Überbeschäftigung negativ."
+ },
+ "K2-L4-018": {
+  "kurz": "Gesucht ist die falsche Formel. Die Gesamtabweichung vergleicht tatsächliche mit verrechneten Kosten, die Verbrauchsabweichung tatsächliche Kosten mit Sollkosten, die Beschäftigungsabweichung Sollkosten mit verrechneten Kosten. Prüfe, welche Formel einen falschen Namen trägt.",
+  "bild": "Wie beim Restaurantbesuch: Was du bezahlt hast (Ist), was es laut Karte für deine Bestellung kosten sollte (Soll) und was du mit deiner Pauschale pro Person eingeplant hattest (verrechnet).",
+  "merke": "Gesamtabweichung = Istkosten − verrechnete Plankosten; Verbrauchsabweichung = Istkosten − Sollkosten; Beschäftigungsabweichung = Sollkosten − verrechnete Plankosten."
+ },
+ "K2-L4-019": {
+  "kurz": "Die Verbrauchsabweichung ist Istkosten minus Sollkosten, also tatsächliche Kosten minus die Kosten, die bei dieser Menge zu erwarten waren. Überlege, was es heißt, wenn diese Differenz negativ ist: Lagen die tatsächlichen Kosten über oder unter dem, was hätte anfallen sollen?",
+  "bild": "Ein Bäcker hat für 100 Brote 20 kg Mehl eingeplant, braucht aber nur 18 kg, weil weniger Teig im Müll landet. Er war sparsamer als erwartet.",
+  "merke": "Verbrauchsabweichung = Istkosten − Sollkosten; ein Minus heißt, es wurde günstiger gearbeitet als bei dieser Menge zu erwarten war."
+ },
+ "K2-L4-020": {
+  "kurz": "In der Grenzplankostenrechnung werden nur die variablen Kosten, also die mengenabhängigen Kosten, auf die Produkte verrechnet. Die verrechneten Plankosten sind variabler Satz mal tatsächliche Auslastung. Überlege, wie die variablen Sollkosten berechnet werden und was dann bei der Differenz der beiden herauskommt.",
+  "bild": "Ein Copyshop rechnet nur Papier und Toner pro Kopie ab und lässt die Ladenmiete außen vor. Was er pro Kopie bucht, ist genau das, was die Kopien kosten sollten. Eine Lücke durch weniger Kopien kann so gar nicht entstehen.",
+  "merke": "Grenzplankostenrechnung: verrechnete Plankosten = variable Sollkosten, daher keine Beschäftigungsabweichung; Gesamtabweichung = Verbrauchsabweichung."
+ },
+ "K2-L4-021": {
+  "kurz": "Die flexible Plankostenrechnung auf Vollkostenbasis trennt in der Abteilung zwar fixe und variable Kosten, rechnet auf die Produkte aber wieder mit einem Gesamtsatz, der auch Fixkosten enthält. Überlege, welches Problem entsteht, wenn feste Kosten so behandelt werden, als würden sie mit jedem Stück wachsen.",
+  "bild": "Ein Café verteilt die Monatsmiete auf jeden Kaffee. Bei kurzfristigen Fragen wie „Lohnt sich ein Rabatt heute Nachmittag?“ führt das in die Irre, weil die Miete ohnehin bezahlt wird.",
+  "merke": "Die flexible Vollkosten-Plankostenrechnung behandelt Fixkosten in der Kalkulation wie variable Kosten, das stört kurzfristige Entscheidungen; ihr Vorteil bleibt die genauere Kostenkontrolle."
+ },
+ "K2-L4-022": {
+  "kurz": "Leerkosten sind der Teil der Fixkosten, der auf ungenutzte Kapazität entfällt. Rechne zuerst den Beschäftigungsgrad: tatsächliche Menge geteilt durch geplante Menge. Damit bekommst du die Nutzkosten, und was von den Fixkosten übrig bleibt, sind die Leerkosten.",
+  "bild": "Ein Reisebus für 50 Gäste fährt mit weniger Passagieren. Der Anteil der Busmiete für die leeren Sitze ist der Leerkostenanteil.",
+  "merke": "Leerkosten = Fixkosten − (Istmenge / Planmenge) · Fixkosten."
+ },
+ "K2-L4-023": {
+  "kurz": "Nenne die drei Aufgaben: hinterher prüfen, ob wirtschaftlich gearbeitet wurde; erklären, warum Soll und Ist voneinander abweichen; vorab die Kosten der Leistungen planen. Danach grenzt du drei Kostenbegriffe nach ihrem Zeitbezug ab: Durchschnitt aus der Vergangenheit, letzte Periode und Zukunft.",
+  "bild": "Wie beim Haushaltsbuch: Plankosten sind das Budget für nächsten Monat, Istkosten die Ausgaben vom letzten Monat, Normalkosten der Durchschnitt des letzten Jahres.",
+  "merke": "Aufgaben: Wirtschaftlichkeitskontrolle, Abweichungsanalyse, Vorkalkulation; Normalkosten = Vergangenheitsdurchschnitt, Istkosten = aktuelle Periode, Plankosten = Zukunft."
+ },
+ "K2-L4-024": {
+  "kurz": "Die starre Plankostenrechnung legt die Plankosten einmal für eine geplante Auslastung fest, ohne fixe und variable Kosten zu trennen. Die flexible trennt diese Teile und sagt so für jede tatsächliche Auslastung, was die Kosten sein sollten. Erkläre außerdem die möglichen Kostenbasen und die Kritik an der starren Variante.",
+  "bild": "Ein starres Partybudget sagt „500 € für 50 Gäste“. Kommen 30, weißt du nicht, ob du sparsam warst. Ein flexibles sagt „200 € Saal plus 6 € pro Gast“ und passt sich an.",
+  "merke": "Starr: einmalige Planung, nur Vollkosten, keine Ursachenanalyse, Fixkosten proportionalisiert; flexibel: Sollkostenkurve, auf Voll- oder Teilkostenbasis."
+ },
+ "K2-L4-025": {
+  "kurz": "Erkläre die drei Abweichungen mit Formel: Gesamtabweichung (Ist gegen verrechnet), Verbrauchsabweichung (Ist gegen Soll) und Beschäftigungsabweichung (Soll gegen verrechnet). Dann begründe das Vorzeichen: Die Sollkosten starten bei den Fixkosten, die verrechneten Plankosten bei null. Beide treffen sich erst bei der Planmenge.",
+  "bild": "Zwei Läufer: Einer startet mit Vorsprung (Sollkosten, wegen der Fixkosten), läuft aber langsamer. Der andere startet bei null, läuft schneller (Vollkostensatz). Vor dem Treffpunkt liegt immer der erste vorn.",
+  "merke": "Gesamt- = Ist − verrechnet, Verbrauchs- = Ist − Soll, Beschäftigungsabweichung = Soll − verrechnet, und unterhalb der Planmenge liegen die Sollkosten über den verrechneten Plankosten."
+ },
+ "K2-L4-026": {
+  "kurz": "Die Grenzplankostenrechnung ist die Plankostenrechnung, die nur mit den variablen, also mengenabhängigen Kosten rechnet. Erkläre, wie der Satz gebildet wird, warum es keine Abweichung durch Auslastungsänderungen gibt, wofür die Ergebnisse genutzt werden (z. B. Preisuntergrenzen, Zusatzaufträge) und dass man ergänzend Nutz- und Leerkosten betrachten kann.",
+  "bild": "Ein Lieferdienst plant nur Sprit und Verpackung pro Lieferung. Damit kann er genau sehen, ob er sparsam fährt, und entscheiden, ob eine Rabattaktion lohnt. Die Miete fürs Lager betrachtet er gesondert.",
+  "merke": "Grenzplankostenrechnung: variabler Plankostenverrechnungssatz, keine Fixkostenproportionalisierung, Gesamtabweichung = Verbrauchsabweichung, liefert variable Plan-Stückkosten."
+ },
+ "K2-L4-027": {
+  "kurz": "Bilde zuerst drei Sätze pro Stunde: variable Plankosten durch Planstunden, fixe Plankosten durch Planstunden und die Summe aus beiden. Mit dem Gesamtsatz mal Iststunden bekommst du die verrechneten Plankosten; fixe Plankosten plus variabler Satz mal Iststunden ergeben die Sollkosten. Dann setzt du die drei Abweichungsformeln ein und machst die Probe.",
+  "bild": "Wie bei einer Kletterhalle: Miete und Personal sind fest, Kreide und Reinigung pro Stunde variabel. Weniger geöffnete Stunden als geplant verändern, was du an Kosten erwarten und verbuchen solltest.",
+  "merke": "Kontrolle: Verbrauchsabweichung + Beschäftigungsabweichung = Gesamtabweichung."
+ },
+ "K2-L4-028": {
+  "kurz": "Rechne aus den Planwerten den variablen und den fixen Satz pro Stück. Sollkosten sind fixe Plankosten plus variabler Satz mal Istmenge, verrechnete Plankosten der Gesamtsatz mal Istmenge, und die Differenz ist die Beschäftigungsabweichung. Vergleiche sie mit den Leerkosten, also dem Fixkostenanteil für ungenutzte Kapazität.",
+  "bild": "Ein Freizeitpark verteilt die Fixkosten über einen Satz pro Besucher. Kommen weniger als geplant, bleibt genau der Teil der Fixkosten „liegen“, der auf die fehlenden Besucher entfallen wäre.",
+  "merke": "Die Beschäftigungsabweichung entspricht den Leerkosten, also den nicht verrechneten Fixkosten bei Unterbeschäftigung."
+ },
+ "K2-L4-029": {
+  "kurz": "Hier wurde mehr produziert als geplant (Überbeschäftigung). Sollkosten sind fixe Plankosten plus variabler Satz mal Istmenge, die Verbrauchsabweichung Istkosten minus Sollkosten; überlege, ob mehr oder weniger verbraucht wurde als erwartet. Für die Beschäftigungsabweichung brauchst du zusätzlich den Gesamtsatz inklusive Fixkostenanteil mal Istmenge.",
+  "bild": "Ein Biergarten hat an einem heißen Sommer mehr Gäste als geplant. Über den Satz pro Gast wird mehr Miete „eingesammelt“, als die Miete tatsächlich kostet.",
+  "merke": "Bei Überbeschäftigung ist die Beschäftigungsabweichung negativ, weil mehr Fixkosten verrechnet werden als anfallen; eine positive Verbrauchsabweichung zeigt Mehrverbrauch."
+ },
+ "K2-L4-030": {
+  "kurz": "Der Beschäftigungsgrad ist Iststunden geteilt durch Planstunden; mal Fixkosten ergibt das die Nutzkosten, der Rest der Fixkosten sind Leerkosten, also der Anteil für ungenutzte Kapazität. Rechne das für beide Auslastungen und erkläre dann, warum die Annahme gleichmäßig auf die Planmenge verteilter Fixkosten kritisch ist.",
+  "bild": "Ein Coworking-Space mit fester Miete: Je mehr Plätze gebucht sind, desto mehr Miete ist „genutzt“. Die leeren Schreibtische stehen für die Leerkosten.",
+  "merke": "Nutz- und Leerkostenrechnung unterstellt eine gleichmäßige Verteilung der Fixkosten auf die Planmenge und trifft daher die Kritik an der Fixkostenproportionalisierung."
+ },
+ "K2-L4-031": {
+  "kurz": "Grenzplankostenrechnung: Nur variable Kosten zählen, variabler Satz mal Iststunden ergibt verrechnete Plankosten und variable Sollkosten zugleich, die Abweichung zu den variablen Istkosten ist reine Verbrauchsabweichung. Danach rechnest du die Vollkosten-Variante mit Gesamtsatz und allen Istkosten. Vergleiche, welche Abweichung in beiden gleich ist und welche nur bei Vollkosten auftaucht.",
+  "bild": "Zwei Köche prüfen ihr Budget: Der eine schaut nur auf die Zutaten pro Gericht, der andere rechnet auch die Küchenmiete ein. Verschwendung sehen beide gleich, aber nur der zweite meldet eine „Lücke“ wegen weniger Gästen.",
+  "merke": "Die Verbrauchsabweichung ist in beiden Verfahren gleich; nur die Vollkostenbasis weist zusätzlich eine Beschäftigungsabweichung aus."
+ },
+ "K2-L5-001": {
+  "kurz": "Allowable Costs, also die „vom Markt erlaubten Kosten“, sind das, was ein Produkt höchstens kosten darf, damit beim erzielbaren Preis noch der gewünschte Gewinn übrig bleibt. Rechne die Umsatzrendite, also den Gewinnanteil in Prozent vom Preis, in Euro um und ziehe sie vom Preis ab.",
+  "bild": "Ein Fahrradladen weiß: Für dieses E-Bike zahlen Kunden einen festen Preis, und davon will er einen bestimmten Prozentsatz als Gewinn behalten. Was übrig bleibt, ist sein Einkaufs- und Montagebudget.",
+  "merke": "Allowable Costs = erzielbarer Preis − Zielrendite (Prozentsatz · Preis)."
+ },
+ "K2-L5-002": {
+  "kurz": "Life Cycle Costing betrachtet die Kosten eines Produkts über sein ganzes Leben, von der Entwicklung bis zur Entsorgung. Erkläre, warum das nötig wurde: mehr Wettbewerb und Kundenansprüche durch Globalisierung und Technik, Innovationen als Pflicht und stark gestiegene Kosten für Forschung und Kundengewinnung, die eine Rechnung pro Jahr nicht abbildet.",
+  "bild": "Wer ein Auto kauft, schaut klugerweise nicht nur auf den Kaufpreis, sondern auch auf Sprit, Werkstatt und Wiederverkauf über zehn Jahre. Eine Jahresrechnung zeigt dieses Gesamtbild nicht.",
+  "merke": "Life Cycle Costing erfasst Kosten periodenübergreifend über die gesamte Lebensdauer, weil steigende F&E- und Kundenkosten das in der klassischen Periodenrechnung unsichtbar machen."
+ },
+ "K2-L5-003": {
+  "kurz": "Der Zielkostenindex vergleicht, wie viel ein Teil des Produkts dem Kunden wert ist (Nutzenanteil), mit dem Anteil der Kosten, den es verursacht (Kostenanteil): Nutzen geteilt durch Kosten. Überlege, was es bedeutet, wenn der Wert unter 1 liegt, also das Teil mehr kostet, als es dem Kunden bringt.",
+  "bild": "Ein Handy, bei dem die Verpackung 20 % der Kosten ausmacht, den Kunden aber nur 5 % wert ist: Da wird an einer Stelle zu viel Geld ausgegeben.",
+  "merke": "Zielkostenindex = Nutzenanteil / Kostenanteil; unter 1 zu aufwendig, über 1 eventuell zu einfach, genau 1 ideal."
+ },
+ "K2-L5-004": {
+  "kurz": "Rechne für jede Komponente den Zielkostenindex: Kundennutzen in Prozent geteilt durch Kostenanteil in Prozent. Prüfe dann, ob der Wert über oder unter 1 liegt. Über 1 heißt, das Teil bringt mehr Nutzen, als es kostet, unter 1 heißt das Gegenteil.",
+  "bild": "Beim Pizza-Belag: Wenn der Käse den Gästen viel wichtiger ist, als sein Kostenanteil zeigt, sparst du dort vielleicht zu sehr. Ist eine teure Deko kaum wichtig, gibst du dort zu viel aus.",
+  "merke": "Zielkostenindex = Nutzenanteil / Kostenanteil; unter 1 zu aufwendig, über 1 eventuell zu einfach, genau 1 ideal."
+ },
+ "K2-L5-005": {
+  "kurz": "Bilde für jede Komponente den Zielkostenindex: Nutzenanteil geteilt durch Kostenanteil. Achte darauf, dass die beiden Komponenten unterschiedlich ausfallen können. Ist der Nutzen größer als der Kostenanteil, liegt der Index über 1, ist er kleiner, darunter.",
+  "bild": "Bei einer Hochzeitsfeier: Das Essen ist den Gästen sehr wichtig, kostet aber vergleichsweise wenig. Die Eisskulptur ist kaum wichtig, kostet aber viel. Beide Posten sind unterschiedlich zu bewerten.",
+  "merke": "Zielkostenindex = Nutzenanteil / Kostenanteil; unter 1 zu aufwendig, über 1 eventuell zu einfach, genau 1 ideal."
+ },
+ "K2-L5-006": {
+  "kurz": "Allowable Costs sind die Kosten, die ein Produkt höchstens haben darf, damit beim Marktpreis der gewünschte Gewinn bleibt. Rechne die Umsatzrendite, also den Gewinn in Prozent vom Preis, in Euro um und ziehe sie vom Preis ab, nicht draufschlagen.",
+  "bild": "Ein Food-Truck weiß, dass seine Bowl am Markt einen bestimmten Preis bringt. Will er davon einen festen Anteil als Gewinn, darf die Bowl nur noch so viel kosten wie der Rest.",
+  "merke": "Allowable Costs = Preis · (1 − Umsatzrendite)."
+ },
+ "K2-L5-007": {
+  "kurz": "Gesucht ist die falsche Aussage. Unterscheide zwei Dinge: Wann werden die Kosten eines Produkts festgelegt (durch Entscheidungen in der Entwicklung) und wann fallen sie tatsächlich an, also wann wird das Geld ausgegeben? Überlege, in welcher Phase am meisten bezahlt wird.",
+  "bild": "Beim Hausbau legst du mit dem Bauplan fest, was das Haus kosten wird. Das meiste Geld fließt aber erst, wenn tatsächlich gebaut wird.",
+  "merke": "Kosten werden vor allem in der Entwicklung festgelegt, fallen aber vor allem in der Produktionsphase an."
+ },
+ "K2-L5-008": {
+  "kurz": "Target Costing, also Zielkostenrechnung, setzt in der Entwicklung an: Es legt fest, was ein Produkt höchstens kosten darf. Überlege, wo das am meisten bringt: dort, wo Entscheidungen in der Entwicklung über Jahre hinweg die Kosten bestimmen, also bei komplexen technischen Produkten und großen Stückzahlen.",
+  "bild": "Bei einem neuen Automodell entscheidet die Konstruktion, was jedes der Millionen Autos später kostet. Ein Fehler im Plan wird millionenfach teuer.",
+  "merke": "Target Costing lohnt sich dort, wo Entscheidungen in der Entwicklung die Kosten dauerhaft und vielfach bestimmen."
+ },
+ "K2-L5-009": {
+  "kurz": "Im ersten Schritt des Target Costing will man wissen, welche Eigenschaften dem Kunden wie wichtig sind und was er dafür zahlen würde. Dafür befragt man Kunden und Experten mit einem Verfahren, bei dem sie zwischen Produktvarianten abwägen; die übrigen Optionen stammen aus ganz anderen Bereichen der Kostenrechnung.",
+  "bild": "Wie bei einer Umfrage fürs neue Fitnessstudio: „Lieber Sauna und 40 € oder ohne Sauna und 30 €?“ Aus vielen solchen Abwägungen erkennst du, was den Kunden wirklich wichtig ist.",
+  "merke": "Schritt 1 des Target Costing: Kunden und Experten zu Eigenschaften und Preisbereitschaft befragen; Ergebnis ist eine Gewichtung der Produktfunktionen."
+ },
+ "K2-L5-010": {
+  "kurz": "Die Preis-Absatz-Funktion sagt, wie viele Stücke du bei einem Preis verkaufst, und Umsatz ist Preis mal Menge. Setze die Funktion für die Menge ein, dann hängt der Umsatz nur noch vom Preis ab. Den höchsten Umsatz findest du, indem du die erste Ableitung gleich null setzt.",
+  "bild": "Ein Konzertveranstalter merkt: Zu billig füllt die Halle, bringt aber wenig, zu teuer bleibt sie leer. Irgendwo dazwischen ist der Preis mit dem meisten Umsatz.",
+  "merke": "Umsatzmaximaler Preis: Umsatz = Preis · Menge(Preis), erste Ableitung nach dem Preis gleich null setzen."
+ },
+ "K2-L5-011": {
+  "kurz": "Allowable Costs sind die Kosten, die bei einem gegebenen Preis noch erlaubt sind, damit der Wunschgewinn bleibt. Rechne den Gewinnanteil, also die Umsatzrendite in Prozent, vom Preis aus und ziehe ihn vom Preis ab.",
+  "bild": "Ein Friseur weiß, dass ein Schnitt einen bestimmten Preis bringt. Er möchte einen festen Prozentsatz davon als Gewinn. Was übrig bleibt, darf er für Material und Arbeitszeit ausgeben.",
+  "merke": "Allowable Costs = Preis − Umsatzrendite · Preis."
+ },
+ "K2-L5-012": {
+  "kurz": "Drifting Costs sind die Kosten, die ein Produkt mit heutiger Technik und heutigen Verfahren voraussichtlich verursachen würde. Sie sind eine Schätzung je Komponente, also je Bauteil, und werden später mit den erlaubten Kosten (Allowable Costs) verglichen.",
+  "bild": "Du willst ein Gaming-PC bauen und rechnest mit heutigen Teilepreisen aus, was er kosten würde. Das ist dein „Drifting“-Wert, den du gegen dein Budget hältst.",
+  "merke": "Drifting Costs = was die Bauteile mit heutiger Technik voraussichtlich kosten würden; sie werden später gegen die Allowable Costs gehalten."
+ },
+ "K2-L5-013": {
+  "kurz": "Der Kostenanteil einer Komponente sagt, wie viel Prozent der geschätzten Gesamtkosten auf dieses Bauteil fallen. Teile die Drifting Costs, also die geschätzten Kosten der Komponente, durch die Summe aller Drifting Costs und mal 100.",
+  "bild": "Kostet ein Burger insgesamt einen bestimmten Betrag und davon entfällt ein Teil aufs Fleisch, ist der Fleischanteil dieser Teil geteilt durch den Gesamtbetrag.",
+  "merke": "Kostenanteil = Drifting Costs der Komponente / Summe aller Drifting Costs · 100."
+ },
+ "K2-L5-014": {
+  "kurz": "Die erlaubten Kosten (Allowable Costs) des ganzen Produkts werden nach dem Kundennutzen auf die Bauteile verteilt: Was dem Kunden wichtiger ist, bekommt mehr Budget. Nimm den Nutzenanteil der Komponente mal die gesamten Allowable Costs.",
+  "bild": "Ein Caterer hat ein festes Budget für ein Menü. Ist den Gästen der Hauptgang ein bestimmter Prozentsatz wichtig, bekommt er genau diesen Anteil vom Budget.",
+  "merke": "Allowable Costs der Komponente = Nutzenanteil · gesamte Allowable Costs."
+ },
+ "K2-L5-015": {
+  "kurz": "Der Zielkostenindex ist Nutzenanteil geteilt durch Kostenanteil; rechne ihn für die Sohle aus und prüfe, ob er über oder unter 1 liegt. Über 1 heißt, das Teil bringt dem Kunden mehr, als es kostet, und könnte eventuell aufgewertet werden, unter 1 heißt, es ist zu teuer für seinen Nutzen.",
+  "bild": "Wenn Kunden bei einem Rucksack die Polsterung sehr schätzen, sie aber relativ wenig kostet, lohnt es sich vielleicht, dort ein bisschen mehr Geld zu investieren.",
+  "merke": "Zielkostenindex = Nutzenanteil / Kostenanteil; unter 1 zu aufwendig, über 1 eventuell zu einfach, genau 1 ideal."
+ },
+ "K2-L5-016": {
+  "kurz": "Beim Target Costing gibt es drei Kostenbegriffe: Allowable Costs (was der Markt erlaubt), Drifting Costs (was es mit heutiger Technik kosten würde) und Target Costs. Überlege, welcher Begriff für Zwischenziele steht, mit denen man sich bei zu teuren Bauteilen Schritt für Schritt an die erlaubten Kosten heranarbeitet.",
+  "bild": "Wer abnehmen will, setzt sich nicht nur das Endgewicht als Ziel, sondern Monatsziele, die realistisch erreichbar sind und ihn Schritt für Schritt zum Ziel führen.",
+  "merke": "Target Costs sind Etappenziele für zu teure Komponenten, das Endziel bleiben die Allowable Costs."
+ },
+ "K2-L5-017": {
+  "kurz": "Gesucht ist die falsche Aussage. Target Costing hat Schwächen: Es setzt Mitarbeiter unter Kostendruck, Fehler in frühen Marktannahmen wirken stark nach, und es verteilt alle Kosten (Vollkostenansatz). Überlege außerdem, ob die Nutzengewichtung laufend aktualisiert wird oder nur zum Planungszeitpunkt gilt.",
+  "bild": "Eine Umfrage über Lieblingsfarben für ein neues Handy ist wie ein Foto: Sie zeigt den Geschmack an einem Tag. Ändert sich der Trend, bleibt das Foto trotzdem gleich.",
+  "merke": "Target Costing ist ein Vollkostenansatz und statisch, weil Nutzen- und Kostenaufteilung nur zum Planungszeitpunkt gelten."
+ },
+ "K2-L5-018": {
+  "kurz": "Beim Product Life Cycle Costing wird das Leben eines Produkts in drei große Abschnitte geteilt: die Zeit, bevor es auf den Markt kommt, die Zeit, in der es verkauft wird, und die Zeit danach mit Garantie, Service und Entsorgung. Achte darauf, dass die bekannten Marketing-Phasen wie Wachstum oder Reife etwas anderes sind.",
+  "bild": "Wie bei einem Haustier: Erst die Vorbereitung (Kauf, Ausstattung), dann die gemeinsame Zeit und am Ende noch die Kosten danach, die man oft vergisst.",
+  "merke": "Drei Lebensphasen: vor dem Markteintritt (Vorlauf), während des Verkaufs und nach dem Verkaufsende (Nachlauf mit Garantie und Entsorgung)."
+ },
+ "K2-L5-019": {
+  "kurz": "Die Faustregel beschreibt, wie sich frühe Ausgaben auf spätere Kosten auswirken. Überlege: Lohnt es sich, in Forschung und Produktdesign etwas mehr auszugeben, weil man dadurch später bei Produktion, Service und Reparatur viel sparen kann? Achte auf die Richtung der Aussage.",
+  "bild": "Wer beim Hausbau etwas mehr für gute Dämmung ausgibt, spart über Jahre ein Vielfaches an Heizkosten. Früh investieren, später sparen.",
+  "merke": "Faustregel „1 zu 10“: Geld, das früh in Entwicklung und Design fließt, kann später ein Vielfaches an Kosten sparen."
+ },
+ "K2-L5-020": {
+  "kurz": "Gesucht ist die falsche Aussage. Überlege, wie die klassische Kostenrechnung mit Kosten für Forschung und Entwicklung umgeht: Werden sie einem bestimmten Produkt zugeordnet oder als Gemeinkosten, also Kosten für alle zusammen, gebucht? Daraus folgt, ob für das Life Cycle Costing Zusatzarbeit nötig ist.",
+  "bild": "In einer WG landet der neue Staubsauger in der Gemeinschaftskasse. Willst du später wissen, was dein Zimmer über die Jahre gekostet hat, musst du extra nachrechnen.",
+  "merke": "Vorlaufkosten werden klassisch produktunabhängig als Gemeinkosten gebucht; Life Cycle Costing braucht daher Sonderrechnungen mit Zusatzbuchungen."
+ },
+ "K2-L5-021": {
+  "kurz": "Erkläre, warum Target Costing entstand: Die meisten Kosten eines Produkts werden schon in der Entwicklung festgelegt, auch wenn sie erst in der Produktion bezahlt werden, wer dann erst spart, kommt zu spät. Deshalb setzt man Kostenziele früh, ausgehend vom erzielbaren Marktpreis. Nenne auch die Branchen, in denen das besonders wichtig ist.",
+  "bild": "Beim Kochen für ein großes Catering bestimmt die Wahl des Rezepts fast alle Kosten. Wer erst beim Kochen merkt, dass das Budget nicht reicht, kann kaum noch etwas retten.",
+  "merke": "Kosten sind beim Markteintritt größtenteils festgelegt; daher setzt Target Costing marktorientierte Kostenziele schon in der Entwicklung."
+ },
+ "K2-L5-022": {
+  "kurz": "Gefragt sind die acht Schritte des Target Costing. Grob: Kunden fragen, was ihnen wichtig ist; den besten Preis bestimmen; davon den Wunschgewinn abziehen; einen Entwurf mit Bauteilen machen; die Bauteile mit heutiger Technik schätzen; das Budget nach Kundennutzen auf die Bauteile verteilen; Nutzen und Kosten je Bauteil vergleichen; das Ergebnis in einem Diagramm darstellen und handeln.",
+  "bild": "Wie beim Planen eines Urlaubs mit festem Budget: Wünsche sammeln, Budget festlegen, Sparrate abziehen, Reiseteile auflisten, Preise schätzen, Geld nach Wichtigkeit verteilen, vergleichen, nachjustieren.",
+  "merke": "Ablauf: Funktionsstruktur, Preis-Absatz-Funktion, Allowable Costs, Rohentwurf, Drifting Costs, Nutzengewichtung, Zielkostenindex, Zielkostendiagramm."
+ },
+ "K2-L5-023": {
+  "kurz": "Der Zielkostenindex vergleicht Nutzenanteil und Kostenanteil eines Bauteils. Im Zielkostendiagramm werden alle Bauteile als Punkte eingetragen, mit einer Ideallinie und einem Toleranzbereich drumherum. Erkläre, was mit Bauteilen passiert, die außerhalb dieses Bereichs liegen, je nachdem, ob ihr Index unter oder über 1 liegt.",
+  "bild": "Wie ein Zielkorridor auf der Autobahn-Spur: Wer innerhalb der Linien fährt, ist okay. Wer links rausdriftet (zu teuer), muss bremsen, wer rechts rausdriftet (zu einfach), darf etwas zulegen.",
+  "merke": "Index unter 1 außerhalb der Toleranz: Drifting Costs über Target Costs senken; Index über 1 außerhalb der Toleranz: Funktionsverbesserung prüfen."
+ },
+ "K2-L5-024": {
+  "kurz": "Erkläre das Ziel: alle Kosten eines Produkts über sein ganzes Leben erfassen und das Verhältnis von Kosten und Erlösen insgesamt optimieren. Nenne die drei Phasen, die Faustregel zu frühen Investitionen, die Verbindung zum Target Costing und wäge Vor- und Nachteile ab, etwa ganzheitlicher Blick gegen hohen Aufwand und unsichere Prognosen.",
+  "bild": "Bei einer Waschmaschine zählt nicht nur der Kaufpreis, sondern auch Strom, Reparaturen und Entsorgung. Eine teurere, robuste Maschine kann über die Jahre günstiger sein.",
+  "merke": "Life Cycle Costing: ganzheitliche, periodenübergreifende Sicht, Phasen Entstehung/Markt/Nachsorge, Faustregel 1:10; Nachteile Aufwand, fehlende Standardisierung, Prognoseunsicherheit, Abzinsung nötig."
+ },
+ "K2-L5-025": {
+  "kurz": "Setze die Preis-Absatz-Funktion in die Umsatzformel ein (Preis mal Menge, wobei die Menge vom Preis abhängt), leite nach dem Preis ab und setze die Ableitung gleich null. Den so gefundenen Preis setzt du in die Funktion ein, um die Menge zu erhalten. Ziehe dann vom Preis den Gewinnanteil ab, um die erlaubten Kosten zu bekommen.",
+  "bild": "Ein Freibad testet Eintrittspreise: Billiger lockt mehr Gäste, teurer bringt mehr pro Gast. Der Gipfel der Umsatzkurve ist der beste Preis, und davon geht noch die Gewinnmarge ab.",
+  "merke": "Umsatzmaximum über die erste Ableitung der Umsatzfunktion; Allowable Costs = Preis · (1 − Umsatzrendite)."
+ },
+ "K2-L5-026": {
+  "kurz": "Addiere alle Drifting Costs, also die geschätzten Kosten der Bauteile, und teile jede Komponente durch diese Summe, das ist ihr Kostenanteil. Dann teilst du den Nutzenanteil durch den Kostenanteil: Unter 1 ist das Teil zu teuer für seinen Nutzen, über 1 könnte es aufgewertet werden, genau 1 ist ideal.",
+  "bild": "Bei einem Fahrrad: Ist den Kunden der Rahmen wichtiger, als er kostet, könnte man dort aufwerten. Kostet die Schaltung mehr, als sie den Kunden wert ist, muss man dort sparen.",
+  "merke": "Zielkostenindex = Nutzenanteil / Kostenanteil; unter 1 zu aufwendig, über 1 eventuell zu einfach, genau 1 ideal."
+ },
+ "K2-L5-027": {
+  "kurz": "Allowable Costs sind Preis minus Gewinnanteil; die Summe der Drifting Costs, also der geschätzten Kosten, minus Allowable Costs ist die Zielkostenlücke. Für die eine Komponente verteilst du die Allowable Costs nach ihrem Nutzenanteil, vergleichst sie mit ihren Drifting Costs und bildest den Index aus Nutzenanteil und Kostenanteil.",
+  "bild": "Eine Band plant eine Tour mit festem Budget. Schätzen sie die Kosten höher als das Budget, gibt es eine Lücke. Für die Bühnentechnik schauen sie, wie viel Budget ihr nach Wichtigkeit zusteht.",
+  "merke": "Zielkostenlücke = Drifting Costs − Allowable Costs; Allowable Costs der Komponente = Nutzenanteil · gesamte Allowable Costs."
+ },
+ "K2-L5-028": {
+  "kurz": "Rechne jede Lebensphase einzeln: Entstehung (nur Ausgaben für Forschung und Markteinführung), Markt (Umsatz minus Kosten pro Jahr, mal Anzahl Jahre) und Nachsorge (Ersatzteilerlöse minus Garantie- und Entsorgungskosten). Addiere die drei Phasen zum Gesamterfolg. Erkläre dann, warum eine Rechnung pro Jahr das nicht zeigt und was bei langen Zeiträumen mit künftigen Zahlungen passieren muss.",
+  "bild": "Ein Food-Truck-Projekt: Erst Kauf und Umbau, dann einige Jahre Verkauf, am Ende Reparaturen und Verkauf von Ersatzteilen. Erst die Summe über alle Jahre zeigt, ob es sich gelohnt hat.",
+  "merke": "Lebenszykluserfolg = Summe der Phasenergebnisse (Entstehung, Markt, Nachsorge); bei langen Zeiträumen abzinsen."
+ }
+}

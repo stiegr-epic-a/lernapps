@@ -1,0 +1,702 @@
+{
+ "K1-L1-001": {
+  "kurz": "Gefragt ist, was Gläubiger wollen, also Leute oder Banken, die dem Unternehmen Geld leihen (Fremdkapital, also geliehenes Geld mit festem Rückzahlungstermin). Überlege, ob so jemand am Gewinn beteiligt sein will oder einfach sein Geld samt Zinsen zurück möchte.",
+  "bild": "Du leihst deinem Mitbewohner 200 € für die WG-Kasse: Dich interessiert nicht, ob er damit reich wird, sondern dass das Geld wie vereinbart zurückkommt.",
+  "merke": "Gläubiger wollen pünktliche, verzinste und vollständige Rückzahlung, Eigentümer wollen Rentabilität."
+ },
+ "K1-L1-002": {
+  "kurz": "Es geht darum, mit welchem Wert die Kosten- und Leistungsrechnung (KLR, also die interne Rechnung nur für das Management) Maschinen und andere Vermögensgegenstände ansetzt. Die KLR will sicherstellen, dass der Betrieb seine Anlagen später auch wieder ersetzen kann.",
+  "bild": "Die Pizzeria hat ihren Ofen vor zehn Jahren für 5.000 € gekauft, ein neuer kostet heute 8.000 €. Wer intern nur mit dem alten Kaufpreis rechnet, spart zu wenig für den Ersatz an.",
+  "merke": "KLR denkt an die Substanzerhaltung und rechnet mit dem Wert, den ein Ersatz heute kosten würde, die Finanzbuchhaltung mit dem Anschaffungswert."
+ },
+ "K1-L1-003": {
+  "kurz": "Du sollst zwei Listen nennen: die Gesetze, die das externe Rechnungswesen (die Buchführung für Außenstehende wie Finanzamt und Banken) regeln, und die drei großen wirtschaftlichen Oberziele jedes Unternehmens.",
+  "bild": "Denk an einen Fahrradladen: Für das Finanzamt gelten Handelsgesetz, Steuerordnung und einzelne Steuergesetze. Für den Inhaber zählt: Gewinn machen, immer zahlungsfähig bleiben und auch in zehn Jahren noch existieren.",
+  "merke": "Rechtsgrundlagen: Drittes Buch HGB, Abgabenordnung, Einzelsteuergesetze; Oberziele: Gewinn, Liquidität, Nachhaltigkeit."
+ },
+ "K1-L1-004": {
+  "kurz": "Gesucht ist die Definition des betrieblichen Rechnungswesens nach Däumler und Grabe. Sie beschreibt, was mit den Zahlen eines Betriebs passiert (sammeln, aufbereiten, auswerten, weitergeben), welche Daten gemeint sind und wofür man sie intern und extern nutzt.",
+  "bild": "Wie das Haushaltsbuch einer Familie: Du schreibst regelmäßig oder bei Bedarf Ausgaben und Mengen auf, wertest sie aus, planst damit dein Budget und zeigst sie notfalls der Bank für einen Kredit.",
+  "merke": "Rechnungswesen = systematisch erfassen, aufbereiten, auswerten, übermitteln von Mengen- und Wertgrößen, intern zur Planung, Steuerung, Kontrolle und extern zur Information und Beeinflussung."
+ },
+ "K1-L1-005": {
+  "kurz": "Es geht um die Rolle des Managements (der Unternehmensführung) und um die großen Grundsatzfragen, die es entscheiden muss. Das Managementsystem lenkt die Wertschöpfung, also das Herstellen und Verkaufen von Leistungen, in Richtung der Unternehmensziele.",
+  "bild": "Die Chefin einer Bäckerei plant, steuert und kontrolliert den Betrieb. Dabei entscheidet sie Grundsatzfragen: Welche Brote verkaufen wir? Wo eröffnen wir die Filiale? Als GmbH oder Einzelunternehmen?",
+  "merke": "Management plant, steuert und kontrolliert den Wertschöpfungsprozess im Hinblick auf die Unternehmensziele."
+ },
+ "K1-L1-006": {
+  "kurz": "Achtung, hier ist das Ziel gesucht, das nicht dazugehört. Die drei übergeordneten ökonomischen Ziele, also die großen wirtschaftlichen Oberziele, kennst du aus dem Kursbuch; prüfe, welche Option eher ein Vorgang bei Investitionen ist als ein Ziel.",
+  "bild": "Ein Handyladen will Geld verdienen, jederzeit seine Rechnungen bezahlen können und auch künftig am Markt bestehen. Dass beim Verkauf eines alten Geräts Geld zurückfließt, ist ein Ablauf, aber kein Ziel.",
+  "merke": "Die drei Oberziele sind Gewinn, Liquidität und Nachhaltigkeit."
+ },
+ "K1-L1-007": {
+  "kurz": "Gefragt ist, woraus der Jahresabschluss besteht, also der Abschlussbericht, den das Unternehmen nach Handels- und Steuerrecht einmal im Jahr erstellen muss. Interne Rechnungen wie Kalkulationen gehören nicht dazu.",
+  "bild": "Wie ein Jahreszeugnis für den Betrieb: Eine Seite zeigt, was am Stichtag da ist und wem es gehört, die andere zeigt, was im Jahr verdient und verbraucht wurde.",
+  "merke": "Kernstücke des Jahresabschlusses sind Bilanz (Vermögen und Kapital am Stichtag) und GuV (Erträge und Aufwendungen des Jahres)."
+ },
+ "K1-L1-008": {
+  "kurz": "Du sollst die Aufgaben des externen Rechnungswesens (Buchhaltung für Außenstehende) erklären, also Dokumentation und Rechenschaft, zwei weitere nennen und zwei Funktionen der Kosten- und Leistungsrechnung (interne Rechnung fürs Management) angeben.",
+  "bild": "Ein Verein führt ein lückenloses Kassenbuch mit Belegen (Dokumentation), legt einmal im Jahr der Mitgliederversammlung Rechenschaft ab und liefert dem Finanzamt die Grundlage für Steuern und Abgaben.",
+  "merke": "Extern: Dokumentation, Rechenschaft, Steuer- und Abgabenbemessung; KLR: Information, Kontrolle, Planung bzw. Steuerung, Dokumentation."
+ },
+ "K1-L1-009": {
+  "kurz": "Es geht darum, welche Aussage zur Definition des Rechnungswesens nach Däumler und Grabe stimmt. Achte auf übertriebene Wörter wie „ausschließlich“: Laut Definition werden Mengen und Werte erfasst, regelmäßig und auch fallweise, und die Daten dienen innen wie außen.",
+  "bild": "Ein Bäcker zählt Brötchen (Menge) und Euro (Wert), macht monatliche und spontane Auswertungen und nutzt sie selbst zur Planung wie auch für Bank und Finanzamt.",
+  "merke": "Die Definition hat vier Bausteine: erfassen bis übermitteln, Mengen- und Wertgrößen, regelmäßig und/oder fallweise, Nutzung nach innen und nach außen."
+ },
+ "K1-L1-010": {
+  "kurz": "Gefragt ist, was Liquidität bedeutet, also die Fähigkeit, jederzeit fällige Rechnungen bezahlen zu können. Überlege, wie dringend dieses Ziel ist und was zu den liquiden Mitteln zählt (nur Bargeld und Kontoguthaben, nicht Vorräte).",
+  "bild": "Ein Café kann auf dem Papier Gewinn machen: Wenn am Monatsende das Geld für die Miete fehlt, ist trotzdem sofort Schluss. Erst zahlungsfähig bleiben, dann über Gewinn nachdenken.",
+  "merke": "Liquidität hat kurzfristig Vorrang vor Erfolgserwägungen, weil Zahlungsunfähigkeit das sofortige Aus bedeutet."
+ },
+ "K1-L1-011": {
+  "kurz": "Es geht um den Unterschied zwischen strategischen Entscheidungen (die großen Weichenstellungen wie Märkte, Produkte, Standort) und operativen Entscheidungen (das Tagesgeschäft). Eine der Fragen passt zur Richtungswahl, die andere zur sauberen Ausführung.",
+  "bild": "Beim Radiosender: Ob du überhaupt Jazz oder Pop spielst, ist Strategie. Ob die Moderation pünktlich und fehlerfrei läuft, ist operatives Geschäft.",
+  "merke": "Strategie fragt nach dem Was (die Richtung wählen), operatives Tagesgeschäft nach dem Wie (sauber ausführen)."
+ },
+ "K1-L1-012": {
+  "kurz": "Gesucht ist ein interner Adressat, also jemand innerhalb des Unternehmens, für den die Zahlen aufbereitet werden. Aus Sicht des Managements sind alle anderen (Eigentümer, Gläubiger, Staat, Mitarbeiter) externe Adressaten.",
+  "bild": "In der WG gibt es die Kasse: Der Kassenwart, der damit selbst entscheidet, ist intern. Vermieter, Stromanbieter und Finanzamt schauen nur von außen drauf.",
+  "merke": "Interner Adressat ist das Management selbst, alle anderen sind externe Adressaten."
+ },
+ "K1-L1-013": {
+  "kurz": "Es geht darum, was Eigentümer wollen, also Gesellschafter oder Aktionäre, die Eigenkapital (eigenes Geld ohne festen Rückzahlungstermin) ins Unternehmen stecken. Unterscheide sie von Gläubigern, die nur ihr geliehenes Geld zurückhaben möchten.",
+  "bild": "Wer sich mit 10.000 € an einem Foodtruck beteiligt, will, dass sich das Geld langfristig gut verzinst, also möglichst viel Gewinn im Verhältnis zum Einsatz abwirft.",
+  "merke": "Eigentümer interessiert die Rentabilität, also die langfristige Verzinsung ihres eingesetzten Kapitals."
+ },
+ "K1-L1-014": {
+  "kurz": "Gefragt ist, wie das Handelsrecht (HGB) den Erfolg eines Jahres misst. Extern werden Erträge (Wertzuwachs) und Aufwendungen (Wertverzehr) gegenübergestellt; intern dagegen Leistungen und Kosten.",
+  "bild": "Wie das Jahresergebnis im Sportverein: Alle Einnahmequellen des Jahres minus alle Verbräuche ergeben den Überschuss oder das Minus, das in der Mitgliederversammlung vorgestellt wird.",
+  "merke": "Extern: Jahresüberschuss bzw. -fehlbetrag = Erträge − Aufwendungen; intern: Betriebsergebnis = Leistungen − Kosten."
+ },
+ "K1-L1-015": {
+  "kurz": "Achtung, gesucht ist die falsche Aussage zum internen Rechnungswesen (die Rechnung nur für das Management). Frag dich bei jeder Option: Gibt es dafür Gesetze, oder kann der Betrieb das frei gestalten?",
+  "bild": "Das interne Rechnungswesen ist wie das Geheimrezept einer Pizzeria: Kein Gesetz schreibt vor, wie du es aufschreibst, du nutzt es, so oft du willst, und zeigst es niemandem.",
+  "merke": "Das interne Rechnungswesen ist an keine gesetzlichen Vorschriften gebunden, die Periode wird nach Bedarf gewählt."
+ },
+ "K1-L1-016": {
+  "kurz": "Es geht um Kapitalerhaltung, also die Frage, was „Erhalten“ des Kapitals heißt: gleich viele Euro (nominal) oder die gleiche Leistungsfähigkeit, also die Fähigkeit, Maschinen auch zu höheren Preisen wieder ersetzen zu können (substanziell). Ordne zu, welcher Rechnungskreis welches Prinzip nutzt.",
+  "bild": "Hast du 1.000 € fürs Fahrrad gespart und das gleiche Rad kostet nun 1.200 €, ist nominal alles erhalten, substanziell aber nicht: Du kannst es dir nicht mehr leisten.",
+  "merke": "Extern gilt nominale Kapitalerhaltung („Euro bleibt Euro“), die KLR folgt der substanziellen Kapitalerhaltung."
+ },
+ "K1-L1-017": {
+  "kurz": "Achtung, gesucht ist die Funktion, die nicht zur Kosten- und Leistungsrechnung (interne Rechnung fürs Management) gehört. Überlege, welche Aufgabe eher das externe Rechnungswesen für Finanzamt und Behörden erfüllt.",
+  "bild": "Die KLR ist wie das Navi im Auto des Chefs: informiert, kontrolliert, hilft beim Steuern und hält fest. Den Steuerbescheid berechnet das Finanzamt aber nach der offiziellen Buchhaltung.",
+  "merke": "KLR-Funktionen: Information, Kontrolle, Planung bzw. Steuerung, Dokumentation; die Steuerbemessung gehört zum externen Rechnungswesen."
+ },
+ "K1-L1-018": {
+  "kurz": "Gefragt ist, was „pagatorisch“ heißt, ein Fachwort aus dem Lateinischen für „auf Zahlungen beruhend“. Das Gegenstück ist „kalkulatorisch“, also intern angesetzte Werte, die tatsächliche Wertveränderungen abbilden.",
+  "bild": "Pagatorisch ist wie dein Kontoauszug: Da steht nur, was wirklich bezahlt wurde. Was dein Auto heute tatsächlich noch wert ist, steht dort nicht.",
+  "merke": "Pagatorisch = auf realen Zahlungsströmen beruhend; kalkulatorisch = an tatsächlichen Wertveränderungen orientiert."
+ },
+ "K1-L1-019": {
+  "kurz": "Du sollst zwei Oberziele erklären: Liquidität, also jederzeit zahlungsfähig zu sein, und Nachhaltigkeit, also die Voraussetzungen für künftigen Erfolg zu schaffen, inklusive ökologischer und sozialer Ziele.",
+  "bild": "Ein Fahrradladen muss jeden Monat genug Geld auf dem Konto für Miete und Lieferanten haben (Liquidität) und gleichzeitig auf E-Bikes und Reparaturservice setzen, damit er auch in zehn Jahren noch gefragt ist (Nachhaltigkeit).",
+  "merke": "Liquidität sichert das Überleben heute und hat Vorrang vor Erfolg, Nachhaltigkeit sichert den Erfolg von morgen."
+ },
+ "K1-L1-020": {
+  "kurz": "Du sollst externes Rechnungswesen (Finanzbuchhaltung für Außenstehende) und Kosten- und Leistungsrechnung (interne Betriebsbuchhaltung) an vier Merkmalen vergleichen: rechtliche Grundlage, Bewertungsprinzip, Rechnungszeitraum und Erfolgsbegriff.",
+  "bild": "Extern ist wie die offizielle Steuererklärung: feste Regeln, ein Jahr, offizielle Werte. Intern ist wie dein privates Budget-Tool: eigene Regeln, so oft du willst, mit realistischen heutigen Preisen.",
+  "merke": "Extern: Gesetz, nominal mit Anschaffungswert, Geschäftsjahr, Ertrag − Aufwand; intern: keine Vorgaben, substanziell mit Wiederbeschaffungswert, nach Bedarf, Leistungen − Kosten."
+ },
+ "K1-L1-021": {
+  "kurz": "Du sollst die vier Funktionen der Kosten- und Leistungsrechnung erklären und begründen, warum Unternehmen nach außen nur das gesetzliche Minimum preisgeben. Denk daran, wer alles mitliest, auch die Konkurrenz.",
+  "bild": "Eine Bäckerei schaut wöchentlich auf ihre Zahlen, prüft, welche Filiale sich lohnt, plant Preise und belegt Herstellungskosten. Ihre Kalkulation hängt sie aber nicht ins Schaufenster, sonst unterbietet sie der Nachbar.",
+  "merke": "KLR: Information, Kontrolle, Planung bzw. Steuerung, Dokumentation; nach außen nur das Vorgeschriebene, weil auch Wettbewerber zu den Adressaten zählen."
+ },
+ "K1-L2-001": {
+  "kurz": "Du sortierst Aufwendungen (Wertverzehr laut Buchhaltung) in zwei Töpfe: Zweckaufwand, also normaler, betriebstypischer Aufwand der laufenden Periode, und neutraler Aufwand, also betriebsfremd, außergewöhnlich oder einem anderen Jahr zugehörig. Prüfe jede Position mit drei Fragen: typisch für Elektrogeräte-Herstellung? regelmäßig? dieses Jahr?",
+  "bild": "In der Pizzeria sind Mehl, Löhne und Ofenwartung Alltag. Eine Spende an den Fußballverein, ein unversicherter Brand oder eine Steuernachzahlung fürs Vorjahr haben mit dem Pizzabacken dieses Jahres nichts zu tun.",
+  "merke": "Zweckaufwand ist betriebsbedingt, ordentlich und periodengerecht; fehlt eines davon, ist er neutral."
+ },
+ "K1-L2-002": {
+  "kurz": "Gefragt ist, welches Begriffspaar zur untersten Ebene, den liquiden Mitteln gehört, also Bargeld und sofort verfügbares Kontoguthaben. Hier zählt nur, ob tatsächlich Geld in die Kasse kommt oder sie verlässt.",
+  "bild": "Stell dir dein Portemonnaie plus Girokonto vor: Nur wenn wirklich Scheine oder Überweisungen rein- oder rausgehen, ändert sich etwas. Eine offene Rechnung ändert daran noch nichts.",
+  "merke": "Ebene 1 Zahlungsmittel: Einzahlung/Auszahlung; Ebene 2 Geldvermögen: Einnahme/Ausgabe; Ebene 3: Ertrag/Aufwand; Ebene 4: Leistung/Kosten."
+ },
+ "K1-L2-003": {
+  "kurz": "Gesucht ist die richtige Formel für die lineare Gesamtkostenfunktion. Sie setzt sich aus einem festen Sockel (Fixkosten, die immer anfallen) und einem Teil zusammen, der mit jeder produzierten Einheit wächst (variable Kosten je Stück mal Menge).",
+  "bild": "Ein Handyvertrag mit Grundgebühr plus Preis pro Gigabyte: Die Grundgebühr zahlst du immer, dazu kommt der Preis je Gigabyte mal deinen Verbrauch.",
+  "merke": "Gesamtkosten = Fixkosten (großes K) + variable Stückkosten (kleines k) mal Menge."
+ },
+ "K1-L2-004": {
+  "kurz": "Es geht darum, ob der Kauf eines Firmenwagens auf Rechnung schon Aufwand (Wertverzehr in der Buchhaltung) oder Kosten (betrieblicher Werteverzehr) ist. Überlege: Ist beim Kauf schon etwas verbraucht, oder wurde nur Geld gegen ein Auto getauscht, das in der Bilanz steht?",
+  "bild": "Kaufst du ein Lastenrad für deinen Lieferdienst, bist du nicht ärmer, du hast nur ein Rad statt Geld. Verbraucht wird es erst Jahr für Jahr durch Nutzung, das ist die Abschreibung.",
+  "merke": "Der Kauf eines Anlageguts ist eine Ausgabe; Aufwand und Kosten entstehen erst durch die Abschreibungen."
+ },
+ "K1-L2-005": {
+  "kurz": "Du sollst für acht Fälle je ein Beispiel finden, bei denen zwei Begriffe zusammenfallen oder auseinanderfallen. Einzahlung heißt, Geld kommt in die Kasse; Einnahme heißt, das Geldvermögen inklusive Forderungen steigt; Ertrag ist Wertzuwachs; Leistung ist Ertrag aus dem typischen Betriebszweck.",
+  "bild": "Im Fahrradladen: Der Inhaber legt privat Bargeld ein (Geld kommt, aber kein Verkauf). Ein Rad wird auf Rechnung verkauft (Forderung, aber noch kein Bargeld). Dividenden aus Aktien sind Ertrag, aber kein Fahrradgeschäft.",
+  "merke": "Jede Ebene misst etwas anderes: Kasse, Geldvermögen, Reinvermögen, Betriebsvermögen; so findest du für jedes Paar ein Beispiel."
+ },
+ "K1-L2-006": {
+  "kurz": "Gefragt ist die Formel für das Geldvermögen, also das, was dir finanziell gehört, wenn du kurzfristige Ansprüche und Schulden mit einrechnest. Zum Bargeld kommt dazu, was andere dir bald zahlen müssen, und weg kommt, was du bald zahlen musst.",
+  "bild": "In der WG: Du hast 100 € in bar, ein Mitbewohner schuldet dir 30 €, du schuldest der WG-Kasse 20 €. Dein Geldvermögen sind dann 110 €.",
+  "merke": "Geldvermögen = Zahlungsmittel + kurzfristige Forderungen − kurzfristige Verbindlichkeiten."
+ },
+ "K1-L2-007": {
+  "kurz": "Es geht um Ebene 2 des Rechnungswesens, das Geldvermögen, also Zahlungsmittel plus kurzfristige Forderungen minus kurzfristige Schulden. Welches Begriffspaar beschreibt, ob dieses Geldvermögen steigt oder sinkt?",
+  "bild": "Verkaufst du deine alte Konsole an einen Freund, der nächste Woche zahlt, ist noch kein Geld da, aber du bist schon „reicher“: Dein Geldvermögen ist gestiegen.",
+  "merke": "Einzahlung/Auszahlung betreffen die Kasse, Einnahme/Ausgabe das Geldvermögen."
+ },
+ "K1-L2-008": {
+  "kurz": "Ein Unternehmen bezahlt eine schon bestehende Lieferantenschuld per Überweisung. Prüfe zwei Ebenen getrennt: Ändert sich das Kontoguthaben (Zahlungsmittel)? Ändert sich das Geldvermögen, wenn gleichzeitig die Schuld in gleicher Höhe verschwindet?",
+  "bild": "Du zahlst deinem Kumpel die 50 € zurück, die du ihm schuldest: Dein Portemonnaie ist leichter, aber unterm Strich bist du nicht ärmer, denn die Schuld ist weg.",
+  "merke": "Tilgung einer Verbindlichkeit senkt die Zahlungsmittel, lässt das Geldvermögen aber unverändert."
+ },
+ "K1-L2-009": {
+  "kurz": "Waren werden auf Ziel gekauft, also jetzt geliefert und erst in 30 Tagen bezahlt. Prüfe getrennt: Fließt heute schon Geld vom Konto ab? Und steigt die Schuld, sodass das Geldvermögen (Zahlungsmittel plus Forderungen minus Schulden) sinkt?",
+  "bild": "Du bestellst Pizza auf Rechnung: Heute ist dein Konto unverändert, aber du schuldest dem Lieferdienst schon Geld, bist also unterm Strich ärmer.",
+  "merke": "Zielkauf: Verbindlichkeiten steigen, Geldvermögen sinkt, Zahlungsmittel bleiben gleich."
+ },
+ "K1-L2-010": {
+  "kurz": "Ein Fahrzeug für 50.000,00 € wird per Überweisung gekauft. Prüfe die Ebenen: Geld fließt ab und das Geldvermögen sinkt. Aber ist schon Wert verbraucht (Aufwand), wenn das Auto als Vermögen in der Bilanz steht?",
+  "bild": "Kaufst du einen Pizzaofen, tauschst du Geld gegen einen Ofen, dein Vermögen ist nur umgeschichtet. Erst die jährliche Abnutzung, die Abschreibung, ist echter Wertverzehr.",
+  "merke": "Anlagenkauf = Ausgabe ohne Aufwand; Aufwand entsteht erst über die planmäßigen Abschreibungen."
+ },
+ "K1-L2-011": {
+  "kurz": "Rohstoffe, die schon im Vorjahr gekauft und bezahlt wurden, werden jetzt verbraucht. Frag dich: Sinkt in dieser Periode das Geldvermögen? Und wird in dieser Periode Wert verzehrt (Aufwand)?",
+  "bild": "Du hast im Herbst Holz für den Kamin gekauft und bezahlt. Verfeuerst du es im Winter, gibst du jetzt kein Geld aus, verbrauchst aber einen Wert.",
+  "merke": "Verbrauch früher bezahlter Vorräte ist Aufwand der aktuellen Periode ohne Ausgabe."
+ },
+ "K1-L2-012": {
+  "kurz": "Gesucht ist die Definition von Kosten in der Kosten- und Leistungsrechnung. Kosten sind nicht einfach Geldabflüsse, sondern der in Euro bewertete Verbrauch von Produktionsfaktoren (Material, Arbeit, Maschinen) für den eigentlichen Betriebszweck.",
+  "bild": "In der Bäckerei sind Kosten das Mehl, die Arbeitsstunden und die Abnutzung des Ofens, die für die Brötchen draufgehen, egal, wann das Mehl bezahlt wurde.",
+  "merke": "Kosten messen den in Euro bewerteten Werteverzehr für den Betriebszweck, nicht den Geldabfluss."
+ },
+ "K1-L2-013": {
+  "kurz": "Achtung, gesucht ist das Kriterium, das nicht dazugehört. Aufwendungen werden zu Kosten, wenn sie drei Tests bestehen: Haben sie mit dem Betriebszweck zu tun, fallen sie regelmäßig an, gehören sie in die aktuelle Periode? Was das Handelsrecht erlaubt, ist für die interne Rechnung egal.",
+  "bild": "Ein Fahrradladen fragt bei jeder Ausgabe: Ist das Fahrradgeschäft? Kommt das normal vor? Gehört es zu diesem Monat?",
+  "merke": "Abgrenzungskriterien: betriebsbedingt, ordentlich, periodengerecht."
+ },
+ "K1-L2-014": {
+  "kurz": "Eine Gewerbesteuer wird für ein früheres Jahr nachgezahlt. Prüfe das Kriterium „periodengerecht“: Gehört dieser Aufwand zur jetzigen Rechnungsperiode? Wenn nicht, ist er neutral, also kein Teil der Kosten.",
+  "bild": "Flattert im März eine Nachforderung für die Nebenkosten des Vorjahres ins Haus, gehört sie nicht zu deinem aktuellen Monatsbudget, sie betrifft eine alte Periode.",
+  "merke": "Periodenfremde Aufwendungen sind neutral und gehen nicht in die KLR ein."
+ },
+ "K1-L2-015": {
+  "kurz": "Es geht um kalkulatorische Zinsen auf das Eigenkapital, also gedachte Zinsen für das eigene Geld, das im Betrieb steckt. In der GuV, der offiziellen Erfolgsrechnung, taucht dafür gar nichts auf; überlege, welche Kostenart genau das beschreibt.",
+  "bild": "Steckt die Inhaberin eines Cafés 50.000 € Erspartes hinein, entgehen ihr die Zinsen, die sie sonst bei der Bank bekäme. Dieser entgangene Vorteil wird intern als Kosten angesetzt.",
+  "merke": "Grundkosten = Aufwand unverändert, Anderskosten = Aufwand in anderer Höhe, Zusatzkosten = Kosten ganz ohne Aufwand."
+ },
+ "K1-L2-016": {
+  "kurz": "Gesucht ist ein Beispiel für Anderskosten, also Kosten, denen zwar ein Aufwand gegenübersteht, die intern aber mit einem anderen Betrag angesetzt werden. Zusatzkosten haben dagegen gar keinen Aufwand als Gegenstück.",
+  "bild": "Die Buchhaltung schreibt den Lieferwagen vom alten Kaufpreis ab. Intern rechnest du lieber mit dem Preis, den ein neuer heute kostet: gleicher Sachverhalt, anderer Betrag.",
+  "merke": "Anderskosten = gleicher Aufwand, anderer Wertansatz; Zusatzkosten = kein Aufwand, z. B. Unternehmerlohn, kalkulatorische Miete."
+ },
+ "K1-L2-017": {
+  "kurz": "Es geht um die Teilkostenrechnung. Sie teilt Kosten in fixe (fallen immer an) und variable (wachsen mit der Menge) und verteilt nur einen Teil davon auf die Produkte. Überlege, welcher Teil sich einem Produkt wirklich zurechnen lässt.",
+  "bild": "Beim Foodtruck hängen Brötchen und Würstchen direkt am einzelnen Hotdog, die Standgebühr dagegen nicht. Die Teilkostenrechnung rechnet dem Hotdog nur das Erste zu und schaut, was zur Deckung der Standgebühr übrig bleibt.",
+  "merke": "Vollkostenrechnung verteilt alle Kosten, Teilkostenrechnung nur die variablen Kosten."
+ },
+ "K1-L2-018": {
+  "kurz": "Gefragt ist, was fixe Kosten auszeichnet, also Kosten, die sich bei schwankender Produktionsmenge nicht ändern. Überlege, was passiert, wenn der Betrieb eine Woche stillsteht.",
+  "bild": "Dein Fitnessstudio-Beitrag ist fix: Du zahlst ihn auch, wenn du den ganzen Monat nicht hingehst. Variabel wären etwa die Getränke, die du dort kaufst.",
+  "merke": "Fixe Kosten fallen auch bei Stillstand an (Miete, Gehälter), variable Kosten sind dann null."
+ },
+ "K1-L2-019": {
+  "kurz": "Berechne die Gesamtkosten aus einem festen Monatsblock (Fixkosten) und den variablen Kosten, die je Stück anfallen. Multipliziere die variablen Stückkosten mit der Menge und addiere die Fixkosten.",
+  "bild": "Wie beim Handyvertrag: Grundgebühr plus Preis je Einheit mal Verbrauch ergibt deine Monatsrechnung.",
+  "merke": "K = Kf + kv · x."
+ },
+ "K1-L2-020": {
+  "kurz": "Es geht um Normalkosten. Unterscheide drei Zeitbezüge: Istkosten sind tatsächlich angefallen, Plankosten sind für die Zukunft geschätzt, Normalkosten sind ein Durchschnitt aus mehreren vergangenen Perioden.",
+  "bild": "Eine Eisdiele plant nicht mit dem Rekordsommer oder dem verregneten Juli, sondern mit dem Durchschnitt der letzten Jahre. So gleichen sich Ausreißer aus.",
+  "merke": "Istkosten = Vergangenheit tatsächlich, Normalkosten = Durchschnitt vergangener Ist-Werte, Plankosten = Zukunft."
+ },
+ "K1-L2-021": {
+  "kurz": "Achtung, gesucht ist das Konzept, das nicht zu den neueren Kostenrechnungskonzepten gehört. Neuere Ansätze tragen oft englische Namen; die klassischen Systeme werden dagegen nach Zeitbezug eingeteilt (Ist, Normal, Plan).",
+  "bild": "Wie beim Kochen: Die klassischen Grundrezepte (Ist, Normal, Plan) kennt jede Küche, die neueren Trendgerichte heißen Prozesse, Zielpreis und Lebenszyklus.",
+  "merke": "Neuere Konzepte: Prozesskosten-, Zielkosten- und Lebenszykluskostenrechnung."
+ },
+ "K1-L2-022": {
+  "kurz": "Du sollst die drei Tests erklären, mit denen aus Aufwand (Wertverzehr laut Buchhaltung) Kosten werden, und sagen, wie Aufwand heißt, der durchfällt. Die Tests fragen nach Betriebsbezug, Regelmäßigkeit und richtiger Periode.",
+  "bild": "Ein Taxiunternehmen: Sprit und Fahrerlöhne sind betriebstypisch, regelmäßig und gehören in diesen Monat. Eine Spende, ein Hagelschaden oder eine Steuernachzahlung fürs Vorjahr fallen durch.",
+  "merke": "Betriebsbedingt, ordentlich, periodengerecht: erfüllt ist Zweckaufwand, nicht erfüllt ist neutraler Aufwand."
+ },
+ "K1-L2-023": {
+  "kurz": "Du sollst vier Begriffe unterscheiden und je ein Beispiel geben. Entscheidend ist, wie die interne Rechnung zur Buchhaltung steht: gleicher Betrag, anderer Betrag oder gar kein Gegenstück in der Buchhaltung.",
+  "bild": "Im Handwerksbetrieb: Material wird eins zu eins übernommen. Die Abschreibung rechnet man intern mit dem heutigen Neupreis. Der Lohn, den sich der Meister selbst nicht zahlt, wird intern trotzdem angesetzt.",
+  "merke": "Grundkosten = aufwandsgleich, Anderskosten = andere Höhe, Zusatzkosten bzw. Zusatzleistungen = ohne Aufwand bzw. Ertrag; Anders- plus Zusatzkosten = kalkulatorische Kosten."
+ },
+ "K1-L2-024": {
+  "kurz": "Du sollst die vier Ebenen des Rechnungswesens erklären, jeweils mit Bestand, Begriffspaar und Ziel. Die Ebenen werden von unten nach oben immer umfassender: von der reinen Kasse bis zum betrieblichen Ergebnis.",
+  "bild": "Wie die Schichten einer Torte: unten das Bargeld, darüber das Geldvermögen mit Forderungen und Schulden, dann das gesamte Reinvermögen, oben das Betriebsvermögen mit dem betrieblichen Ergebnis.",
+  "merke": "Zahlungsmittel: Ein-/Auszahlung; Geldvermögen: Einnahme/Ausgabe; Reinvermögen: Ertrag/Aufwand; Betriebsvermögen: Leistung/Kosten."
+ },
+ "K1-L2-025": {
+  "kurz": "Du sollst die Systeme der Kosten- und Leistungsrechnung ordnen: nach Umfang (alle Kosten oder nur ein Teil), nach Zeitbezug (Vergangenheit, Durchschnitt, Zukunft) und drei neuere Konzepte nennen.",
+  "bild": "Wie beim Wetter: Istkosten sind das gestrige Wetter, Normalkosten das langjährige Mittel, Plankosten die Vorhersage. Voll- oder Teilkosten entscheiden, ob du die ganze Rechnung oder nur einen Teil aufs Produkt verteilst.",
+  "merke": "Umfang: Voll- und Teilkostenrechnung; Zeit: Ist-, Normal-, Plankostenrechnung; neu: Prozess-, Ziel-, Lebenszykluskostenrechnung."
+ },
+ "K1-L2-026": {
+  "kurz": "Du stellst die Gesamtkostenfunktion auf (Fixkosten plus variable Kosten je Kiste mal Menge), teilst die Gesamtkosten durch die Menge, um die Stückkosten zu bekommen, und überlegst, was eine zusätzliche Kiste kostet. Grenzkosten sind die Mehrkosten genau einer weiteren Einheit.",
+  "bild": "Die Miete einer Lagerhalle wird bei mehr Kisten auf mehr Schultern verteilt, so wie eine Pizza für die WG billiger pro Kopf wird, je mehr Leute mitessen.",
+  "merke": "Bei linearen Kosten sind Grenzkosten gleich den variablen Stückkosten, Stückkosten sinken durch Fixkostendegression."
+ },
+ "K1-L2-027": {
+  "kurz": "Berechne zuerst das Geldvermögen (Kasse plus kurzfristige Forderungen minus kurzfristige Schulden). Prüfe dann bei jedem Vorfall getrennt, ob sich die Kasse ändert (Ein- oder Auszahlung) und ob sich das Geldvermögen ändert (Einnahme oder Ausgabe), und rechne die Bestände fort.",
+  "bild": "Führe drei Spalten wie in einem Haushaltsbuch: Kasse, „bekomme ich noch“ und „schulde ich noch“. Bei jedem Vorfall trägst du nur die Spalten nach, die sich wirklich bewegen.",
+  "merke": "Einzahlung/Auszahlung ändern die Kasse, Einnahme/Ausgabe das Geldvermögen; reine Tilgungen oder Forderungseingänge lassen das Geldvermögen gleich."
+ },
+ "K1-L2-028": {
+  "kurz": "Du sortierst Positionen in vier Töpfe: Grundkosten (Aufwand eins zu eins übernommen), Anderskosten (Aufwand mit anderem Betrag), Zusatzkosten (intern angesetzt, ohne Aufwand in der Buchhaltung) und neutraler Aufwand (betriebsfremd, außergewöhnlich oder periodenfremd, also keine Kosten).",
+  "bild": "Im Friseursalon: Shampoo und Löhne sind Alltag. Die Abnutzung der Stühle rechnet man intern zum Neupreis. Der eigene Lohn der Inhaberin und die Zinsen auf ihr Erspartes werden gedacht dazugerechnet. Eine Spende hat mit Haareschneiden nichts zu tun.",
+  "merke": "Grundkosten haben gleich hohen Aufwand, Anderskosten anders hohen, Zusatzkosten gar keinen, und neutraler Aufwand wird nie zu Kosten."
+ },
+ "K1-L2-029": {
+  "kurz": "Du ordnest Geschäftsvorfälle zu, indem du zwei Fragen stellst: Ändert sich die Kasse (Einzahlung oder Auszahlung)? Ändert sich das Geldvermögen, also Kasse plus Forderungen minus Schulden (Einnahme oder Ausgabe)?",
+  "bild": "Zahlt dir ein Freund geliehene 20 € zurück, ist dein Portemonnaie voller, reicher bist du aber nicht. Verkaufst du ihm etwas auf Pump, bist du reicher, obwohl noch kein Cent geflossen ist.",
+  "merke": "Kasse betroffen: Ein-/Auszahlung; Geldvermögen betroffen: Einnahme/Ausgabe; reiner Tausch von Forderung oder Schuld gegen Geld ändert nur die Kasse."
+ },
+ "K1-L3-001": {
+  "kurz": "Es geht darum, welche Personalkosten Einzelkosten sind, also Kosten, die man einem einzelnen Produkt direkt zurechnen kann, und welche Gemeinkosten, also nur indirekt über Schlüssel verteilbar. Achte auf Wörter wie „immer“ und „ausschließlich“.",
+  "bild": "In der Schreinerei weiß man genau, wie lange der Geselle an einem bestimmten Tisch arbeitet. Das Gehalt der Bürokraft hängt dagegen an keinem einzelnen Tisch.",
+  "merke": "Lohn für die direkte Arbeit am Produkt ist meist direkt zurechenbar, Hilfslöhne und Gehälter landen meist bei den Gemeinkosten."
+ },
+ "K1-L3-002": {
+  "kurz": "Gefragt ist, wie man Kostenarten nach der Art der Erfassung einteilt, also danach, woher die Zahl kommt: direkt aus der Finanzbuchhaltung übernommen oder intern selbst berechnet. Andere Gliederungen (nach Funktionen, Produktionsfaktoren, Zurechenbarkeit) sind hier Ablenkung.",
+  "bild": "Beim Haushaltsbuch übernimmst du manche Beträge direkt vom Kontoauszug, andere setzt du selbst an, etwa einen gedachten Betrag fürs Ansparen eines neuen Autos.",
+  "merke": "Nach Art der Erfassung: aufwandsgleiche Grundkosten und kalkulatorische Kosten (Anders- und Zusatzkosten)."
+ },
+ "K1-L3-003": {
+  "kurz": "Es geht um die periodische Durchschnittspreisbildung, eine Methode, Materialverbrauch mit einem Durchschnittspreis zu bewerten. Das Wort „periodisch“ verrät, wie oft gerechnet wird; „gewogen“ heißt, große Liefermengen zählen stärker.",
+  "bild": "Wie eine WG, die nicht nach jedem Einkauf, sondern erst am Monatsende den durchschnittlichen Preis pro Liter Milch ausrechnet: wenig Arbeit, dafür etwas ungenau.",
+  "merke": "Periodisch = einmal am Periodenende gewogen gemittelt, permanent = nach jedem Zugang neu."
+ },
+ "K1-L3-004": {
+  "kurz": "Berechne die kalkulatorische Abschreibung, also den intern angesetzten jährlichen Wertverlust. Die KLR will die Anlage später ersetzen können und nutzt deshalb den Wiederbeschaffungswert und die realistische Nutzungsdauer statt der Werte aus Kaufpreis und Steuertabelle.",
+  "bild": "Dein Laptop hat 1.000 € gekostet, ein neuer kostet bald 1.200 € und hält realistisch drei Jahre. Willst du rechtzeitig genug ansparen, teilst du den Neupreis durch die echte Lebensdauer.",
+  "merke": "Kalkulatorische Abschreibung = Wiederbeschaffungswert ÷ tatsächliche Nutzungsdauer."
+ },
+ "K1-L3-005": {
+  "kurz": "Berechne, wie viel Fertigungslohn auf ein Produkt entfällt. Rechne den Stundenlohn in einen Lohn pro Sekunde um (eine Stunde hat 3.600 Sekunden) und multipliziere ihn mit der benötigten Zeit.",
+  "bild": "Ein Fahrradkurier bekommt einen Stundenlohn; für eine Lieferung von wenigen Minuten rechnest du nur den Anteil dieser Minuten an der Stunde ab.",
+  "merke": "Lohn je Stück = Stundenlohn ÷ 3.600 × Sekunden je Stück."
+ },
+ "K1-L3-006": {
+  "kurz": "Du sollst die drei Grundregeln der Kostenartenrechnung nennen und erklären, also des Schritts, in dem alle Kosten erfasst und sortiert werden. Es geht um klare Abgrenzung, Lückenlosigkeit und die zeitlich richtige Zuordnung.",
+  "bild": "Wie beim Sortieren deines Kleiderschranks: Jedes Teil hat genau ein Fach, kein Teil fehlt, und die Wintersachen kommen in die Wintersaison.",
+  "merke": "Prinzipien der Kostenartenrechnung: Eindeutigkeit und Überschneidungsfreiheit, Vollständigkeit, Periodengerechtigkeit."
+ },
+ "K1-L3-007": {
+  "kurz": "Gefragt ist, wofür die Kostenartenrechnung da ist, die erste Stufe der Kostenrechnung. Sie beantwortet die Frage „Welche Kosten sind angefallen?“. Wo sie anfallen und wofür, klären erst die nächsten Stufen.",
+  "bild": "Wie das Einsortieren der Kassenbons nach Kategorien (Lebensmittel, Miete, Strom), bevor du überlegst, welches Zimmer oder welches Projekt sie verursacht hat. Sortieren ist noch kein Rechnen.",
+  "merke": "Kostenarten: welche Kosten; Kostenstellen: wo; Kostenträger: wofür."
+ },
+ "K1-L3-008": {
+  "kurz": "Eine Versicherungsprämie wird für das ganze Jahr im Januar bezahlt. Nach dem Prinzip der Periodengerechtigkeit gehören Kosten in den Monat, in dem sie wirtschaftlich entstehen, nicht in den Monat der Zahlung. Verteile die Jahresprämie also gleichmäßig auf die Monate.",
+  "bild": "Dein Jahresabo fürs Streaming zahlst du einmal im Januar, genießt es aber zwölf Monate lang. Jeder Monat trägt seinen gleichen Anteil.",
+  "merke": "Periodengerechtigkeit: Kosten werden der Periode zugeordnet, in der sie entstehen, nicht der, in der gezahlt wird."
+ },
+ "K1-L3-009": {
+  "kurz": "Gesucht ist eine Kapitalkostenart in der Gliederung nach Produktionsfaktoren (Personal, Material, Dienstleistungen, Kapital, Abgaben). Kapitalkosten entstehen dafür, dass Geld und Anlagen im Betrieb gebunden sind.",
+  "bild": "Wer Geld in einen Foodtruck steckt, statt es anzulegen, verzichtet auf Zinsen und lässt den Truck sich abnutzen. Das sind die Kosten des gebundenen Kapitals, nicht die Transportkosten oder Kammerbeiträge.",
+  "merke": "Kapitalkosten sind Zinsen, kalkulatorische Zinsen und kalkulatorische Abschreibungen."
+ },
+ "K1-L3-010": {
+  "kurz": "Es geht um unechte Gemeinkosten. Echte Gemeinkosten kann man einem Produkt gar nicht direkt zurechnen; bei unechten wäre es theoretisch möglich, man lässt es aber, weil der Aufwand zu groß wäre.",
+  "bild": "Beim Möbelbau könntest du jede einzelne Schraube pro Regal abzählen. Das lohnt sich aber nicht, also verteilt man die Schrauben pauschal.",
+  "merke": "Unechte Gemeinkosten wären direkt zurechenbar, werden aber aus Wirtschaftlichkeitsgründen als Gemeinkosten behandelt."
+ },
+ "K1-L3-011": {
+  "kurz": "Gefragt ist der erste Schritt der Abgrenzungsrechnung, also des Übergangs von der Buchhaltung (Aufwand und Ertrag) zur Kostenrechnung (Kosten und Leistung). Überlege, was zuerst aussortiert werden muss, bevor man die übrigen Beträge prüft und ergänzt.",
+  "bild": "Wie beim Gemüse vorbereiten: Erst wirfst du das Ungenießbare weg, dann nimmst du, was so bleibt, schneidest einiges anders zu und gibst zuletzt Gewürze hinzu, die vorher gar nicht im Korb waren.",
+  "merke": "Abgrenzung in vier Schritten: neutrale Posten raus, Grundkosten übernehmen, Anderskosten ermitteln, Zusatzkosten hinzufügen."
+ },
+ "K1-L3-012": {
+  "kurz": "Berechne das Betriebsergebnis, also Leistungen minus Kosten. Ziehe von den Erträgen die neutralen Erträge ab (das sind die Leistungen). Ziehe von den Aufwendungen die neutralen Aufwendungen ab und addiere die Zusatzkosten (das sind die Kosten).",
+  "bild": "Wie bei einer Pizzeria, deren Gesamteinnahmen auch einen Lottogewinn enthalten: Den nimmst du raus, eine einmalige Spende ebenfalls, und den Lohn, den sich der Chef selbst nicht zahlt, rechnest du dazu.",
+  "merke": "Betriebsergebnis = (Erträge − neutrale Erträge) − (Aufwendungen − neutrale Aufwendungen + Zusatzkosten)."
+ },
+ "K1-L3-013": {
+  "kurz": "Es geht um die Zugangsmethode, bei der man einfach annimmt: Was eingekauft wurde, ist auch verbraucht. Überlege, wann das überhaupt stimmt, nämlich nur, wenn nichts auf Lager liegt.",
+  "bild": "Ein Imbiss kauft morgens frisches Gemüse und verarbeitet es am selben Tag komplett. Da ist Einkauf gleich Verbrauch, beim Getränkelager im Keller wäre das falsch.",
+  "merke": "Zugangsmethode: Verbrauch = Zugang, nur sinnvoll ohne Lagerhaltung."
+ },
+ "K1-L3-014": {
+  "kurz": "Berechne den Materialverbrauch nach dem Inventurverfahren. Nimm, was am Anfang da war, addiere die Zugänge und ziehe ab, was bei der Inventur (dem Durchzählen am Periodenende) noch übrig ist.",
+  "bild": "Wie beim Kaffee im Büro: Was am Monatsanfang im Schrank war plus was du gekauft hast minus was am Monatsende noch da ist, muss verbraucht worden sein.",
+  "merke": "Verbrauch = Anfangsbestand + Zugänge − Inventurendbestand."
+ },
+ "K1-L3-015": {
+  "kurz": "Achtung, gesucht ist die falsche Aussage zur Skontrationsmethode. Dabei wird jede Entnahme über einen Entnahmeschein erfasst und der Bestand laufend fortgeschrieben. Überlege, was ein Abgleich dieses Soll-Bestands mit der Inventur zeigen kann.",
+  "bild": "Wie ein Werkzeugraum mit Ausleihliste: Jede Entnahme wird eingetragen. Fehlt beim Nachzählen mehr, als auf der Liste steht, fällt Schwund oder Diebstahl sofort auf.",
+  "merke": "Skontration: genauestes, aber aufwendiges Verfahren, deckt durch Abgleich mit der Inventur Schwund auf."
+ },
+ "K1-L3-016": {
+  "kurz": "Es geht um das retrograde Verfahren, wörtlich „Rückwärtsrechnung“. Man startet bei den fertigen Produkten und rechnet zurück, wie viel Material sie laut Vorgabe enthalten müssten.",
+  "bild": "Eine Bäckerei weiß, dass jedes Brot 500 g Mehl braucht. Hat sie 100 Brote gebacken, schließt sie rückwärts auf den Mehlverbrauch; verschüttetes Mehl sieht man so nicht.",
+  "merke": "Retrograd: Verbrauch = produzierte Stückzahl × Soll-Verbrauch je Stück, ungenau bei Verlusten."
+ },
+ "K1-L3-017": {
+  "kurz": "Gefragt ist, wann man Materialverbrauch mit einem festen Verrechnungspreis bewerten kann, statt mit den wechselnden echten Einkaufspreisen. Das klappt nur, wenn sich Preise kaum bewegen.",
+  "bild": "Eine Kantine kauft jede Woche dieselben Brötchen zu fast gleichem Preis. Da reicht ein fester Rechenpreis, bei stark schwankendem Kaffeepreis wäre das zu ungenau.",
+  "merke": "Festpreise eignen sich bei regelmäßigem, kurzfristigem Ersatz und geringen Preisschwankungen."
+ },
+ "K1-L3-018": {
+  "kurz": "Es geht um die permanente Durchschnittspreisbildung. „Permanent“ heißt laufend: Der Durchschnittspreis wird nicht nur einmal am Ende, sondern bei jeder Gelegenheit neu berechnet. Überlege, welches Ereignis eine Neuberechnung auslöst.",
+  "bild": "Wie dein Notendurchschnitt in einer App, der sich nach jeder neuen Note sofort aktualisiert, statt erst im Zeugnis berechnet zu werden.",
+  "merke": "Permanent: neuer Durchschnittspreis nach jedem Zugang; periodisch: einmal am Periodenende."
+ },
+ "K1-L3-019": {
+  "kurz": "Gefragt ist, wie Betriebsstoffe wie Kraftstoff oder Schmieröl behandelt werden. Sie stecken nicht im fertigen Produkt, sondern halten nur den Betrieb am Laufen; überlege, ob man sie dann überhaupt einem einzelnen Produkt zuordnen kann.",
+  "bild": "Das Öl für die Nähmaschine im Atelier landet in keinem Kleid. Es hält nur die Maschine am Laufen und lässt sich keinem einzelnen Kleid zurechnen, anders als der Stoff.",
+  "merke": "Rohstoffe sind Einzelkosten, Hilfsstoffe oft unechte Gemeinkosten, Betriebsstoffe ausschließlich Gemeinkosten."
+ },
+ "K1-L3-020": {
+  "kurz": "Es geht um Sozialkosten, also Arbeitgeberbeiträge zur Sozialversicherung und freiwillige Extras wie Betriebsfeiern. Überlege: Gesetzliche Beiträge folgen dem Lohn, auf den sie gezahlt werden; freiwillige Leistungen kommen allen zugute.",
+  "bild": "Beim Fertigungslohn für ein bestimmtes Möbelstück weißt du, wie viel Rentenbeitrag darauf anfällt. Das Sommerfest für alle Mitarbeiter gehört dagegen zu keinem einzelnen Stück.",
+  "merke": "Gesetzliche Sozialkosten teilen die Einordnung ihres Lohns, freiwillige Sozialleistungen sind stets Gemeinkosten."
+ },
+ "K1-L3-021": {
+  "kurz": "Gesucht ist die Abgabe, die als Kosten zählt. Kosten sind nur Steuern, die durch den Betrieb selbst entstehen (Betriebssteuern). Steuern auf den Gewinn oder Strafzuschläge gehören nicht zum Leistungsprozess.",
+  "bild": "Die Kfz-Steuer für den Lieferwagen der Bäckerei fällt an, weil der Wagen Brötchen ausfährt. Die Einkommensteuer auf den Gewinn ist eher eine Folge des Erfolgs als ein Produktionsfaktor.",
+  "merke": "Betriebssteuern wie Kfz- und Grundsteuer sind Kosten, Ertragsteuern und Säumniszuschläge nicht."
+ },
+ "K1-L3-022": {
+  "kurz": "Es geht um den kalkulatorischen Unternehmerlohn, einen gedachten Lohn für die Arbeit des Inhabers. Überlege, in welcher Rechtsform der Chef kein Gehalt bekommt und deshalb in der Buchhaltung kein Aufwand dafür steht.",
+  "bild": "Die Inhaberin eines kleinen Blumenladens arbeitet 50 Stunden die Woche, zahlt sich aber kein Gehalt. Würde sie das nicht einrechnen, kalkulierte sie ihre Sträuße zu billig.",
+  "merke": "Unternehmerlohn ist Zusatzkost bei Einzelunternehmen und Personengesellschaften; bei Kapitalgesellschaften steckt das Geschäftsführergehalt schon im Aufwand."
+ },
+ "K1-L3-023": {
+  "kurz": "Du sollst die fünf Schritte zur Berechnung kalkulatorischer Zinsen nennen und erklären, warum Zinsen auf eigenes Geld als Zusatzkosten gelten. Der Weg führt vom betriebsnotwendigen Vermögen über das Kapital zum Zinsbetrag.",
+  "bild": "Steckst du deine Ersparnisse in ein eigenes Café, bekommst du dafür keine Bankzinsen mehr. Dieser entgangene Ertrag, die Opportunitätskosten, steht nirgends in der Buchhaltung, gehört intern aber in die Kosten.",
+  "merke": "Vermögen ermitteln, bewerten, Abzugskapital abziehen, Zinssatz festlegen, Zinsen berechnen; Eigenkapitalzinsen sind Zusatzkosten."
+ },
+ "K1-L3-024": {
+  "kurz": "Du sollst die vier Verfahren beschreiben, mit denen man ermittelt, wie viel Material verbraucht wurde, und je einen Vor- oder Nachteil nennen. Sie unterscheiden sich darin, ob man Zugänge, Inventur, Entnahmescheine oder fertige Produkte als Ausgangspunkt nimmt.",
+  "bild": "Im Getränkelager eines Clubs: Einkauf gleich Verbrauch setzen, am Monatsende nachzählen, jede Kiste beim Rausholen notieren oder aus verkauften Drinks zurückrechnen.",
+  "merke": "Zugang (einfach, ungenau), Inventur (Bestandsdifferenz), Skontration (genau, aufwendig), retrograd (Soll-Verbrauch, ungenau)."
+ },
+ "K1-L3-025": {
+  "kurz": "Du sollst die Abschreibung der Steuerbilanz (AfA) mit der kalkulatorischen Abschreibung der internen Rechnung vergleichen: Ausgangswert, Nutzungsdauer, Kapitalerhaltungsprinzip und wie lange abgeschrieben wird.",
+  "bild": "Das Finanzamt sagt: Dein Lieferwagen hält offiziell sechs Jahre und zählt nur mit seinem Kaufpreis. Intern sagst du: Er hält tatsächlich acht Jahre, und ein neuer wird teurer, also rechne ich mit dem Ersatzpreis.",
+  "merke": "AfA: Anschaffungskosten, AfA-Tabelle, nominell, bis 1 € Erinnerungswert; kalkulatorisch: Wiederbeschaffungswert, tatsächliche Nutzung, substanziell."
+ },
+ "K1-L3-026": {
+  "kurz": "Du sollst erklären, wann eine kalkulatorische Miete angesetzt wird (gedachte Miete für privat bereitgestellte Räume), warum das allgemeine Unternehmerrisiko keine Kosten sind und vier konkrete Einzelwagnisse (versicherungsartige Risiken einzelner Prozesse) nennen.",
+  "bild": "Ein Fotograf nutzt sein privates Kellerzimmer als Studio und zahlt keine Miete. Intern setzt er trotzdem die ortsübliche Miete an. Dass sein ganzes Geschäft scheitern könnte, deckt dagegen nur der Gewinn ab.",
+  "merke": "Kalkulatorische Miete orientiert sich an Marktmieten; allgemeines Unternehmerwagnis wird über den Gewinn abgegolten, Einzelwagnisse sind Anderskosten."
+ },
+ "K1-L3-027": {
+  "kurz": "Rechne zweimal ab: bilanziell mit den Anschaffungskosten geteilt durch die Jahre der AfA-Tabelle, kalkulatorisch mit dem Wiederbeschaffungswert geteilt durch die realistische Nutzungsdauer. Bilde dann die Differenz und überlege, welche Kostenart entsteht, wenn ein Aufwand intern mit anderem Betrag angesetzt wird.",
+  "bild": "Wie zwei Sparpläne für eine neue Kaffeemaschine: einer nach dem alten Kaufpreis und der offiziellen Lebensdauer, einer nach dem heutigen Preis und der echten Lebensdauer.",
+  "merke": "Kalkulatorische Abschreibung = Wiederbeschaffungswert ÷ tatsächliche Nutzungsdauer; die Abweichung zur AfA macht sie zu Anderskosten."
+ },
+ "K1-L3-028": {
+  "kurz": "Ermittle das betriebsnotwendige Vermögen: abnutzbare Anlagen nur mit dem Durchschnittswert (halber Anschaffungs- plus Restwert), nicht abnutzbare Grundstücke voll, dazu Vorräte und Forderungen. Ziehe das zinsfreie Abzugskapital ab und wende den Zinssatz auf das Ergebnis an.",
+  "bild": "Wie beim Leasing eines Autos: Im Schnitt über die Laufzeit steckt nur etwa die Hälfte des Werts im Fahrzeug. Geld, das dir Kunden oder Lieferanten zinsfrei vorstrecken, musst du nicht selbst verzinsen.",
+  "merke": "Kalkulatorische Zinsen = (betriebsnotwendiges Vermögen − Abzugskapital) × Zinssatz."
+ },
+ "K1-L3-029": {
+  "kurz": "Ermittle zuerst die Verbrauchsmenge mit der Inventurformel. Bilde dann einen gewogenen Durchschnittspreis aus Anfangsbestand und allen Zugängen (Gesamtwert geteilt durch Gesamtmenge). Bei Fifo werden die ältesten Mengen zuerst verbraucht, bei Lifo die zuletzt gekauften.",
+  "bild": "Fifo ist wie das Milchregal im Supermarkt: Die ältesten Packungen gehen zuerst raus. Lifo ist wie ein Stapel Teller: Der zuletzt draufgelegte wird zuerst genommen.",
+  "merke": "Durchschnittspreis = Gesamtwert ÷ Gesamtmenge; Fifo = first in, first out; Lifo = last in, first out."
+ },
+ "K1-L3-030": {
+  "kurz": "Rechne den Stundenlohn in einen Sekundenlohn um und multipliziere mit der Montagezeit. Schlage den Arbeitgeberanteil der Sozialabgaben prozentual auf. Überlege, ob diese Sozialkosten so direkt zurechenbar sind wie der Lohn, auf den sie gezahlt werden, und rechne dann auf den ganzen Auftrag hoch.",
+  "bild": "Wie beim Fahrradservice: Für jede Minute Schraubzeit fällt Lohn an, und auf jeden Euro Lohn legt der Chef noch seinen Anteil für Renten- und Krankenversicherung drauf.",
+  "merke": "Lohn je Stück = Stundenlohn ÷ Sekunden pro Stunde × Sekunden je Stück; gesetzliche Sozialkosten auf Einzellöhne sind ebenfalls Einzelkosten."
+ },
+ "K1-L4-001": {
+  "kurz": "Gefragt ist die Leitfrage der Kostenstellenrechnung. Eine Kostenstelle ist ein Bereich im Betrieb, etwa eine Abteilung, dem man Kosten zuordnet. Erinnere dich an die drei Stufen: Kostenarten, Kostenstellen, Kostenträger, jede mit eigener W-Frage.",
+  "bild": "Im Restaurant fragst du zuerst, welche Kosten es gab (Strom, Lebensmittel), dann, in welchem Bereich sie entstanden sind (Küche, Bar, Gastraum), und zuletzt, für welches Gericht.",
+  "merke": "Kostenarten fragen nach dem Welche, Kostenstellen nach dem Ort, Kostenträger nach dem Wofür."
+ },
+ "K1-L4-002": {
+  "kurz": "Beim Stufenleiterverfahren verteilt man die Kosten von Hilfskostenstellen (Abteilungen, die nur intern Leistungen erbringen) der Reihe nach wie auf einer Treppe nach unten. Überlege, was mit einer Leistung passiert, die zurück an eine Stelle geht, die schon „abgerechnet“ und geschlossen ist.",
+  "bild": "Wie beim Wasserfall: Wasser fließt nur bergab. Hat die obere Stufe ihr Wasser schon weitergegeben, kann die untere nichts mehr zurück nach oben pumpen.",
+  "merke": "Im Stufenleiterverfahren werden Leistungen an bereits abgerechnete, vorgelagerte Stellen nicht verrechnet."
+ },
+ "K1-L4-003": {
+  "kurz": "Gefragt ist, welche Art Kostenstelle der Vertrieb ist, hier nach dem Verrechnungsfluss: Werden ihre Kosten an andere Kostenstellen weitergegeben oder direkt auf die Produkte (Kostenträger) verrechnet? Achtung, Hauptkostenstelle gehört zu einer anderen Gliederung (Beziehung zur Fertigung).",
+  "bild": "Im Fahrradladen ist die Werkstattreinigung nur für andere Bereiche da. Der Verkauf am Tresen dagegen hängt direkt am einzelnen verkauften Rad und gibt seine Kosten ans Produkt weiter.",
+  "merke": "Vorkostenstellen verrechnen an andere Kostenstellen, Endkostenstellen (Material, Fertigung, Verwaltung, Vertrieb) direkt an die Kostenträger."
+ },
+ "K1-L4-004": {
+  "kurz": "Es geht um zwei leicht verwechselbare Begriffe: Herstellkosten (interner KLR-Begriff: Material- plus Fertigungskosten) und Herstellungskosten (bilanzieller Wert nach § 255 HGB). Prüfe, welcher Begriff wofür eingesetzt wird.",
+  "bild": "Wie „Bank“ zum Sitzen und „Bank“ fürs Geld: fast gleiches Wort, ganz andere Welt. Das eine ist die Werkstattrechnung, das andere der offizielle Bilanzwert.",
+  "merke": "Herstellkosten = KLR (Material- + Fertigungskosten, u. a. für Bestandsveränderungen und als Basis für Verwaltung und Vertrieb); Herstellungskosten = Bilanz nach HGB."
+ },
+ "K1-L4-005": {
+  "kurz": "Gesucht ist die Formel für den Materialgemeinkostenzuschlag, also den Prozentsatz, mit dem man indirekte Materialkosten (Lager, Einkauf) auf die Produkte verteilt. Ein Zuschlagssatz teilt immer die Gemeinkosten durch eine passende Bezugsgröße aus Einzelkosten desselben Bereichs.",
+  "bild": "Ein Café verteilt die Kosten für Kühlraum und Einkauf auf die Torten im Verhältnis dazu, wie viel Zutaten in jeder stecken: teure Zutaten tragen mehr Lageraufwand.",
+  "merke": "Zuschlagssatz = Gemeinkosten ÷ Bezugsgröße × 100; im Material ist die Bezugsgröße das Einzelmaterial."
+ },
+ "K1-L4-006": {
+  "kurz": "Es geht um den Unterschied zwischen Herstellkosten der Fertigung (was in der Periode produziert wurde) und Herstellkosten des Umsatzes (was davon verkauft wurde). Überlege, was den Unterschied ausmacht, wenn Ware ins Lager wandert oder aus dem Lager kommt. Achte auch auf die Schreibweise „Herstellungskosten“.",
+  "bild": "Eine Bäckerei backt 100 Brote, verkauft aber 90, zehn liegen im Lager. Oder sie verkauft 110, weil zehn noch von gestern da waren. Die Differenz ist die Lagerveränderung.",
+  "merke": "HK des Umsatzes = HK der Fertigung + Minderbestand − Mehrbestand."
+ },
+ "K1-L4-007": {
+  "kurz": "Gefragt ist, um welche Kosten sich die Kostenstellenrechnung vor allem kümmert. Einzelkosten, also direkt einem Produkt zurechenbare Kosten, gehen gleich zum Produkt. Die Kosten, bei denen das nicht geht, brauchen den Umweg über die Kostenstellen.",
+  "bild": "Bei einer WG-Party kauft jeder seine eigenen Getränke selbst (direkt zurechenbar). Die Miete für den Raum muss man dagegen erst über einen Schlüssel aufteilen.",
+  "merke": "Einzelkosten gehen direkt auf den Kostenträger, Gemeinkosten laufen über die Kostenstellenrechnung im BAB."
+ },
+ "K1-L4-008": {
+  "kurz": "Achtung, gesucht ist die falsche Aussage zu den Regeln für die Bildung von Kostenstellen. Prüfe jede Option daran, ob sie Doppelzählungen verhindert, Verantwortliche klar macht, messbar ist und den Aufwand in Grenzen hält.",
+  "bild": "Wie die Fächer einer Schublade für Besteck: Jede Gabel gehört in genau ein Fach. Liegen Fächer übereinander, zählst du Löffel doppelt.",
+  "merke": "Kostenstellen müssen eindeutig und überschneidungsfrei sein, Verantwortlichkeiten und eine Maßgröße haben und wirtschaftlich bleiben."
+ },
+ "K1-L4-009": {
+  "kurz": "Es geht um die Gliederung der Kostenstellen nach Funktionen (Allgemein, Material, Fertigung, Verwaltung, Vertrieb). Kantine, Fuhrpark und Werksfeuerwehr stellen keine Produkte her und kaufen kein Material ein, sie versorgen den ganzen Betrieb.",
+  "bild": "Wie der Hausmeister einer Schule: Er unterrichtet nicht und verwaltet keine Noten, sorgt aber dafür, dass Heizung und Licht für alle funktionieren.",
+  "merke": "Der allgemeine Bereich umfasst Dienste für den ganzen Betrieb wie Kantine, Fuhrpark, Energie und Werksfeuerwehr."
+ },
+ "K1-L4-010": {
+  "kurz": "Gefragt ist, was Nebenkostenstellen bei der Gliederung nach der Beziehung zur Fertigung sind. Diese Gliederung unterscheidet Haupt-, Neben- und Hilfskostenstellen danach, ob dort Haupt- oder Nebenprodukte hergestellt werden oder gar nicht produziert wird.",
+  "bild": "Eine Saftkellerei presst vor allem Apfelsaft (Hauptprodukt) und macht aus dem Trester nebenbei Tierfutter (Nebenprodukt). Die Futterabteilung ist die Nebenkostenstelle.",
+  "merke": "Hauptkostenstellen fertigen Hauptprodukte, Nebenkostenstellen Nebenprodukte, Hilfskostenstellen sind alle übrigen."
+ },
+ "K1-L4-011": {
+  "kurz": "Es geht um Vorkostenstellen, also Stellen, die nicht direkt für die Produkte, sondern für andere Abteilungen arbeiten. Überlege, wohin ihre Kosten deshalb zuerst fließen müssen.",
+  "bild": "Die Wäscherei eines Hotels wäscht für Zimmer, Restaurant und Spa. Ihre Kosten werden erst an diese Bereiche weitergegeben und kommen erst von dort beim Gast an.",
+  "merke": "Vorkostenstellen leisten für andere Kostenstellen und geben ihre Kosten an diese weiter."
+ },
+ "K1-L4-012": {
+  "kurz": "Gefragt ist der zweite Schritt der Kostenstellenrechnung. Erst werden die primären Gemeinkosten (aus der Kostenartenrechnung) auf die Stellen verteilt, zum Schluss werden Kalkulationssätze gebildet. Was muss dazwischen passieren, wenn Abteilungen sich gegenseitig Leistungen liefern?",
+  "bild": "Wie im Mehrfamilienhaus: Zuerst bekommt jede Wohnung ihre eigenen Rechnungen, dann wird der gemeinsame Hausmeister auf alle Wohnungen umgelegt, und zuletzt rechnet jede Partei ihren Monatsbetrag aus.",
+  "merke": "Reihenfolge: primäre Gemeinkosten verteilen, dann innerbetriebliche Leistungsverrechnung, dann Kalkulationssätze bilden, zusätzlich Kostenkontrolle."
+ },
+ "K1-L4-013": {
+  "kurz": "Es geht um den Aufbau des Betriebsabrechnungsbogens (BAB), einer großen Tabelle, die Kostenarten und Kostenstellen verbindet. Überlege, was in die Spalten (nebeneinander) und was in die Zeilen (untereinander) gehört.",
+  "bild": "Wie ein Stundenplan: Oben stehen die Wochentage nebeneinander, links die Stunden untereinander. Im BAB übernehmen Abteilungen und Kostenarten wie Löhne oder Strom diese beiden Rollen.",
+  "merke": "Der BAB ist eine Tabelle, die Kostenarten- und Kostenträgerrechnung verbindet: Abteilungen nebeneinander, Kostenarten untereinander."
+ },
+ "K1-L4-014": {
+  "kurz": "Gefragt ist, was Kostenstelleneinzelkosten sind. Der Trick: Aus Sicht des Produkts sind es Gemeinkosten (nicht direkt einem Stück zurechenbar), aus Sicht der Abteilung aber direkt zuordenbar, weil ein Beleg zeigt, wo sie angefallen sind.",
+  "bild": "Das Gehalt des Küchenchefs gehört eindeutig zur Küche, aber zu keinem einzelnen Gericht. Für die Küche ist es Einzelkost, für das Schnitzel Gemeinkost.",
+  "merke": "Kostenstelleneinzelkosten = Kostenträgergemeinkosten, die einer Kostenstelle direkt per Beleg zugeordnet werden können."
+ },
+ "K1-L4-015": {
+  "kurz": "Gesucht ist ein Mengenschlüssel, also ein Verteilungsmaßstab, der auf einer physischen Größe beruht (Fläche, Stunden, Kilowattstunden) statt auf einem Eurobetrag. Wertschlüssel nutzen dagegen Geldgrößen wie Kapital oder Einzelkosten.",
+  "bild": "In der WG teilt ihr die Heizkosten nach Zimmergröße in Quadratmetern auf, nicht danach, wie viel Geld jeder verdient.",
+  "merke": "Mengenschlüssel basieren auf Mengen (m², Stunden, kWh), Wertschlüssel auf Euro-Größen."
+ },
+ "K1-L4-016": {
+  "kurz": "Verteile Heizungskosten nach Raumfläche. Berechne zuerst, wie viel Euro auf einen Quadratmeter entfallen (Gesamtkosten durch Gesamtfläche), und multipliziere das mit der Fläche der Kostenstelle.",
+  "bild": "Wie die Nebenkostenabrechnung in einem Mietshaus: Preis pro Quadratmeter ausrechnen, dann mal deine Wohnungsgröße.",
+  "merke": "Schlüsselanteil = (Gesamtkosten ÷ Gesamtschlüsselmenge) × Schlüsselmenge der Kostenstelle."
+ },
+ "K1-L4-017": {
+  "kurz": "Gefragt ist, wann es sich lohnt, eine eigene Hilfskostenstelle einzurichten, deren Leistungen innerbetrieblich verrechnet werden. Überlege, ob das bei einmaligen, gut messbaren Aufträgen oder bei ständig wiederkehrender Versorgung sinnvoll ist.",
+  "bild": "Eine Firma mit Kantine, die jeden Tag für alle kocht, bekommt eine eigene Abrechnungsstelle. Einen einmaligen Malerauftrag rechnet man dagegen direkt dem Empfänger zu.",
+  "merke": "Hilfskostenstellen lohnen sich nur bei regelmäßigem, permanentem Leistungsaustausch wie Kantine oder Energie."
+ },
+ "K1-L4-018": {
+  "kurz": "Es geht um das Anbauverfahren, das einfachste Verfahren der innerbetrieblichen Leistungsverrechnung. Die Kosten der Hilfskostenstellen werden direkt an die Endkostenstellen „angebaut“. Überlege, was dabei mit Leistungen passiert, die Hilfsstellen untereinander austauschen.",
+  "bild": "Wie ein Lieferdienst, der nur an Endkunden liefert und ignoriert, dass sich die Fahrer gegenseitig Benzin geben. Einfach, aber nicht ganz genau.",
+  "merke": "Anbauverfahren: Hilfsstellenkosten gehen nur an Endkostenstellen, der Austausch zwischen Hilfsstellen bleibt unberücksichtigt."
+ },
+ "K1-L4-019": {
+  "kurz": "Es geht um das mathematische Gleichungsverfahren der innerbetrieblichen Leistungsverrechnung. Wenn sich zwei Abteilungen gegenseitig beliefern, hängt der Preis der einen vom Preis der anderen ab; man löst das deshalb mit einem Gleichungssystem.",
+  "bild": "Zwei Nachbarn tauschen Gartenarbeit gegen Babysitten. Wer wem was schuldet, lässt sich nur gleichzeitig klären, nicht einer nach dem anderen.",
+  "merke": "Gleichungsverfahren: eine Variable je Stelle, alle Verrechnungspreise simultan, exakt, aber rechenaufwendig."
+ },
+ "K1-L4-020": {
+  "kurz": "Gefragt ist, welcher Kalkulationssatz passt, wenn eine Fertigungsstelle keine Einzelkosten hat, aber Maschinenstunden. Prozentzuschläge brauchen eine Euro-Bezugsgröße; bei einer Mengengröße wie Stunden bildet man einen Satz in Euro je Stunde.",
+  "bild": "Wie ein Waschsalon, der nicht prozentual abrechnet, sondern pro Waschgang: Gesamtkosten durch Anzahl Waschgänge ergibt den Preis je Nutzung.",
+  "merke": "Euro-Bezugsgröße: Zuschlagssatz in Prozent; Mengen-Bezugsgröße: Verrechnungssatz in Euro je Einheit."
+ },
+ "K1-L4-021": {
+  "kurz": "Gefragt ist die Bezugsgröße für die Zuschläge in Verwaltung und Vertrieb, wenn sich Lagerbestände verändert haben. Weil dort keine Einzelkosten anfallen, nimmt man Herstellkosten; überlege, ob die produzierten oder die verkauften Mengen entscheidend sind.",
+  "bild": "Ein Weinhändler verteilt die Kosten seines Verkaufsteams nicht auf den Wein, der noch im Keller liegt, sondern auf das, was tatsächlich verkauft wurde.",
+  "merke": "Bei Lagerveränderungen beziehen sich Verwaltungs- und Vertriebszuschläge auf die Herstellkosten der verkauften Menge."
+ },
+ "K1-L4-022": {
+  "kurz": "Vergleiche Ist-Gemeinkosten (tatsächlich angefallen) mit Normal-Gemeinkosten (aus Erfahrungswerten verrechnet). Überlege: Wurde zu wenig oder zu viel auf die Produkte verrechnet, wenn die tatsächlichen Kosten höher sind?",
+  "bild": "Du planst für die WG-Kasse 50 € für Putzmittel ein, ausgegeben werden aber 60 €. Die Kasse ist dann nicht ausreichend gedeckt, es fehlt Geld.",
+  "merke": "Ist größer als Normal heißt Unterdeckung, Ist kleiner als Normal heißt Überdeckung."
+ },
+ "K1-L4-023": {
+  "kurz": "Du sollst die drei Schritte der Kostenstellenrechnung und den Zusatzschritt erklären: Gemeinkosten auf Stellen verteilen, Leistungen zwischen Stellen verrechnen, Kalkulationssätze bilden, und am Ende die Wirtschaftlichkeit kontrollieren.",
+  "bild": "Wie die Nebenkosten im Wohnheim: erst jede Rechnung dem Flur zuordnen, dann den gemeinsamen Hausmeister umlegen, dann den Satz je Zimmer ausrechnen und am Jahresende prüfen, ob die Vorauszahlung gereicht hat.",
+  "merke": "Primäre Gemeinkosten verteilen, innerbetriebliche Leistungsverrechnung, Kalkulationssätze, Kostenkontrolle über Normal- und Istkosten."
+ },
+ "K1-L4-024": {
+  "kurz": "Du sollst vier Regeln nennen, nach denen Kostenstellen gebildet werden. Gute Kostenstellen sind klar abgegrenzt, haben einen Verantwortlichen, eine messbare Größe für die Verursachung und sind nicht zu fein und nicht zu grob.",
+  "bild": "Wie die Aufgabenverteilung im Sportverein: Jede Abteilung hat klare Grenzen, eine Leiterin, eine Messgröße wie Mitgliederzahl und man gründet nicht für jeden Ball eine eigene Abteilung.",
+  "merke": "Kostenstellen: eindeutig und überschneidungsfrei, verantwortlich geführt, mit Maßgröße, Wirtschaftlichkeit gegen Genauigkeit abwägen."
+ },
+ "K1-L4-025": {
+  "kurz": "Du sollst zwei Verfahren der innerbetrieblichen Leistungsverrechnung vergleichen. Das Stufenleiterverfahren rechnet nacheinander wie eine Treppe nach unten, das Gleichungsverfahren löst alle gegenseitigen Lieferungen auf einmal.",
+  "bild": "Stufenleiter ist wie Reste-Weiterreichen beim Familienessen: Wer schon dran war, bekommt nichts zurück. Das Gleichungsverfahren ist wie eine WG-App, die alle gegenseitigen Schulden gleichzeitig verrechnet: genau, aber kompliziert.",
+  "merke": "Stufenleiter: einfach, verbreitet, ignoriert Rücklieferungen, reihenfolgeabhängig; Gleichungsverfahren: exakt, simultan, aufwendig."
+ },
+ "K1-L4-026": {
+  "kurz": "Du sollst die drei Arten beschreiben, Kostenstellen zu gliedern: nach Funktionen (welche Aufgabe), nach Beziehung zur Fertigung (Haupt-, Neben- oder gar keine Produktion) und nach dem Verrechnungsfluss (wohin die Kosten weitergehen).",
+  "bild": "Ein Freizeitpark lässt sich dreifach sortieren: nach Aufgaben (Technik, Gastro, Verwaltung), nach Bezug zur Hauptattraktion und danach, ob ein Bereich für Besucher oder nur für andere Bereiche arbeitet.",
+  "merke": "Funktionen (Allgemein, Material, Fertigung, Verwaltung, Vertrieb); Fertigung (Haupt-, Neben-, Hilfsstellen); Verrechnung (Vor- und Endkostenstellen)."
+ },
+ "K1-L4-027": {
+  "kurz": "Berechne für jeden Bereich einen Prozentsatz: Gemeinkosten geteilt durch die Bezugsgröße mal 100. Für Material und Fertigung sind das die jeweiligen Einzelkosten. Für Verwaltung und Vertrieb bildest du zuerst die Herstellkosten (Material- plus Fertigungskosten, jeweils Einzel- und Gemeinkosten).",
+  "bild": "Wie das Trinkgeld im Restaurant prozentual auf die Rechnung: Erst brauchst du die richtige Basis, dann rechnest du den Prozentsatz darauf.",
+  "merke": "Zuschlag = Gemeinkosten ÷ Bezugsgröße × 100; Verwaltung und Vertrieb beziehen sich auf die Herstellkosten."
+ },
+ "K1-L4-028": {
+  "kurz": "Verrechne zuerst Energie: Kosten geteilt durch alle abgegebenen Kilowattstunden ergibt den Preis je kWh, damit verteilst du auf alle Empfänger. Reparatur hat dann ihre eigenen Kosten plus die Energie-Umlage; Stunden an die schon abgerechnete Energie fallen weg. Teile durch die restlichen Stunden und verteile weiter.",
+  "bild": "Wie eine Eimerkette: Der erste Eimer wird komplett nach unten weitergegeben. Der zweite trägt sein eigenes Wasser plus das vom ersten, darf aber nichts zum ersten zurückschütten.",
+  "merke": "Stufenleiter: Verrechnungspreis = (primäre GK + empfangene Umlagen) ÷ Leistungen an nachgelagerte Stellen."
+ },
+ "K1-L4-029": {
+  "kurz": "Stelle je Vorkostenstelle eine Gleichung auf: abgegebene Menge mal eigener Preis = primäre Kosten + empfangene Menge mal Preis der anderen Stelle. Löse eine nach einer Variablen auf, setze ein und berechne die Umlage auf die Endkostenstellen.",
+  "bild": "Zwei Nachbarn tauschen: Der eine liefert Strom vom Solardach, der andere Wasser aus dem Brunnen. Der faire Preis jedes Guts hängt vom Preis des anderen ab, also beide zugleich lösen.",
+  "merke": "Gleichungsverfahren: Menge × eigener Preis = Primärkosten + empfangene Menge × fremder Preis; am Ende landen die Primärkosten vollständig auf den Endkostenstellen."
+ },
+ "K1-L4-030": {
+  "kurz": "Rechne die Normal-Gemeinkosten aus: Einzelkosten mal Normalzuschlag für Material und Fertigung, daraus die Normal-Herstellkosten, darauf die Zuschläge für Verwaltung und Vertrieb. Vergleiche dann je Bereich Normal mit Ist und summiere.",
+  "bild": "Wie ein Monatsbudget mit festen Töpfen: Bei Lebensmitteln hast du mehr ausgegeben als geplant, bei Freizeit weniger. Erst die Summe zeigt, ob du insgesamt im Plus bist.",
+  "merke": "Normal größer als Ist heißt Überdeckung, Normal kleiner als Ist heißt Unterdeckung; Verwaltung und Vertrieb beziehen sich auf die Normal-Herstellkosten."
+ },
+ "K1-L5-001": {
+  "kurz": "Es geht darum, wann man die Divisionskalkulation nutzt. Dabei teilt man einfach die Gesamtkosten durch die hergestellte Menge. Überlege, wann das fair ist: nur wenn alle Einheiten gleich viel Aufwand verursachen.",
+  "bild": "Ein Wasserwerk liefert nur Trinkwasser: Gesamtkosten durch Kubikmeter, fertig. Eine Bäckerei mit Brötchen und Hochzeitstorten könnte so nicht rechnen.",
+  "merke": "Divisionskalkulation = Gesamtkosten ÷ Menge, passend für einfache Massenfertigung."
+ },
+ "K1-L5-002": {
+  "kurz": "Berechne das Betriebsergebnis nach dem Umsatzkostenverfahren, bei dem jedes Produkt seinen eigenen Beitrag liefert. Für Produkt A ziehst du von Preis je Stück die Selbstkosten je Stück ab und multiplizierst mit der Menge; achte auf das Vorzeichen. Dann addierst du den Beitrag von B.",
+  "bild": "Ein Kiosk verkauft Eis unter Einkaufspreis, um Kunden zu locken, und verdient an Getränken. Das Gesamtergebnis ist das Eis-Minus plus das Getränke-Plus.",
+  "merke": "Beitrag je Produkt = Menge × (Preis − Selbstkosten je Stück); Betriebsergebnis = Summe aller Beiträge."
+ },
+ "K1-L5-003": {
+  "kurz": "Du rechnest vorwärts von den Selbstkosten zum Bruttopreis: Gewinn auf die Selbstkosten aufschlagen. Skonto und Rabatt beziehen sich auf den jeweils höheren Preis, also teilst du durch (1 − Satz), „im Hundert“. Die Mehrwertsteuer kommt zum Schluss normal obendrauf.",
+  "bild": "Wie beim Gebrauchtwagenverkauf: Du weißt, dass der Käufer noch etwas abzieht. Also setzt du den Preis vorher so an, dass nach dem Abzug genau dein Wunschpreis übrig bleibt.",
+  "merke": "Selbstkosten + Gewinn = Barverkaufspreis; ÷ (1 − Skonto) = Zielverkaufspreis; ÷ (1 − Rabatt) = Listenpreis netto; × 1,19 = brutto."
+ },
+ "K1-L5-004": {
+  "kurz": "Rechne für jedes Produkt Umsatz (Menge mal Preis) minus Kosten der verkauften Menge (Menge mal Selbstkosten je Stück) und summiere die Beiträge. Für Teil 2 überlege, welche Vorarbeiten nötig sind, damit man die Selbstkosten je Stück überhaupt kennt.",
+  "bild": "Ein Bauernmarktstand rechnet für Äpfel, Birnen und Pflaumen getrennt ab: Was hat jede Sorte eingebracht, abzüglich was sie gekostet hat? Dazu muss man aber wissen, was eine Kiste jeder Sorte kostet.",
+  "merke": "Umsatzkostenverfahren: Umsatz − Selbstkosten der abgesetzten Menge je Produkt; Voraussetzung sind Kostenarten-, Kostenstellen- und Kostenträgerstückrechnung."
+ },
+ "K1-L5-005": {
+  "kurz": "Gefragt ist, bei welcher Fertigungsart die Äquivalenzziffernkalkulation passt. Äquivalenzziffern sind Gewichtungsfaktoren, die angeben, wie viel aufwendiger ein Produkt im Vergleich zu einem Grundprodukt ist. Das lohnt sich nur bei Produkten, die sich ähnlich sind.",
+  "bild": "Eine Eisdiele macht Vanille, Schoko und Pistazie aus derselben Grundmasse. Pistazie ist teurer, also bekommt es einen Faktor wie 1,5. Bei Eis und Fahrrädern ergäbe so ein Faktor keinen Sinn.",
+  "merke": "Äquivalenzziffern = Sortenfertigung artverwandter Produkte; Serien- und Einzelfertigung nutzen die Zuschlagskalkulation."
+ },
+ "K1-L5-006": {
+  "kurz": "Gefragt ist, was ein Kostenträger ist, also das, wofür Kosten anfallen und was sie „tragen“ muss. Überlege, ob das nur ein greifbares Stück Ware sein kann oder auch eine Dienstleistung oder ein Auftrag.",
+  "bild": "In einem Hotel ist die einzelne Übernachtung der Kostenträger, in einer Arztpraxis der Behandlungsfall, beim Bauunternehmer der Auftrag für ein Haus.",
+  "merke": "Kostenträger kann alles sein, was als Ergebnis des Betriebs Kosten auslöst: ein Stück, eine Dienstleistung oder ein ganzer Auftrag."
+ },
+ "K1-L5-007": {
+  "kurz": "Es geht um die Hauptaufgabe der Kostenträgerstückrechnung, auch Kalkulation genannt. Sie schaut auf eine einzelne Einheit, nicht auf einen ganzen Zeitraum, und fragt: Was kostet uns dieses eine Stück insgesamt?",
+  "bild": "Ein Fahrradbauer rechnet für ein Rad zusammen: Rahmen, Teile, Arbeitszeit und anteilige Werkstatt- und Bürokosten. So weiß er, was das eine Rad ihn wirklich kostet.",
+  "merke": "Kostenträgerstückrechnung ermittelt die Selbstkosten je Leistungseinheit, die Zeitrechnung das Periodenergebnis."
+ },
+ "K1-L5-008": {
+  "kurz": "Gefragt ist die langfristige Preisuntergrenze, also der Preis, den ein Produkt auf Dauer mindestens bringen muss. Kurzfristig kann man auch mal nur einen Teil der Kosten decken, langfristig müssen aber alle Kosten wieder reinkommen.",
+  "bild": "Ein Foodtruck kann an einem Tag den Burger billiger verkaufen. Auf Dauer muss der Preis aber Zutaten, Personal, Standgebühr und Truck decken, sonst geht er pleite.",
+  "merke": "Langfristig müssen die vollen Selbstkosten gedeckt sein, kurzfristig reichen die variablen Kosten."
+ },
+ "K1-L5-009": {
+  "kurz": "Gefragt ist das passende Kalkulationsverfahren für Einzelaufträge wie im Schiffsbau. Jedes Schiff ist anders, deshalb kann man weder durch eine Menge teilen noch mit festen Gewichtungsfaktoren arbeiten; Gemeinkosten müssen über Zuschläge oder Sätze je Einheit verteilt werden.",
+  "bild": "Eine Schneiderin für Maßanzüge rechnet jeden Anzug einzeln: Stoff und Arbeitsstunden direkt, dazu prozentuale oder stundenweise Zuschläge für Miete und Maschinen.",
+  "merke": "Bei Einzel- und Serienfertigung verteilt man Gemeinkosten über Prozentzuschläge oder Sätze je Einheit, nicht per Division oder Äquivalenzziffer."
+ },
+ "K1-L5-010": {
+  "kurz": "Es geht um Kuppelproduktion, also Fälle, in denen aus einem einzigen Produktionsprozess zwangsläufig mehrere Produkte zugleich entstehen. Weil man den Prozess nicht teilen kann, braucht es eigene Verfahren, um die Kosten aufzuteilen.",
+  "bild": "Wer ein Schwein schlachtet, bekommt Schnitzel, Speck und Knochen gleichzeitig. Wie viel vom Kaufpreis entfällt auf das Schnitzel? Das braucht eine besondere Rechenmethode.",
+  "merke": "Kuppelproduktion technisch verbundener Produkte wird mit Restwert- oder Verteilungsmethode kalkuliert."
+ },
+ "K1-L5-011": {
+  "kurz": "Gefragt ist, was die summarische Zuschlagskalkulation ausmacht. „Summarisch“ heißt „in einer Summe“: Alle Gemeinkosten werden auf einen Schlag verteilt, ohne dass man vorher genau aufschlüsselt, in welcher Abteilung sie entstanden sind.",
+  "bild": "Ein kleiner Copyshop schlägt auf alle Aufträge pauschal 50 % für Miete, Strom und Verwaltung auf, statt diese Kosten nach Abteilungen aufzuteilen.",
+  "merke": "Summarisch: ein Zuschlagssatz für alle Gemeinkosten ohne Kostenstellenrechnung; differenziert: ein Satz je Endkostenstelle."
+ },
+ "K1-L5-012": {
+  "kurz": "Es geht um die Voraussetzung der differenzierten Zuschlagskalkulation. „Differenziert“ heißt, für jeden Bereich (Material, Fertigung, Verwaltung, Vertrieb) gibt es einen eigenen Zuschlagssatz. Überlege, woher diese Sätze kommen.",
+  "bild": "Eine Autowerkstatt hat für Lackiererei, Mechanik und Elektrik je einen eigenen Stundenzuschlag. Den kann sie nur nennen, wenn sie vorher die Kosten jeder Abteilung kennt.",
+  "merke": "Differenzierte Zuschlagskalkulation braucht vorher eine Kostenstellenrechnung im BAB mit Sätzen je Endkostenstelle."
+ },
+ "K1-L5-013": {
+  "kurz": "Gefragt ist, worin sich Verrechnungssatz- und Zuschlagskalkulation unterscheiden. Beim Zuschlag rechnest du einen Prozentsatz auf Eurobeträge, beim Verrechnungssatz einen Eurobetrag je Mengeneinheit wie Maschinenstunde.",
+  "bild": "Ein Tonstudio kann Technikkosten als Prozentaufschlag auf die Gage rechnen oder als festen Betrag je Studiostunde. Das zweite ist ein Verrechnungssatz.",
+  "merke": "Zuschlagssatz = Prozent auf eine Wertgröße, Verrechnungssatz = Euro je Mengeneinheit."
+ },
+ "K1-L5-014": {
+  "kurz": "Es geht um Sondereinzelkosten des Vertriebs, also Kosten, die zwar keinem einzelnen Stück, aber einem bestimmten Produkt oder Auftrag direkt zugeordnet werden können, etwa eine produktbezogene Werbekampagne. Überlege, an welcher Stelle im Kalkulationsschema sie landen.",
+  "bild": "Eine Brauerei startet eine Werbeaktion nur für ihr neues Radler. Diese Kosten gehören zum Verkauf dieses Biers, nicht zum Malz im Sudkessel.",
+  "merke": "Sondereinzelkosten der Fertigung kommen zum Fertigungsbereich, Sondereinzelkosten des Vertriebs zum Vertriebsbereich."
+ },
+ "K1-L5-015": {
+  "kurz": "Berechne die Materialgemeinkosten je Einheit. Der Zuschlagssatz ist ein Prozentsatz auf die Materialeinzelkosten, also multiplizierst du die Einzelkosten mit dem Prozentsatz. Gesucht ist nur der Zuschlag, nicht die Summe.",
+  "bild": "Wie das Trinkgeld im Restaurant: 10 % auf eine Rechnung von 40 € sind nur der Aufschlag, nicht der neue Gesamtbetrag.",
+  "merke": "Gemeinkosten je Einheit = Einzelkosten × Zuschlagssatz."
+ },
+ "K1-L5-016": {
+  "kurz": "Gefragt ist der Unterschied zwischen Skonto und Rabatt, zwei Preisnachlässen. Einer ist an eine Bedingung beim Bezahlen geknüpft, der andere wird schon beim Kauf festgelegt.",
+  "bild": "Beim Möbelhaus handelst du beim Kauf 10 % runter, weil du drei Stühle nimmst. Die Rechnung sagt dann: Wer innerhalb von 10 Tagen zahlt, darf noch 2 % abziehen.",
+  "merke": "Skonto belohnt schnelles Bezahlen, Rabatt wird beim Kauf vereinbart."
+ },
+ "K1-L5-017": {
+  "kurz": "Berechne den Zielverkaufspreis aus dem Barverkaufspreis. Achtung: Das Skonto bezieht sich auf den höheren Zielverkaufspreis. Der Barverkaufspreis ist also schon „Zielpreis minus Skonto“, deshalb teilst du durch (1 − Skontosatz), statt einfach den Prozentsatz draufzuschlagen.",
+  "bild": "Wenn ein T-Shirt nach 20 % Rabatt 40 € kostet, war es vorher nicht 48 €, sondern 50 €. Du musst vom ursprünglichen Preis aus denken.",
+  "merke": "Rechnung „im Hundert“: Zielverkaufspreis = Barverkaufspreis ÷ (1 − Skontosatz)."
+ },
+ "K1-L5-018": {
+  "kurz": "Hier rechnest du rückwärts vom Angebotspreis zum Barverkaufspreis. Ziehe zuerst den Rabatt vom Angebotspreis ab, dann vom Ergebnis das Skonto. Weil jeder Nachlass sich auf den gerade vorliegenden Preis bezieht, multiplizierst du nacheinander mit (1 − Satz), nicht mit der Summe der Sätze.",
+  "bild": "Im Schlussverkauf gibt es 10 % und dann noch einmal 2 % an der Kasse. Die 2 % beziehen sich auf den schon reduzierten Preis, deshalb sind es zusammen nicht genau 12 %.",
+  "merke": "Rückwärtskalkulation: Nachlässe nacheinander „vom Hundert“ abziehen."
+ },
+ "K1-L5-019": {
+  "kurz": "Es geht um das Gesamtkostenverfahren, eine Methode, das Betriebsergebnis einer Periode zu ermitteln. Es stellt alle Kosten der Periode allen Leistungen gegenüber, also auch dem, was ins Lager gewandert ist. Überlege, welche Vorarbeiten dafür ausreichen.",
+  "bild": "Eine Gärtnerei zieht im Frühjahr 1.000 Pflanzen, verkauft aber nur 800. Rechnet sie alle Kosten gegen alles, muss sie die 200 Pflanzen im Gewächshaus als Leistung dazuzählen, sonst sieht sie zu schlecht aus.",
+  "merke": "Gesamtkostenverfahren: alle Periodenkosten gegen Umsatz plus Bestandsmehrung minus Bestandsminderung; eine Kostenartenrechnung genügt."
+ },
+ "K1-L5-020": {
+  "kurz": "Achtung, gesucht ist die falsche Aussage zum Umsatzkostenverfahren. Dieses Verfahren schaut nur auf das, was verkauft wurde, und zieht davon die Selbstkosten genau dieser Menge ab. Prüfe, welche Option eher zum Gesamtkostenverfahren passt.",
+  "bild": "Ein Buchladen rechnet nur die verkauften Bücher ab: Erlös minus was genau diese Bücher gekostet haben. Was noch im Regal steht, spielt für diese Rechnung keine Rolle.",
+  "merke": "Umsatzkostenverfahren: Umsatz minus Selbstkosten der abgesetzten Menge, ohne Bestandsveränderungen, mit Erfolg je Produkt."
+ },
+ "K1-L5-021": {
+  "kurz": "Gefragt ist, worauf sich der Gewinnaufschlag im Schema der Absatzkalkulation bezieht. Das Schema startet bei den gesamten Kosten eines Stücks; erst dann folgen Skonto, Rabatt und Mehrwertsteuer mit jeweils eigener Basis.",
+  "bild": "Ein Handwerker rechnet: Was kostet mich der Auftrag komplett? Darauf lege ich meinen Gewinn. Rabatt und Skonto kommen erst danach ins Spiel.",
+  "merke": "Jeder Baustein hat seine Basis: Gewinn in Prozent der Selbstkosten, Skonto vom Zielverkaufspreis, Rabatt vom Angebotspreis netto, Mehrwertsteuer vom Nettopreis."
+ },
+ "K1-L5-022": {
+  "kurz": "Du sollst zwei Teile der Kostenträgerrechnung unterscheiden: Die Stückrechnung (Kalkulation) fragt, was eine Einheit kostet. Die Zeitrechnung (kurzfristige Erfolgsrechnung) fragt, was in einem Monat oder Quartal insgesamt herauskam.",
+  "bild": "Ein Café kalkuliert, was ein Stück Kuchen kostet (Stückrechnung), und schaut am Monatsende, ob der ganze Monat Gewinn gebracht hat (Zeitrechnung).",
+  "merke": "Stückrechnung: Selbstkosten je Einheit für Preisentscheidungen; Zeitrechnung: Leistungen minus Kosten einer Periode."
+ },
+ "K1-L5-023": {
+  "kurz": "Du sollst vier Fertigungsarten dem passenden Kalkulationsverfahren zuordnen und je ein Beispiel nennen. Frag dich jeweils: Gibt es nur ein Produkt, ähnliche Sorten, ganz verschiedene Produkte oder Produkte, die zwangsläufig gemeinsam entstehen?",
+  "bild": "Ein Stromversorger hat ein Produkt, eine Molkerei mehrere Joghurtsorten, eine Werft lauter verschiedene Schiffe, eine Raffinerie bekommt aus Rohöl gleichzeitig Benzin, Heizöl und Schweröl.",
+  "merke": "Massenfertigung: Division; Sorten: Äquivalenzziffern; Serie und Einzel: Zuschlag bzw. Verrechnungssatz; Kuppel: Restwert- oder Verteilungsmethode."
+ },
+ "K1-L5-024": {
+  "kurz": "Du sollst Gesamtkosten- und Umsatzkostenverfahren vergleichen: Welche Vorarbeiten braucht man, wie werden Lagerveränderungen behandelt, und was kann man aus dem Ergebnis ablesen?",
+  "bild": "Gesamtkosten ist wie ein Kontoauszug des ganzen Ladens: einfach, aber pauschal. Umsatzkosten ist wie eine Auswertung je Produkt: Man sieht, welches Teil sich lohnt, braucht dafür aber die Stückkosten.",
+  "merke": "GKV: nur Kostenartenrechnung, Bestandsveränderungen werden eingerechnet, Erfolg nur gesamt; UKV: braucht Stück- und Stellenrechnung, keine Bestandsveränderungen, Erfolg je Produkt."
+ },
+ "K1-L5-025": {
+  "kurz": "Du sollst das Schema der differenzierten Zuschlagskalkulation aufschreiben (vom Material über die Fertigung zu den Herstellkosten, dann Verwaltung und Vertrieb zu den Selbstkosten) und die vier Bausteine erklären, die in der Absatzkalkulation hinzukommen.",
+  "bild": "Wie ein Burger, Schicht für Schicht: Material und Fertigung bilden das Brötchen mit Patty, Verwaltung und Vertrieb kommen obendrauf. Am Ende packst du Gewinn, Nachlässe und Steuer als Verpackung drumherum.",
+  "merke": "MEK + MGK + FEK + FGK (+ SEKF) = Herstellkosten; + VwGK + VtGK (+ SEKVt) = Selbstkosten; dazu Gewinn, Skonto, Rabatt, Mehrwertsteuer."
+ },
+ "K1-L5-026": {
+  "kurz": "Rechne die Mengen jeder Sorte mit ihrer Äquivalenzziffer (Gewichtungsfaktor) in Recheneinheiten um und addiere sie. Teile die Gesamtkosten durch die Recheneinheiten, das ergibt die Kosten einer Einheit der Grundsorte. Mit der Ziffer je Sorte rechnest du zurück auf die Kosten je Hektoliter.",
+  "bild": "Wie beim Pizzabacken für eine Party: Eine große Pizza zählt wie anderthalb normale. Erst rechnest du alles in „Normal-Pizzen“ um, verteilst die Kosten und rechnest dann jede Größe mit ihrem Faktor zurück.",
+  "merke": "Recheneinheiten = Menge × Äquivalenzziffer; Kosten je Sorte = Kosten je Recheneinheit × Ziffer."
+ },
+ "K1-L5-027": {
+  "kurz": "Bei der zweistufigen Divisionskalkulation teilst du die Kosten durch verschiedene Mengen: Herstellkosten entstehen für alles, was produziert wurde. Verwaltungs- und Vertriebskosten gehören nur zu dem, was tatsächlich verkauft wurde. Addiere dann beide Werte je Kiste.",
+  "bild": "Ein Imker füllt im Sommer viele Gläser Honig ab, verkauft aber nur einen Teil. Das Abfüllen kostet für jedes Glas, den Marktstand braucht er nur für die verkauften.",
+  "merke": "Zweistufig: Herstellkosten ÷ Produktionsmenge, Verwaltungs- und Vertriebskosten ÷ Absatzmenge."
+ },
+ "K1-L5-028": {
+  "kurz": "Gehe das Schema Schritt für Schritt durch: Gemeinkosten von Material und Fertigung als Prozentsatz der jeweiligen Einzelkosten, dazu die Sondereinzelkosten der Fertigung, das ergibt die Herstellkosten. Darauf rechnest du die Zuschläge für Verwaltung und Vertrieb und addierst am Ende die Sondereinzelkosten des Vertriebs.",
+  "bild": "Wie beim Hausbau: Steine und Arbeit plus anteilige Gerätekosten ergeben den Rohbau, ein Spezialkran kommt dazu. Erst dann kommen Büro und Verkauf obendrauf, und die Anzeige für genau dieses Haus ganz zum Schluss.",
+  "merke": "Sondereinzelkosten der Fertigung gehören in die Herstellkosten, die des Vertriebs kommen erst nach den Vertriebsgemeinkosten."
+ },
+ "K1-L5-029": {
+  "kurz": "Du rechnest rückwärts vom Bruttopreis: Mehrwertsteuer herausrechnen, indem du durch 1,19 teilst; dann Rabatt und Skonto nacheinander „vom Hundert“ abziehen, also mit (1 − Satz) multiplizieren. Vergleiche den Barverkaufspreis mit den Selbstkosten und setze den Gewinn ins Verhältnis zu den Selbstkosten.",
+  "bild": "Wie beim Marktpreis für Erdbeeren: Der Preis steht fest, weil die Konkurrenz ihn vorgibt. Du schaust rückwärts, was nach Steuer und Nachlässen bei dir ankommt und ob das deine Kosten übersteigt.",
+  "merke": "Rückwärts: brutto ÷ 1,19, dann × (1 − Rabatt), dann × (1 − Skonto); Gewinn = Barverkaufspreis − Selbstkosten."
+ },
+ "K1-L5-030": {
+  "kurz": "Rechne das Betriebsergebnis zweimal. Im Gesamtkostenverfahren nimmst du Umsatz plus die zu Herstellkosten bewertete Lagermehrung und ziehst alle Kosten der Periode ab. Im Umsatzkostenverfahren nimmst du Umsatz minus Herstellkosten nur der verkauften Stück minus Verwaltung und Vertrieb. Vergleiche dann, was bei gleicher Bewertung herauskommt.",
+  "bild": "Zwei Wege zum gleichen Ziel, wie zwei Routen im Navi: Die eine rechnet alles Gebackene und legt die Brote im Regal als Wert dazu, die andere zählt nur die verkauften Brote.",
+  "merke": "GKV: Umsatz + Bestandsmehrung − Gesamtkosten; UKV: Umsatz − Selbstkosten des Umsatzes; bei gleicher Bestandsbewertung gleiches Ergebnis."
+ }
+}
