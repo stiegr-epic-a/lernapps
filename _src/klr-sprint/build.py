@@ -23,6 +23,28 @@ for kind in ["dummy", "guide"]:
             else:
                 print("WARN unknown id in", os.path.basename(f), qid)
 
+# ---- lernfassung + anchors ----
+LFD = json.load(open(os.path.join(HERE, "lernfassung.json")))
+blk_ids = {}
+for c in ["BKLR01", "BKLR02"]:
+    for l, L in LFD[c].items():
+        for b in L["blocks"]:
+            blk_ids[b["id"]] = (c, l, b)
+anchor_warn = []
+for f in sorted(glob.glob(os.path.join(HERE, "patch_anchor_*.json"))):
+    for qid, ids in json.load(open(f)).items():
+        q = byid.get(qid)
+        if not q: anchor_warn.append(f"unknown {qid}"); continue
+        good = [i for i in ids if i in blk_ids]
+        if len(good) != len(ids): anchor_warn.append(f"{qid}: unknown block {set(ids)-set(good)}")
+        if good and (blk_ids[good[0]][2]["kind"] == "h3" or blk_ids[good[0]][2].get("tp")): anchor_warn.append(f"{qid}: primary is heading/tp")
+        q["anchors"] = good; merged["anchor"] += 1
+print("anchor warnings:", len(anchor_warn)); [print("  ", w) for w in anchor_warn[:20]]
+lf_slim = {"general": LFD["general"], "BKLR01": LFD["BKLR01"], "BKLR02": LFD["BKLR02"]}
+for part in [lf_slim["general"]] + [lf_slim[c] for c in ["BKLR01", "BKLR02"]]:
+    for L in part.values():
+        for b in L["blocks"]: b.pop("text", None)
+
 # ---- merge film scripts into guide steps ----
 def tol(v): return max(0.011, abs(v) * 0.005)
 film_warn = []
@@ -72,6 +94,7 @@ for q in bank:
                 if not any(abs(v - sr["value"]) <= max(0.011, abs(sr["value"]) * 0.005) for v in vals):
                     errs.append(f"{q['id']} subResult {sr['label']}={sr['value']} not in guide")
 print("merged:", dict(merged))
+print("anchored:", sum(1 for q in bank if q.get("anchors")), "/", len(bank))
 print("dummy coverage:", sum(1 for q in bank if "dummy" in q), "/", len(bank))
 print("guide count:", sum(1 for q in bank if "guide" in q))
 print("film steps:", sum(1 for q in bank if "guide" in q for st in q["guide"]["steps"] if "film" in st), "/", sum(len(q["guide"]["steps"]) for q in bank if "guide" in q))
@@ -82,6 +105,8 @@ app = open(os.path.join(HERE, "app.html")).read()
 js = json.dumps(bank, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 assert "/*__BANK__*/[]" in app
 app = app.replace("/*__BANK__*/[]", js)
+assert "/*__LF__*/{}" in app
+app = app.replace("/*__LF__*/{}", json.dumps(lf_slim, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 artifact = '<meta charset="utf-8">\n' + app
 open(os.path.join(DIST, "klr-sprint.html"), "w").write(artifact)
 

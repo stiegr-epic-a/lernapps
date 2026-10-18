@@ -12,6 +12,8 @@ Klausurtrainer für die IU-Kurse **BKLR01-01 Kosten- und Leistungsrechnung I** u
 - Zu jeder Frage eine aufklappbare Erklärung „Für Dummies“ mit Alltagsbild und Merksatz
 - Geführte Rechenwege für alle 78 Rechenaufgaben: Schritt für Schritt mit Tipp, Formel und Eingabeprüfung je Zwischenwert
 - Modus „Rechentraining“ nur mit Rechenaufgaben
+- Lektion für Lektion: alle Fragen einer Lektion in der Reihenfolge der Lernfassung, mit Fortsetzen nach Unterbrechung
+- Lernfassung eingebaut: bei jeder Frage aufklappbar mit markierter Stelle; in der Leseansicht steht neben jedem Absatz, welche Fragen dazu gehören
 - Eingebauter Taschenrechner (Taste R) mit Klammern, Prozent und Übernahme ins Antwortfeld
 - Erklärvideo zu jedem der 401 Rechenschritte: Sprecherstimme, Untertitel, animierte Formel und Balkengrafik
 - Wiederholung nach Leitner-System, Fortschritt pro Lektion; mit Hilfe gelöste Fragen steigen nicht auf
@@ -24,7 +26,7 @@ Adresse in Safari öffnen, Teilen-Symbol, „Zum Home-Bildschirm“. Danach star
 
 ## Aufbau
 
-Jede App liegt in einem eigenen Ordner mit `index.html`, `manifest.webmanifest` und `sw.js`. Die Quellen von KLR Sprint liegen in `_src/klr-sprint`: Fragen (`questions_*.json`), Erklärungen und Rechenwege (`patch_*.json`), Oberfläche (`app.html`). `python3 _src/klr-sprint/build.py` baut daraus `klr-sprint/index.html`.
+Jede App liegt in einem eigenen Ordner mit `index.html`, `manifest.webmanifest` und `sw.js`. Die Quellen von KLR Sprint liegen in `_src/klr-sprint`: Fragen (`questions_*.json`), Erklärungen, Rechenwege, Videotexte und Zuordnungen (`patch_*.json`), Lernfassung (`lernfassung.md`, zerlegt von `lf_parse.py`), Oberfläche (`app.html`). `python3 _src/klr-sprint/build.py` baut daraus `klr-sprint/index.html`.
 
 ## Hinweis zu den Inhalten
 
