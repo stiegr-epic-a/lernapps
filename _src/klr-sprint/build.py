@@ -23,6 +23,30 @@ for kind in ["dummy", "guide"]:
             else:
                 print("WARN unknown id in", os.path.basename(f), qid)
 
+# ---- merge film scripts into guide steps ----
+def tol(v): return max(0.011, abs(v) * 0.005)
+film_warn = []
+for f in sorted(glob.glob(os.path.join(HERE, "patch_film_*.json"))):
+    d = json.load(open(f))
+    for qid, lst in d.items():
+        q = byid.get(qid)
+        if not q or "guide" not in q:
+            film_warn.append(f"{qid}: no guide"); continue
+        steps = q["guide"]["steps"]
+        if len(lst) != len(steps):
+            film_warn.append(f"{qid}: film {len(lst)} != steps {len(steps)}"); continue
+        for st, fl in zip(steps, lst):
+            b = fl.get("bild")
+            try:
+                if b and b["typ"] == "summe" and b.get("ergebnis") and abs(sum(t["wert"] for t in b["teile"]) - b["ergebnis"]["wert"]) > tol(b["ergebnis"]["wert"]): film_warn.append(f"{qid}: summe mismatch"); fl["bild"] = None
+                if b and b["typ"] == "differenz" and b.get("ergebnis") and abs(b["von"]["wert"] - b["minus"]["wert"] - b["ergebnis"]["wert"]) > tol(b["ergebnis"]["wert"]): film_warn.append(f"{qid}: differenz mismatch"); fl["bild"] = None
+                if b and b["typ"] == "teilen" and b.get("ergebnis") and abs(b["gesamt"]["wert"] / b["pro"]["wert"] - b["ergebnis"]["wert"]) > tol(b["ergebnis"]["wert"]): film_warn.append(f"{qid}: teilen mismatch"); fl["bild"] = None
+            except Exception as e:
+                film_warn.append(f"{qid}: bild error {e}"); fl["bild"] = None
+            st["film"] = fl
+        merged["film"] += 1
+print("film warnings:", len(film_warn)); [print("  ", w) for w in film_warn[:20]]
+
 # ---- validate ----
 errs = []
 for q in bank:
@@ -50,6 +74,7 @@ for q in bank:
 print("merged:", dict(merged))
 print("dummy coverage:", sum(1 for q in bank if "dummy" in q), "/", len(bank))
 print("guide count:", sum(1 for q in bank if "guide" in q))
+print("film steps:", sum(1 for q in bank if "guide" in q for st in q["guide"]["steps"] if "film" in st), "/", sum(len(q["guide"]["steps"]) for q in bank if "guide" in q))
 print("errors:", len(errs)); [print("  ", e) for e in errs[:40]]
 
 # ---- build ----

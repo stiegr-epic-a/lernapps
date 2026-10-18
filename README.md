@@ -12,6 +12,8 @@ Klausurtrainer für die IU-Kurse **BKLR01-01 Kosten- und Leistungsrechnung I** u
 - Zu jeder Frage eine aufklappbare Erklärung „Für Dummies“ mit Alltagsbild und Merksatz
 - Geführte Rechenwege für alle 78 Rechenaufgaben: Schritt für Schritt mit Tipp, Formel und Eingabeprüfung je Zwischenwert
 - Modus „Rechentraining“ nur mit Rechenaufgaben
+- Eingebauter Taschenrechner (Taste R) mit Klammern, Prozent und Übernahme ins Antwortfeld
+- Erklärvideo zu jedem der 401 Rechenschritte: Sprecherstimme, Untertitel, animierte Formel und Balkengrafik
 - Wiederholung nach Leitner-System, Fortschritt pro Lektion; mit Hilfe gelöste Fragen steigen nicht auf
 
 → [App öffnen](https://stiegr-epic-a.github.io/lernapps/klr-sprint/)

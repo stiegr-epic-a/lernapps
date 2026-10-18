@@ -1,0 +1,2363 @@
+{
+ "K2-L1-009": [
+  {
+   "worum": "Stell dir vor, du verkaufst ein Stück für 10 Euro. Wir prüfen, was nach den variablen Kosten übrig bleibt. Die Fixkosten fallen sowieso an.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 10,00 Euro minus 5,50 Euro.",
+   "ergebnis": "Das sind 4,50 Euro pro Stück. So viel bringt jedes Stück zur Deckung der Fixkosten.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 10,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 5.5,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 4.5,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt sammelst du die Beiträge aller verkauften Stücke ein, wie Münzen in einer Spardose.",
+   "formel": "Deckungsbeitrag gleich Stückdeckungsbeitrag mal Absatzmenge.",
+   "einsetzen": "Also 4,50 Euro mal 1.000 Stück.",
+   "ergebnis": "Das sind 4.500 Euro. Diesen Betrag steuert Produkt V zur Deckung der Fixkosten bei.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz 1.000 Stück",
+     "wert": 10000
+    },
+    "minus": {
+     "label": "variable Kosten",
+     "wert": 5500
+    },
+    "ergebnis": {
+     "label": "Deckungsbeitrag",
+     "wert": 4500
+    }
+   }
+  },
+  {
+   "worum": "Die Vollkostenrechnung zeigt einen Verlust von 0,50 Euro pro Stück. Wir fragen uns: Sollte man Produkt V deshalb streichen?",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Nein. Produkt V steuert 4.500 Euro zur Fixkostendeckung bei. Wer es streicht, verliert diesen Beitrag, die Fixkosten bleiben trotzdem.",
+   "bild": null
+  }
+ ],
+ "K2-L1-017": [
+  {
+   "worum": "Die Gemeinkosten von 37.200 Euro bestehen aus zwei Teilen. Für den variablen Zuschlagssatz nimmst du nur den Teil, der mit der Leistung mitwächst.",
+   "formel": "Relevante Gemeinkosten gleich variable Gemeinkosten.",
+   "einsetzen": "Von 37.200 Euro Gemeinkosten sind 11.500 Euro variabel und 25.700 Euro fix.",
+   "ergebnis": "Relevant sind 11.500 Euro. Die fixen 25.700 Euro bleiben in der Teilkostenrechnung außen vor.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Gemeinkosten gesamt",
+     "wert": 37200
+    },
+    "minus": {
+     "label": "fixe Gemeinkosten",
+     "wert": 25700
+    },
+    "ergebnis": {
+     "label": "variable Gemeinkosten",
+     "wert": 11500
+    }
+   }
+  },
+  {
+   "worum": "Jetzt fragst du: Wie groß sind die variablen Gemeinkosten im Verhältnis zur Zuschlagsbasis? Die Basis sind hier die Einzelkosten.",
+   "formel": "Verhältnis gleich variable Gemeinkosten geteilt durch Einzelkosten.",
+   "einsetzen": "Also 11.500 Euro geteilt durch 46.000 Euro.",
+   "ergebnis": "Das ergibt 0,25. Auf jeden Euro Einzelkosten kommen also 25 Cent variable Gemeinkosten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "variable Gemeinkosten",
+     "wert": 11500
+    },
+    "pro": {
+     "label": "Einzelkosten",
+     "wert": 46000
+    },
+    "ergebnis": {
+     "label": "Verhältnis",
+     "wert": 0.25,
+     "einheit": ""
+    }
+   }
+  },
+  {
+   "worum": "Zuschlagssätze gibst du in Prozent an. Dafür verschiebst du das Komma einfach um zwei Stellen nach rechts.",
+   "formel": "Variabler Zuschlagssatz gleich Verhältnis mal 100.",
+   "einsetzen": "Also 0,25 mal 100.",
+   "ergebnis": "Das sind 25 Prozent. Auf die Einzelkosten schlägst du 25 Prozent variable Gemeinkosten auf.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Einzelkosten",
+     "wert": 46000
+    },
+    "teil": {
+     "label": "variabel 25 Prozent",
+     "wert": 11500
+    }
+   }
+  }
+ ],
+ "K2-L1-025": [
+  {
+   "worum": "Zwei Perioden, zwei Kostenstände. Zuerst schaust du, um wie viel die Kosten gestiegen sind. Weil die Fixkosten gleich bleiben, steckt im Anstieg nur variabler Anteil.",
+   "formel": "Kostendifferenz gleich Kosten der Periode 2 minus Kosten der Periode 1.",
+   "einsetzen": "Also 15.700 Euro minus 12.400 Euro.",
+   "ergebnis": "Das sind 3.300 Euro Mehrkosten. Sie sind allein durch die zusätzlichen Stunden entstanden.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Kosten Periode 2",
+     "wert": 15700
+    },
+    "minus": {
+     "label": "Kosten Periode 1",
+     "wert": 12400
+    },
+    "ergebnis": {
+     "label": "Kostendifferenz",
+     "wert": 3300
+    }
+   }
+  },
+  {
+   "worum": "Jetzt suchst du die Ursache der Mehrkosten. Um wie viele Fertigungsstunden ist die Beschäftigung gestiegen?",
+   "formel": "Beschäftigungsdifferenz gleich Stunden der Periode 2 minus Stunden der Periode 1.",
+   "einsetzen": "Also 1.700 Stunden minus 1.150 Stunden.",
+   "ergebnis": "Das sind 550 Stunden mehr. Diese Mehrstunden haben die 3.300 Euro Mehrkosten verursacht.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Stunden Periode 2",
+     "wert": 1700,
+     "einheit": "h"
+    },
+    "minus": {
+     "label": "Stunden Periode 1",
+     "wert": 1150,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "Beschäftigungsdifferenz",
+     "wert": 550,
+     "einheit": "h"
+    }
+   }
+  },
+  {
+   "worum": "Teilst du die Mehrkosten durch die Mehrstunden, weißt du, was eine zusätzliche Stunde kostet. Ganz wie beim Taxi der Preis pro Kilometer.",
+   "formel": "Variable Kosten je Stunde gleich Kostendifferenz geteilt durch Beschäftigungsdifferenz.",
+   "einsetzen": "Also 3.300 Euro geteilt durch 550 Stunden.",
+   "ergebnis": "Das sind 6 Euro pro Stunde. Jede zusätzliche Fertigungsstunde kostet also 6 Euro mehr.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Kostendifferenz",
+     "wert": 3300
+    },
+    "pro": {
+     "label": "Beschäftigungsdifferenz",
+     "wert": 550,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "variable Kosten je Stunde",
+     "wert": 6,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt holst du die Fixkosten heraus. Von den Gesamtkosten einer Periode ziehst du den variablen Teil ab. Der Rest ist wie eine feste Grundgebühr.",
+   "formel": "Fixkosten gleich Gesamtkosten minus variable Kosten je Stunde mal Stunden, hier für Periode 2.",
+   "einsetzen": "Also 15.700 Euro minus 6 Euro mal 1.700 Stunden, das heißt 15.700 Euro minus 10.200 Euro.",
+   "ergebnis": "Das sind 5.500 Euro Fixkosten. Sie fallen an, egal wie viele Stunden gearbeitet werden.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Gesamtkosten Periode 2",
+     "wert": 15700
+    },
+    "minus": {
+     "label": "variable Kosten Periode 2",
+     "wert": 10200
+    },
+    "ergebnis": {
+     "label": "Fixkosten",
+     "wert": 5500
+    }
+   }
+  },
+  {
+   "worum": "Nun bestimmst du den variablen Teil der Gemeinkosten in Periode 2. Das ist der Stundensatz mal die Stunden dieser Periode.",
+   "formel": "Variable Gemeinkosten gleich variable Kosten je Stunde mal Stunden der Periode 2.",
+   "einsetzen": "Also 6 Euro pro Stunde mal 1.700 Stunden.",
+   "ergebnis": "Das sind 10.200 Euro. Zusammen mit den 5.500 Euro Fixkosten ergibt das genau die 15.700 Euro.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Gesamtkosten Periode 2",
+     "wert": 15700
+    },
+    "minus": {
+     "label": "Fixkosten",
+     "wert": 5500
+    },
+    "ergebnis": {
+     "label": "variable Gemeinkosten",
+     "wert": 10200
+    }
+   }
+  },
+  {
+   "worum": "Jetzt schaust du in die Zukunft. Was kosten 1.500 Stunden? Zuerst rechnest du den variablen Teil für diese neue Stundenzahl.",
+   "formel": "Variable Kosten gleich variable Kosten je Stunde mal Stunden.",
+   "einsetzen": "Also 6 Euro pro Stunde mal 1.500 Stunden.",
+   "ergebnis": "Das sind 9.000 Euro variable Kosten bei 1.500 Fertigungsstunden.",
+   "bild": null
+  },
+  {
+   "worum": "Zum variablen Teil addierst du die Fixkosten, die bei jeder Beschäftigung anfallen. So entsteht die Kostenfunktion: 5.500 Euro plus 6 Euro je Stunde.",
+   "formel": "Gesamtkosten gleich Fixkosten plus variable Kosten je Stunde mal Stunden.",
+   "einsetzen": "Also 5.500 Euro plus 9.000 Euro.",
+   "ergebnis": "Das sind 14.500 Euro. So hohe Kosten solltest du bei 1.500 Fertigungsstunden erwarten.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Fixkosten",
+      "wert": 5500
+     },
+     {
+      "label": "variable Kosten 1.500 h",
+      "wert": 9000
+     }
+    ],
+    "ergebnis": {
+     "label": "erwartete Gesamtkosten",
+     "wert": 14500
+    }
+   }
+  }
+ ],
+ "K2-L1-026": [
+  {
+   "worum": "In der Vollkostenrechnung wird der Fixkostenblock auf jedes Stück verteilt, so wie eine Pizza auf alle Gäste.",
+   "formel": "Fixe Stückkosten gleich Fixkosten geteilt durch Menge.",
+   "einsetzen": "Also 90.000 Euro geteilt durch 6.000 Stück.",
+   "ergebnis": "Das sind 15,00 Euro pro Stück. Jedes Stück trägt also 15 Euro Fixkosten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Fixkosten",
+     "wert": 90000
+    },
+    "pro": {
+     "label": "Menge",
+     "wert": 6000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "fixe Stückkosten",
+     "wert": 15,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt setzt du die vollen Stückkosten zusammen: variabler Anteil plus fixer Anteil je Stück.",
+   "formel": "Stückkosten gleich variable Stückkosten plus fixe Stückkosten.",
+   "einsetzen": "Also 30 Euro plus 15 Euro.",
+   "ergebnis": "Das sind 45,00 Euro pro Stück. So viel kostet ein Stück bei 6.000 Stück, voll gerechnet.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variable Stückkosten",
+      "wert": 30,
+      "einheit": "€/Stück"
+     },
+     {
+      "label": "fixe Stückkosten",
+      "wert": 15,
+      "einheit": "€/Stück"
+     }
+    ],
+    "ergebnis": {
+     "label": "Stückkosten",
+     "wert": 45,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Was bleibt vom Preis nach Abzug der vollen Stückkosten übrig? Genau das ist der Stückerfolg.",
+   "formel": "Stückerfolg gleich Preis minus Stückkosten.",
+   "einsetzen": "Also 48 Euro minus 45 Euro.",
+   "ergebnis": "Das sind 3,00 Euro pro Stück Gewinn. Bei 6.000 Stück wirkt das Produkt also profitabel.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 48,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "Stückkosten",
+     "wert": 45,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückerfolg",
+     "wert": 3,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt sinkt die Menge auf 4.500 Stück. Derselbe Fixkostenblock verteilt sich auf weniger Stücke, wie dieselbe Pizza auf weniger Gäste.",
+   "formel": "Fixe Stückkosten gleich Fixkosten geteilt durch Menge.",
+   "einsetzen": "Also 90.000 Euro geteilt durch 4.500 Stück.",
+   "ergebnis": "Das sind 20,00 Euro pro Stück. Jedes Stück muss jetzt mehr Fixkosten tragen.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Fixkosten",
+     "wert": 90000
+    },
+    "pro": {
+     "label": "Menge",
+     "wert": 4500,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "fixe Stückkosten",
+     "wert": 20,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Wieder setzt du die vollen Stückkosten zusammen, diesmal mit dem höheren Fixkostenanteil.",
+   "formel": "Stückkosten gleich variable Stückkosten plus fixe Stückkosten.",
+   "einsetzen": "Also 30 Euro plus 20 Euro.",
+   "ergebnis": "Das sind 50,00 Euro pro Stück. Das Stück wird teurer, obwohl sich an der Produktion nichts geändert hat.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variable Stückkosten",
+      "wert": 30,
+      "einheit": "€/Stück"
+     },
+     {
+      "label": "fixe Stückkosten",
+      "wert": 20,
+      "einheit": "€/Stück"
+     }
+    ],
+    "ergebnis": {
+     "label": "Stückkosten",
+     "wert": 50,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt vergleichst du wieder Preis und volle Stückkosten. Liegen die Kosten über dem Preis, wird der Stückerfolg negativ.",
+   "formel": "Stückerfolg gleich Preis minus Stückkosten.",
+   "einsetzen": "Also 48 Euro minus 50 Euro.",
+   "ergebnis": "Das sind minus 2,00 Euro pro Stück. Auf Vollkostenbasis sieht das Produkt plötzlich wie ein Verlustbringer aus.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 48,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "Stückkosten",
+     "wert": 50,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückerfolg",
+     "wert": -2,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt wechselst du in die Teilkostenrechnung. Vom Preis ziehst du nur die variablen Kosten ab. Dieser Betrag hängt nicht von der Menge ab.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 48 Euro minus 30 Euro.",
+   "ergebnis": "Das sind 18,00 Euro pro Stück, egal ob du 6.000 oder 4.500 Stück verkaufst.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 48,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 30,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 18,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Alle Stückdeckungsbeiträge zusammen müssen erst die Fixkosten decken. Was danach übrig bleibt, ist Gewinn.",
+   "formel": "Betriebsergebnis gleich Menge mal Stückdeckungsbeitrag minus Fixkosten.",
+   "einsetzen": "Also 6.000 mal 18 Euro, das sind 108.000 Euro, minus 90.000 Euro.",
+   "ergebnis": "Das Betriebsergebnis beträgt 18.000 Euro Gewinn. Das passt zu 3 Euro Stückerfolg mal 6.000 Stück.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Deckungsbeitrag 6.000 Stück",
+     "wert": 108000
+    },
+    "minus": {
+     "label": "Fixkosten",
+     "wert": 90000
+    },
+    "ergebnis": {
+     "label": "Betriebsergebnis",
+     "wert": 18000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt dieselbe Rechnung mit der kleineren Menge. Reichen die Deckungsbeiträge noch für die Fixkosten?",
+   "formel": "Betriebsergebnis gleich Menge mal Stückdeckungsbeitrag minus Fixkosten.",
+   "einsetzen": "Also 4.500 mal 18 Euro, das sind 81.000 Euro, minus 90.000 Euro.",
+   "ergebnis": "Das sind minus 9.000 Euro. Die Deckungsbeiträge reichen nicht für die Fixkosten, es entsteht ein Verlust.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Deckungsbeitrag 4.500 Stück",
+     "wert": 81000
+    },
+    "minus": {
+     "label": "Fixkosten",
+     "wert": 90000
+    },
+    "ergebnis": {
+     "label": "Betriebsergebnis",
+     "wert": -9000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt deutest du den Vergleich. Wir fragen: Was verrät der schwankende Stückerfolg über die Vollkostenrechnung?",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Der Vollkosten-Stückerfolg gilt nur für eine bestimmte Menge. Das Produkt bringt aber immer 18 Euro je Stück zur Fixkostendeckung. Es zu streichen, wäre ein Fehler.",
+   "bild": null
+  }
+ ],
+ "K2-L1-027": [
+  {
+   "worum": "Bei den Hilfslöhnen kennst du nur den variablen Anteil in Prozent. Den rechnest du zuerst in Euro um.",
+   "formel": "Variable Hilfslöhne gleich Hilfslöhne mal variabler Anteil.",
+   "einsetzen": "Also 18.000 Euro mal 60 Prozent.",
+   "ergebnis": "Das sind 10.800 Euro variable Hilfslöhne. Die restlichen 7.200 Euro sind fix.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Hilfslöhne",
+     "wert": 18000
+    },
+    "teil": {
+     "label": "variabel 60 Prozent",
+     "wert": 10800
+    }
+   }
+  },
+  {
+   "worum": "Jetzt sammelst du alle variablen Teile ein, wie Zutaten in einer Schüssel. Die Gehälter sind komplett fix und fehlen deshalb.",
+   "formel": "Variable Gemeinkosten gleich Summe der variablen Anteile aller Kostenarten.",
+   "einsetzen": "Also 10.800 Euro Hilfslöhne plus 5.600 Euro Energie plus 3.000 Euro Abschreibungen.",
+   "ergebnis": "Das sind 19.400 Euro variable Gemeinkosten in der Kostenstelle Montage.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Hilfslöhne variabel",
+      "wert": 10800
+     },
+     {
+      "label": "Energie variabel",
+      "wert": 5600
+     },
+     {
+      "label": "Abschreibungen variabel",
+      "wert": 3000
+     }
+    ],
+    "ergebnis": {
+     "label": "variable Gemeinkosten",
+     "wert": 19400
+    }
+   }
+  },
+  {
+   "worum": "Die fixen Teile sind jeweils Gesamtbetrag minus variabler Teil. Dazu kommen die Gehälter, die vollständig fix sind.",
+   "formel": "Fixe Gemeinkosten gleich Summe der fixen Anteile aller Kostenarten.",
+   "einsetzen": "Also 7.200 Euro plus 800 Euro plus 24.000 Euro plus 6.000 Euro.",
+   "ergebnis": "Das sind 38.000 Euro fixe Gemeinkosten. Zusammen mit den variablen ergibt das die gesamten 57.400 Euro.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Hilfslöhne fix",
+      "wert": 7200
+     },
+     {
+      "label": "Energie fix",
+      "wert": 800
+     },
+     {
+      "label": "Gehälter",
+      "wert": 24000
+     },
+     {
+      "label": "Abschreibungen fix",
+      "wert": 6000
+     }
+    ],
+    "ergebnis": {
+     "label": "fixe Gemeinkosten",
+     "wert": 38000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt fragst du: Wie viel Prozent der Fertigungseinzelkosten schlägst du als variable Gemeinkosten auf?",
+   "formel": "Variabler Zuschlagssatz gleich variable Gemeinkosten geteilt durch Fertigungseinzelkosten, mal 100.",
+   "einsetzen": "Also 19.400 Euro geteilt durch 97.000 Euro, mal 100.",
+   "ergebnis": "Das sind 20 Prozent. Auf jeden Euro Einzelkosten kommen 20 Cent variable Gemeinkosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Fertigungseinzelkosten",
+     "wert": 97000
+    },
+    "teil": {
+     "label": "variabel 20 Prozent",
+     "wert": 19400
+    }
+   }
+  },
+  {
+   "worum": "Ein Auftrag hat 250 Euro Fertigungseinzelkosten. Darauf schlägst du den eben ermittelten Prozentsatz auf.",
+   "formel": "Variable Gemeinkosten des Auftrags gleich Einzelkosten des Auftrags mal Zuschlagssatz.",
+   "einsetzen": "Also 250 Euro mal 20 Prozent.",
+   "ergebnis": "Das sind 50,00 Euro variable Gemeinkosten, die du dem Auftrag zurechnest.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Einzelkosten Auftrag",
+     "wert": 250
+    },
+    "teil": {
+     "label": "Zuschlag 20 Prozent",
+     "wert": 50
+    }
+   }
+  }
+ ],
+ "K2-L2-003": [
+  {
+   "worum": "Kurzfristig lassen sich Fixkosten nicht abbauen, wie eine Miete, die du sowieso zahlst. Wir prüfen, welche Kosten für den Preis wirklich zählen.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Relevant sind nur die variablen Stückkosten von 54 Euro. Die Fixkosten von 120.000 Euro bleiben kurzfristig außen vor.",
+   "bild": null
+  },
+  {
+   "worum": "Zum Vergleich rechnest du die Vollkosten je Stück aus. So erkennst du eine falsche Antwortoption sofort.",
+   "formel": "Vollkosten je Stück gleich variable Stückkosten plus Fixkosten geteilt durch Menge.",
+   "einsetzen": "Also 54 Euro plus 120.000 Euro geteilt durch 5.000 Stück, das heißt 54 Euro plus 24 Euro.",
+   "ergebnis": "Das sind 78 Euro pro Stück. Das wäre die langfristige, nicht die kurzfristige Preisuntergrenze.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variable Stückkosten",
+      "wert": 54,
+      "einheit": "€/Stück"
+     },
+     {
+      "label": "fixe Stückkosten",
+      "wert": 24,
+      "einheit": "€/Stück"
+     }
+    ],
+    "ergebnis": {
+     "label": "Vollkosten je Stück",
+     "wert": 78,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt legst du die kurzfristige Preisuntergrenze fest. Jeder Preis darüber bringt einen positiven Deckungsbeitrag.",
+   "formel": "Kurzfristige Preisuntergrenze gleich variable Stückkosten.",
+   "einsetzen": "Die variablen Stückkosten betragen 54 Euro pro Stück.",
+   "ergebnis": "Die kurzfristige Preisuntergrenze liegt bei 54 Euro pro Stück. Darunter verlierst du mit jedem Stück Geld.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Vollkosten je Stück",
+     "wert": 78,
+     "einheit": "€/Stück"
+    },
+    "b": {
+     "label": "Preisuntergrenze",
+     "wert": 54,
+     "einheit": "€/Stück"
+    }
+   }
+  }
+ ],
+ "K2-L2-005": [
+  {
+   "worum": "Jedes verkaufte Stück bringt dir den Erlös, verursacht aber variable Kosten. Die Differenz hilft, die Fixkosten zu decken.",
+   "formel": "Stückdeckungsbeitrag gleich Stückerlös minus variable Stückkosten.",
+   "einsetzen": "Also 10 Euro minus 6 Euro.",
+   "ergebnis": "Das sind 4 Euro pro Stück. So viel trägt jedes Stück zur Fixkostendeckung bei.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Stückerlös",
+     "wert": 10,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 6,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 4,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt zählst du die Beiträge aller 20.000 Stück zusammen.",
+   "formel": "Gesamtdeckungsbeitrag gleich Menge mal Stückdeckungsbeitrag.",
+   "einsetzen": "Also 20.000 Stück mal 4 Euro.",
+   "ergebnis": "Das sind 80.000 Euro Gesamtdeckungsbeitrag. Das ist aber noch nicht der Gewinn.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz",
+     "wert": 200000
+    },
+    "minus": {
+     "label": "variable Kosten",
+     "wert": 120000
+    },
+    "ergebnis": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 80000
+    }
+   }
+  },
+  {
+   "worum": "Zum Schluss ziehst du die Fixkosten einmal als ganzen Block ab. Was übrig bleibt, ist das Betriebsergebnis.",
+   "formel": "Betriebsergebnis gleich Gesamtdeckungsbeitrag minus Fixkosten.",
+   "einsetzen": "Also 80.000 Euro minus 60.000 Euro.",
+   "ergebnis": "Das Betriebsergebnis beträgt 20.000 Euro. Das Unternehmen macht also Gewinn.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 80000
+    },
+    "minus": {
+     "label": "Fixkosten",
+     "wert": 60000
+    },
+    "ergebnis": {
+     "label": "Betriebsergebnis",
+     "wert": 20000
+    }
+   }
+  }
+ ],
+ "K2-L2-008": [
+  {
+   "worum": "Teil a ist eine reine Wissensfrage. Die Gewinnschwelle lässt sich auf zwei verschiedene Arten darstellen.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die beiden Grundmodelle sind das Umsatz-Gesamtkosten-Modell und das Deckungsbeitragsmodell.",
+   "bild": null
+  },
+  {
+   "worum": "Jedes verkaufte Stück bringt nach Abzug seiner variablen Kosten einen Betrag zur Deckung der Fixkosten. Den rechnest du zuerst aus.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 195 Euro minus 165 Euro.",
+   "ergebnis": "Das sind 30 Euro pro Stück. Jedes Stück trägt 30 Euro zu den Fixkosten bei.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 195,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 165,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 30,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "An der Gewinnschwelle decken die Deckungsbeiträge genau die Fixkosten. Du fragst also: Wie viele Stücke brauche ich dafür?",
+   "formel": "Break-even-Menge gleich Fixkosten geteilt durch Stückdeckungsbeitrag.",
+   "einsetzen": "Also 600.000 Euro geteilt durch 30 Euro.",
+   "ergebnis": "Das sind 20.000 Stück. Bei dieser Menge sind die Fixkosten genau gedeckt.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Fixkosten",
+     "wert": 600000
+    },
+    "pro": {
+     "label": "Deckungsbeitrag je Stück",
+     "wert": 30,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Break-even-Menge",
+     "wert": 20000,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Bei genau 20.000 Stück ist der Gewinn null. Jetzt suchst du das erste Stück, das wirklich Geld bringt.",
+   "formel": "Erstes Stück mit Gewinn gleich Break-even-Menge plus 1.",
+   "einsetzen": "Also 20.000 plus 1.",
+   "ergebnis": "Das ist das 20.001. Stück. Erst ab hier verdienst du Geld.",
+   "bild": null
+  },
+  {
+   "worum": "Teil c ist eine Begründung ohne neue Zahl. Überlege, welche Größe in der Formel sich durch den Preis ändert.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Break-even-Menge steigt. Ein niedrigerer Preis senkt den Stückdeckungsbeitrag, und der steht in der Formel im Nenner.",
+   "bild": null
+  },
+  {
+   "worum": "Für den Gewinn berechnest du zuerst, wie viel Deckungsbeitrag 24.000 Stück zusammen bringen.",
+   "formel": "Gesamtdeckungsbeitrag gleich Menge mal Stückdeckungsbeitrag.",
+   "einsetzen": "Also 24.000 Stück mal 30 Euro.",
+   "ergebnis": "Das sind 720.000 Euro Gesamtdeckungsbeitrag.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz 24.000 Stück",
+     "wert": 4680000
+    },
+    "minus": {
+     "label": "variable Kosten",
+     "wert": 3960000
+    },
+    "ergebnis": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 720000
+    }
+   }
+  },
+  {
+   "worum": "Vom Gesamtdeckungsbeitrag ziehst du die Fixkosten ab. Der Rest ist dein Gewinn.",
+   "formel": "Gewinn gleich Gesamtdeckungsbeitrag minus Fixkosten.",
+   "einsetzen": "Also 720.000 Euro minus 600.000 Euro.",
+   "ergebnis": "Das sind 120.000 Euro Gewinn. Das sind genau die 4.000 Stück über der Gewinnschwelle mal 30 Euro.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 720000
+    },
+    "minus": {
+     "label": "Fixkosten",
+     "wert": 600000
+    },
+    "ergebnis": {
+     "label": "Gewinn",
+     "wert": 120000
+    }
+   }
+  }
+ ],
+ "K2-L2-011": [
+  {
+   "worum": "Zuerst bestimmst du, was je Stück nach den variablen Kosten übrig bleibt.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 80 Euro minus 60 Euro.",
+   "ergebnis": "Das sind 20 Euro pro Stück Deckungsbeitrag.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 80,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 60,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 20,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Der Deckungsfaktor zeigt, welcher Teil jedes Umsatzeuros als Deckungsbeitrag übrig bleibt. Du setzt also den Stückdeckungsbeitrag ins Verhältnis zum Preis.",
+   "formel": "Deckungsfaktor gleich Stückdeckungsbeitrag geteilt durch Preis, mal 100.",
+   "einsetzen": "Also 20 Euro geteilt durch 80 Euro, mal 100.",
+   "ergebnis": "Das sind 25 Prozent. Von jedem Euro Umsatz bleiben 25 Cent für die Fixkosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Preis",
+     "wert": 80,
+     "einheit": "€/Stück"
+    },
+    "teil": {
+     "label": "Deckungsbeitrag 25 Prozent",
+     "wert": 20,
+     "einheit": "€/Stück"
+    }
+   }
+  }
+ ],
+ "K2-L2-017": [
+  {
+   "worum": "Jedes Stück trägt Preis minus variable Kosten zur Fixkostendeckung bei. Das rechnest du als Erstes aus.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 65 Euro minus 40 Euro.",
+   "ergebnis": "Das sind 25 Euro pro Stück für die Fixkosten.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 65,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 40,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 25,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "An der Gewinnschwelle decken die Deckungsbeiträge genau die Fixkosten. Du verteilst den Fixkostenblock also auf Portionen von 25 Euro.",
+   "formel": "Break-even-Menge gleich Fixkosten geteilt durch Stückdeckungsbeitrag.",
+   "einsetzen": "Also 150.000 Euro geteilt durch 25 Euro.",
+   "ergebnis": "Das sind 6.000 Stück. Erst ab dem 6.001. Stück machst du Gewinn.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Fixkosten",
+     "wert": 150000
+    },
+    "pro": {
+     "label": "Deckungsbeitrag je Stück",
+     "wert": 25,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Break-even-Menge",
+     "wert": 6000,
+     "einheit": "Stück"
+    }
+   }
+  }
+ ],
+ "K2-L2-018": [
+  {
+   "worum": "Zuerst fragst du: Was trägt ein einzelnes Stück zur Fixkostendeckung bei?",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 50 Euro minus 30 Euro.",
+   "ergebnis": "Das sind 20 Euro pro Stück.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 50,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 30,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 20,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt fragst du: Wie viele Stück brauchst du, um die Fixkosten genau zu decken?",
+   "formel": "Break-even-Menge gleich Fixkosten geteilt durch Stückdeckungsbeitrag.",
+   "einsetzen": "Also 120.000 Euro geteilt durch 20 Euro.",
+   "ergebnis": "Das sind 6.000 Stück. Bei dieser Menge ist der Gewinn genau null.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Fixkosten",
+     "wert": 120000
+    },
+    "pro": {
+     "label": "Deckungsbeitrag je Stück",
+     "wert": 20,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Break-even-Menge",
+     "wert": 6000,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Gesucht ist der Umsatz an der Gewinnschwelle. Dafür bewertest du die Break-even-Menge mit dem Preis.",
+   "formel": "Break-even-Umsatz gleich Break-even-Menge mal Preis.",
+   "einsetzen": "Also 6.000 Stück mal 50 Euro.",
+   "ergebnis": "Das sind 300.000 Euro. Genau so hoch sind an diesem Punkt auch die gesamten Kosten.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variable Kosten 6.000 Stück",
+      "wert": 180000
+     },
+     {
+      "label": "Fixkosten",
+      "wert": 120000
+     }
+    ],
+    "ergebnis": {
+     "label": "Break-even-Umsatz",
+     "wert": 300000
+    }
+   }
+  }
+ ],
+ "K2-L2-019": [
+  {
+   "worum": "Zuerst fragst du: Was bleibt je Stück nach den variablen Kosten übrig?",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 90 Euro minus 60 Euro.",
+   "ergebnis": "Das sind 30 Euro pro Stück.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 90,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 60,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 30,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Die Deckungsbeiträge müssen jetzt mehr leisten: erst die Fixkosten decken und dann noch den gewünschten Gewinn bringen.",
+   "formel": "Zu deckender Betrag gleich Fixkosten plus Zielgewinn.",
+   "einsetzen": "Also 180.000 Euro plus 45.000 Euro.",
+   "ergebnis": "Das sind 225.000 Euro, die deine Deckungsbeiträge einspielen müssen.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Fixkosten",
+      "wert": 180000
+     },
+     {
+      "label": "Zielgewinn",
+      "wert": 45000
+     }
+    ],
+    "ergebnis": {
+     "label": "zu deckender Betrag",
+     "wert": 225000
+    }
+   }
+  },
+  {
+   "worum": "Den Gesamtbetrag teilst du durch den Stückdeckungsbeitrag. So erfährst du, wie viele Portionen von 30 Euro du brauchst.",
+   "formel": "Absatzmenge gleich Fixkosten plus Zielgewinn, geteilt durch Stückdeckungsbeitrag.",
+   "einsetzen": "Also 225.000 Euro geteilt durch 30 Euro.",
+   "ergebnis": "Das sind 7.500 Stück. Mit dieser Menge erreichst du genau 45.000 Euro Gewinn.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "zu deckender Betrag",
+     "wert": 225000
+    },
+    "pro": {
+     "label": "Deckungsbeitrag je Stück",
+     "wert": 30,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "erforderliche Absatzmenge",
+     "wert": 7500,
+     "einheit": "Stück"
+    }
+   }
+  }
+ ],
+ "K2-L2-023": [
+  {
+   "worum": "Bei einem Engpass ist die Maschinenzeit knapp, wie ein einziger Backofen für viele Kuchen. Wir fragen: Was bringt eine Minute der knappen Maschine?",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Du beziehst den Stückdeckungsbeitrag von 24 Euro auf die 3 Engpassminuten, die ein Stück braucht.",
+   "bild": null
+  },
+  {
+   "worum": "Jetzt rechnest du aus, wie viel Deckungsbeitrag eine einzige Engpassminute einbringt.",
+   "formel": "Relativer Deckungsbeitrag gleich Stückdeckungsbeitrag geteilt durch Engpassminuten je Stück.",
+   "einsetzen": "Also 24 Euro geteilt durch 3 Minuten.",
+   "ergebnis": "Das sind 8 Euro je Engpassminute. Jede Minute an der Maschine bringt also 8 Euro Deckungsbeitrag.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 24,
+     "einheit": "€/Stück"
+    },
+    "pro": {
+     "label": "Minuten je Stück",
+     "wert": 3,
+     "einheit": "Min."
+    },
+    "ergebnis": {
+     "label": "relativer Deckungsbeitrag",
+     "wert": 8,
+     "einheit": "€/Min."
+    }
+   }
+  }
+ ],
+ "K2-L2-024": [
+  {
+   "worum": "Beim Engpass entscheidet der Deckungsbeitrag je Engpassminute. Du beginnst mit Produkt A.",
+   "formel": "Relativer Deckungsbeitrag gleich Stückdeckungsbeitrag geteilt durch Engpassminuten je Stück.",
+   "einsetzen": "Also 30 Euro geteilt durch 5 Minuten.",
+   "ergebnis": "Das sind 6 Euro je Minute. Produkt A bringt pro Maschinenminute 6 Euro.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Deckungsbeitrag A",
+     "wert": 30,
+     "einheit": "€/Stück"
+    },
+    "pro": {
+     "label": "Minuten je Stück",
+     "wert": 5,
+     "einheit": "Min."
+    },
+    "ergebnis": {
+     "label": "relativer Deckungsbeitrag A",
+     "wert": 6,
+     "einheit": "€/Min."
+    }
+   }
+  },
+  {
+   "worum": "Jetzt dieselbe Rechnung für Produkt B.",
+   "formel": "Relativer Deckungsbeitrag gleich Stückdeckungsbeitrag geteilt durch Engpassminuten je Stück.",
+   "einsetzen": "Also 28 Euro geteilt durch 4 Minuten.",
+   "ergebnis": "Das sind 7 Euro je Minute. B bringt je Minute mehr als A, obwohl sein Stückdeckungsbeitrag kleiner ist.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Deckungsbeitrag B",
+     "wert": 28,
+     "einheit": "€/Stück"
+    },
+    "pro": {
+     "label": "Minuten je Stück",
+     "wert": 4,
+     "einheit": "Min."
+    },
+    "ergebnis": {
+     "label": "relativer Deckungsbeitrag B",
+     "wert": 7,
+     "einheit": "€/Min."
+    }
+   }
+  },
+  {
+   "worum": "Und zum Schluss Produkt C.",
+   "formel": "Relativer Deckungsbeitrag gleich Stückdeckungsbeitrag geteilt durch Engpassminuten je Stück.",
+   "einsetzen": "Also 18 Euro geteilt durch 2 Minuten.",
+   "ergebnis": "Das sind 9 Euro je Minute. C hat den kleinsten Stückdeckungsbeitrag, nutzt die Maschine aber am besten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Deckungsbeitrag C",
+     "wert": 18,
+     "einheit": "€/Stück"
+    },
+    "pro": {
+     "label": "Minuten je Stück",
+     "wert": 2,
+     "einheit": "Min."
+    },
+    "ergebnis": {
+     "label": "relativer Deckungsbeitrag C",
+     "wert": 9,
+     "einheit": "€/Min."
+    }
+   }
+  },
+  {
+   "worum": "Jetzt bringst du die Produkte in eine Rangfolge. Zuerst kommt das Produkt mit dem höchsten relativen Deckungsbeitrag an die Maschine.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Reihenfolge lautet C mit 9 Euro, dann B mit 7 Euro, dann A mit 6 Euro je Minute.",
+   "bild": null
+  }
+ ],
+ "K2-L2-034": [
+  {
+   "worum": "Du rechnest aus, was jedes Stück nach Abzug seiner variablen Kosten zur Fixkostendeckung beiträgt.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 120 Euro minus 90 Euro.",
+   "ergebnis": "Das sind 30 Euro pro Stück.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 120,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 90,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 30,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "An der Gewinnschwelle sind die Fixkosten genau gedeckt. Du teilst den Fixkostenblock in Portionen von 30 Euro.",
+   "formel": "Break-even-Menge gleich Fixkosten geteilt durch Stückdeckungsbeitrag.",
+   "einsetzen": "Also 240.000 Euro geteilt durch 30 Euro.",
+   "ergebnis": "Das sind 8.000 Stück. Bei dieser Menge ist der Gewinn genau null.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Fixkosten",
+     "wert": 240000
+    },
+    "pro": {
+     "label": "Deckungsbeitrag je Stück",
+     "wert": 30,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Break-even-Menge",
+     "wert": 8000,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Der Break-even-Umsatz ist der Erlös, den du bei der Break-even-Menge erzielst.",
+   "formel": "Break-even-Umsatz gleich Break-even-Menge mal Preis.",
+   "einsetzen": "Also 8.000 Stück mal 120 Euro.",
+   "ergebnis": "Das sind 960.000 Euro. Genau so hoch sind an diesem Punkt auch die gesamten Kosten.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variable Kosten 8.000 Stück",
+      "wert": 720000
+     },
+     {
+      "label": "Fixkosten",
+      "wert": 240000
+     }
+    ],
+    "ergebnis": {
+     "label": "Break-even-Umsatz",
+     "wert": 960000
+    }
+   }
+  },
+  {
+   "worum": "Weg 1: Für einen Zielgewinn müssen die Deckungsbeiträge die Fixkosten und zusätzlich den Gewinn abdecken.",
+   "formel": "Zu deckender Betrag gleich Fixkosten plus Zielgewinn.",
+   "einsetzen": "Also 240.000 Euro plus 60.000 Euro.",
+   "ergebnis": "Das sind 300.000 Euro, die die Deckungsbeiträge einspielen müssen.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Fixkosten",
+      "wert": 240000
+     },
+     {
+      "label": "Zielgewinn",
+      "wert": 60000
+     }
+    ],
+    "ergebnis": {
+     "label": "zu deckender Betrag",
+     "wert": 300000
+    }
+   }
+  },
+  {
+   "worum": "Diesen Gesamtbetrag teilst du durch den Stückdeckungsbeitrag.",
+   "formel": "Menge gleich Fixkosten plus Zielgewinn, geteilt durch Stückdeckungsbeitrag.",
+   "einsetzen": "Also 300.000 Euro geteilt durch 30 Euro.",
+   "ergebnis": "Das sind 10.000 Stück. So viel musst du für 60.000 Euro Gewinn absetzen.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "zu deckender Betrag",
+     "wert": 300000
+    },
+    "pro": {
+     "label": "Deckungsbeitrag je Stück",
+     "wert": 30,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Menge für Zielgewinn",
+     "wert": 10000,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Weg 2: Jenseits der Gewinnschwelle ist jeder Stückdeckungsbeitrag reiner Gewinn. Wie viele Stück zusätzlich bringen 60.000 Euro?",
+   "formel": "Mehrmenge gleich Zielgewinn geteilt durch Stückdeckungsbeitrag.",
+   "einsetzen": "Also 60.000 Euro geteilt durch 30 Euro.",
+   "ergebnis": "Das sind 2.000 Stück, die du über die Gewinnschwelle hinaus verkaufen musst.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Zielgewinn",
+     "wert": 60000
+    },
+    "pro": {
+     "label": "Deckungsbeitrag je Stück",
+     "wert": 30,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Mehrmenge",
+     "wert": 2000,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Zur Break-even-Menge kommt die Mehrmenge hinzu. Beide Wege müssen dasselbe Ergebnis liefern, das ist deine Probe.",
+   "formel": "Menge gleich Break-even-Menge plus Mehrmenge.",
+   "einsetzen": "Also 8.000 Stück plus 2.000 Stück.",
+   "ergebnis": "Das sind 10.000 Stück, genau wie bei Weg 1. Die Rechnung stimmt.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Break-even-Menge",
+      "wert": 8000,
+      "einheit": "Stück"
+     },
+     {
+      "label": "Mehrmenge",
+      "wert": 2000,
+      "einheit": "Stück"
+     }
+    ],
+    "ergebnis": {
+     "label": "Menge für Zielgewinn",
+     "wert": 10000,
+     "einheit": "Stück"
+    }
+   }
+  }
+ ],
+ "K2-L2-035": [
+  {
+   "worum": "Zuerst ermittelst du, was ein Stück zur Deckung der Fixkosten beiträgt.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 45 Euro minus 27 Euro.",
+   "ergebnis": "Das sind 18 Euro pro Stück.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 45,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten",
+     "wert": 27,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag",
+     "wert": 18,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Die Gewinnschwelle ist erreicht, wenn die Deckungsbeiträge die Fixkosten genau decken.",
+   "formel": "Break-even-Menge gleich Fixkosten geteilt durch Stückdeckungsbeitrag.",
+   "einsetzen": "Also 90.000 Euro geteilt durch 18 Euro.",
+   "ergebnis": "Das sind 5.000 Stück. Ab dem 5.001. Stück verdienst du Geld.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Fixkosten",
+     "wert": 90000
+    },
+    "pro": {
+     "label": "Deckungsbeitrag je Stück",
+     "wert": 18,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Break-even-Menge",
+     "wert": 5000,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt schaust du auf den Plan. Alle 7.500 Stück zusammen liefern einen Gesamtdeckungsbeitrag.",
+   "formel": "Gesamtdeckungsbeitrag gleich Planabsatz mal Stückdeckungsbeitrag.",
+   "einsetzen": "Also 7.500 Stück mal 18 Euro.",
+   "ergebnis": "Das sind 135.000 Euro Gesamtdeckungsbeitrag.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz 7.500 Stück",
+     "wert": 337500
+    },
+    "minus": {
+     "label": "variable Kosten",
+     "wert": 202500
+    },
+    "ergebnis": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 135000
+    }
+   }
+  },
+  {
+   "worum": "Vom Gesamtdeckungsbeitrag ziehst du die Fixkosten ab. Übrig bleibt der Gewinn.",
+   "formel": "Gewinn gleich Gesamtdeckungsbeitrag minus Fixkosten.",
+   "einsetzen": "Also 135.000 Euro minus 90.000 Euro.",
+   "ergebnis": "Das sind 45.000 Euro Gewinn bei 7.500 Stück.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 135000
+    },
+    "minus": {
+     "label": "Fixkosten",
+     "wert": 90000
+    },
+    "ergebnis": {
+     "label": "Gewinn",
+     "wert": 45000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt prüfst du dein Sicherheitspolster. Um wie viele Stück darf der Absatz sinken, bis du an der Gewinnschwelle ankommst?",
+   "formel": "Sicherheitsabstand gleich Planabsatz minus Break-even-Menge.",
+   "einsetzen": "Also 7.500 Stück minus 5.000 Stück.",
+   "ergebnis": "Das sind 2.500 Stück Puffer, bevor der Gewinn auf null fällt.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Planabsatz",
+     "wert": 7500,
+     "einheit": "Stück"
+    },
+    "minus": {
+     "label": "Break-even-Menge",
+     "wert": 5000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Sicherheitsabstand",
+     "wert": 2500,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Den Puffer drückst du in Prozent des Planabsatzes aus. So siehst du sofort, wie stark der Absatz einbrechen darf.",
+   "formel": "Sicherheitskoeffizient gleich Sicherheitsabstand geteilt durch Planabsatz, mal 100.",
+   "einsetzen": "Also 2.500 Stück geteilt durch 7.500 Stück, mal 100.",
+   "ergebnis": "Das sind 33,33 Prozent. Dein Absatz darf um ein Drittel sinken, bevor du in die Verlustzone rutschst.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Planabsatz",
+     "wert": 7500,
+     "einheit": "Stück"
+    },
+    "teil": {
+     "label": "Puffer 33,33 Prozent",
+     "wert": 2500,
+     "einheit": "Stück"
+    }
+   }
+  }
+ ],
+ "K2-L2-036": [
+  {
+   "worum": "Für jedes Produkt brauchst du zuerst den Stückdeckungsbeitrag. Du startest mit Produkt A.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 150 Euro minus 90 Euro.",
+   "ergebnis": "Das sind 60 Euro pro Stück für Produkt A.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis A",
+     "wert": 150,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten A",
+     "wert": 90,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag A",
+     "wert": 60,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt dieselbe Rechnung für Produkt B.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 200 Euro minus 140 Euro.",
+   "ergebnis": "Das sind 60 Euro pro Stück, genauso viel wie bei A.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis B",
+     "wert": 200,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten B",
+     "wert": 140,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag B",
+     "wert": 60,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Und nun Produkt C.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 120 Euro minus 84 Euro.",
+   "ergebnis": "Das sind 36 Euro pro Stück. C hat den kleinsten Stückdeckungsbeitrag.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis C",
+     "wert": 120,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten C",
+     "wert": 84,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag C",
+     "wert": 36,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Bei einem Engpass zählt, was eine Engpassstunde bringt. Dazu teilst du den Stückdeckungsbeitrag durch die Stunden je Stück, zuerst für A.",
+   "formel": "Relativer Deckungsbeitrag gleich Stückdeckungsbeitrag geteilt durch Engpassstunden je Stück.",
+   "einsetzen": "Also 60 Euro geteilt durch 2 Stunden.",
+   "ergebnis": "Das sind 30 Euro je Engpassstunde für Produkt A.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Deckungsbeitrag A",
+     "wert": 60,
+     "einheit": "€/Stück"
+    },
+    "pro": {
+     "label": "Stunden je Stück",
+     "wert": 2,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "relativer Deckungsbeitrag A",
+     "wert": 30,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt dieselbe Rechnung für Produkt B.",
+   "formel": "Relativer Deckungsbeitrag gleich Stückdeckungsbeitrag geteilt durch Engpassstunden je Stück.",
+   "einsetzen": "Also 60 Euro geteilt durch 1,5 Stunden.",
+   "ergebnis": "Das sind 40 Euro je Engpassstunde. B nutzt die Maschine besser als A.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Deckungsbeitrag B",
+     "wert": 60,
+     "einheit": "€/Stück"
+    },
+    "pro": {
+     "label": "Stunden je Stück",
+     "wert": 1.5,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "relativer Deckungsbeitrag B",
+     "wert": 40,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Und zum Schluss Produkt C.",
+   "formel": "Relativer Deckungsbeitrag gleich Stückdeckungsbeitrag geteilt durch Engpassstunden je Stück.",
+   "einsetzen": "Also 36 Euro geteilt durch 0,8 Stunden.",
+   "ergebnis": "Das sind 45 Euro je Engpassstunde. C bringt pro Maschinenstunde am meisten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Deckungsbeitrag C",
+     "wert": 36,
+     "einheit": "€/Stück"
+    },
+    "pro": {
+     "label": "Stunden je Stück",
+     "wert": 0.8,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "relativer Deckungsbeitrag C",
+     "wert": 45,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt legst du fest, wer zuerst an die knappe Maschine darf. Entscheidend ist der Deckungsbeitrag je Engpassstunde, nicht der je Stück.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Rangfolge lautet C mit 45 Euro, dann B mit 40 Euro, dann A mit 30 Euro je Stunde.",
+   "bild": null
+  },
+  {
+   "worum": "Rang 1 bekommt seine volle Absatzhöchstmenge. Du rechnest, wie viele Maschinenstunden das verbraucht.",
+   "formel": "Stundenbedarf gleich Absatzhöchstmenge mal Stunden je Stück.",
+   "einsetzen": "Also 1.500 Stück mal 0,8 Stunden.",
+   "ergebnis": "Das sind 1.200 Stunden. Produkt C belegt damit die Hälfte der Kapazität.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Engpasskapazität",
+     "wert": 2400,
+     "einheit": "h"
+    },
+    "teil": {
+     "label": "Bedarf C",
+     "wert": 1200,
+     "einheit": "h"
+    }
+   }
+  },
+  {
+   "worum": "Rang 2 bekommt ebenfalls seine Höchstmenge, sofern noch genug Stunden frei sind. Nach C sind noch 1.200 Stunden übrig.",
+   "formel": "Stundenbedarf gleich Absatzhöchstmenge mal Stunden je Stück.",
+   "einsetzen": "Also 600 Stück mal 1,5 Stunden.",
+   "ergebnis": "Das sind 900 Stunden. Das passt in die freien 1.200 Stunden.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "frei nach C",
+     "wert": 1200,
+     "einheit": "h"
+    },
+    "teil": {
+     "label": "Bedarf B",
+     "wert": 900,
+     "einheit": "h"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt prüfst du, was nach C und B für Produkt A übrig bleibt.",
+   "formel": "Restkapazität gleich Gesamtkapazität minus Bedarf von C minus Bedarf von B.",
+   "einsetzen": "Also 2.400 Stunden minus 1.200 Stunden minus 900 Stunden.",
+   "ergebnis": "Das sind 300 Stunden. Nur diese Zeit steht noch für Produkt A zur Verfügung.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Engpasskapazität",
+     "wert": 2400,
+     "einheit": "h"
+    },
+    "minus": {
+     "label": "Bedarf C und B",
+     "wert": 2100,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "Restkapazität",
+     "wert": 300,
+     "einheit": "h"
+    }
+   }
+  },
+  {
+   "worum": "A bekommt nur noch die Restkapazität. Du rechnest, wie viele Stück in diese 300 Stunden passen.",
+   "formel": "Menge von A gleich Restkapazität geteilt durch Stunden je Stück von A.",
+   "einsetzen": "Also 300 Stunden geteilt durch 2 Stunden.",
+   "ergebnis": "Das sind 150 Stück. Die Höchstmenge von 400 Stück ist für A nicht erreichbar.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Restkapazität",
+     "wert": 300,
+     "einheit": "h"
+    },
+    "pro": {
+     "label": "Stunden je Stück A",
+     "wert": 2,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "Menge A",
+     "wert": 150,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt summierst du die Deckungsbeiträge aller geplanten Mengen. Jedes Produkt liefert Menge mal Stückdeckungsbeitrag.",
+   "formel": "Gesamtdeckungsbeitrag gleich Summe aus Menge mal Stückdeckungsbeitrag über alle Produkte.",
+   "einsetzen": "Also 1.500 mal 36 Euro plus 600 mal 60 Euro plus 150 mal 60 Euro.",
+   "ergebnis": "Das sind 99.000 Euro Gesamtdeckungsbeitrag mit dem besten möglichen Programm.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "C 1.500 Stück",
+      "wert": 54000
+     },
+     {
+      "label": "B 600 Stück",
+      "wert": 36000
+     },
+     {
+      "label": "A 150 Stück",
+      "wert": 9000
+     }
+    ],
+    "ergebnis": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 99000
+    }
+   }
+  },
+  {
+   "worum": "Vom Gesamtdeckungsbeitrag ziehst du die Fixkosten ab.",
+   "formel": "Betriebsergebnis gleich Gesamtdeckungsbeitrag minus Fixkosten.",
+   "einsetzen": "Also 99.000 Euro minus 70.000 Euro.",
+   "ergebnis": "Das Betriebsergebnis beträgt 29.000 Euro. Mehr ist mit der knappen Maschine nicht drin.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 99000
+    },
+    "minus": {
+     "label": "Fixkosten",
+     "wert": 70000
+    },
+    "ergebnis": {
+     "label": "Betriebsergebnis",
+     "wert": 29000
+    }
+   }
+  }
+ ],
+ "K2-L2-037": [
+  {
+   "worum": "Für den ersten Weg brauchst du den gesamten Umsatz der Sorte X.",
+   "formel": "Sortenumsatz gleich Menge mal Preis.",
+   "einsetzen": "Also 4.000 Stück mal 25 Euro.",
+   "ergebnis": "Das sind 100.000 Euro Umsatz mit Sorte X.",
+   "bild": null
+  },
+  {
+   "worum": "Ebenso brauchst du die gesamten variablen Kosten der Sorte X.",
+   "formel": "Variable Kosten gleich Menge mal variable Stückkosten.",
+   "einsetzen": "Also 4.000 Stück mal 15 Euro.",
+   "ergebnis": "Das sind 60.000 Euro variable Kosten für Sorte X.",
+   "bild": null
+  },
+  {
+   "worum": "Umsatz minus variable Kosten ergibt den Deckungsbeitrag der ganzen Sorte.",
+   "formel": "Sortendeckungsbeitrag gleich Sortenumsatz minus variable Kosten.",
+   "einsetzen": "Also 100.000 Euro minus 60.000 Euro.",
+   "ergebnis": "Das sind 40.000 Euro Sortendeckungsbeitrag für X.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Sortenumsatz X",
+     "wert": 100000
+    },
+    "minus": {
+     "label": "variable Kosten X",
+     "wert": 60000
+    },
+    "ergebnis": {
+     "label": "Sortendeckungsbeitrag X",
+     "wert": 40000
+    }
+   }
+  },
+  {
+   "worum": "Für den zweiten Weg rechnest du zuerst je Stück.",
+   "formel": "Stückdeckungsbeitrag gleich Preis minus variable Stückkosten.",
+   "einsetzen": "Also 25 Euro minus 15 Euro.",
+   "ergebnis": "Das sind 10 Euro pro Stück.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis X",
+     "wert": 25,
+     "einheit": "€/Stück"
+    },
+    "minus": {
+     "label": "variable Stückkosten X",
+     "wert": 15,
+     "einheit": "€/Stück"
+    },
+    "ergebnis": {
+     "label": "Stückdeckungsbeitrag X",
+     "wert": 10,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt multiplizierst du den Stückdeckungsbeitrag mit der Menge. Das muss dasselbe Ergebnis wie Weg 1 liefern.",
+   "formel": "Sortendeckungsbeitrag gleich Stückdeckungsbeitrag mal Menge.",
+   "einsetzen": "Also 10 Euro mal 4.000 Stück.",
+   "ergebnis": "Das sind 40.000 Euro, genau wie bei Weg 1. Beide Wege führen zum selben Ziel.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Weg 1",
+     "wert": 40000
+    },
+    "b": {
+     "label": "Weg 2",
+     "wert": 40000
+    }
+   }
+  },
+  {
+   "worum": "Bei Sorte Y sind Umsatz und variable Kosten schon als Summen gegeben. Du kannst direkt abziehen.",
+   "formel": "Sortendeckungsbeitrag gleich Sortenumsatz minus variable Kosten.",
+   "einsetzen": "Also 180.000 Euro minus 126.000 Euro.",
+   "ergebnis": "Das sind 54.000 Euro Sortendeckungsbeitrag für Y.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Sortenumsatz Y",
+     "wert": 180000
+    },
+    "minus": {
+     "label": "variable Kosten Y",
+     "wert": 126000
+    },
+    "ergebnis": {
+     "label": "Sortendeckungsbeitrag Y",
+     "wert": 54000
+    }
+   }
+  },
+  {
+   "worum": "Die Deckungsbeiträge beider Sorten landen in einem gemeinsamen Topf für die Fixkosten.",
+   "formel": "Gesamtdeckungsbeitrag gleich Deckungsbeitrag von X plus Deckungsbeitrag von Y.",
+   "einsetzen": "Also 40.000 Euro plus 54.000 Euro.",
+   "ergebnis": "Das sind 94.000 Euro Gesamtdeckungsbeitrag.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Sortendeckungsbeitrag X",
+      "wert": 40000
+     },
+     {
+      "label": "Sortendeckungsbeitrag Y",
+      "wert": 54000
+     }
+    ],
+    "ergebnis": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 94000
+    }
+   }
+  },
+  {
+   "worum": "Erst jetzt ziehst du die Fixkosten ab, und zwar einmal für das ganze Unternehmen.",
+   "formel": "Betriebsergebnis gleich Gesamtdeckungsbeitrag minus Fixkosten.",
+   "einsetzen": "Also 94.000 Euro minus 70.000 Euro.",
+   "ergebnis": "Das Betriebsergebnis beträgt 24.000 Euro Gewinn.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 94000
+    },
+    "minus": {
+     "label": "Fixkosten",
+     "wert": 70000
+    },
+    "ergebnis": {
+     "label": "Betriebsergebnis",
+     "wert": 24000
+    }
+   }
+  },
+  {
+   "worum": "Der Deckungsfaktor zeigt, welcher Anteil jedes Umsatzeuros als Deckungsbeitrag übrig bleibt. Zuerst für Sorte X.",
+   "formel": "Deckungsfaktor gleich Stückdeckungsbeitrag geteilt durch Preis, mal 100.",
+   "einsetzen": "Also 10 Euro geteilt durch 25 Euro, mal 100.",
+   "ergebnis": "Das sind 40 Prozent. Von jedem Euro Umsatz mit X bleiben 40 Cent als Deckungsbeitrag.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Preis X",
+     "wert": 25,
+     "einheit": "€/Stück"
+    },
+    "teil": {
+     "label": "Deckungsbeitrag 40 Prozent",
+     "wert": 10,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Bei Sorte Y nutzt du die Summen, weil keine Stückwerte gegeben sind.",
+   "formel": "Deckungsfaktor gleich Sortendeckungsbeitrag geteilt durch Sortenumsatz, mal 100.",
+   "einsetzen": "Also 54.000 Euro geteilt durch 180.000 Euro, mal 100.",
+   "ergebnis": "Das sind 30 Prozent. Sorte Y bringt je Umsatzeuro weniger Deckungsbeitrag als Sorte X.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Sortenumsatz Y",
+     "wert": 180000
+    },
+    "teil": {
+     "label": "Deckungsbeitrag 30 Prozent",
+     "wert": 54000
+    }
+   }
+  }
+ ],
+ "K2-L2-038": [
+  {
+   "worum": "Die mehrstufige Rechnung ist wie eine Treppe. Auf Stufe 1 ziehst du vom Umsatz nur die variablen Kosten ab, zuerst für Produkt A.",
+   "formel": "Deckungsbeitrag 1 gleich Umsatz minus variable Kosten.",
+   "einsetzen": "Also 300.000 Euro minus 180.000 Euro.",
+   "ergebnis": "Das sind 120.000 Euro Deckungsbeitrag 1 für Produkt A.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz A",
+     "wert": 300000
+    },
+    "minus": {
+     "label": "variable Kosten A",
+     "wert": 180000
+    },
+    "ergebnis": {
+     "label": "Deckungsbeitrag I A",
+     "wert": 120000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt dieselbe Rechnung für Produkt B.",
+   "formel": "Deckungsbeitrag 1 gleich Umsatz minus variable Kosten.",
+   "einsetzen": "Also 200.000 Euro minus 150.000 Euro.",
+   "ergebnis": "Das sind 50.000 Euro Deckungsbeitrag 1 für Produkt B.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz B",
+     "wert": 200000
+    },
+    "minus": {
+     "label": "variable Kosten B",
+     "wert": 150000
+    },
+    "ergebnis": {
+     "label": "Deckungsbeitrag I B",
+     "wert": 50000
+    }
+   }
+  },
+  {
+   "worum": "Und für Produkt C.",
+   "formel": "Deckungsbeitrag 1 gleich Umsatz minus variable Kosten.",
+   "einsetzen": "Also 250.000 Euro minus 160.000 Euro.",
+   "ergebnis": "Das sind 90.000 Euro Deckungsbeitrag 1 für Produkt C.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz C",
+     "wert": 250000
+    },
+    "minus": {
+     "label": "variable Kosten C",
+     "wert": 160000
+    },
+    "ergebnis": {
+     "label": "Deckungsbeitrag I C",
+     "wert": 90000
+    }
+   }
+  },
+  {
+   "worum": "Auf Stufe 2 ziehst du die Fixkosten ab, die nur durch dieses eine Produkt entstehen. Zuerst bei A.",
+   "formel": "Deckungsbeitrag 2 gleich Deckungsbeitrag 1 minus Erzeugnisfixkosten.",
+   "einsetzen": "Also 120.000 Euro minus 40.000 Euro.",
+   "ergebnis": "Das sind 80.000 Euro Deckungsbeitrag 2 für Produkt A.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Deckungsbeitrag I A",
+     "wert": 120000
+    },
+    "minus": {
+     "label": "Erzeugnisfixkosten A",
+     "wert": 40000
+    },
+    "ergebnis": {
+     "label": "Deckungsbeitrag II A",
+     "wert": 80000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt Stufe 2 für Produkt B.",
+   "formel": "Deckungsbeitrag 2 gleich Deckungsbeitrag 1 minus Erzeugnisfixkosten.",
+   "einsetzen": "Also 50.000 Euro minus 30.000 Euro.",
+   "ergebnis": "Das sind 20.000 Euro Deckungsbeitrag 2 für Produkt B. B deckt seine eigenen Fixkosten also noch.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Deckungsbeitrag I B",
+     "wert": 50000
+    },
+    "minus": {
+     "label": "Erzeugnisfixkosten B",
+     "wert": 30000
+    },
+    "ergebnis": {
+     "label": "Deckungsbeitrag II B",
+     "wert": 20000
+    }
+   }
+  },
+  {
+   "worum": "Und Stufe 2 für Produkt C.",
+   "formel": "Deckungsbeitrag 2 gleich Deckungsbeitrag 1 minus Erzeugnisfixkosten.",
+   "einsetzen": "Also 90.000 Euro minus 35.000 Euro.",
+   "ergebnis": "Das sind 55.000 Euro Deckungsbeitrag 2 für Produkt C.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Deckungsbeitrag I C",
+     "wert": 90000
+    },
+    "minus": {
+     "label": "Erzeugnisfixkosten C",
+     "wert": 35000
+    },
+    "ergebnis": {
+     "label": "Deckungsbeitrag II C",
+     "wert": 55000
+    }
+   }
+  },
+  {
+   "worum": "Auf Stufe 3 fasst du die Produkte einer Gruppe zusammen und ziehst die Fixkosten der Gruppe ab. Gruppe 1 besteht aus A und B.",
+   "formel": "Deckungsbeitrag 3 gleich Summe der Deckungsbeiträge 2 der Gruppe minus Erzeugnisgruppenfixkosten.",
+   "einsetzen": "Also 80.000 Euro plus 20.000 Euro, das sind 100.000 Euro, minus 45.000 Euro.",
+   "ergebnis": "Das sind 55.000 Euro Deckungsbeitrag 3 für Gruppe 1.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Deckungsbeitrag II A und B",
+     "wert": 100000
+    },
+    "minus": {
+     "label": "Gruppenfixkosten I",
+     "wert": 45000
+    },
+    "ergebnis": {
+     "label": "DB III Gruppe I",
+     "wert": 55000
+    }
+   }
+  },
+  {
+   "worum": "Gruppe 2 besteht nur aus Produkt C. Du ziehst die Fixkosten dieser Gruppe ab.",
+   "formel": "Deckungsbeitrag 3 gleich Deckungsbeitrag 2 von C minus Erzeugnisgruppenfixkosten.",
+   "einsetzen": "Also 55.000 Euro minus 20.000 Euro.",
+   "ergebnis": "Das sind 35.000 Euro Deckungsbeitrag 3 für Gruppe 2.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Deckungsbeitrag II C",
+     "wert": 55000
+    },
+    "minus": {
+     "label": "Gruppenfixkosten II",
+     "wert": 20000
+    },
+    "ergebnis": {
+     "label": "DB III Gruppe II",
+     "wert": 35000
+    }
+   }
+  },
+  {
+   "worum": "Auf der letzten Stufe legst du beide Gruppenergebnisse zusammen und ziehst die Unternehmensfixkosten ab.",
+   "formel": "Deckungsbeitrag 4 gleich Deckungsbeitrag 3 von Gruppe 1 plus Gruppe 2 minus Unternehmensfixkosten.",
+   "einsetzen": "Also 55.000 Euro plus 35.000 Euro, das sind 90.000 Euro, minus 60.000 Euro.",
+   "ergebnis": "Das sind 30.000 Euro. Deckungsbeitrag 4 ist zugleich das Betriebsergebnis.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Deckungsbeitrag III gesamt",
+     "wert": 90000
+    },
+    "minus": {
+     "label": "Unternehmensfixkosten",
+     "wert": 60000
+    },
+    "ergebnis": {
+     "label": "Betriebsergebnis",
+     "wert": 30000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt beurteilst du Produkt B. Wir fragen: Lohnt sich B trotz seines kleinen Beitrags?",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Ja. B deckt seine eigenen Fixkosten und liefert noch 20.000 Euro Deckungsbeitrag 2. Ohne B wäre das Betriebsergebnis um 20.000 Euro schlechter.",
+   "bild": null
+  }
+ ],
+ "K2-L2-039": [
+  {
+   "worum": "Kurzfristig sind die Fixkosten ohnehin da. Ein Preis lohnt sich, solange er die variablen Stückkosten deckt.",
+   "formel": "Kurzfristige Preisuntergrenze gleich variable Stückkosten.",
+   "einsetzen": "Die variablen Stückkosten betragen 38 Euro pro Stück.",
+   "ergebnis": "Die kurzfristige Preisuntergrenze liegt bei 38 Euro pro Stück. Darunter würde jedes Stück Geld kosten.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Normalpreis",
+     "wert": 60,
+     "einheit": "€/Stück"
+    },
+    "b": {
+     "label": "Preisuntergrenze",
+     "wert": 38,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Die Transportkosten entstehen nur wegen des Zusatzauftrags. Deshalb verteilst du sie auf dessen Stücke.",
+   "formel": "Sonderkosten je Stück gleich Sonderkosten geteilt durch Auftragsmenge.",
+   "einsetzen": "Also 3.000 Euro geteilt durch 1.500 Stück.",
+   "ergebnis": "Das sind 2,00 Euro pro Stück an Sonderkosten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Sonderkosten",
+     "wert": 3000
+    },
+    "pro": {
+     "label": "Auftragsmenge",
+     "wert": 1500,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Sonderkosten je Stück",
+     "wert": 2,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Für diesen Auftrag müssen die variablen Kosten und die Sonderkosten gedeckt sein. Beides addierst du.",
+   "formel": "Preisuntergrenze des Zusatzauftrags gleich variable Stückkosten plus Sonderkosten je Stück.",
+   "einsetzen": "Also 38 Euro plus 2 Euro.",
+   "ergebnis": "Das sind 40,00 Euro pro Stück. Unter diesem Preis lohnt sich der Zusatzauftrag nicht.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variable Stückkosten",
+      "wert": 38,
+      "einheit": "€/Stück"
+     },
+     {
+      "label": "Sonderkosten je Stück",
+      "wert": 2,
+      "einheit": "€/Stück"
+     }
+    ],
+    "ergebnis": {
+     "label": "Preisuntergrenze Auftrag",
+     "wert": 40,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Bevor du entscheidest, prüfst du, ob der Auftrag in die Fabrik passt, ohne bestehende Aufträge zu verdrängen.",
+   "formel": "Freie Kapazität gleich Kapazität minus aktuelle Beschäftigung.",
+   "einsetzen": "Also 10.000 Stück minus 8.000 Stück.",
+   "ergebnis": "Es sind 2.000 Stück frei. Das reicht für den Zusatzauftrag über 1.500 Stück.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Kapazität",
+     "wert": 10000,
+     "einheit": "Stück"
+    },
+    "minus": {
+     "label": "aktuelle Beschäftigung",
+     "wert": 8000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "freie Kapazität",
+     "wert": 2000,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jedes Stück des Zusatzauftrags bringt Angebotspreis minus variable Stückkosten. Das rechnest du für alle 1.500 Stück.",
+   "formel": "Deckungsbeitrag vor Sonderkosten gleich Menge mal Angebotspreis minus variable Stückkosten.",
+   "einsetzen": "Also 1.500 Stück mal 45 Euro minus 38 Euro, das heißt 1.500 mal 7 Euro.",
+   "ergebnis": "Das sind 10.500 Euro Deckungsbeitrag vor Sonderkosten.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz Zusatzauftrag",
+     "wert": 67500
+    },
+    "minus": {
+     "label": "variable Kosten",
+     "wert": 57000
+    },
+    "ergebnis": {
+     "label": "Beitrag vor Sonderkosten",
+     "wert": 10500
+    }
+   }
+  },
+  {
+   "worum": "Davon ziehst du die Sonderkosten ab, weil sie nur durch diesen Auftrag entstehen.",
+   "formel": "Deckungsbeitrag des Zusatzauftrags gleich Deckungsbeitrag vor Sonderkosten minus Sonderkosten.",
+   "einsetzen": "Also 10.500 Euro minus 3.000 Euro.",
+   "ergebnis": "Das sind 7.500 Euro. Um genau diesen Betrag verbessert der Auftrag das Ergebnis.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Beitrag vor Sonderkosten",
+     "wert": 10500
+    },
+    "minus": {
+     "label": "Sonderkosten",
+     "wert": 3000
+    },
+    "ergebnis": {
+     "label": "Deckungsbeitrag Auftrag",
+     "wert": 7500
+    }
+   }
+  },
+  {
+   "worum": "Jetzt triffst du die Entscheidung. Wir prüfen zwei Dinge: Ist der Deckungsbeitrag positiv, und ist genug Kapazität frei?",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Nimm den Auftrag an. Er bringt 7.500 Euro Deckungsbeitrag, die Kapazität reicht, und 45 Euro liegen über der Preisuntergrenze von 40 Euro.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Angebotspreis",
+     "wert": 45,
+     "einheit": "€/Stück"
+    },
+    "b": {
+     "label": "Preisuntergrenze Auftrag",
+     "wert": 40,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Für das Betriebsergebnis vorher rechnest du den Deckungsbeitrag des normalen Geschäfts aus.",
+   "formel": "Gesamtdeckungsbeitrag gleich Menge mal Preis minus variable Stückkosten.",
+   "einsetzen": "Also 8.000 Stück mal 60 Euro minus 38 Euro, das heißt 8.000 mal 22 Euro.",
+   "ergebnis": "Das sind 176.000 Euro Gesamtdeckungsbeitrag ohne den Zusatzauftrag.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz 8.000 Stück",
+     "wert": 480000
+    },
+    "minus": {
+     "label": "variable Kosten",
+     "wert": 304000
+    },
+    "ergebnis": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 176000
+    }
+   }
+  },
+  {
+   "worum": "Vom Deckungsbeitrag ziehst du die Fixkosten ab.",
+   "formel": "Betriebsergebnis gleich Gesamtdeckungsbeitrag minus Fixkosten.",
+   "einsetzen": "Also 176.000 Euro minus 140.000 Euro.",
+   "ergebnis": "Das Betriebsergebnis vor Annahme beträgt 36.000 Euro.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Gesamtdeckungsbeitrag",
+     "wert": 176000
+    },
+    "minus": {
+     "label": "Fixkosten",
+     "wert": 140000
+    },
+    "ergebnis": {
+     "label": "Betriebsergebnis vorher",
+     "wert": 36000
+    }
+   }
+  },
+  {
+   "worum": "Die Fixkosten ändern sich durch den Auftrag nicht. Das Ergebnis steigt also genau um den Deckungsbeitrag des Zusatzauftrags.",
+   "formel": "Betriebsergebnis nachher gleich Betriebsergebnis vorher plus Deckungsbeitrag des Zusatzauftrags.",
+   "einsetzen": "Also 36.000 Euro plus 7.500 Euro.",
+   "ergebnis": "Das sind 43.500 Euro. Der Zusatzauftrag hat dein Ergebnis klar verbessert.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Betriebsergebnis vorher",
+      "wert": 36000
+     },
+     {
+      "label": "Deckungsbeitrag Auftrag",
+      "wert": 7500
+     }
+    ],
+    "ergebnis": {
+     "label": "Betriebsergebnis nachher",
+     "wert": 43500
+    }
+   }
+  }
+ ]
+}

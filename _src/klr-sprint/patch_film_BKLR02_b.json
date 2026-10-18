@@ -1,0 +1,2765 @@
+{
+ "K2-L3-022": [
+  {
+   "worum": "Stell dir vor, die Abteilung gibt 360.000 Euro für alle Aufträge aus. Du willst wissen, was ein einzelner Auftrag im Schnitt kostet.",
+   "formel": "Leistungsmengeninduzierter Prozesskostensatz gleich Prozesskosten geteilt durch Prozessmenge.",
+   "einsetzen": "Also 360.000 Euro geteilt durch 9.000 Aufträge.",
+   "ergebnis": "Das ergibt 40 Euro je Auftrag. So viel kostet eine Auftragsabwicklung, wenn du nur die kostentreiberabhängigen Kosten betrachtest.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Prozesskosten",
+     "wert": 360000
+    },
+    "pro": {
+     "label": "Aufträge",
+     "wert": 9000,
+     "einheit": "Aufträge"
+    },
+    "ergebnis": {
+     "label": "Prozesskostensatz",
+     "wert": 40,
+     "einheit": "€/Auftrag"
+    }
+   }
+  },
+  {
+   "worum": "Manche Kosten hängen an keinem Kostentreiber, etwa die Abteilungsleitung. Diese leistungsmengenneutralen Kosten schlägst du prozentual auf die leistungsmengeninduzierten Kosten auf.",
+   "formel": "Zuschlagssatz gleich leistungsmengenneutrale Kosten geteilt durch leistungsmengeninduzierte Kosten gesamt, mal 100.",
+   "einsetzen": "Also 180.000 Euro geteilt durch 1.500.000 Euro, mal 100.",
+   "ergebnis": "Das ergibt 12 Prozent. Auf jeden Euro leistungsmengeninduzierte Kosten kommen also 12 Cent neutrale Kosten obendrauf.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "induzierte Kosten gesamt",
+     "wert": 1500000
+    },
+    "teil": {
+     "label": "neutrale Kosten",
+     "wert": 180000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt wendest du den Zuschlag auf einen einzelnen Auftrag an. So trägt jeder Auftrag seinen fairen Anteil an den neutralen Kosten.",
+   "formel": "Umlage gleich leistungsmengeninduzierter Prozesskostensatz mal Zuschlagssatz.",
+   "einsetzen": "Also 40 Euro mal 12 Prozent, das heißt 40 mal 0,12.",
+   "ergebnis": "Das ergibt 4,80 Euro je Auftrag. Diesen Betrag trägt jeder Auftrag zusätzlich für die neutralen Kosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "induzierter Satz",
+     "wert": 40
+    },
+    "teil": {
+     "label": "Umlage 12 Prozent",
+     "wert": 4.8
+    }
+   }
+  },
+  {
+   "worum": "Wie bei einem Preis mit Aufschlag legst du jetzt Grundbetrag und Umlage zusammen. Das sind die vollen Kosten einer Auftragsabwicklung.",
+   "formel": "Gesamtprozesskostensatz gleich leistungsmengeninduzierter Satz plus Umlage.",
+   "einsetzen": "Also 40 Euro plus 4,80 Euro.",
+   "ergebnis": "Das ergibt 44,80 Euro je Auftrag. Das ist der volle Prozesskostensatz für eine Auftragsabwicklung.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "induzierter Satz",
+      "wert": 40
+     },
+     {
+      "label": "neutrale Umlage",
+      "wert": 4.8
+     }
+    ],
+    "ergebnis": {
+     "label": "Gesamtprozesskostensatz",
+     "wert": 44.8
+    }
+   }
+  },
+  {
+   "worum": "Ein Auftrag umfasst 20 Stück. Wie bei einer Pizza, die du mit Freunden teilst, verteilst du die Auftragskosten gleichmäßig auf diese Stücke.",
+   "formel": "Prozesskosten je Stück gleich Gesamtprozesskostensatz geteilt durch Stück je Auftrag.",
+   "einsetzen": "Also 44,80 Euro geteilt durch 20 Stück.",
+   "ergebnis": "Das ergibt 2,24 Euro je Stück. So viel Auftragsabwicklung steckt in jedem einzelnen Produkt.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Kosten je Auftrag",
+     "wert": 44.8
+    },
+    "pro": {
+     "label": "Stück je Auftrag",
+     "wert": 20,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Kosten je Stück",
+     "wert": 2.24,
+     "einheit": "€/Stück"
+    }
+   }
+  }
+ ],
+ "K2-L3-023": [
+  {
+   "worum": "Eine Bestellung für dieses Produkt umfasst 6 Positionen der Stückliste. Jede Position kostet 25 Euro Bearbeitung. Zuerst rechnest du die Kosten einer ganzen Bestellung.",
+   "formel": "Kosten je Bestellung gleich Bestellpositionen mal Prozesskostensatz.",
+   "einsetzen": "Also 6 Positionen mal 25 Euro.",
+   "ergebnis": "Das ergibt 150 Euro je Bestellung. So viel kostet es, alle Teile für eine Bestellung zu beschaffen.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Position 1",
+      "wert": 25
+     },
+     {
+      "label": "Position 2",
+      "wert": 25
+     },
+     {
+      "label": "Position 3",
+      "wert": 25
+     },
+     {
+      "label": "Position 4",
+      "wert": 25
+     },
+     {
+      "label": "Position 5",
+      "wert": 25
+     },
+     {
+      "label": "Position 6",
+      "wert": 25
+     }
+    ],
+    "ergebnis": {
+     "label": "Kosten je Bestellung",
+     "wert": 150
+    }
+   }
+  },
+  {
+   "worum": "Eine Bestellung reicht für 50 Stück. Deshalb verteilst du die 150 Euro auf diese 50 Stück, so wie sich Mitfahrer die Taxikosten teilen.",
+   "formel": "Prozesskosten je Stück gleich Kosten je Bestellung geteilt durch Stück je Bestellung.",
+   "einsetzen": "Also 150 Euro geteilt durch 50 Stück.",
+   "ergebnis": "Das ergibt 3,00 Euro je Stück für das Beschaffen des Materials.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Kosten je Bestellung",
+     "wert": 150
+    },
+    "pro": {
+     "label": "Stück je Bestellung",
+     "wert": 50,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Beschaffung je Stück",
+     "wert": 3,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Ein Rüstvorgang, also das Einrichten der Maschine, reicht für ein ganzes Los von 200 Stück. Seine Kosten verteilst du auf alle Stücke des Loses.",
+   "formel": "Rüstkosten je Stück gleich Kosten je Rüstvorgang geteilt durch Losgröße.",
+   "einsetzen": "Also 400 Euro geteilt durch 200 Stück.",
+   "ergebnis": "Das ergibt 2,00 Euro je Stück. Je größer das Los, desto weniger Rüstkosten trägt jedes Stück.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Kosten je Rüstvorgang",
+     "wert": 400
+    },
+    "pro": {
+     "label": "Losgröße",
+     "wert": 200,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Rüstkosten je Stück",
+     "wert": 2,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Für den klassischen Zuschlag brauchst du eine Basis. Hier sind das die Einzelkosten, also Material und Fertigungslohn, die direkt im Produkt stecken.",
+   "formel": "Einzelkosten gleich Materialeinzelkosten plus Fertigungseinzelkosten.",
+   "einsetzen": "Also 120 Euro plus 80 Euro.",
+   "ergebnis": "Das ergibt 200 Euro je Stück. Auf diesen Betrag beziehen sich gleich die Restgemeinkosten.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Materialeinzelkosten",
+      "wert": 120
+     },
+     {
+      "label": "Fertigungseinzelkosten",
+      "wert": 80
+     }
+    ],
+    "ergebnis": {
+     "label": "Einzelkosten",
+     "wert": 200
+    }
+   }
+  },
+  {
+   "worum": "Nicht alles lässt sich über Prozesse verrechnen. Den Rest schlägst du wie gewohnt mit einem Prozentsatz auf die Einzelkosten auf.",
+   "formel": "Restgemeinkosten gleich 15 Prozent mal Einzelkosten.",
+   "einsetzen": "Also 0,15 mal 200 Euro.",
+   "ergebnis": "Das ergibt 30,00 Euro je Stück an Restgemeinkosten für Material und Fertigung.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Einzelkosten",
+     "wert": 200
+    },
+    "teil": {
+     "label": "Restgemeinkosten 15 Prozent",
+     "wert": 30
+    }
+   }
+  },
+  {
+   "worum": "Jetzt sammelst du alles, was bis zum fertigen Produkt anfällt. Wie beim Kochen zählst du jede Zutat zusammen.",
+   "formel": "Herstellkosten gleich Materialeinzelkosten plus Fertigungseinzelkosten plus Beschaffung plus Rüsten plus Restgemeinkosten.",
+   "einsetzen": "Also 120 plus 80 plus 3,00 plus 2,00 plus 30,00 Euro.",
+   "ergebnis": "Das ergibt 235,00 Euro je Stück. So viel kostet das Produkt, bis es fertig im Lager liegt.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Materialeinzelkosten",
+      "wert": 120
+     },
+     {
+      "label": "Fertigungseinzelkosten",
+      "wert": 80
+     },
+     {
+      "label": "Material beschaffen",
+      "wert": 3
+     },
+     {
+      "label": "Fertigung rüsten",
+      "wert": 2
+     },
+     {
+      "label": "Restgemeinkosten",
+      "wert": 30
+     }
+    ],
+    "ergebnis": {
+     "label": "Herstellkosten",
+     "wert": 235
+    }
+   }
+  },
+  {
+   "worum": "Auch der Vertrieb arbeitet in Prozessen. Ein Auftrag kostet 90 Euro und umfasst 30 Stück, also verteilst du die Kosten auf diese Stücke.",
+   "formel": "Prozesskosten je Stück gleich Kosten je Auftrag geteilt durch Stück je Auftrag.",
+   "einsetzen": "Also 90 Euro geteilt durch 30 Stück.",
+   "ergebnis": "Das ergibt 3,00 Euro je Stück für die Auftragsabwicklung im Vertrieb.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Kosten je Auftrag",
+     "wert": 90
+    },
+    "pro": {
+     "label": "Stück je Auftrag",
+     "wert": 30,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Auftrag je Stück",
+     "wert": 3,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Die übrigen Kosten von Verwaltung und Vertrieb schlägst du prozentual auf die Herstellkosten auf.",
+   "formel": "Restgemeinkosten Verwaltung und Vertrieb gleich 4 Prozent mal Herstellkosten.",
+   "einsetzen": "Also 0,04 mal 235,00 Euro.",
+   "ergebnis": "Das ergibt 9,40 Euro je Stück an Restgemeinkosten für Verwaltung und Vertrieb.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Herstellkosten",
+     "wert": 235
+    },
+    "teil": {
+     "label": "Restgemeinkosten 4 Prozent",
+     "wert": 9.4
+    }
+   }
+  },
+  {
+   "worum": "Zum Schluss addierst du alles, was das Produkt insgesamt kostet, bis es beim Kunden ankommt.",
+   "formel": "Selbstkosten gleich Herstellkosten plus Auftragsabwicklung plus Restgemeinkosten Verwaltung und Vertrieb.",
+   "einsetzen": "Also 235,00 plus 3,00 plus 9,40 Euro.",
+   "ergebnis": "Das ergibt 247,40 Euro je Stück. Das sind die Selbstkosten nach der Prozesskostenrechnung.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Herstellkosten",
+      "wert": 235
+     },
+     {
+      "label": "Auftrag abwickeln",
+      "wert": 3
+     },
+     {
+      "label": "Restgemeinkosten",
+      "wert": 9.4
+     }
+    ],
+    "ergebnis": {
+     "label": "Selbstkosten",
+     "wert": 247.4
+    }
+   }
+  }
+ ],
+ "K2-L3-024": [
+  {
+   "worum": "Das Standardprodukt wird in großen Bestellungen über 500 Stück beschafft. Du rechnest erst die Kosten einer Bestellung und verteilst sie dann auf die Stücke.",
+   "formel": "Prozesskosten je Stück gleich Bestellpositionen mal Satz, geteilt durch Stück je Bestellung.",
+   "einsetzen": "Also 10 mal 25 Euro, das sind 250 Euro, geteilt durch 500 Stück.",
+   "ergebnis": "Das ergibt 0,50 Euro je Stück. Große Bestellungen machen das einzelne Stück günstig.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Kosten je Bestellung",
+     "wert": 250
+    },
+    "pro": {
+     "label": "Stück je Bestellung",
+     "wert": 500,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Standard je Stück",
+     "wert": 0.5,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Die Variante braucht doppelt so viele Positionen, wird aber nur in kleinen Mengen von 50 Stück bestellt. Gleiche Rechnung, ganz anderes Ergebnis.",
+   "formel": "Prozesskosten je Stück gleich Bestellpositionen mal Satz, geteilt durch Stück je Bestellung.",
+   "einsetzen": "Also 20 mal 25 Euro, das sind 500 Euro, geteilt durch 50 Stück.",
+   "ergebnis": "Das ergibt 10,00 Euro je Stück. Die Variante ist in der Beschaffung zwanzigmal so teuer wie das Standardprodukt.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Kosten je Bestellung",
+     "wert": 500
+    },
+    "pro": {
+     "label": "Stück je Bestellung",
+     "wert": 50,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Variante je Stück",
+     "wert": 10,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt rechnest du auf die ganze Periode hoch. Stückkosten mal Menge, für beide Produkte, ergibt die gesamten Materialgemeinkosten.",
+   "formel": "Materialgemeinkosten gleich Menge Standard mal Prozesskosten Standard plus Menge Variante mal Prozesskosten Variante.",
+   "einsetzen": "Also 10.000 mal 0,50 Euro plus 1.000 mal 10,00 Euro, das sind 5.000 plus 10.000 Euro.",
+   "ergebnis": "Das ergibt 15.000 Euro Materialgemeinkosten. Zwei Drittel davon verursacht die kleine Variante.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Standardprodukt",
+      "wert": 5000
+     },
+     {
+      "label": "Variante",
+      "wert": 10000
+     }
+    ],
+    "ergebnis": {
+     "label": "Materialgemeinkosten",
+     "wert": 15000
+    }
+   }
+  },
+  {
+   "worum": "Zum Vergleich brauchst du die klassische Zuschlagskalkulation. Ihre Basis sind die Materialeinzelkosten aller Stücke der Periode.",
+   "formel": "Materialeinzelkosten gesamt gleich Menge mal Materialeinzelkosten je Stück, für beide Produkte addiert.",
+   "einsetzen": "Also 10.000 mal 30 Euro plus 1.000 mal 60 Euro, das sind 300.000 plus 60.000 Euro.",
+   "ergebnis": "Das ergibt 360.000 Euro Materialeinzelkosten. Das ist die Basis für den Zuschlag.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Standardprodukt",
+      "wert": 300000
+     },
+     {
+      "label": "Variante",
+      "wert": 60000
+     }
+    ],
+    "ergebnis": {
+     "label": "Materialeinzelkosten",
+     "wert": 360000
+    }
+   }
+  },
+  {
+   "worum": "Die Zuschlagskalkulation verteilt die Gemeinkosten nach der Höhe der Einzelkosten. Dafür brauchst du einen Prozentsatz.",
+   "formel": "Zuschlagssatz gleich Materialgemeinkosten geteilt durch Materialeinzelkosten, mal 100.",
+   "einsetzen": "Also 15.000 Euro geteilt durch 360.000 Euro, mal 100.",
+   "ergebnis": "Das ergibt 4,17 Prozent. Jeder Euro Material bekommt also gut 4 Cent Gemeinkosten aufgeschlagen.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Materialeinzelkosten",
+     "wert": 360000
+    },
+    "teil": {
+     "label": "Materialgemeinkosten",
+     "wert": 15000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt prüfst du, wie die klassische Methode das Standardprodukt belastet.",
+   "formel": "Materialgemeinkosten je Stück gleich Materialeinzelkosten je Stück mal Zuschlagssatz.",
+   "einsetzen": "Also 30 Euro mal 4,17 Prozent.",
+   "ergebnis": "Das ergibt 1,25 Euro je Stück. Nach der Prozesskostenrechnung wären es nur 0,50 Euro.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Materialeinzelkosten",
+     "wert": 30
+    },
+    "teil": {
+     "label": "Zuschlag 4,17 Prozent",
+     "wert": 1.25
+    }
+   }
+  },
+  {
+   "worum": "Dieselbe Rechnung machst du für die Variante mit ihren höheren Materialeinzelkosten.",
+   "formel": "Materialgemeinkosten je Stück gleich Materialeinzelkosten je Stück mal Zuschlagssatz.",
+   "einsetzen": "Also 60 Euro mal 4,17 Prozent.",
+   "ergebnis": "Das ergibt 2,50 Euro je Stück. Nach der Prozesskostenrechnung wären es 10,00 Euro.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Materialeinzelkosten",
+     "wert": 60
+    },
+    "teil": {
+     "label": "Zuschlag 4,17 Prozent",
+     "wert": 2.5
+    }
+   }
+  },
+  {
+   "worum": "Jetzt legst du beide Verfahren nebeneinander, wie zwei Preisschilder für dasselbe Produkt. So siehst du, wer zu viel und wer zu wenig trägt.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Der Zuschlag belastet das Standardprodukt mit 1,25 statt 0,50 Euro zu hoch und die Variante mit 2,50 statt 10,00 Euro zu niedrig. Sichtbar werden Allokationseffekt, Komplexitätseffekt und Degressionseffekt.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Variante laut Zuschlag",
+     "wert": 2.5
+    },
+    "b": {
+     "label": "Variante laut Prozess",
+     "wert": 10
+    },
+    "ergebnis": {
+     "label": "Unterschied",
+     "wert": -7.5
+    }
+   }
+  }
+ ],
+ "K2-L3-013": [
+  {
+   "worum": "Bevor du rechnest, suchst du den Kostentreiber. Das ist die Größe, die bestimmt, wie oft der Prozess läuft.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Kostentreiber sind die Bestellpositionen. Die Prozessmenge beträgt 16.000 Bestellpositionen.",
+   "bild": null
+  },
+  {
+   "worum": "Jetzt teilst du die Kosten des Prozesses durch die Zahl seiner Durchführungen. So erfährst du, was eine einzelne Bestellposition kostet.",
+   "formel": "Prozesskostensatz gleich Prozesskosten geteilt durch Prozessmenge.",
+   "einsetzen": "Also 480.000 Euro geteilt durch 16.000 Bestellpositionen.",
+   "ergebnis": "Das ergibt 30 Euro je Bestellposition. Jede Position verursacht also im Schnitt 30 Euro Kosten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Prozesskosten",
+     "wert": 480000
+    },
+    "pro": {
+     "label": "Bestellpositionen",
+     "wert": 16000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Prozesskostensatz",
+     "wert": 30,
+     "einheit": "€/Position"
+    }
+   }
+  }
+ ],
+ "K2-L3-014": [
+  {
+   "worum": "Leistungsmengenneutrale Kosten, etwa für die Abteilungsleitung, hängen von keinem Kostentreiber ab. Du verteilst sie im Verhältnis zu den leistungsmengeninduzierten Kosten.",
+   "formel": "Zuschlagssatz gleich leistungsmengenneutrale Kosten geteilt durch leistungsmengeninduzierte Kosten gesamt, mal 100.",
+   "einsetzen": "Also 252.000 Euro geteilt durch 1.800.000 Euro, mal 100.",
+   "ergebnis": "Das ergibt 14 Prozent. Diesen Aufschlag bekommt jeder Euro leistungsmengeninduzierte Kosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "induzierte Kosten gesamt",
+     "wert": 1800000
+    },
+    "teil": {
+     "label": "neutrale Kosten",
+     "wert": 252000
+    }
+   }
+  },
+  {
+   "worum": "Den Zuschlag wendest du jetzt auf eine einzelne Prozessdurchführung an.",
+   "formel": "Umlage gleich leistungsmengeninduzierter Prozesskostensatz mal Zuschlagssatz.",
+   "einsetzen": "Also 30 Euro mal 14 Prozent, das heißt 30 mal 0,14.",
+   "ergebnis": "Das ergibt 4,20 Euro. So viel neutrale Kosten trägt jede Prozessdurchführung zusätzlich.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "induzierter Satz",
+     "wert": 30
+    },
+    "teil": {
+     "label": "Umlage 14 Prozent",
+     "wert": 4.2
+    }
+   }
+  },
+  {
+   "worum": "Grundsatz plus Aufschlag ergibt den vollen Satz, ähnlich wie Nettopreis plus Steuer den Endpreis ergibt.",
+   "formel": "Gesamtprozesskostensatz gleich leistungsmengeninduzierter Satz plus Umlage.",
+   "einsetzen": "Also 30 Euro plus 4,20 Euro.",
+   "ergebnis": "Das ergibt 34,20 Euro. Das ist der Gesamtprozesskostensatz je Prozessdurchführung.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "induzierter Satz",
+      "wert": 30
+     },
+     {
+      "label": "neutrale Umlage",
+      "wert": 4.2
+     }
+    ],
+    "ergebnis": {
+     "label": "Gesamtprozesskostensatz",
+     "wert": 34.2
+    }
+   }
+  }
+ ],
+ "K2-L4-005": [
+  {
+   "worum": "Stell dir ein Fitnessstudio vor, das nur halb voll ist. Die Miete zahlt es trotzdem ganz. Genauso teilen sich Fixkosten in genutzt und ungenutzt.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Leerkosten sind der Teil der Fixkosten für ungenutzte Kapazität. Nutzkosten sind der Teil, der auf die tatsächliche Auslastung entfällt. Zusammen ergeben sie die Fixkosten.",
+   "bild": null
+  },
+  {
+   "worum": "Leer- und Nutzkosten spielen dort eine Rolle, wo die Plankosten an die tatsächliche Beschäftigung angepasst werden.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Passend sind die flexible Plankostenrechnung auf Vollkostenbasis und die flexible Plankostenrechnung auf Teilkostenbasis.",
+   "bild": null
+  },
+  {
+   "worum": "Zuerst misst du die Auslastung, wie bei einem Tank, der nur zum Teil gefüllt ist. Du vergleichst die Istmenge mit der geplanten Menge.",
+   "formel": "Beschäftigungsgrad gleich Istmenge geteilt durch Planmenge.",
+   "einsetzen": "Also 3.200 Stück geteilt durch 4.000 Stück.",
+   "ergebnis": "Das ergibt 0,8. Die Kapazität ist also zu 80 Prozent ausgelastet.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Planmenge",
+     "wert": 4000,
+     "einheit": "Stück"
+    },
+    "teil": {
+     "label": "Istmenge",
+     "wert": 3200,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Der genutzte Teil der Fixkosten entspricht genau der Auslastung. Du nimmst also den Beschäftigungsgrad mal die Fixkosten.",
+   "formel": "Nutzkosten gleich Beschäftigungsgrad mal Fixkosten.",
+   "einsetzen": "Also 0,8 mal 5.000 Euro.",
+   "ergebnis": "Das ergibt 4.000 Euro Nutzkosten. Dieser Teil der Fixkosten wurde tatsächlich genutzt.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Fixkosten",
+     "wert": 5000
+    },
+    "teil": {
+     "label": "Nutzkosten",
+     "wert": 4000
+    }
+   }
+  },
+  {
+   "worum": "Was von den Fixkosten übrig bleibt, ist für leerstehende Kapazität angefallen. Du ziehst also die Nutzkosten von den Fixkosten ab.",
+   "formel": "Leerkosten gleich Fixkosten minus Nutzkosten.",
+   "einsetzen": "Also 5.000 Euro minus 4.000 Euro.",
+   "ergebnis": "Das ergibt 1.000 Euro Leerkosten. So viel kostet die ungenutzte Kapazität.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Fixkosten",
+     "wert": 5000
+    },
+    "minus": {
+     "label": "Nutzkosten",
+     "wert": 4000
+    },
+    "ergebnis": {
+     "label": "Leerkosten",
+     "wert": 1000
+    }
+   }
+  }
+ ],
+ "K2-L4-027": [
+  {
+   "worum": "Zuerst rechnest du aus, wie viele variable Kosten auf eine geplante Stunde entfallen. Das ist wie ein Stundenpreis für den Verbrauch.",
+   "formel": "Variabler Satz gleich variable Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 60.000 Euro geteilt durch 2.500 Stunden.",
+   "ergebnis": "Das ergibt 24 Euro pro Stunde. So viele variable Kosten verursacht jede Stunde.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "variable Plankosten",
+     "wert": 60000
+    },
+    "pro": {
+     "label": "Planbeschäftigung",
+     "wert": 2500,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "variabler Satz",
+     "wert": 24,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Auch die Fixkosten verteilst du auf die geplanten Stunden, obwohl sie gar nicht von den Stunden abhängen.",
+   "formel": "Fixer Satz gleich fixe Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 40.000 Euro geteilt durch 2.500 Stunden.",
+   "ergebnis": "Das ergibt 16 Euro pro Stunde. Diesen Fixkostenanteil verrechnest du mit jeder Stunde.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "fixe Plankosten",
+     "wert": 40000
+    },
+    "pro": {
+     "label": "Planbeschäftigung",
+     "wert": 2500,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "fixer Satz",
+     "wert": 16,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Beide Sätze zusammen ergeben den vollen Verrechnungssatz, mit dem jede Stunde belastet wird.",
+   "formel": "Plankostenverrechnungssatz gleich variabler Satz plus fixer Satz.",
+   "einsetzen": "Also 24 Euro plus 16 Euro pro Stunde.",
+   "ergebnis": "Das ergibt 40 Euro pro Stunde. Mit diesem Satz werden die Kosten auf die Leistung verrechnet.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variabler Satz",
+      "wert": 24,
+      "einheit": "€/h"
+     },
+     {
+      "label": "fixer Satz",
+      "wert": 16,
+      "einheit": "€/h"
+     }
+    ],
+    "ergebnis": {
+     "label": "Verrechnungssatz",
+     "wert": 40,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt verrechnest du die tatsächlich geleisteten Stunden mit dem vollen Satz. Weil weniger gearbeitet wurde als geplant, wird auch weniger verrechnet.",
+   "formel": "Verrechnete Plankosten gleich Plankostenverrechnungssatz mal Istbeschäftigung.",
+   "einsetzen": "Also 40 Euro pro Stunde mal 2.000 Stunden.",
+   "ergebnis": "Das ergibt 80.000 Euro verrechnete Plankosten, also nur 80 Prozent der geplanten 100.000 Euro.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Plankosten bei 2.500 h",
+     "wert": 100000
+    },
+    "teil": {
+     "label": "verrechnet bei 2.000 h",
+     "wert": 80000
+    }
+   }
+  },
+  {
+   "worum": "Die Sollkosten sind das, was bei 2.000 Stunden anfallen darf. Die Fixkosten bleiben voll, nur die variablen Kosten passen sich an.",
+   "formel": "Sollkosten gleich fixe Plankosten plus variabler Satz mal Istbeschäftigung.",
+   "einsetzen": "Also 40.000 Euro plus 24 mal 2.000, das sind 40.000 plus 48.000 Euro.",
+   "ergebnis": "Das ergibt 88.000 Euro Sollkosten. Das ist dein Maßstab für die Wirtschaftlichkeit.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "fixe Plankosten",
+      "wert": 40000
+     },
+     {
+      "label": "variable Sollkosten",
+      "wert": 48000
+     }
+    ],
+    "ergebnis": {
+     "label": "Sollkosten",
+     "wert": 88000
+    }
+   }
+  },
+  {
+   "worum": "Die Gesamtabweichung zeigt, wie weit die Istkosten insgesamt von den verrechneten Plankosten entfernt sind.",
+   "formel": "Gesamtabweichung gleich Istkosten minus verrechnete Plankosten.",
+   "einsetzen": "Also 92.000 Euro minus 80.000 Euro.",
+   "ergebnis": "Das ergibt 12.000 Euro. Diese Abweichung zerlegst du gleich in Verbrauch und Beschäftigung.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Istkosten",
+     "wert": 92000
+    },
+    "b": {
+     "label": "verrechnete Plankosten",
+     "wert": 80000
+    },
+    "ergebnis": {
+     "label": "Gesamtabweichung",
+     "wert": 12000
+    }
+   }
+  },
+  {
+   "worum": "Die Verbrauchsabweichung zeigt, ob die Kostenstelle wirtschaftlich gearbeitet hat. Du vergleichst die echten Kosten mit dem, was erlaubt war.",
+   "formel": "Verbrauchsabweichung gleich Istkosten minus Sollkosten.",
+   "einsetzen": "Also 92.000 Euro minus 88.000 Euro.",
+   "ergebnis": "Das ergibt 4.000 Euro. Die Kostenstelle hat 4.000 Euro mehr verbraucht, als bei 2.000 Stunden zulässig war.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Istkosten",
+     "wert": 92000
+    },
+    "b": {
+     "label": "Sollkosten",
+     "wert": 88000
+    },
+    "ergebnis": {
+     "label": "Verbrauchsabweichung",
+     "wert": 4000
+    }
+   }
+  },
+  {
+   "worum": "Die Beschäftigungsabweichung zeigt, wie viele Fixkosten wegen der geringeren Auslastung nicht verrechnet wurden.",
+   "formel": "Beschäftigungsabweichung gleich Sollkosten minus verrechnete Plankosten.",
+   "einsetzen": "Also 88.000 Euro minus 80.000 Euro.",
+   "ergebnis": "Das ergibt 8.000 Euro. Zusammen mit der Verbrauchsabweichung von 4.000 Euro ergibt das genau die Gesamtabweichung von 12.000 Euro.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Sollkosten",
+     "wert": 88000
+    },
+    "b": {
+     "label": "verrechnete Plankosten",
+     "wert": 80000
+    },
+    "ergebnis": {
+     "label": "Beschäftigungsabweichung",
+     "wert": 8000
+    }
+   }
+  }
+ ],
+ "K2-L4-028": [
+  {
+   "worum": "Zuerst rechnest du aus, welche variablen Kosten auf ein geplantes Stück entfallen.",
+   "formel": "Variabler Satz gleich variable Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 200.000 Euro geteilt durch 4.000 Stück.",
+   "ergebnis": "Das ergibt 50 Euro pro Stück an variablen Kosten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "variable Plankosten",
+     "wert": 200000
+    },
+    "pro": {
+     "label": "Planbeschäftigung",
+     "wert": 4000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "variabler Satz",
+     "wert": 50,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Auch die Fixkosten verteilst du auf die geplanten 4.000 Stück, als würde jedes Stück einen Teil der Miete tragen.",
+   "formel": "Fixer Satz gleich fixe Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 120.000 Euro geteilt durch 4.000 Stück.",
+   "ergebnis": "Das ergibt 30 Euro pro Stück. Das passt aber nur, wenn wirklich 4.000 Stück gefertigt werden.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "fixe Plankosten",
+     "wert": 120000
+    },
+    "pro": {
+     "label": "Planbeschäftigung",
+     "wert": 4000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "fixer Satz",
+     "wert": 30,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Die Sollkosten sagen dir, was bei 3.200 Stück anfallen darf. Die Fixkosten bleiben voll, die variablen Kosten passen sich der Menge an.",
+   "formel": "Sollkosten gleich fixe Plankosten plus variabler Satz mal Istbeschäftigung.",
+   "einsetzen": "Also 120.000 Euro plus 50 mal 3.200, das sind 120.000 plus 160.000 Euro.",
+   "ergebnis": "Das ergibt 280.000 Euro Sollkosten bei 3.200 Stück.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "fixe Plankosten",
+      "wert": 120000
+     },
+     {
+      "label": "variable Sollkosten",
+      "wert": 160000
+     }
+    ],
+    "ergebnis": {
+     "label": "Sollkosten",
+     "wert": 280000
+    }
+   }
+  },
+  {
+   "worum": "Beide Sätze zusammen ergeben den vollen Verrechnungssatz je Stück.",
+   "formel": "Plankostenverrechnungssatz gleich variabler Satz plus fixer Satz.",
+   "einsetzen": "Also 50 Euro plus 30 Euro pro Stück.",
+   "ergebnis": "Das ergibt 80 Euro pro Stück. Mit diesem Satz wird jedes gefertigte Stück belastet.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variabler Satz",
+      "wert": 50,
+      "einheit": "€/Stück"
+     },
+     {
+      "label": "fixer Satz",
+      "wert": 30,
+      "einheit": "€/Stück"
+     }
+    ],
+    "ergebnis": {
+     "label": "Verrechnungssatz",
+     "wert": 80,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt verrechnest du die tatsächlich gefertigten Stücke mit dem vollen Satz. Weniger Stücke bedeuten weniger verrechnete Kosten.",
+   "formel": "Verrechnete Plankosten gleich Plankostenverrechnungssatz mal Istbeschäftigung.",
+   "einsetzen": "Also 80 Euro pro Stück mal 3.200 Stück.",
+   "ergebnis": "Das ergibt 256.000 Euro verrechnete Plankosten. Das sind nur 80 Prozent der geplanten 320.000 Euro.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Plankosten bei 4.000 Stück",
+     "wert": 320000
+    },
+    "teil": {
+     "label": "verrechnet bei 3.200 Stück",
+     "wert": 256000
+    }
+   }
+  },
+  {
+   "worum": "Die Beschäftigungsabweichung zeigt den Unterschied zwischen dem, was bei 3.200 Stück anfallen darf, und dem, was über den Satz verrechnet wurde.",
+   "formel": "Beschäftigungsabweichung gleich Sollkosten minus verrechnete Plankosten.",
+   "einsetzen": "Also 280.000 Euro minus 256.000 Euro.",
+   "ergebnis": "Das ergibt 24.000 Euro. So viele Fixkosten sind über den Verrechnungssatz nicht bei den Produkten angekommen.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Sollkosten",
+     "wert": 280000
+    },
+    "b": {
+     "label": "verrechnete Plankosten",
+     "wert": 256000
+    },
+    "ergebnis": {
+     "label": "Beschäftigungsabweichung",
+     "wert": 24000
+    }
+   }
+  },
+  {
+   "worum": "Das Vorzeichen verrät dir die Auslastung. Hier wurden nur 3.200 statt 4.000 Stück gefertigt, es liegt also Unterbeschäftigung vor.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Beschäftigungsabweichung ist positiv, weil bei Unterbeschäftigung die Fixkosten über den Verrechnungssatz nicht vollständig verrechnet werden.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Istbeschäftigung",
+     "wert": 3200,
+     "einheit": "Stück"
+    },
+    "b": {
+     "label": "Planbeschäftigung",
+     "wert": 4000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Mindermenge",
+     "wert": -800,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt misst du die Auslastung. Du setzt die tatsächliche Menge ins Verhältnis zur geplanten Menge.",
+   "formel": "Beschäftigungsgrad gleich Istbeschäftigung geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 3.200 Stück geteilt durch 4.000 Stück.",
+   "ergebnis": "Das ergibt 0,8. Die Kapazität ist zu 80 Prozent ausgelastet, 20 Prozent stehen leer.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Planbeschäftigung",
+     "wert": 4000,
+     "einheit": "Stück"
+    },
+    "teil": {
+     "label": "Istbeschäftigung",
+     "wert": 3200,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Die Leerkosten sind der Fixkostenanteil der ungenutzten Kapazität. Hier sind das die fehlenden 20 Prozent der Auslastung.",
+   "formel": "Leerkosten gleich eins minus Beschäftigungsgrad, mal Fixkosten.",
+   "einsetzen": "Also 1 minus 0,8, das ist 0,2, mal 120.000 Euro.",
+   "ergebnis": "Das ergibt 24.000 Euro Leerkosten. Das ist genau die Beschäftigungsabweichung, denn beide messen dieselben nicht genutzten Fixkosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Fixkosten",
+     "wert": 120000
+    },
+    "teil": {
+     "label": "Leerkosten 20 Prozent",
+     "wert": 24000
+    }
+   }
+  }
+ ],
+ "K2-L4-029": [
+  {
+   "worum": "Zuerst bestimmst du die variablen Kosten je geplantem Stück.",
+   "formel": "Variabler Satz gleich variable Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 250.000 Euro geteilt durch 10.000 Stück.",
+   "ergebnis": "Das ergibt 25 Euro pro Stück an variablen Kosten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "variable Plankosten",
+     "wert": 250000
+    },
+    "pro": {
+     "label": "Planbeschäftigung",
+     "wert": 10000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "variabler Satz",
+     "wert": 25,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Die Sollkosten zeigen, was bei 11.000 Stück anfallen darf. Hier wurde mehr produziert als geplant, also steigen die variablen Kosten mit.",
+   "formel": "Sollkosten gleich fixe Plankosten plus variabler Satz mal Istbeschäftigung.",
+   "einsetzen": "Also 80.000 Euro plus 25 mal 11.000, das sind 80.000 plus 275.000 Euro.",
+   "ergebnis": "Das ergibt 355.000 Euro Sollkosten bei 11.000 Stück.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "fixe Plankosten",
+      "wert": 80000
+     },
+     {
+      "label": "variable Sollkosten",
+      "wert": 275000
+     }
+    ],
+    "ergebnis": {
+     "label": "Sollkosten",
+     "wert": 355000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt prüfst du die Wirtschaftlichkeit. Du vergleichst die echten Kosten mit dem, was bei dieser Menge erlaubt war.",
+   "formel": "Verbrauchsabweichung gleich Istkosten minus Sollkosten.",
+   "einsetzen": "Also 366.000 Euro minus 355.000 Euro.",
+   "ergebnis": "Das ergibt 11.000 Euro. Die Kostenstelle hat mehr verbraucht, als bei 11.000 Stück zulässig war.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Istkosten",
+     "wert": 366000
+    },
+    "b": {
+     "label": "Sollkosten",
+     "wert": 355000
+    },
+    "ergebnis": {
+     "label": "Verbrauchsabweichung",
+     "wert": 11000
+    }
+   }
+  },
+  {
+   "worum": "Eine positive Verbrauchsabweichung ist wie eine Haushaltskasse, die mehr ausgegeben hat als geplant. Jetzt fragst du nach dem Warum.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die positive Verbrauchsabweichung zeigt Mehrkosten gegenüber den Sollkosten. Ursachen wie Preise, Verbrauch oder Ausschuss musst du genauer analysieren.",
+   "bild": null
+  },
+  {
+   "worum": "Jetzt verteilst du die Fixkosten auf die geplanten 10.000 Stück.",
+   "formel": "Fixer Satz gleich fixe Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 80.000 Euro geteilt durch 10.000 Stück.",
+   "ergebnis": "Das ergibt 8 Euro pro Stück an Fixkosten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "fixe Plankosten",
+     "wert": 80000
+    },
+    "pro": {
+     "label": "Planbeschäftigung",
+     "wert": 10000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "fixer Satz",
+     "wert": 8,
+     "einheit": "€/Stück"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt verrechnest du die 11.000 gefertigten Stücke mit dem vollen Satz aus variablem und fixem Anteil.",
+   "formel": "Verrechnete Plankosten gleich variabler Satz plus fixer Satz, mal Istbeschäftigung.",
+   "einsetzen": "Also 25 plus 8, das sind 33 Euro, mal 11.000 Stück.",
+   "ergebnis": "Das ergibt 363.000 Euro verrechnete Plankosten. Darin stecken 88.000 Euro Fixkosten, also mehr als die geplanten 80.000 Euro.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variabel verrechnet",
+      "wert": 275000
+     },
+     {
+      "label": "fix verrechnet",
+      "wert": 88000
+     }
+    ],
+    "ergebnis": {
+     "label": "verrechnete Plankosten",
+     "wert": 363000
+    }
+   }
+  },
+  {
+   "worum": "Die Beschäftigungsabweichung vergleicht Sollkosten und verrechnete Plankosten. Diesmal wurde mehr verrechnet, als angefallen ist.",
+   "formel": "Beschäftigungsabweichung gleich Sollkosten minus verrechnete Plankosten.",
+   "einsetzen": "Also 355.000 Euro minus 363.000 Euro.",
+   "ergebnis": "Das ergibt minus 8.000 Euro. Es wurden 8.000 Euro mehr Fixkosten verrechnet, als tatsächlich angefallen sind.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Sollkosten",
+     "wert": 355000
+    },
+    "b": {
+     "label": "verrechnete Plankosten",
+     "wert": 363000
+    },
+    "ergebnis": {
+     "label": "Beschäftigungsabweichung",
+     "wert": -8000
+    }
+   }
+  },
+  {
+   "worum": "Hier wurden 11.000 statt 10.000 Stück gefertigt. Das ist Überbeschäftigung, und sie dreht das Vorzeichen um.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Beschäftigungsabweichung ist negativ, weil bei Überbeschäftigung über den Verrechnungssatz mehr Fixkosten verrechnet werden als geplant.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Istbeschäftigung",
+     "wert": 11000,
+     "einheit": "Stück"
+    },
+    "b": {
+     "label": "Planbeschäftigung",
+     "wert": 10000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Mehrmenge",
+     "wert": 1000,
+     "einheit": "Stück"
+    }
+   }
+  }
+ ],
+ "K2-L4-030": [
+  {
+   "worum": "Wie voll ist die Kapazität im ersten Fall? Du vergleichst die geleisteten 9.000 Stunden mit den geplanten 12.000 Stunden.",
+   "formel": "Beschäftigungsgrad gleich Istbeschäftigung geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 9.000 Stunden geteilt durch 12.000 Stunden.",
+   "ergebnis": "Das ergibt 0,75. Die Kapazität ist zu drei Vierteln ausgelastet.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Planbeschäftigung",
+     "wert": 12000,
+     "einheit": "h"
+    },
+    "teil": {
+     "label": "Istbeschäftigung",
+     "wert": 9000,
+     "einheit": "h"
+    }
+   }
+  },
+  {
+   "worum": "Der genutzte Anteil der Fixkosten entspricht der Auslastung.",
+   "formel": "Nutzkosten gleich Beschäftigungsgrad mal Fixkosten.",
+   "einsetzen": "Also 0,75 mal 180.000 Euro.",
+   "ergebnis": "Das ergibt 135.000 Euro Nutzkosten. Dieser Teil der Fixkosten wurde wirklich genutzt.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Fixkosten",
+     "wert": 180000
+    },
+    "teil": {
+     "label": "Nutzkosten",
+     "wert": 135000
+    }
+   }
+  },
+  {
+   "worum": "Der Rest der Fixkosten gehört zur leeren Kapazität, wie die Miete für ein Zimmer, das niemand nutzt.",
+   "formel": "Leerkosten gleich Fixkosten minus Nutzkosten.",
+   "einsetzen": "Also 180.000 Euro minus 135.000 Euro.",
+   "ergebnis": "Das ergibt 45.000 Euro Leerkosten bei 9.000 Stunden.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Fixkosten",
+     "wert": 180000
+    },
+    "minus": {
+     "label": "Nutzkosten",
+     "wert": 135000
+    },
+    "ergebnis": {
+     "label": "Leerkosten",
+     "wert": 45000
+    }
+   }
+  },
+  {
+   "worum": "Im zweiten Fall wurden 10.800 Stunden geleistet. Gleiche Rechnung, höhere Auslastung.",
+   "formel": "Beschäftigungsgrad gleich Istbeschäftigung geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 10.800 Stunden geteilt durch 12.000 Stunden.",
+   "ergebnis": "Das ergibt 0,90. Die Kapazität ist zu 90 Prozent ausgelastet.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Planbeschäftigung",
+     "wert": 12000,
+     "einheit": "h"
+    },
+    "teil": {
+     "label": "Istbeschäftigung",
+     "wert": 10800,
+     "einheit": "h"
+    }
+   }
+  },
+  {
+   "worum": "Mit der höheren Auslastung wird auch ein größerer Teil der Fixkosten genutzt.",
+   "formel": "Nutzkosten gleich Beschäftigungsgrad mal Fixkosten.",
+   "einsetzen": "Also 0,90 mal 180.000 Euro.",
+   "ergebnis": "Das ergibt 162.000 Euro Nutzkosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Fixkosten",
+     "wert": 180000
+    },
+    "teil": {
+     "label": "Nutzkosten",
+     "wert": 162000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt ziehst du die Nutzkosten wieder von den Fixkosten ab.",
+   "formel": "Leerkosten gleich Fixkosten minus Nutzkosten.",
+   "einsetzen": "Also 180.000 Euro minus 162.000 Euro.",
+   "ergebnis": "Das ergibt 18.000 Euro Leerkosten. Bessere Auslastung bedeutet also deutlich weniger Leerkosten.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Fixkosten",
+     "wert": 180000
+    },
+    "minus": {
+     "label": "Nutzkosten",
+     "wert": 162000
+    },
+    "ergebnis": {
+     "label": "Leerkosten",
+     "wert": 18000
+    }
+   }
+  },
+  {
+   "worum": "Zum Schluss hinterfragst du die Rechnung. Welche Annahme steckt dahinter, und wo hat sie ihre Schwächen?",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Angenommen wird, dass die Planmenge die Fixkosten gleichmäßig trägt. Kritisiert wird, dass Fixkosten so proportional verteilt werden, obwohl sie gar nicht von der Menge abhängen.",
+   "bild": null
+  }
+ ],
+ "K2-L4-031": [
+  {
+   "worum": "Zuerst bestimmst du die variablen Kosten je geplanter Stunde. Diesen Satz brauchst du in beiden Verfahren.",
+   "formel": "Variabler Satz gleich variable Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 150.000 Euro geteilt durch 5.000 Stunden.",
+   "ergebnis": "Das ergibt 30 Euro pro Stunde an variablen Kosten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "variable Plankosten",
+     "wert": 150000
+    },
+    "pro": {
+     "label": "Planbeschäftigung",
+     "wert": 5000,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "variabler Satz",
+     "wert": 30,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "In der Grenzplankostenrechnung werden nur variable Kosten verrechnet. Verrechnete Plankosten und Sollkosten sind hier deshalb dasselbe.",
+   "formel": "Verrechnete Plankosten gleich variable Sollkosten gleich variabler Satz mal Istbeschäftigung.",
+   "einsetzen": "Also 30 Euro pro Stunde mal 4.200 Stunden.",
+   "ergebnis": "Das ergibt 126.000 Euro. Das sind die verrechneten Plankosten und zugleich die variablen Sollkosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "variable Plankosten",
+     "wert": 150000
+    },
+    "teil": {
+     "label": "variable Sollkosten",
+     "wert": 126000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt vergleichst du die variablen Istkosten mit den variablen Sollkosten. Fixkosten spielen in diesem Verfahren keine Rolle.",
+   "formel": "Verbrauchsabweichung gleich variable Istkosten minus variable Sollkosten.",
+   "einsetzen": "Also 131.000 Euro minus 126.000 Euro.",
+   "ergebnis": "Das ergibt 5.000 Euro Verbrauchsabweichung. Eine Beschäftigungsabweichung gibt es hier nicht, sie ist null.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "variable Istkosten",
+     "wert": 131000
+    },
+    "b": {
+     "label": "variable Sollkosten",
+     "wert": 126000
+    },
+    "ergebnis": {
+     "label": "Verbrauchsabweichung",
+     "wert": 5000
+    }
+   }
+  },
+  {
+   "worum": "Auf Vollkostenbasis kommt zum variablen Satz noch ein fixer Satz hinzu. Die Fixkosten werden dafür auf die geplanten Stunden verteilt.",
+   "formel": "Plankostenverrechnungssatz gleich variabler Satz plus fixe Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 30 Euro plus 90.000 geteilt durch 5.000, das sind 30 plus 18 Euro pro Stunde.",
+   "ergebnis": "Das ergibt 48 Euro pro Stunde. Mit diesem vollen Satz wird jede Stunde belastet.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variabler Satz",
+      "wert": 30,
+      "einheit": "€/h"
+     },
+     {
+      "label": "fixer Satz",
+      "wert": 18,
+      "einheit": "€/h"
+     }
+    ],
+    "ergebnis": {
+     "label": "Verrechnungssatz",
+     "wert": 48,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt verrechnest du die 4.200 geleisteten Stunden mit dem vollen Satz.",
+   "formel": "Verrechnete Plankosten gleich Plankostenverrechnungssatz mal Istbeschäftigung.",
+   "einsetzen": "Also 48 Euro pro Stunde mal 4.200 Stunden.",
+   "ergebnis": "Das ergibt 201.600 Euro verrechnete Plankosten auf Vollkostenbasis.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Plankosten bei 5.000 h",
+     "wert": 240000
+    },
+    "teil": {
+     "label": "verrechnet bei 4.200 h",
+     "wert": 201600
+    }
+   }
+  },
+  {
+   "worum": "Die Sollkosten zeigen, was bei 4.200 Stunden anfallen darf. Die Fixkosten bleiben voll, die variablen Kosten passen sich an.",
+   "formel": "Sollkosten gleich fixe Plankosten plus variabler Satz mal Istbeschäftigung.",
+   "einsetzen": "Also 90.000 Euro plus 30 mal 4.200, das sind 90.000 plus 126.000 Euro.",
+   "ergebnis": "Das ergibt 216.000 Euro Sollkosten.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "fixe Plankosten",
+      "wert": 90000
+     },
+     {
+      "label": "variable Sollkosten",
+      "wert": 126000
+     }
+    ],
+    "ergebnis": {
+     "label": "Sollkosten",
+     "wert": 216000
+    }
+   }
+  },
+  {
+   "worum": "Auf Vollkostenbasis zählen alle Istkosten. Du addierst also variable und fixe Istkosten.",
+   "formel": "Istkosten gesamt gleich variable Istkosten plus fixe Istkosten.",
+   "einsetzen": "Also 131.000 Euro plus 90.000 Euro.",
+   "ergebnis": "Das ergibt 221.000 Euro Istkosten gesamt.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "variable Istkosten",
+      "wert": 131000
+     },
+     {
+      "label": "fixe Istkosten",
+      "wert": 90000
+     }
+    ],
+    "ergebnis": {
+     "label": "Istkosten gesamt",
+     "wert": 221000
+    }
+   }
+  },
+  {
+   "worum": "Die Gesamtabweichung zeigt den ganzen Abstand zwischen echten und verrechneten Kosten.",
+   "formel": "Gesamtabweichung gleich Istkosten minus verrechnete Plankosten.",
+   "einsetzen": "Also 221.000 Euro minus 201.600 Euro.",
+   "ergebnis": "Das ergibt 19.400 Euro. Diese Abweichung teilst du jetzt in Verbrauch und Beschäftigung auf.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Istkosten",
+     "wert": 221000
+    },
+    "b": {
+     "label": "verrechnete Plankosten",
+     "wert": 201600
+    },
+    "ergebnis": {
+     "label": "Gesamtabweichung",
+     "wert": 19400
+    }
+   }
+  },
+  {
+   "worum": "Die Verbrauchsabweichung zeigt, ob wirtschaftlich gearbeitet wurde.",
+   "formel": "Verbrauchsabweichung gleich Istkosten minus Sollkosten.",
+   "einsetzen": "Also 221.000 Euro minus 216.000 Euro.",
+   "ergebnis": "Das ergibt 5.000 Euro, genau wie in der Grenzplankostenrechnung.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Istkosten",
+     "wert": 221000
+    },
+    "b": {
+     "label": "Sollkosten",
+     "wert": 216000
+    },
+    "ergebnis": {
+     "label": "Verbrauchsabweichung",
+     "wert": 5000
+    }
+   }
+  },
+  {
+   "worum": "Die Beschäftigungsabweichung zeigt, wie viele Fixkosten wegen der Unterbeschäftigung nicht verrechnet wurden.",
+   "formel": "Beschäftigungsabweichung gleich Sollkosten minus verrechnete Plankosten.",
+   "einsetzen": "Also 216.000 Euro minus 201.600 Euro.",
+   "ergebnis": "Das ergibt 14.400 Euro. Zusammen mit den 5.000 Euro Verbrauchsabweichung ergibt das die Gesamtabweichung von 19.400 Euro.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Sollkosten",
+     "wert": 216000
+    },
+    "b": {
+     "label": "verrechnete Plankosten",
+     "wert": 201600
+    },
+    "ergebnis": {
+     "label": "Beschäftigungsabweichung",
+     "wert": 14400
+    }
+   }
+  },
+  {
+   "worum": "Jetzt legst du beide Verfahren nebeneinander. Wo stimmen sie überein, und wo unterscheiden sie sich?",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Verbrauchsabweichung ist in beiden Verfahren 5.000 Euro. Nur auf Vollkostenbasis entsteht zusätzlich eine Beschäftigungsabweichung von 14.400 Euro, weil dort Fixkosten proportionalisiert werden.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Vollkostenbasis",
+     "wert": 14400
+    },
+    "b": {
+     "label": "Grenzplankostenrechnung",
+     "wert": 0
+    }
+   }
+  }
+ ],
+ "K2-L4-015": [
+  {
+   "worum": "Zuerst rechnest du einen Stundensatz aus. Du verteilst die gesamten Plankosten auf die geplanten Stunden.",
+   "formel": "Plankostenverrechnungssatz gleich Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 90.000 Euro geteilt durch 6.000 Stunden.",
+   "ergebnis": "Das ergibt 15 Euro pro Stunde. Mit diesem Satz wird jede geleistete Stunde belastet.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Plankosten",
+     "wert": 90000
+    },
+    "pro": {
+     "label": "Planbeschäftigung",
+     "wert": 6000,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "Verrechnungssatz",
+     "wert": 15,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt verrechnest du die tatsächlich geleisteten 5.000 Stunden mit diesem Satz.",
+   "formel": "Verrechnete Plankosten gleich Plankostenverrechnungssatz mal Istbeschäftigung.",
+   "einsetzen": "Also 15 Euro pro Stunde mal 5.000 Stunden.",
+   "ergebnis": "Das ergibt 75.000 Euro verrechnete Plankosten. Weil weniger gearbeitet wurde, wird weniger als die geplanten 90.000 Euro verrechnet.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Plankosten bei 6.000 h",
+     "wert": 90000
+    },
+    "teil": {
+     "label": "verrechnet bei 5.000 h",
+     "wert": 75000
+    }
+   }
+  }
+ ],
+ "K2-L4-016": [
+  {
+   "worum": "Für die Sollkosten trennst du fix und variabel. Zuerst rechnest du die variablen Kosten je geplanter Stunde aus.",
+   "formel": "Variabler Satz gleich variable Plankosten geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 54.000 Euro geteilt durch 6.000 Stunden.",
+   "ergebnis": "Das ergibt 9 Euro pro Stunde an variablen Kosten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "variable Plankosten",
+     "wert": 54000
+    },
+    "pro": {
+     "label": "Planbeschäftigung",
+     "wert": 6000,
+     "einheit": "h"
+    },
+    "ergebnis": {
+     "label": "variabler Satz",
+     "wert": 9,
+     "einheit": "€/h"
+    }
+   }
+  },
+  {
+   "worum": "Variable Kosten passen sich der Menge an, so wie Benzinkosten der gefahrenen Strecke. Du rechnest sie für die tatsächlichen 5.000 Stunden.",
+   "formel": "Variable Sollkosten gleich variabler Satz mal Istbeschäftigung.",
+   "einsetzen": "Also 9 Euro pro Stunde mal 5.000 Stunden.",
+   "ergebnis": "Das ergibt 45.000 Euro variable Sollkosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "variable Plankosten",
+     "wert": 54000
+    },
+    "teil": {
+     "label": "variable Sollkosten",
+     "wert": 45000
+    }
+   }
+  },
+  {
+   "worum": "Die Fixkosten bleiben gleich, egal wie viel gearbeitet wird. Du addierst sie zu den variablen Sollkosten.",
+   "formel": "Sollkosten gleich fixe Plankosten plus variable Sollkosten.",
+   "einsetzen": "Also 36.000 Euro plus 45.000 Euro.",
+   "ergebnis": "Das ergibt 81.000 Euro. So viel darf die Kostenstelle bei 5.000 Stunden kosten.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "fixe Plankosten",
+      "wert": 36000
+     },
+     {
+      "label": "variable Sollkosten",
+      "wert": 45000
+     }
+    ],
+    "ergebnis": {
+     "label": "Sollkosten",
+     "wert": 81000
+    }
+   }
+  }
+ ],
+ "K2-L4-017": [
+  {
+   "worum": "Die Beschäftigungsabweichung zeigt, wie viele Fixkosten wegen geringerer Auslastung nicht verrechnet wurden. Die Istkosten brauchst du dafür nicht.",
+   "formel": "Beschäftigungsabweichung gleich Sollkosten minus verrechnete Plankosten.",
+   "einsetzen": "Also 81.000 Euro minus 75.000 Euro.",
+   "ergebnis": "Das ergibt 6.000 Euro Beschäftigungsabweichung.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Sollkosten",
+     "wert": 81000
+    },
+    "b": {
+     "label": "verrechnete Plankosten",
+     "wert": 75000
+    },
+    "ergebnis": {
+     "label": "Beschäftigungsabweichung",
+     "wert": 6000
+    }
+   }
+  },
+  {
+   "worum": "Das Vorzeichen verrät dir, ob die Kapazität zu wenig oder zu stark ausgelastet war.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Abweichung von 6.000 Euro ist positiv, wie bei Unterbeschäftigung zu erwarten. Ein Teil der Fixkosten wurde nicht über den Verrechnungssatz verrechnet.",
+   "bild": null
+  }
+ ],
+ "K2-L4-022": [
+  {
+   "worum": "Zuerst misst du, wie stark die Kapazität ausgelastet ist.",
+   "formel": "Beschäftigungsgrad gleich Istbeschäftigung geteilt durch Planbeschäftigung.",
+   "einsetzen": "Also 4.000 Stück geteilt durch 5.000 Stück.",
+   "ergebnis": "Das ergibt 0,8. Die Kapazität ist zu 80 Prozent ausgelastet.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Planbeschäftigung",
+     "wert": 5000,
+     "einheit": "Stück"
+    },
+    "teil": {
+     "label": "Istbeschäftigung",
+     "wert": 4000,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Der genutzte Teil der Fixkosten entspricht der Auslastung.",
+   "formel": "Nutzkosten gleich Beschäftigungsgrad mal Fixkosten.",
+   "einsetzen": "Also 0,8 mal 60.000 Euro.",
+   "ergebnis": "Das ergibt 48.000 Euro Nutzkosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Fixkosten",
+     "wert": 60000
+    },
+    "teil": {
+     "label": "Nutzkosten",
+     "wert": 48000
+    }
+   }
+  },
+  {
+   "worum": "Der Rest der Fixkosten entfällt auf ungenutzte Kapazität, wie ein bezahlter Kinosaal mit leeren Plätzen.",
+   "formel": "Leerkosten gleich Fixkosten minus Nutzkosten.",
+   "einsetzen": "Also 60.000 Euro minus 48.000 Euro.",
+   "ergebnis": "Das ergibt 12.000 Euro Leerkosten. So viel kostet die leerstehende Kapazität.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Fixkosten",
+     "wert": 60000
+    },
+    "minus": {
+     "label": "Nutzkosten",
+     "wert": 48000
+    },
+    "ergebnis": {
+     "label": "Leerkosten",
+     "wert": 12000
+    }
+   }
+  }
+ ],
+ "K2-L5-001": [
+  {
+   "worum": "Beim Target Costing startest du beim Markt. Vom Preis, den Kunden zahlen, reservierst du zuerst deinen Gewinn.",
+   "formel": "Zielgewinn gleich Umsatzrendite mal erzielbarer Preis.",
+   "einsetzen": "Also 0,16 mal 699 Euro.",
+   "ergebnis": "Das ergibt 111,84 Euro Zielgewinn je Stück.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Preis",
+     "wert": 699
+    },
+    "teil": {
+     "label": "Zielgewinn 16 Prozent",
+     "wert": 111.84
+    }
+   }
+  },
+  {
+   "worum": "Was nach dem Gewinn vom Preis übrig bleibt, ist dein Kostenbudget. Das sind die vom Markt erlaubten Kosten.",
+   "formel": "Allowable Costs gleich erzielbarer Preis minus Zielgewinn.",
+   "einsetzen": "Also 699 Euro minus 111,84 Euro.",
+   "ergebnis": "Das ergibt 587,16 Euro. Mehr darf das Produkt nicht kosten, sonst verfehlst du die Zielrendite.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 699
+    },
+    "minus": {
+     "label": "Zielgewinn",
+     "wert": 111.84
+    },
+    "ergebnis": {
+     "label": "Allowable Costs",
+     "wert": 587.16
+    }
+   }
+  }
+ ],
+ "K2-L5-006": [
+  {
+   "worum": "Beim Target Costing startest du beim Markt. Vom Preis, den Kunden zahlen, reservierst du zuerst deinen Gewinn.",
+   "formel": "Zielgewinn gleich Umsatzrendite mal erzielbarer Preis.",
+   "einsetzen": "Also 0,15 mal 499 Euro.",
+   "ergebnis": "Das ergibt 74,85 Euro Zielgewinn je Stück.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Preis",
+     "wert": 499
+    },
+    "teil": {
+     "label": "Zielgewinn 15 Prozent",
+     "wert": 74.85
+    }
+   }
+  },
+  {
+   "worum": "Was nach dem Gewinn vom Preis übrig bleibt, ist dein Kostenbudget. Das sind die vom Markt erlaubten Kosten.",
+   "formel": "Allowable Costs gleich erzielbarer Preis minus Zielgewinn.",
+   "einsetzen": "Also 499 Euro minus 74,85 Euro.",
+   "ergebnis": "Das ergibt 424,15 Euro. Mehr darf das Produkt nicht kosten, sonst verfehlst du die Zielrendite.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 499
+    },
+    "minus": {
+     "label": "Zielgewinn",
+     "wert": 74.85
+    },
+    "ergebnis": {
+     "label": "Allowable Costs",
+     "wert": 424.15
+    }
+   }
+  }
+ ],
+ "K2-L5-011": [
+  {
+   "worum": "Beim Target Costing startest du beim Markt. Vom Preis, den Kunden zahlen, reservierst du zuerst deinen Gewinn.",
+   "formel": "Zielgewinn gleich Umsatzrendite mal Preis.",
+   "einsetzen": "Also 18 Prozent, das heißt 0,18, mal 250 Euro.",
+   "ergebnis": "Das ergibt 45 Euro Zielgewinn je Stück.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Preis",
+     "wert": 250
+    },
+    "teil": {
+     "label": "Zielgewinn 18 Prozent",
+     "wert": 45
+    }
+   }
+  },
+  {
+   "worum": "Was nach dem Gewinn vom Preis übrig bleibt, ist dein Kostenbudget. Das sind die vom Markt erlaubten Kosten.",
+   "formel": "Allowable Costs gleich Preis minus Zielgewinn.",
+   "einsetzen": "Also 250 Euro minus 45 Euro.",
+   "ergebnis": "Das ergibt 205 Euro. Mehr darf das Produkt nicht kosten, sonst verfehlst du die Zielrendite.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 250
+    },
+    "minus": {
+     "label": "Zielgewinn",
+     "wert": 45
+    },
+    "ergebnis": {
+     "label": "Allowable Costs",
+     "wert": 205
+    }
+   }
+  }
+ ],
+ "K2-L5-025": [
+  {
+   "worum": "Der Umsatz ist Preis mal Menge. Die Menge hängt aber selbst vom Preis ab, deshalb setzt du die Preis-Absatz-Funktion ein.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Umsatzfunktion lautet: Umsatz gleich 4.000 mal Preis minus 8 mal Preis zum Quadrat.",
+   "bild": null
+  },
+  {
+   "worum": "Der Umsatz ist dort am höchsten, wo die Kurve oben flach wird. Dort ist die Steigung null, also setzt du die Ableitung gleich null.",
+   "formel": "Ableitung des Umsatzes gleich 4.000 minus 16 mal Preis, und das gleich null.",
+   "einsetzen": "Also 16 mal Preis gleich 4.000, und damit Preis gleich 4.000 geteilt durch 16.",
+   "ergebnis": "Das ergibt 250 Euro. Bei diesem Preis ist der Umsatz am größten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Konstante",
+     "wert": 4000,
+     "einheit": ""
+    },
+    "pro": {
+     "label": "Faktor vor dem Preis",
+     "wert": 16,
+     "einheit": ""
+    },
+    "ergebnis": {
+     "label": "umsatzmaximaler Preis",
+     "wert": 250,
+     "einheit": "€"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt setzt du den Preis in die Preis-Absatz-Funktion ein und siehst, wie viele Stück du dann verkaufst.",
+   "formel": "Menge gleich 4.000 minus 8 mal Preis.",
+   "einsetzen": "Also 4.000 minus 8 mal 250, das sind 4.000 minus 2.000.",
+   "ergebnis": "Das ergibt 2.000 Stück. So viele Stück kaufen die Kunden beim Preis von 250 Euro.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Höchstmenge",
+     "wert": 4000,
+     "einheit": "Stück"
+    },
+    "minus": {
+     "label": "8 mal 250 Euro",
+     "wert": 2000,
+     "einheit": "Stück"
+    },
+    "ergebnis": {
+     "label": "Absatzmenge",
+     "wert": 2000,
+     "einheit": "Stück"
+    }
+   }
+  },
+  {
+   "worum": "Preis mal Menge ergibt den Umsatz. Das ist der Gipfel deiner Umsatzkurve.",
+   "formel": "Umsatz gleich Preis mal Menge.",
+   "einsetzen": "Also 250 Euro mal 2.000 Stück.",
+   "ergebnis": "Das ergibt 500.000 Euro. Mehr Umsatz ist mit dieser Preis-Absatz-Funktion nicht möglich.",
+   "bild": null
+  },
+  {
+   "worum": "Vom Preis soll ein fester Prozentsatz als Gewinn übrig bleiben. Das ist wie ein Stück vom Kuchen, das du dir vorab reservierst.",
+   "formel": "Zielgewinn je Stück gleich Umsatzrendite mal Preis.",
+   "einsetzen": "Also 20 Prozent mal 250 Euro, das heißt 0,2 mal 250.",
+   "ergebnis": "Das ergibt 50 Euro Zielgewinn je Stück.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Preis",
+     "wert": 250
+    },
+    "teil": {
+     "label": "Zielgewinn 20 Prozent",
+     "wert": 50
+    }
+   }
+  },
+  {
+   "worum": "Was nach dem Gewinn vom Preis übrig bleibt, darf das Produkt höchstens kosten. Das sind die vom Markt erlaubten Kosten.",
+   "formel": "Allowable Costs gleich Preis minus Zielgewinn je Stück.",
+   "einsetzen": "Also 250 Euro minus 50 Euro.",
+   "ergebnis": "Das ergibt 200 Euro. Mehr darf das Produkt je Stück nicht kosten, sonst verfehlst du die Zielrendite.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Preis",
+     "wert": 250
+    },
+    "minus": {
+     "label": "Zielgewinn",
+     "wert": 50
+    },
+    "ergebnis": {
+     "label": "Allowable Costs",
+     "wert": 200
+    }
+   }
+  }
+ ],
+ "K2-L5-026": [
+  {
+   "worum": "Die Drifting Costs sind die Kosten, die mit der heutigen Technik entstehen würden. Zuerst addierst du alle vier Komponenten.",
+   "formel": "Summe Drifting Costs gleich K1 plus K2 plus K3 plus K4.",
+   "einsetzen": "Also 90 plus 60 plus 30 plus 20 Euro.",
+   "ergebnis": "Das ergibt 200 Euro. So viel würde das Produkt mit heutiger Technik kosten.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "K1",
+      "wert": 90
+     },
+     {
+      "label": "K2",
+      "wert": 60
+     },
+     {
+      "label": "K3",
+      "wert": 30
+     },
+     {
+      "label": "K4",
+      "wert": 20
+     }
+    ],
+    "ergebnis": {
+     "label": "Summe Drifting Costs",
+     "wert": 200
+    }
+   }
+  },
+  {
+   "worum": "Jetzt fragst du, wie groß das Kostenstück von Komponente K1 am ganzen Kuchen ist.",
+   "formel": "Kostenanteil gleich Drifting Costs der Komponente geteilt durch Summe Drifting Costs, mal 100.",
+   "einsetzen": "Also 90 Euro geteilt durch 200 Euro, mal 100.",
+   "ergebnis": "Das ergibt 45 Prozent. Fast die Hälfte der Kosten steckt in K1.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Summe Drifting Costs",
+     "wert": 200
+    },
+    "teil": {
+     "label": "Drifting Costs K1",
+     "wert": 90
+    }
+   }
+  },
+  {
+   "worum": "Gleiche Rechnung für Komponente K2.",
+   "formel": "Kostenanteil gleich Drifting Costs der Komponente geteilt durch Summe Drifting Costs, mal 100.",
+   "einsetzen": "Also 60 Euro geteilt durch 200 Euro, mal 100.",
+   "ergebnis": "Das ergibt 30 Prozent. Knapp ein Drittel der Kosten entfällt auf K2.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Summe Drifting Costs",
+     "wert": 200
+    },
+    "teil": {
+     "label": "Drifting Costs K2",
+     "wert": 60
+    }
+   }
+  },
+  {
+   "worum": "Gleiche Rechnung für Komponente K3.",
+   "formel": "Kostenanteil gleich Drifting Costs der Komponente geteilt durch Summe Drifting Costs, mal 100.",
+   "einsetzen": "Also 30 Euro geteilt durch 200 Euro, mal 100.",
+   "ergebnis": "Das ergibt 15 Prozent. K3 trägt einen eher kleinen Teil der Kosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Summe Drifting Costs",
+     "wert": 200
+    },
+    "teil": {
+     "label": "Drifting Costs K3",
+     "wert": 30
+    }
+   }
+  },
+  {
+   "worum": "Zum Schluss rechnest du den Anteil von Komponente K4 aus.",
+   "formel": "Kostenanteil gleich Drifting Costs der Komponente geteilt durch Summe Drifting Costs, mal 100.",
+   "einsetzen": "Also 20 Euro geteilt durch 200 Euro, mal 100.",
+   "ergebnis": "Das ergibt 10 Prozent. Zusammen ergeben alle vier Anteile 100 Prozent.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Summe Drifting Costs",
+     "wert": 200
+    },
+    "teil": {
+     "label": "Drifting Costs K4",
+     "wert": 20
+    }
+   }
+  },
+  {
+   "worum": "Der Zielkostenindex vergleicht, wie viel Nutzen eine Komponente bringt, mit dem, was sie kostet. Ideal ist ein Wert von genau 1.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 40 Prozent geteilt durch 45 Prozent.",
+   "ergebnis": "Das ergibt 0,89. K1 kostet mehr, als ihr Nutzen rechtfertigt.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil K1",
+     "wert": 40,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil K1",
+     "wert": 45,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex K1",
+     "wert": 0.89,
+     "einheit": "Index"
+    }
+   }
+  },
+  {
+   "worum": "Gleiche Rechnung für Komponente K2.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 35 Prozent geteilt durch 30 Prozent.",
+   "ergebnis": "Das ergibt 1,17. K2 bringt mehr Nutzen, als sie kostet.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil K2",
+     "wert": 35,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil K2",
+     "wert": 30,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex K2",
+     "wert": 1.17,
+     "einheit": "Index"
+    }
+   }
+  },
+  {
+   "worum": "Gleiche Rechnung für Komponente K3.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 15 Prozent geteilt durch 15 Prozent.",
+   "ergebnis": "Das ergibt 1,00. Nutzen und Kosten von K3 passen genau zusammen.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil K3",
+     "wert": 15,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil K3",
+     "wert": 15,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex K3",
+     "wert": 1.0,
+     "einheit": "Index"
+    }
+   }
+  },
+  {
+   "worum": "Gleiche Rechnung für Komponente K4.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 10 Prozent geteilt durch 10 Prozent.",
+   "ergebnis": "Das ergibt 1,00. Auch bei K4 passen Nutzen und Kosten genau zusammen.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil K4",
+     "wert": 10,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil K4",
+     "wert": 10,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex K4",
+     "wert": 1.0,
+     "einheit": "Index"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt bewertest du jede Komponente. Unter 1 ist sie zu aufwendig, über 1 zu einfach, genau 1 ist ideal.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "K1 ist mit 0,89 zu aufwendig, hier prüfst du Kostensenkungen. K2 ist mit 1,17 zu einfach, hier prüfst du Verbesserungen. K3 und K4 sind mit 1,00 ideal.",
+   "bild": null
+  }
+ ],
+ "K2-L5-027": [
+  {
+   "worum": "Vom Marktpreis soll ein fester Anteil als Gewinn übrig bleiben. Den rechnest du zuerst aus.",
+   "formel": "Zielgewinn gleich Umsatzrendite mal Marktpreis.",
+   "einsetzen": "Also 15 Prozent mal 320 Euro, das heißt 0,15 mal 320.",
+   "ergebnis": "Das ergibt 48 Euro Zielgewinn je Stück.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Marktpreis",
+     "wert": 320
+    },
+    "teil": {
+     "label": "Zielgewinn 15 Prozent",
+     "wert": 48
+    }
+   }
+  },
+  {
+   "worum": "Was nach dem Gewinn übrig bleibt, ist das Kostenbudget, das der Markt erlaubt.",
+   "formel": "Allowable Costs gleich Marktpreis minus Zielgewinn.",
+   "einsetzen": "Also 320 Euro minus 48 Euro.",
+   "ergebnis": "Das ergibt 272 Euro. Mehr darf das Produkt nicht kosten.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Marktpreis",
+     "wert": 320
+    },
+    "minus": {
+     "label": "Zielgewinn",
+     "wert": 48
+    },
+    "ergebnis": {
+     "label": "Allowable Costs",
+     "wert": 272
+    }
+   }
+  },
+  {
+   "worum": "Jetzt schaust du, was das Produkt mit heutiger Technik kosten würde. Dafür addierst du die Drifting Costs aller Komponenten.",
+   "formel": "Summe Drifting Costs gleich K1 plus K2 plus K3 plus K4.",
+   "einsetzen": "Also 96 plus 112 plus 48 plus 40 Euro.",
+   "ergebnis": "Das ergibt 296 Euro. So viel kostet das Produkt heute.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "K1",
+      "wert": 96
+     },
+     {
+      "label": "K2",
+      "wert": 112
+     },
+     {
+      "label": "K3",
+      "wert": 48
+     },
+     {
+      "label": "K4",
+      "wert": 40
+     }
+    ],
+    "ergebnis": {
+     "label": "Summe Drifting Costs",
+     "wert": 296
+    }
+   }
+  },
+  {
+   "worum": "Budget und tatsächliche Kosten passen nicht zusammen. Der Abstand ist die Zielkostenlücke, die du schließen musst.",
+   "formel": "Zielkostenlücke gleich Drifting Costs minus Allowable Costs.",
+   "einsetzen": "Also 296 Euro minus 272 Euro.",
+   "ergebnis": "Das ergibt 24 Euro. Um so viel muss das Produkt je Stück günstiger werden.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Drifting Costs",
+     "wert": 296
+    },
+    "minus": {
+     "label": "Allowable Costs",
+     "wert": 272
+    },
+    "ergebnis": {
+     "label": "Zielkostenlücke",
+     "wert": 24
+    }
+   }
+  },
+  {
+   "worum": "Das Kostenbudget verteilst du nach dem Nutzen auf die Komponenten. K1 stiftet 30 Prozent des Nutzens, also bekommt sie 30 Prozent des Budgets.",
+   "formel": "Allowable Costs K1 gleich Nutzenanteil K1 mal Allowable Costs des Produkts.",
+   "einsetzen": "Also 0,30 mal 272 Euro.",
+   "ergebnis": "Das ergibt 81,60 Euro. So viel darf Komponente K1 höchstens kosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Allowable Costs Produkt",
+     "wert": 272
+    },
+    "teil": {
+     "label": "Allowable Costs K1",
+     "wert": 81.6
+    }
+   }
+  },
+  {
+   "worum": "Jetzt prüfst du, wie weit K1 über ihrem Budget liegt.",
+   "formel": "Zielkostenlücke K1 gleich Drifting Costs K1 minus Allowable Costs K1.",
+   "einsetzen": "Also 96 Euro minus 81,60 Euro.",
+   "ergebnis": "Das ergibt 14,40 Euro. Um so viel muss K1 günstiger werden.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Drifting Costs K1",
+     "wert": 96
+    },
+    "minus": {
+     "label": "Allowable Costs K1",
+     "wert": 81.6
+    },
+    "ergebnis": {
+     "label": "Zielkostenlücke K1",
+     "wert": 14.4
+    }
+   }
+  },
+  {
+   "worum": "Für den Zielkostenindex brauchst du den Kostenanteil von K1 an den gesamten Drifting Costs.",
+   "formel": "Kostenanteil K1 gleich Drifting Costs K1 geteilt durch Summe Drifting Costs, mal 100.",
+   "einsetzen": "Also 96 Euro geteilt durch 296 Euro, mal 100.",
+   "ergebnis": "Das ergibt 32,43 Prozent. K1 verursacht also knapp ein Drittel der Kosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Summe Drifting Costs",
+     "wert": 296
+    },
+    "teil": {
+     "label": "Drifting Costs K1",
+     "wert": 96
+    }
+   }
+  },
+  {
+   "worum": "Jetzt vergleichst du Nutzen und Kosten von K1. Ideal wäre ein Index von genau 1.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 30 Prozent geteilt durch 32,43 Prozent.",
+   "ergebnis": "Das ergibt 0,93. Der Wert ist kleiner als 1, K1 ist also zu aufwendig gestaltet.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil K1",
+     "wert": 30,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil K1",
+     "wert": 32.43,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex K1",
+     "wert": 0.93,
+     "einheit": "Index"
+    }
+   }
+  }
+ ],
+ "K2-L5-028": [
+  {
+   "worum": "Bevor das Produkt Geld verdient, kostet es nur. Forschung, Entwicklung und Markteinführung bilden zusammen die Entstehungsphase.",
+   "formel": "Erfolg der Entstehung gleich minus die Summe aus Forschung und Entwicklung und Markteinführung.",
+   "einsetzen": "Also 400.000 Euro plus 150.000 Euro, und das Ganze mit einem Minus davor.",
+   "ergebnis": "Das ergibt minus 550.000 Euro. Diese Vorleistung muss das Produkt später erst wieder einspielen.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Forschung und Entwicklung",
+      "wert": -400000
+     },
+     {
+      "label": "Markteinführung",
+      "wert": -150000
+     }
+    ],
+    "ergebnis": {
+     "label": "Erfolg Entstehung",
+     "wert": -550000
+    }
+   }
+  },
+  {
+   "worum": "In der Marktphase verdient das Produkt Geld. Zuerst rechnest du den Erfolg eines einzelnen Jahres aus.",
+   "formel": "Jahreserfolg gleich Umsatz pro Jahr minus Kosten pro Jahr.",
+   "einsetzen": "Also 900.000 Euro minus 600.000 Euro.",
+   "ergebnis": "Das ergibt 300.000 Euro Erfolg pro Jahr.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Umsatz pro Jahr",
+     "wert": 900000
+    },
+    "minus": {
+     "label": "Kosten pro Jahr",
+     "wert": 600000
+    },
+    "ergebnis": {
+     "label": "Jahreserfolg",
+     "wert": 300000
+    }
+   }
+  },
+  {
+   "worum": "Die Marktphase dauert 4 Jahre. Jedes Jahr bringt denselben Erfolg, also nimmst du ihn einfach mal 4.",
+   "formel": "Erfolg der Marktphase gleich Anzahl Jahre mal Jahreserfolg.",
+   "einsetzen": "Also 4 mal 300.000 Euro.",
+   "ergebnis": "Das ergibt 1.200.000 Euro Erfolg in der Marktphase.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Jahr 1",
+      "wert": 300000
+     },
+     {
+      "label": "Jahr 2",
+      "wert": 300000
+     },
+     {
+      "label": "Jahr 3",
+      "wert": 300000
+     },
+     {
+      "label": "Jahr 4",
+      "wert": 300000
+     }
+    ],
+    "ergebnis": {
+     "label": "Erfolg Marktphase",
+     "wert": 1200000
+    }
+   }
+  },
+  {
+   "worum": "Nach dem Verkauf ist noch nicht Schluss. Garantie und Entsorgung kosten Geld, Ersatzteile bringen etwas zurück.",
+   "formel": "Erfolg der Nachsorge gleich Ersatzteilerlöse minus Garantie- und Entsorgungskosten.",
+   "einsetzen": "Also 60.000 Euro minus 120.000 Euro.",
+   "ergebnis": "Das ergibt minus 60.000 Euro. Die Nachsorgephase kostet mehr, als sie einbringt.",
+   "bild": {
+    "typ": "differenz",
+    "von": {
+     "label": "Ersatzteilerlöse",
+     "wert": 60000
+    },
+    "minus": {
+     "label": "Garantie und Entsorgung",
+     "wert": 120000
+    },
+    "ergebnis": {
+     "label": "Erfolg Nachsorge",
+     "wert": -60000
+    }
+   }
+  },
+  {
+   "worum": "Jetzt betrachtest du das ganze Produktleben am Stück, von der ersten Idee bis zur Entsorgung.",
+   "formel": "Lebenszykluserfolg gleich Entstehung plus Marktphase plus Nachsorge.",
+   "einsetzen": "Also minus 550.000 Euro plus 1.200.000 Euro minus 60.000 Euro.",
+   "ergebnis": "Das ergibt 590.000 Euro. Über sein ganzes Leben hat sich das Produkt also gelohnt.",
+   "bild": {
+    "typ": "summe",
+    "teile": [
+     {
+      "label": "Entstehung",
+      "wert": -550000
+     },
+     {
+      "label": "Marktphase",
+      "wert": 1200000
+     },
+     {
+      "label": "Nachsorge",
+      "wert": -60000
+     }
+    ],
+    "ergebnis": {
+     "label": "Lebenszykluserfolg",
+     "wert": 590000
+    }
+   }
+  },
+  {
+   "worum": "Zum Schluss fragst du, warum die normale Kostenrechnung dieses Bild nicht liefert.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die klassische Kostenrechnung denkt in Perioden und ordnet Vorlaufkosten wie Forschung nicht dem Produkt zu. Bei langen Zeiträumen müsstest du zudem abzinsen, und Prognosen bleiben unsicher.",
+   "bild": null
+  }
+ ],
+ "K2-L5-004": [
+  {
+   "worum": "Der Zielkostenindex vergleicht, wie viel Nutzen eine Komponente bringt, mit dem, was sie kostet. Ideal ist ein Wert von genau 1.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 12,00 Prozent geteilt durch 9,00 Prozent.",
+   "ergebnis": "Das ergibt 1,33. K1 bringt deutlich mehr Nutzen, als sie kostet.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil K1",
+     "wert": 12,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil K1",
+     "wert": 9,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex K1",
+     "wert": 1.33,
+     "einheit": "Index"
+    }
+   }
+  },
+  {
+   "worum": "Gleiche Rechnung für Komponente K2.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 7,50 Prozent geteilt durch 6,00 Prozent.",
+   "ergebnis": "Das ergibt 1,25. Auch K2 bringt mehr Nutzen, als sie kostet.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil K2",
+     "wert": 7.5,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil K2",
+     "wert": 6,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex K2",
+     "wert": 1.25,
+     "einheit": "Index"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt bewertest du beide Komponenten. Über 1 heißt zu einfach, unter 1 zu aufwendig, genau 1 ist ideal.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "K1 liegt mit 1,33 und K2 mit 1,25 jeweils über 1. Beide Komponenten sind also zu einfach gestaltet.",
+   "bild": null
+  }
+ ],
+ "K2-L5-005": [
+  {
+   "worum": "Der Zielkostenindex vergleicht, wie viel Nutzen eine Komponente bringt, mit dem, was sie kostet. Ideal ist ein Wert von genau 1.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 11,50 Prozent geteilt durch 10,00 Prozent.",
+   "ergebnis": "Das ergibt 1,15. K1 bringt etwas mehr Nutzen, als sie kostet.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil K1",
+     "wert": 11.5,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil K1",
+     "wert": 10,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex K1",
+     "wert": 1.15,
+     "einheit": "Index"
+    }
+   }
+  },
+  {
+   "worum": "Gleiche Rechnung für Komponente K2.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 5,00 Prozent geteilt durch 8,50 Prozent.",
+   "ergebnis": "Das ergibt 0,59. K2 kostet deutlich mehr, als ihr Nutzen rechtfertigt.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil K2",
+     "wert": 5,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil K2",
+     "wert": 8.5,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex K2",
+     "wert": 0.59,
+     "einheit": "Index"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt bewertest du beide Komponenten. Über 1 heißt zu einfach, unter 1 zu aufwendig, genau 1 ist ideal.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "K1 liegt mit 1,15 über 1 und ist damit zu einfach. K2 liegt mit 0,59 unter 1 und ist damit zu aufwendig.",
+   "bild": null
+  }
+ ],
+ "K2-L5-010": [
+  {
+   "worum": "Umsatz ist Preis mal Menge. Weil die Menge vom Preis abhängt, setzt du die Preis-Absatz-Funktion für die Menge ein.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Umsatzfunktion lautet: Umsatz gleich 3.000 mal Preis minus 6 mal Preis zum Quadrat.",
+   "bild": null
+  },
+  {
+   "worum": "Den höchsten Punkt einer Kurve findest du über die Ableitung, also die Steigung. Ganz oben ist die Steigung null.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Die Ableitung von 6 mal Preis zum Quadrat ist 12 mal Preis. Die Ableitung des Umsatzes lautet also 3.000 minus 12 mal Preis.",
+   "bild": null
+  },
+  {
+   "worum": "Am Gipfel der Umsatzkurve ist die Steigung null. Du setzt die Ableitung gleich null und löst nach dem Preis auf.",
+   "formel": "Preis gleich 3.000 geteilt durch 12.",
+   "einsetzen": "Aus 3.000 minus 12 mal Preis gleich null folgt 3.000 geteilt durch 12.",
+   "ergebnis": "Das ergibt 250 Euro. Bei diesem Preis ist der Umsatz am größten.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Konstante",
+     "wert": 3000,
+     "einheit": ""
+    },
+    "pro": {
+     "label": "Faktor vor dem Preis",
+     "wert": 12,
+     "einheit": ""
+    },
+    "ergebnis": {
+     "label": "umsatzmaximaler Preis",
+     "wert": 250,
+     "einheit": "€"
+    }
+   }
+  }
+ ],
+ "K2-L5-013": [
+  {
+   "worum": "Du willst wissen, welches Stück vom Kostenkuchen auf die Komponente entfällt. Dafür teilst du ihre Kosten durch die Gesamtkosten.",
+   "formel": "Verhältnis gleich Drifting Costs der Komponente geteilt durch Summe der Drifting Costs.",
+   "einsetzen": "Also 36 Euro geteilt durch 240 Euro.",
+   "ergebnis": "Das ergibt 0,15. Die Komponente trägt also 15 Hundertstel der Kosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Summe Drifting Costs",
+     "wert": 240
+    },
+    "teil": {
+     "label": "Komponente",
+     "wert": 36
+    }
+   }
+  },
+  {
+   "worum": "Ein Anteil liest sich in Prozent leichter. Deshalb rechnest du das Verhältnis um.",
+   "formel": "Kostenanteil gleich Verhältnis mal 100.",
+   "einsetzen": "Also 0,15 mal 100.",
+   "ergebnis": "Das ergibt 15 Prozent. So groß ist der Anteil der Komponente an den gesamten Drifting Costs.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "alle Drifting Costs",
+     "wert": 100,
+     "einheit": "%"
+    },
+    "teil": {
+     "label": "Kostenanteil Komponente",
+     "wert": 15,
+     "einheit": "%"
+    }
+   }
+  }
+ ],
+ "K2-L5-014": [
+  {
+   "worum": "Das Kostenbudget wird nach dem Nutzen verteilt. Wer viel Nutzen stiftet, darf auch viel kosten, wie ein fairer Anteil an der Teamkasse.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Der Verteilungsschlüssel ist der Nutzenanteil der Komponente von 25 Prozent.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Nutzen gesamt",
+     "wert": 100,
+     "einheit": "%"
+    },
+    "teil": {
+     "label": "Nutzen der Komponente",
+     "wert": 25,
+     "einheit": "%"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt wendest du den Schlüssel an. Ein Viertel des Nutzens bedeutet ein Viertel des Kostenbudgets.",
+   "formel": "Allowable Costs der Komponente gleich Nutzenanteil mal Allowable Costs gesamt.",
+   "einsetzen": "Also 0,25 mal 216 Euro.",
+   "ergebnis": "Das ergibt 54 Euro. So viel darf die Komponente höchstens kosten.",
+   "bild": {
+    "typ": "anteil",
+    "basis": {
+     "label": "Allowable Costs gesamt",
+     "wert": 216
+    },
+    "teil": {
+     "label": "Allowable Costs Komponente",
+     "wert": 54
+    }
+   }
+  }
+ ],
+ "K2-L5-015": [
+  {
+   "worum": "Du vergleichst, wie viel Nutzen die Sohle bringt, mit dem, was sie kostet. Ideal ist ein Index von genau 1.",
+   "formel": "Zielkostenindex gleich Nutzenanteil geteilt durch Kostenanteil.",
+   "einsetzen": "Also 40 Prozent geteilt durch 35 Prozent.",
+   "ergebnis": "Das ergibt 1,14. Die Sohle bringt etwas mehr Nutzen, als sie kostet.",
+   "bild": {
+    "typ": "teilen",
+    "gesamt": {
+     "label": "Nutzenanteil Sohle",
+     "wert": 40,
+     "einheit": "%"
+    },
+    "pro": {
+     "label": "Kostenanteil Sohle",
+     "wert": 35,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Zielkostenindex",
+     "wert": 1.14,
+     "einheit": "Index"
+    }
+   }
+  },
+  {
+   "worum": "Jetzt deutest du den Wert. Liegt der Index über 1, ist die Komponente im Verhältnis zu ihrem Nutzen günstig.",
+   "formel": "",
+   "einsetzen": "",
+   "ergebnis": "Mit 1,14 ist die Sohle gegebenenfalls zu einfach gestaltet. Sie könnte auch mit etwas höheren Kosten verbessert werden.",
+   "bild": {
+    "typ": "vergleich",
+    "a": {
+     "label": "Nutzenanteil",
+     "wert": 40,
+     "einheit": "%"
+    },
+    "b": {
+     "label": "Kostenanteil",
+     "wert": 35,
+     "einheit": "%"
+    },
+    "ergebnis": {
+     "label": "Nutzenüberhang",
+     "wert": 5,
+     "einheit": "%"
+    }
+   }
+  }
+ ]
+}
